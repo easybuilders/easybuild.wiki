@@ -4,11 +4,16 @@ We'd love you to contribute back to EasyBuild, and here's how you can do it: the
 
 ## Preparation
 
+### GitHub account
+
+If you do not have a (free) GitHub account yet, you'll need to get one via http://gtihub.com .
+
 ### Fork EasyBuild
 
-First, you'll need to fork [EasyBuild on GitHub](http://github.com/hpcugent/easybuild-easyconfigs).
+First, you'll need to fork the EasyBuild repository on GitHub you want to work with.
+For example: go to http://github.com/hpcugent/easybuild-easyconfigs, and click the grey 'Fork' button (top right).
 
-If you do not have a (free) GitHub account yet, you'll need to get one.
+### SSH public key @ GitHub
 
 You also need to register an SSH public key, so you can easily clone, push to and pull from your repository.
 This can be done via https://github.com/settings/ssh if you're logged in on GitHub.
