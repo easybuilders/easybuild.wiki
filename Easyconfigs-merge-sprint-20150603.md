@@ -34,21 +34,10 @@
 
 #### Tasks
 
-##### Merging
-
-Kenneth
-
-##### Test reports
-
-(Kenneth), Balazs, Robert
-
-##### Reviewing
-
-Balazs, Fotis, Robert
-
-##### Make own PRs eligible
-
-Bart, Balazs, Markus, Lumir, Pablo, Robert, Thekla
+ * merging PRs: Kenneth
+ * test reports: Balazs, Robert, (Kenneth)
+ * reviewing: Balazs, Fotis, Robert
+ * make own PRs eligible: Bart, Balazs, Markus, Lumir, Pablo, Robert, Thekla
 
 #### PRs of interest
 
