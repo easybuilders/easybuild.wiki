@@ -23,22 +23,20 @@ Use the link in `Video calls in this community` box on the [private EasyBuild co
 
 ### Planning
 
-EasyBuild conference calls are planned **every first and third Tuesday of the month, at 3pm CET**.
+EasyBuild conference calls are planned **every other Wednesday**.
 
 Google+ Hangout URIs will be provided shortly before the conference calls, both via the EasyBuild community on Google+ and via the EasyBuild mailing list.
 
 #### Next EasyBuild conference call
 
- * **Wednesday** May 27th 2015, 3pm - 3.30pm (CET)
-  * easyconfigs merge sprint
-  * early outlook to EasyBuild v2.2
+ * Wednesday June 10th 2015, time TBD
+  * look back on easyconfigs merge sprint
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wednesday June 10th 2015, time TBD
-  * (no topics yet)
+
  * Wednesday June 24th 2015, time TBD
   * (no topics yet)
  * Wednesday July 8th 2015, time TBD
@@ -48,6 +46,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20150527]]
  * [[Conference call notes 20150512]]
  * [[Conference call notes 20150430]]
  * [[Conference call notes 20150317]]
