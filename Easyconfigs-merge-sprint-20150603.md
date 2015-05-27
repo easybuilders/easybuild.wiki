@@ -2,7 +2,10 @@
 
 **[GitHub/IRC]**
 
-* Balazs (VUB, .be) [@hajgato/vschajgato]
+| Name | Affiliation | Location | GitHub | IRC |
+| ----- | ----------- | ------- | ------ | --- |
+| Balazs | VUB | .be | @hajgato | vschajgato |
+
 * Bart (VUB, .be) [@Bart-CER/?]
 * Fotis (freelance) [@fgeorgatos/fotis]
 * Kenneth (HPC-UGent, .be) [@boegel/boegel]
