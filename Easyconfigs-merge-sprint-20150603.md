@@ -34,10 +34,10 @@
 
 #### Tasks
 
- * merging PRs: Kenneth
- * test reports: Balazs, Robert, (Kenneth)
- * reviewing: Balazs, Fotis, Robert
- * make own PRs eligible: Bart, Balazs, Markus, Lumir, Pablo, Robert, Thekla
+ * **merging PRs**: Kenneth
+ * **test reports**: Balazs, Robert, (Kenneth)
+ * **reviewing**: Balazs, Fotis, Robert
+ * **make own PRs eligible**: Bart, Balazs, Markus, Lumir, Pablo, Robert, Thekla
 
 #### PRs of interest
 
@@ -47,12 +47,20 @@
 
 bioinformatics, PRs by Thekla, Pablo
 
+##### Kenneth
+
+QIIME-related PRs
+
+* OCaml/pplacer: https://github.com/hpcugent/easybuild-easyconfigs/pull/1056
+* QIIME + deps: https://github.com/hpcugent/easybuild-easyconfigs/pull/1057
+
 ##### Markus
 
-* https://github.com/hpcugent/easybuild-easyconfigs/pull/1396
-* https://github.com/hpcugent/easybuild-easyconfigs/pull/1375
-* https://github.com/hpcugent/easybuild-easyconfigs/pull/1026
-* https://github.com/hpcugent/easybuild-easyconfigs/pull/512
+* Vampir: https://github.com/hpcugent/easybuild-easyconfigs/pull/512
+* Score-P: https://github.com/hpcugent/easybuild-easyconfigs/pull/1026
+* Scalasca + deps: https://github.com/hpcugent/easybuild-easyconfigs/pull/1375
+* JUBE: https://github.com/hpcugent/easybuild-easyconfigs/pull/1396
+
 
 ##### Pablo
 
