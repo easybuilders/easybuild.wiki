@@ -1,57 +1,78 @@
-| Timeslot (CET)  | People           
-| --------------- | -----------------
-| 8am - 9am       | @boegel, @hajgato
-| 9am - 10am      | @boegel, @hajgato, @jas02, @pescobar
-| 10am - 11am     | @boegel, @hajgato, @jas02, @pescobar, @tloizou
-| 11am - 12pm     | @boegel, @hajgato, @jas02, @tloizou
-| 12pm - 1pm      | @boegel, @hajgato, @geimer, @jas02, @tloizou
-| 1pm - 2pm       | @boegel, @hajgato, @geimer, @jas02, @rjeschmi, @fgeorgatos
-| 2pm - 3pm       | @boegel, @hajgato, @geimer, @jas02, @rjeschmi, @fgeorgatos
-| 3pm - 4pm       | @boegel, @hajgato, @jas02, @rjeschmi, @fgeorgatos
-| 4pm - 5pm       | @boegel, @hajgato, @jas02, @pescobar, @rjeschmi, @fgeorgatos
-| 5pm - 6pm       | @boegel, @pescobar, @rjeschmi, @fgeorgatos
-| 6pm - 7pm       | (@boegel), @fgeorgatos
-| 7pm - 8pm       | ~~@boegel~~, @fgeorgatos  
-| 8pm - 9pm       | @boegel
-| 9pm - 10pm      | @boegel
-| 10pm - 11pm     | @boegel
+#### People
 
+**[GitHub/IRC]**
+
+* Balazs (VUB, .be) [@hajgato/vschajgato]
+* Bart (VUB, .be) [@Bart-CER/?]
+* Fotis (freelance) [@fgeorgatos/fotis]
+* Kenneth (HPC-UGent, .be) [@boegel/boegel]
+* Lumír (VSB, .cz) [@jas02/jas02]
+* Markus (JSC, .de) [@geimer/geimer]
+* Pablo (SIB, .ch) [@pescobar/pescobar]
+* Robert (.ca) [@rjeschmi/rjeschmi]
+* Thekla (CyI, .cy) [@tloizou/?]
+
+#### Timetable
+
+| Slot (CET)      | People           
+| --------------- | -----------------
+| 8am - 9am       | Balazs
+| 9am - 10am      | Balazs, Kenneth, Lumír, Pablo
+| 10am - 11am     | Balazs, Kenneth, Lumír, Pablo, Thekla
+| 11am - 12pm     | Balazs, Kenneth, Lumír, Thekla
+| 12pm - 1pm      | Balazs, Kenneth, Lumír, Markus, Thekla
+| 1pm - 2pm       | Balazs, Fotis, Kenneth, Lumír, Markus, Thekla
+| 2pm - 3pm       | Balazs, Fotis, Kenneth, Lumír, Markus, Robert
+| 3pm - 4pm       | Balazs, Fotis, Kenneth, Lumír, Robert
+| 4pm - 5pm       | Balazs, Fotis, Kenneth, Lumír, Pablo, Robert
+| 5pm - 6pm       | Fotis, Kenneth, Pablo, Robert
+| 6pm - 7pm       | Fotis, (Kenneth)
+| 7pm - 8pm       | Fotis, ~~Kenneth~~
+| 8pm - 9pm       | Kenneth
+| 9pm - 10pm      | Kenneth
+| 10pm - 11pm     | Kenneth
 
 #### Tasks
 
-* @Bart-CER: make own PRs eligible
-* @boegel: merge PRs (+ submit test reports)
-* @fgeorgatos: review PRs by others
-* @geimer: make own PRs eligible
-* @hajgato: make own PRs eligible, review/test PRs by others
-* @jas02: make own PRs eligible
-* @pescobar: make own PRs eligible
-* @rjeschmi: make own PRs eligible, review/test PRs by others
-* @tloizou: make own PRs eligible
+##### Merging
+
+Kenneth
+
+##### Test reports
+
+(Kenneth), Balazs, Robert
+
+##### Reviewing
+
+Balazs, Fotis, Robert
+
+##### Make own PRs eligible
+
+Bart, Balazs, Markus, Lumir, Pablo, Robert, Thekla
 
 #### PRs of interest
 
-##### @fgeorgatos
+##### Balazs
 
-PRs by @tloizou, @pescobar
+##### Fotis
 
-##### @geimer
+bioinformatics, PRs by Thekla, Pablo
+
+##### Markus
 
 * https://github.com/hpcugent/easybuild-easyconfigs/pull/1396
 * https://github.com/hpcugent/easybuild-easyconfigs/pull/1375
 * https://github.com/hpcugent/easybuild-easyconfigs/pull/1026
 * https://github.com/hpcugent/easybuild-easyconfigs/pull/512
 
-##### @hajgato
-
-##### @pescobar
+##### Pablo
 
 (bioinformatics)
 
-##### @rjeschmi
+##### Robert
 
 cufflinks, tophat and bowtie
 
-##### @tloizou
+##### Thekla
 
 pBWA, MAT I/O, DendroPy, ABINIT and Bismark
