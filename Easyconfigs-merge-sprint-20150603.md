@@ -11,7 +11,7 @@
 | 4pm - 5pm       | @boegel, @hajgato, @jas02, @pescobar, @rjeschmi, @fgeorgatos
 | 5pm - 6pm       | @boegel, @pescobar, @rjeschmi, @fgeorgatos
 | 6pm - 7pm       | (@boegel), @fgeorgatos
-| 7pm - 8pm       | @fgeorgatos  
+| 7pm - 8pm       | ~~@boegel~~, @fgeorgatos  
 | 8pm - 9pm       | @boegel
 | 9pm - 10pm      | @boegel
 | 10pm - 11pm     | @boegel
