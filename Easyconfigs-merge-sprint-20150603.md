@@ -10,7 +10,7 @@
 | Markus | JSC | .de | @geimer | geimer
 | Pablo | SIB | .ch | @pescobar | pescobar 
 | Robert | OHRI | .ca | @rjeschmi | rjeschmi
-| Thekla | CyI, .cy | @tloizou | ?
+| Thekla | CyI | .cy | @tloizou | ?
 
 #### Timetable
 
