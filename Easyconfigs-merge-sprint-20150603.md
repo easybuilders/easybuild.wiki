@@ -2,18 +2,17 @@
 
 **[GitHub/IRC]**
 
-| Name | Affiliation | Location | GitHub | IRC |
-| ----- | ----------- | ------- | ------ | --- |
-| Balazs | VUB | .be | @hajgato | vschajgato |
-
-* Bart (VUB, .be) [@Bart-CER/?]
-* Fotis (freelance) [@fgeorgatos/fotis]
-* Kenneth (HPC-UGent, .be) [@boegel/boegel]
-* Lumír (VSB, .cz) [@jas02/jas02]
-* Markus (JSC, .de) [@geimer/geimer]
-* Pablo (SIB, .ch) [@pescobar/pescobar]
-* Robert (.ca) [@rjeschmi/rjeschmi]
-* Thekla (CyI, .cy) [@tloizou/?]
+| Name | Affiliation | Location | GitHub | IRC 
+| ----- | ----------- | ------- | ------ | --- 
+| Balazs | VUB | .be | @hajgato | vschajgato 
+| Bart   | VUB | .be | @Bart-CER | ? 
+| Fotis | freelance | .be/.uk | @fgeorgatos | fotis
+| Kenneth | HPC-UGent | .be | @boegel | boegel |
+| Lumír | VSB | .cz | @jas02 | jas02
+| Markus | JSC | .de | @geimer | geimer
+| Pablo | SIB | .ch | @pescobar | pescobar 
+| Robert |     | .ca | @rjeschmi | rjeschmi
+| Thekla | CyI, .cy | @tloizou | ?
 
 #### Timetable
 
