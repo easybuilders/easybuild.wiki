@@ -47,7 +47,7 @@
 
 ##### Fotis
 
-bioinformatics, PRs by Thekla, Pablo
+life sciences; PRs by Thekla, Pablo
 
 ##### Kenneth
 
