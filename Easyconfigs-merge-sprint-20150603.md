@@ -4,7 +4,7 @@
 | ----- | ----------- | ------- | ------ | --- 
 | Balazs | VUB | .be | @hajgato | vschajgato 
 | Bart   | VUB | .be | @Bart-CER | ? 
-| Fotis | freelance | .be/.uk | @fgeorgatos | fotis
+| Fotis | freelance | .be/.uk | @fgeorgatos | fotis*
 | Kenneth | HPC-UGent | .be | @boegel | boegel |
 | Lumír | VSB | .cz | @jas02 | jas02
 | Markus | JSC | .de | @geimer | geimer
