@@ -110,7 +110,7 @@ https://github.com/hpcugent/easybuild-easyconfigs/pulls/pescobar
 
 https://github.com/hpcugent/easybuild-easyconfigs/pulls/rjeschmi
 
- * Cufflinks (https://github.com/hpcugent/easybuild-easyconfigs/pull/1343, https://github.com/hpcugent/easybuild-easyconfigs/pull/1351)
+ * Cufflinks (~~https://github.com/hpcugent/easybuild-easyconfigs/pull/1343~~, https://github.com/hpcugent/easybuild-easyconfigs/pull/1351)
  * TopHat (https://github.com/hpcugent/easybuild-easyconfigs/pull/1200)
  * Bowtie (https://github.com/hpcugent/easybuild-easyconfigs/pull/1201, https://github.com/hpcugent/easybuild-easyconfigs/pull/1358)
 
