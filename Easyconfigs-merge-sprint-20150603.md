@@ -68,6 +68,22 @@ QIIME-related PRs
 
 (bioinformatics)
 
+* MOSAIK (https://github.com/hpcugent/easybuild-easyconfigs/pull/880)
+* PBZIP2 (https://github.com/hpcugent/easybuild-easyconfigs/pull/1038)
+* Bioperl (https://github.com/hpcugent/easybuild-easyconfigs/pull/1075)
+* Pindel (https://github.com/hpcugent/easybuild-easyconfigs/pull/1126)
+* Rpy2 (https://github.com/hpcugent/easybuild-easyconfigs/pull/1149)
+* Trinity (https://github.com/hpcugent/easybuild-easyconfigs/pull/1427)
+* TopHat (https://github.com/hpcugent/easybuild-easyconfigs/pull/1476)
+* MuTect (https://github.com/hpcugent/easybuild-easyconfigs/pull/1483)
+* PyMOL/GLEW (https://github.com/hpcugent/easybuild-easyconfigs/pull/1405)
+
+
+
+
+
+
+
 ##### Robert
 
 cufflinks, tophat and bowtie
