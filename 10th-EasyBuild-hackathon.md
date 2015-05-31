@@ -4,6 +4,7 @@
   * week before SC15, http://sc15.supercomputing.org
 * **venue**: TACC - Austin, Texas (US), see https://www.tacc.utexas.edu/about/contact
   * note: public transportation options to/from TACC to downtown Austin is very limited
+  * recommended list of hotels: https://www.tacc.utexas.edu/about/hotels
 * **notes**
   * social event: tour of the TACC HPC infrastructure (Stampede) 
 
