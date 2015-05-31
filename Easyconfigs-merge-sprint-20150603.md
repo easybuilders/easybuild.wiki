@@ -43,6 +43,8 @@
 
 ##### Balazs
 
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/hajgato
+
 low-hanging fruit:
  * PostgreSQL (https://github.com/hpcugent/easybuild-easyconfigs/pull/1066)
  * CUDA (https://github.com/hpcugent/easybuild-easyconfigs/pull/1087)
@@ -69,26 +71,30 @@ difficult ones:
 
 ##### Fotis
 
-life sciences; PRs by Thekla, Pablo
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/fgeorgatos
+
+life sciences, bioinformatics; PRs by Thekla, Pablo
 
 ##### Kenneth
 
-QIIME-related PRs
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/boegel
 
+QIIME-related PRs
 * OCaml/pplacer: https://github.com/hpcugent/easybuild-easyconfigs/pull/1056
 * QIIME + deps: https://github.com/hpcugent/easybuild-easyconfigs/pull/1057
 
 ##### Markus
+
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/geimer
 
 * Vampir: https://github.com/hpcugent/easybuild-easyconfigs/pull/512
 * Score-P: https://github.com/hpcugent/easybuild-easyconfigs/pull/1026
 * Scalasca + deps: https://github.com/hpcugent/easybuild-easyconfigs/pull/1375
 * JUBE: https://github.com/hpcugent/easybuild-easyconfigs/pull/1396
 
-
 ##### Pablo
 
-(bioinformatics)
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/pescobar
 
 * MOSAIK (https://github.com/hpcugent/easybuild-easyconfigs/pull/880)
 * PBZIP2 (https://github.com/hpcugent/easybuild-easyconfigs/pull/1038)
@@ -100,13 +106,9 @@ QIIME-related PRs
 * MuTect (https://github.com/hpcugent/easybuild-easyconfigs/pull/1483)
 * PyMOL/GLEW (https://github.com/hpcugent/easybuild-easyconfigs/pull/1405)
 
-
-
-
-
-
-
 ##### Robert
+
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/rjeschmi
 
  * Cufflinks (https://github.com/hpcugent/easybuild-easyconfigs/pull/1343, https://github.com/hpcugent/easybuild-easyconfigs/pull/1351)
  * TopHat (https://github.com/hpcugent/easybuild-easyconfigs/pull/1200)
