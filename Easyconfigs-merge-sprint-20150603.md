@@ -46,7 +46,7 @@
 https://github.com/hpcugent/easybuild-easyconfigs/pulls/hajgato
 
 low-hanging fruit:
- * PostgreSQL (https://github.com/hpcugent/easybuild-easyconfigs/pull/1066)
+ * ~~PostgreSQL (https://github.com/hpcugent/easybuild-easyconfigs/pull/1066)~~
  * CUDA (https://github.com/hpcugent/easybuild-easyconfigs/pull/1087)
  * Unison (https://github.com/hpcugent/easybuild-easyconfigs/pull/1128)
  * ncdf (https://github.com/hpcugent/easybuild-easyconfigs/pull/1185)
