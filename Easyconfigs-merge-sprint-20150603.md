@@ -56,7 +56,7 @@ low-hanging fruit:
  * Circuitscape (https://github.com/hpcugent/easybuild-easyconfigs/pull/1222)
  * netCDF (https://github.com/hpcugent/easybuild-easyconfigs/pull/1433)
  * GLPK (https://github.com/hpcugent/easybuild-easyconfigs/pull/1499)
- * HMMER (https://github.com/hpcugent/easybuild-easyconfigs/pull/1575)
+ * ~~HMMER (https://github.com/hpcugent/easybuild-easyconfigs/pull/1575)~~
 
 difficult ones:
  * Chombo and BISICLES (https://github.com/hpcugent/easybuild-easyconfigs/pull/1053)
