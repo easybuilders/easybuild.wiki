@@ -50,7 +50,7 @@ low-hanging fruit:
  * CUDA (https://github.com/hpcugent/easybuild-easyconfigs/pull/1087)
  * Unison (https://github.com/hpcugent/easybuild-easyconfigs/pull/1128)
  * ncdf (https://github.com/hpcugent/easybuild-easyconfigs/pull/1185)
- * NWChem (https://github.com/hpcugent/easybuild-easyconfigs/pull/1188)
+ * ~~NWChem (https://github.com/hpcugent/easybuild-easyconfigs/pull/1188)~~
  * HTSeq (https://github.com/hpcugent/easybuild-easyconfigs/pull/1195)
  * DEXSeq R package (https://github.com/hpcugent/easybuild-easyconfigs/pull/1204)
  * Circuitscape (https://github.com/hpcugent/easybuild-easyconfigs/pull/1222)
