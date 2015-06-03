@@ -121,6 +121,6 @@ https://github.com/hpcugent/easybuild-easyconfigs/pulls/tloizou
 * ~~pBWA (https://github.com/hpcugent/easybuild-easyconfigs/pull/1009)~~
 * ~~MAT I/O (https://github.com/hpcugent/easybuild-easyconfigs/pull/1004)~~
 * ~~DendroPy (https://github.com/hpcugent/easybuild-easyconfigs/pull/995)~~
-* ABINIT (https://github.com/hpcugent/easybuild-easyconfigs/pull/727, https://github.com/hpcugent/easybuild-easyconfigs/pull/989)
+* ABINIT (~~https://github.com/hpcugent/easybuild-easyconfigs/pull/727~~, https://github.com/hpcugent/easybuild-easyconfigs/pull/989)
   * note (@boegel): should be checked against https://github.com/hpcugent/easybuild-easyconfigs/pull/1551 (and https://github.com/hpcugent/easybuild-easyconfigs/pull/1650)
 * ~~Bismark (https://github.com/hpcugent/easybuild-easyconfigs/pull/990)~~
