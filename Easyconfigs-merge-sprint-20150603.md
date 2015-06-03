@@ -54,7 +54,7 @@ low-hanging fruit:
  * ~~HTSeq (https://github.com/hpcugent/easybuild-easyconfigs/pull/1195)~~
  * DEXSeq R package (https://github.com/hpcugent/easybuild-easyconfigs/pull/1204)
  * ~~Circuitscape (https://github.com/hpcugent/easybuild-easyconfigs/pull/1222)~~
- * netCDF (https://github.com/hpcugent/easybuild-easyconfigs/pull/1433)
+ * ~~netCDF (https://github.com/hpcugent/easybuild-easyconfigs/pull/1433)~~
  * ~~GLPK (https://github.com/hpcugent/easybuild-easyconfigs/pull/1499)~~
  * ~~HMMER (https://github.com/hpcugent/easybuild-easyconfigs/pull/1575)~~
 
