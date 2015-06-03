@@ -48,14 +48,14 @@ https://github.com/hpcugent/easybuild-easyconfigs/pulls/hajgato
 low-hanging fruit:
  * ~~PostgreSQL (https://github.com/hpcugent/easybuild-easyconfigs/pull/1066)~~
  * CUDA (https://github.com/hpcugent/easybuild-easyconfigs/pull/1087)
- * Unison (https://github.com/hpcugent/easybuild-easyconfigs/pull/1128)
- * ncdf (https://github.com/hpcugent/easybuild-easyconfigs/pull/1185)
+ * Unison (https://github.com/hpcugent/easybuild-easyconfigs/pull/1128) [on hold, https://github.com/hpcugent/easybuild-easyconfigs/pull/1056 should go in first]
+ * ~~ncdf (https://github.com/hpcugent/easybuild-easyconfigs/pull/1185)~~
  * ~~NWChem (https://github.com/hpcugent/easybuild-easyconfigs/pull/1188)~~
  * ~~HTSeq (https://github.com/hpcugent/easybuild-easyconfigs/pull/1195)~~
  * DEXSeq R package (https://github.com/hpcugent/easybuild-easyconfigs/pull/1204)
  * Circuitscape (https://github.com/hpcugent/easybuild-easyconfigs/pull/1222)
  * netCDF (https://github.com/hpcugent/easybuild-easyconfigs/pull/1433)
- * GLPK (https://github.com/hpcugent/easybuild-easyconfigs/pull/1499)
+ * ~~GLPK (https://github.com/hpcugent/easybuild-easyconfigs/pull/1499)~~
  * ~~HMMER (https://github.com/hpcugent/easybuild-easyconfigs/pull/1575)~~
 
 difficult ones:
