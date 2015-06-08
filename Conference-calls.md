@@ -29,8 +29,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wednesday June 10th 2015, time TBD
+ * Thursday June 11th 2015, 3pm - 3.30pm CET
   * look back on easyconfigs merge sprint
+  * definition of 2015b common toolchains
+  * discuss program for 10th EasyBuild hackathon
 
 #### Future EasyBuild conference calls
 
