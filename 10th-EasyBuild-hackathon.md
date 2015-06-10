@@ -44,7 +44,7 @@ _(initial agenda, subject to change)_
 * 9am - 9.15am: **Welcome** (Kenneth Hoste & Robert McLay)
 * 9am - 10.30am: **Introduction to EasyBuild** (+ Q&A) (Kenneth Hoste)
 * 10.30am - 11.30am: **Introduction to Lmod** (Robert McLay)
-* 11.30am - 12.30pm: **Getting Started with EasyBuild & Lmod: Installation and Configuration** (*hands-on*)
+* 11.30am - 12.30pm: **Installing and Configuring EasyBuild/Lmod** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
 
 ### Thursday November 12th 2015
