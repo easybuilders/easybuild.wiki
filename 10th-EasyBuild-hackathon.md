@@ -43,31 +43,31 @@ _(initial agenda, subject to change)_
 
 * 9am - 9.15am: **Welcome** (Kenneth Hoste & Robert McLay)
 * 9.15am - 10.30am: **Introduction to EasyBuild** (+ Q&A) (Kenneth Hoste)
-* 10.30am - 11.30am: **Introduction to Lmod** (Robert McLay)
+* 10.30am - 11.30am: **Lmod: introduction & recent developments** (Robert McLay)
 * 11.30am - 12.30pm: **Installing and configuring EasyBuild/Lmod** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
 * 1.30pm - 2pm: **Packaging support in EasyBuild using FPM** (Robert Schmidt)
 * 2pm - 2.30pm: **Using EasyBuild on Cray systems** (Petar Forai)
-* 2.30 - 3pm: **Discussion: EasyBuild at TACC?**
-* *(3pm - 3.30pm: coffee break)*
-* 3.30pm - 4pm: **Introduction to Maali** (Chris Bording) **[to be confirmed]**
- * https://github.com/chrisbpawsey/maali
- * *Maali* is a software build and installation tool similar to EasyBuild
-* 4pm - 4.30pm: **Introduction to Spack** (Todd Gamblin) **[to be confirmed]**
- * http://scalability-llnl.github.io/spack/
- * *Spack* is a package management tool similar to EasyBuild
-* 4.30pm - 5.30pm: **tour of the TACC HPC infrastructure (Stampede)**
+* 2.30pm - 3pm: **Discussion: EasyBuild at TACC?**
+* *(3pm - 3.15pm: coffee break)*
+* 3.15pm - 4.30pm: **EasyBuild/Lmod hackathon kickoff**
+* 4.30pm - 5pm: **tour of the TACC HPC infrastructure (Stampede)**
 
 ### Thursday November 12th 2015
 
-* 9am: **EasyBuild/Lmod hackathon kickoff**
-* 9.15am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
+* 9am - 10am: **Introduction to XALT** (Robert McLay)
+  * https://github.com/Fahey-McLay/xalt
+  * XALT is a job level tracker and census taker that records which executables and libraries users run
+* 10am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
 * 12.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 
 ### Friday November 13th 2015
 
-* 9am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
+* 9am - 9.30am: **Introduction to Maali** (Chris Bording) **[to be confirmed]**
+ * https://github.com/chrisbpawsey/maali
+ * *Maali* is a software build and installation tool similar to EasyBuild
+* 9.30am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
 * 12.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 
