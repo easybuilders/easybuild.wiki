@@ -32,6 +32,7 @@ Attendees are free to work on what they want, but a couple of topics of interest
 
 * getting started with EasyBuild and Lmod
 * further improving integration between EasyBuild and Lmod
+* further enhancing Lmod
 * EasyBuild support for creating packages (RPMs, etc.)
 * EasyBuild/Lmod on Cray systems
 
