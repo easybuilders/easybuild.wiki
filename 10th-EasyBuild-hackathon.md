@@ -15,18 +15,25 @@ For practical reasons, the number of participants is limited.
 Please contact Kenneth Hoste (kenneth.hoste@ugent.be) to register.
 
 
-list of confirmed attendees:
+list of confirmed attendees (*subject to change*):
 
+* **Chris Bording** (Pawsey Supercomputing Centre, Australia; Maali developer)
+* **Pablo Escobar** (UniBas - SIB, Switzerland; EasyBuild contributor)
+* **Petar Forai** (IMP/IMBA, Austria; EasyBuild contributor)
+* **Todd Gamblin** (LLNL, USA; Spack developer)
+* **Markus Geimer** (Jülich Supercomputing Centre, Germany; EasyBuild contributor)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild developer and release manager)
-* **Robert McLay** (TACC; Lmod developer)
+* **Robert McLay** (TACC, Austin (TX), USA; Lmod developer)
+* **Robert Schmidt** (OHRI, Canada; EasyBuild contributor)
 
 ## Topics
 
 Attendees are free to work on what they want, but a couple of topics of interest are typically attached to each hackathon. The intention is to have discussions on these topics, and that some attendees work on these issues:
 
-* introduction to EasyBuild
-* EasyBuild support for creating packages (RPMs, etc.)
+* getting started with EasyBuild and Lmod
 * further improving integration between EasyBuild and Lmod
+* EasyBuild support for creating packages (RPMs, etc.)
+* EasyBuild/Lmod on Cray systems
 
 ## Agenda
 
@@ -34,7 +41,11 @@ _(initial agenda, subject to change)_
 
 ### Wednesday November 11th 2015
 
-(TBD)
+* 9am - 9.15am: **Welcome** (Kenneth Hoste & Robert McLay)
+* 9am - 10.30am: **Introduction to EasyBuild** (+ Q&A) (Kenneth Hoste)
+* 10.30am - 11.30am: **Introduction to Lmod** (Robert McLay)
+* 11.30am - 12.30pm: **Getting Started with EasyBuild & Lmod: Installation and Configuration** (*hands-on*)
+* *(12.30pm - 1.30pm: lunch)*
 
 ### Thursday November 12th 2015
 
