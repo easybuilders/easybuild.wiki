@@ -65,16 +65,16 @@ _(initial agenda, subject to change)_
 
 ### Thursday November 12th 2015
 
-* 9am: EasyBuild/Lmod hackathon kickoff
-* 9.15am - 12.30pm: EasyBuild/Lmod hackathon (*hands-on*)
+* 9am: **EasyBuild/Lmod hackathon kickoff**
+* 9.15am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
-* 12.30pm - 5pm: EasyBuild/Lmod hackathon (*hands-on*)
+* 12.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 
 ### Friday November 13th 2015
 
-* 9am - 12.30pm: EasyBuild/Lmod hackathon (*hands-on*)
+* 9am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
-* 12.30pm - 5pm: EasyBuild/Lmod hackathon (*hands-on*)
+* 12.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 
 ## Notes
 
