@@ -50,10 +50,10 @@ _(initial agenda, subject to change)_
 * 2pm - 2.30pm: **Using EasyBuild on Cray systems** (Petar Forai)
 * 2.30 - 3pm: **Discussion: EasyBuild at TACC?**
 * *(3pm - 3.30pm: coffee break)*
-* 3.30pm - 4pm: **Introduction to Maali** (Chris Bording)
+* 3.30pm - 4pm: **Introduction to Maali** (Chris Bording) **[to be confirmed]**
  * https://github.com/chrisbpawsey/maali
  * *Maali* is a software build and installation tool similar to EasyBuild
-* 4pm - 4.30pm: **Introduction to Spack** (Todd Gamblin)
+* 4pm - 4.30pm: **Introduction to Spack** (Todd Gamblin) **[to be confirmed]**
  * http://scalability-llnl.github.io/spack/
  * *Spack* is a package management tool similar to EasyBuild
 * 4.30pm - 5.30pm: **tour of the TACC HPC infrastructure (Stampede)**
