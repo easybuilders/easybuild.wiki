@@ -43,7 +43,7 @@ _(initial agenda, subject to change)_
 ### Wednesday November 11th 2015
 
 * 9am - 9.15am: **Welcome** (Kenneth Hoste & Robert McLay)
-* 9.15am - 10.30am: **Introduction to EasyBuild** (+ Q&A) (Kenneth Hoste)
+* 9.15am - 10.30am: **EasyBuild: introduction & recent developments** (Kenneth Hoste)
 * 10.30am - 11.30am: **Lmod: introduction & recent developments** (Robert McLay)
 * 11.30am - 12.30pm: **Installing and configuring EasyBuild/Lmod** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
@@ -61,7 +61,7 @@ _(initial agenda, subject to change)_
   * XALT is a job level tracker and census taker that records which executables and libraries users run
 * 10am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
-* 12.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
+* 1.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 
 ### Friday November 13th 2015
 
@@ -70,7 +70,7 @@ _(initial agenda, subject to change)_
  * *Maali* is a software build and installation tool similar to EasyBuild
 * 9.30am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
-* 12.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
+* 1.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 
 ## Notes
 
