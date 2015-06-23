@@ -29,18 +29,15 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Thursday June 11th 2015, 3pm - 3.30pm CET
-  * look back on easyconfigs merge sprint
-  * definition of 2015b common toolchains
-  * discuss program for 10th EasyBuild hackathon
-
+ * Wednesday June 24th 2015, 3pm - 3.30pm CET
+    * 2015b common toolchains
+    * deprecating old toolchains: goalf, iqacml, ictce/3.x
+    * making --robot aware of subtoolchains (Alan)
+    * updates on GC3Pie / FPM support﻿
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-
- * Wednesday June 24th 2015, time TBD
-  * (no topics yet)
  * Wednesday July 8th 2015, time TBD
   * (no topics yet)
 
