@@ -25,6 +25,9 @@ Alphabetical list of attendees (9):
 * making --robot aware of subtoolchains (Alan)
 * adding support for RPATH linking (Lumír/Martin)
 * outlook to EasyBuild 2.2 (Kenneth)
+ * https://github.com/hpcugent/easybuild-framework/milestones/v2.2
+ * https://github.com/hpcugent/easybuild-easyblocks/milestones/v2.2
+ * https://github.com/hpcugent/easybuild-easyconfigs/milestones/v2.2
 
 
 
