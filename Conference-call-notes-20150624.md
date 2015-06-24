@@ -4,7 +4,7 @@ Notes on the 32th EasyBuild conference call, Wednesday June 24th 2015 (3.00pm - 
 
 #### Attendees
 
-Alphabetical list of attendees (9):
+Alphabetical list of attendees (10):
 
 * Geert Jan Bex (UHasselt, Belgium)
 * Pablo Escobar (UniBas - SIB, Switzerland)
@@ -14,6 +14,7 @@ Alphabetical list of attendees (9):
 * Martin Marcher
 * Riccardo Murri (University of Zurich, Switzerland)
 * Alan O'Cais (JSC, Germany)
+* Robert Schmidt (OHRI, Canada)
 * Martin Stachoň (IIT4Innovations, Czech Republic)
 
 
