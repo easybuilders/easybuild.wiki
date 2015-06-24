@@ -34,6 +34,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * deprecating old toolchains: goalf, iqacml, ictce/3.x
     * making --robot aware of subtoolchains (Alan)
     * updates on GC3Pie / FPM support﻿
+    * adding support for RPATH linking (Lumír/Martin)
+
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
