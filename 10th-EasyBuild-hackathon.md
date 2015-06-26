@@ -17,6 +17,7 @@ Please contact Kenneth Hoste (kenneth.hoste@ugent.be) to register.
 
 list of confirmed attendees (*subject to change*):
 
+* **Jared Baker** (ARCC HPC Software Support, University of Wyoming)
 * **Timothy Brown** (Research Computing, University of Colorado Boulder)
 * **Chris Bording** (Pawsey Supercomputing Centre, Australia; Maali developer)
 * **Pablo Escobar** (UniBas - SIB, Switzerland; EasyBuild contributor)
