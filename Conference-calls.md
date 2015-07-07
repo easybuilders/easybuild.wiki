@@ -29,18 +29,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wednesday June 24th 2015, 3pm - 3.30pm CET
-    * 2015b common toolchains
-    * deprecating old toolchains: goalf, iqacml, ictce/3.x
-    * making --robot aware of subtoolchains (Alan)
-    * updates on GC3Pie / FPM support﻿
-    * adding support for RPATH linking (Lumír/Martin)
+ * Wednesday July 8th 2015, 3pm - 3.30pm CET
+    * 2015b common toolchains: GCC 5.1 or 5.2?
+    * making --robot aware of subtoolchains (update by Alan)
+    * outlook to EasyBuild v2.2.0 (Kenneth)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wednesday July 8th 2015, time TBD
+ * Wednesday August 12th 2015, time TBD
   * (no topics yet)
 
 ### Notes
