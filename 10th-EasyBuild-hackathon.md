@@ -26,6 +26,7 @@ list of confirmed attendees (*subject to change*):
 * **Markus Geimer** (Jülich Supercomputing Centre, Germany; EasyBuild contributor)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild developer and release manager)
 * **Robert McLay** (TACC, Austin (TX), USA; Lmod developer)
+* **Jack Perdue** (Texas A&M University, USA; EasyBuild contributor)
 * **Robert Schmidt** (OHRI, Canada; EasyBuild contributor)
 
 ## Topics
