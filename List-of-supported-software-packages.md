@@ -2,12 +2,12 @@ Click on ![easyconfig logo](http://hpc.ugent.be/easybuild/images/easyblocks_conf
 to see to the list of easyconfig files.
 And on ![easyblock logo](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png) 
 to go to the easyblock for this package.
-## Supported Packages (649 in EasyBuild v2.1.0 as of 2015-04-30) 
+## Supported Packages (721 in EasyBuild v2.2.0 as of 2015-07-15) 
 <center>
 [A](#A) - [B](#B) - [C](#C) - [D](#D) - [E](#E) - [F](#F) - [G](#G) - [H](#H) - [I](#I) - [J](#J) - [K](#K) - [L](#L) - [M](#M) - [N](#N) - [O](#O) - [P](#P) - [Q](#Q) - [R](#R) - [S](#S) - [T](#T) - [U](#U) - [V](#V) - [W](#W) - [X](#X) - [Y](#Y) - [Z](#Z)
 </center>
 
-### A (25 packages) <a name='A'/>
+### A (27 packages) <a name='A'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/a/a2ps)
@@ -31,6 +31,10 @@ to go to the easyblock for this package.
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/a/acml.py)
 [ ACML](http://developer.amd.com/libraries/acml)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/a/ADF)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ ADF](http://www.scm.com/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/a/AFNI)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -111,6 +115,10 @@ to go to the easyblock for this package.
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Autoconf](http://www.gnu.org/software/autoconf/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/a/AutoDock_Vina)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ AutoDock_Vina](http://vina.scripps.edu/index.html)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/a/Automake)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Automake](http://www.gnu.org/software/automake/automake.html)
@@ -119,7 +127,7 @@ to go to the easyblock for this package.
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Autotools](http://autotools.io)
 
-### B (34 packages) <a name='B'/>
+### B (40 packages) <a name='B'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/bam2fastq)
@@ -179,6 +187,14 @@ to go to the easyblock for this package.
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ BFAST](http://bfast.sourceforge.net/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/bibtexparser)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ bibtexparser](https://github.com/sciunto-org/python-bibtexparser)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/Biggus)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Biggus](https://github.com/SciTools/biggus)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/binutils)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ binutils](http://directory.fsf.org/project/binutils/)
@@ -200,6 +216,10 @@ to go to the easyblock for this package.
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/b/bisearch.py)
 [ BiSearch](http://bisearch.enzim.hu/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/Bismark)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Bismark](http://www.bioinformatics.babraham.ac.uk/projects/bismark/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/Bison)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Bison](http://www.gnu.org/software/bison)
@@ -212,6 +232,10 @@ to go to the easyblock for this package.
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/b/blacs.py)
 [ BLACS](http://www.netlib.org/blacs/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/blasr)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ blasr](https://github.com/PacificBiosciences/blasr)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/BLAST)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -249,9 +273,17 @@ to go to the easyblock for this package.
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/b/bowtie2.py)
 [ Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/BSMAP)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ BSMAP](https://code.google.com/p/bsmap/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/bsoft)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ bsoft](http://lsbr.niams.nih.gov/bsoft/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/buildenv)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ buildenv](None)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/b/BWA)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -267,7 +299,7 @@ to go to the easyblock for this package.
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/b/bzip2.py)
 [ bzip2](http://www.bzip.org/)
 
-### C (48 packages) <a name='C'/>
+### C (52 packages) <a name='C'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/cairo)
@@ -354,6 +386,10 @@ cgoolf
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/c/charmm.py)
 [ CHARMM](http://www.charmm.org)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/Check)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Check](http://check.sourceforge.net)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/Chimera)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/c/chimera.py)
@@ -362,6 +398,10 @@ cgoolf
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/Circos)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Circos](http://www.circos.ca/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/Circuitscape)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Circuitscape](http://www.circuitscape.org/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/Clang)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -392,6 +432,10 @@ ClangGCC
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ CMake](http://www.cmake.org)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/CONTRAfold)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ CONTRAfold](http://contra.stanford.edu/contrafold/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/Coot)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Coot](http://www2.mrc-lmb.cam.ac.uk/Personal/pemsley/coot)
@@ -413,6 +457,10 @@ ClangGCC
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/c/cplex.py)
 [ CPLEX](http://www-01.ibm.com/software/integration/optimization/cplex-optimizer/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/cramtools)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ cramtools](https://github.com/enasequence/cramtools/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/CrayCCE)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -470,9 +518,9 @@ CrayIntel
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/c/Cython)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ Cython](http://pypi.python.org/pypi/Cython/)
+[ Cython](https://pypi.python.org/pypi/Cython/)
 
-### D (11 packages) <a name='D'/>
+### D (13 packages) <a name='D'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/d/DB)
@@ -488,9 +536,17 @@ CrayIntel
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ DBD-mysql](http://search.cpan.org/~capttofu/DBD-mysql-4.028/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/d/DBD-Pg)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ DBD-Pg](http://search.cpan.org/~turnstep/DBD-Pg-3.4.1/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/d/DBD-SQLite)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ DBD-SQLite](http://search.cpan.org/~ishigaki/DBD-SQLite-1.42/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/d/DendroPy)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ DendroPy](https://pypi.python.org/pypi/DendroPy/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/d/DIALIGN-TX)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -523,7 +579,7 @@ CrayIntel
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ DSRC](http://sun.aei.polsl.pl/dsrc)
 
-### E (17 packages) <a name='E'/>
+### E (20 packages) <a name='E'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/e/EasyBuild)
@@ -559,6 +615,10 @@ CrayIntel
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Emacs](http://www.gnu.org/software/emacs/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/e/EMAN2)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ EMAN2](http://blake.bcm.edu/emanwiki/EMAN2)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/e/EMBOSS)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ EMBOSS](http://emboss.sourceforge.net/)
@@ -582,6 +642,14 @@ CrayIntel
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/e/espresso.py)
 [ ESPResSo](http://espressomd.org/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/e/ETSF_IO)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ ETSF_IO](http://www.etsf.eu/resources/software/libraries_and_tools)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/e/eudev)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ eudev](https://wiki.gentoo.org/wiki/Project:Eudev)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/e/evmix)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ evmix](http://cran.r-project.org/web/packages/evmix)
@@ -598,7 +666,7 @@ CrayIntel
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ eXpress](http://bio.math.berkeley.edu/eXpress/index.html)
 
-### F (29 packages) <a name='F'/>
+### F (33 packages) <a name='F'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/FASTA)
@@ -608,6 +676,10 @@ CrayIntel
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/fastahack)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ fastahack](https://github.com/ekg/fastahack)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/fastqc)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ fastqc](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/fastqz)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -624,6 +696,10 @@ CrayIntel
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/FCM)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ FCM](http://www.metoffice.gov.uk/research/collaboration/fcm)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/FDS)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ FDS](https://code.google.com/p/fds-smv/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/FDTD_Solutions)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -694,6 +770,10 @@ CrayIntel
 &nbsp;&nbsp;&nbsp;&nbsp;
 foss
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/FPM)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ FPM](https://github.com/jordansissel/fpm)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/fqzcomp)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ fqzcomp](http://sourceforge.net/projects/fqzcomp/)
@@ -701,6 +781,10 @@ foss
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/FRC_align)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ FRC_align](https://github.com/vezzi/FRC_align)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/frealign)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ frealign](http://grigoriefflab.janelia.org/frealign)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/f/freeglut)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -725,7 +809,7 @@ foss
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/f/fsl.py)
 [ FSL](http://www.fmrib.ox.ac.uk/fsl/)
 
-### G (66 packages) <a name='G'/>
+### G (72 packages) <a name='G'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/g2clib)
@@ -737,6 +821,10 @@ foss
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/g/g2lib.py)
 [ g2lib](http://www.nco.ncep.noaa.gov/pmb/codes/GRIB2/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/g2log)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ g2log](https://sites.google.com/site/kjellhedstrom2//g2log-efficient-background-io-processign-with-c11)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GAMESS-US)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -755,6 +843,10 @@ foss
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/gawk)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ gawk](http://www.gnu.org/software/gawk/gawk.html)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GC3Pie)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ GC3Pie](https://gc3pie.readthedocs.org)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GCC)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -789,6 +881,14 @@ gcccuda
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GEMSTAT)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ GEMSTAT](http://veda.cs.uiuc.edu/Seq2Expr/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GenotypeHarmonizer)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ GenotypeHarmonizer](https://github.com/molgenis/systemsgenetics/wiki/Genotype-Harmonizer)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/gensim)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ gensim](https://pypi.python.org/pypi/gensim)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GEOS)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -879,6 +979,10 @@ gmvapich2
 &nbsp;&nbsp;&nbsp;&nbsp;
 gmvolf
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GNU)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ GNU](http://www.gnu.org/software/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/gnuplot)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ gnuplot](http://gnuplot.sourceforge.net/)
@@ -939,6 +1043,10 @@ gpsolf
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/grace)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ grace](http://freecode.com/projects/grace)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/GraphViz)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ GraphViz](https://metacpan.org/pod/GraphViz)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/g/Graphviz)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1001,7 +1109,7 @@ gpsolf
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ gzip](http://www.gnu.org/software/gzip/)
 
-### H (24 packages) <a name='H'/>
+### H (25 packages) <a name='H'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/h/h4toh5)
@@ -1045,6 +1153,10 @@ gpsolf
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/h/HH-suite)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ HH-suite](http://en.wikipedia.org/wiki/HH-suite)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/h/hisat)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ hisat](http://ccb.jhu.edu/software/hisat/index.shtml)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/h/HMMER)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1105,7 +1217,7 @@ gpsolf
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/h/hypre.py)
 [ Hypre](https://computation.llnl.gov/casc/linear_solvers/sls_hypre.html)
 
-### I (28 packages) <a name='I'/>
+### I (31 packages) <a name='I'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/icc)
@@ -1121,6 +1233,10 @@ gpsolf
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ ictce](http://software.intel.com/en-us/intel-cluster-toolchain-compiler/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/IDBA-UD)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ IDBA-UD](http://i.cs.hku.hk/~alse/hkubrg/projects/idba_ud/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/ifort)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/i/ifort.py)
@@ -1133,6 +1249,10 @@ gpsolf
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/iiqmpi)
 &nbsp;&nbsp;&nbsp;&nbsp;
 iiqmpi
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/IMa2)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ IMa2](https://bio.cst.temple.edu/~hey/software/software.htm#IMa2)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/imake)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1151,6 +1271,10 @@ iiqmpi
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/i/impi.py)
 [ impi](http://software.intel.com/en-us/intel-mpi-library/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/IMPUTE2)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ IMPUTE2](http://mathgen.stats.ox.ac.uk/impute/impute_v2.html)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/i/Infernal)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1227,7 +1351,7 @@ iiqmpi
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/i/itac.py)
 [ itac](http://software.intel.com/en-us/intel-trace-analyzer/)
 
-### J (8 packages) <a name='J'/>
+### J (9 packages) <a name='J'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/j/JAGS)
@@ -1257,7 +1381,11 @@ iiqmpi
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/j/Jinja2)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ Jinja2](http://pypi.python.org/pypi/Jinja2)
+[ Jinja2](https://pypi.python.org/pypi/Jinja2)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/j/JUBE)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ JUBE](http://www.fz-juelich.de/jsc/jube)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/j/JUnit)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1274,8 +1402,12 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Kerberos_V5](http://web.mit.edu/kerberos/dist/index.html)
 
-### L (59 packages) <a name='L'/>
+### L (61 packages) <a name='L'/>
 
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/l/LAMARC)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ LAMARC](http://evolution.genetics.washington.edu/lamarc/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/l/LAPACK)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -1477,6 +1609,10 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ libXrender](http://www.freedesktop.org/wiki/Software/xlibs)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/l/libXScrnSaver)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ libXScrnSaver](http://www.freedesktop.org/wiki/Software/xlibs)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/l/libxslt)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ libxslt](http://xmlsoft.org/)
@@ -1517,7 +1653,7 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ LZO](http://www.oberhumer.com/opensource/lzo/)
 
-### M (50 packages) <a name='M'/>
+### M (52 packages) <a name='M'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/m/M4)
@@ -1549,6 +1685,10 @@ iiqmpi
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/m/mathematica.py)
 [ Mathematica](http://www.wolfram.com/mathematica)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/m/MATIO)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ MATIO](http://sourceforge.net/projects/matio/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/m/MATLAB)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -1652,7 +1792,7 @@ iiqmpi
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/m/monty)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ monty](http://pypi.python.org/pypi/monty/)
+[ monty](https://pypi.python.org/pypi/monty/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/m/Mothur)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -1723,6 +1863,10 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ MUSTANG](http://www.csse.monash.edu.au/~karun/Site/mustang.html)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/m/MuTect)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ MuTect](http://www.broadinstitute.org/cancer/cga/mutect)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/m/MVAPICH2)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/m/mvapich2.py)
@@ -1732,7 +1876,7 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ MySQL](http://www.mysql.com/)
 
-### N (26 packages) <a name='N'/>
+### N (30 packages) <a name='N'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/NAMD)
@@ -1751,6 +1895,10 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/NCBI-Toolkit)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ NCBI-Toolkit](http://www.ncbi.nlm.nih.gov/toolkit)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/ncdf)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ ncdf](http://cran.r-project.org/web/packages/ncdf4)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/ncdf4)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1773,6 +1921,11 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/NEdit)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ NEdit](http://www.nedit.org)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/NEMO)
+[![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
+ (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/n/nemo.py)
+[ NEMO](http://www.nemo-ocean.eu/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/Net-LibIDN)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1817,10 +1970,18 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ nettle](http://www.lysator.liu.se/~nisse/nettle/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/networkx)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ networkx](https://pypi.python.org/pypi/networkx)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/NEURON)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/n/neuron.py)
 [ NEURON](http://www.neuron.yale.edu/neuron)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/ngspice)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ ngspice](http://ngspice.sourceforge.net)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/n/nodejs)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1848,7 +2009,7 @@ iiqmpi
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/n/nwchem.py)
 [ NWChem](http://www.nwchem-sw.org)
 
-### O (21 packages) <a name='O'/>
+### O (23 packages) <a name='O'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/o/o2scl)
@@ -1923,9 +2084,17 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ ORCA](http://www.thch.uni-bonn.de/tc/orca/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/o/ordereddict)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ ordereddict](https://pypi.python.org/pypi/ordereddict)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/o/orthomcl)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ orthomcl](http://orthomcl.org/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/o/OSU-Micro-Benchmarks)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ OSU-Micro-Benchmarks](http://mvapich.cse.ohio-state.edu/benchmarks/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/o/otcl)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1939,7 +2108,7 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ OTF2](http://www.score-p.org)
 
-### P (54 packages) <a name='P'/>
+### P (65 packages) <a name='P'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/packmol)
@@ -1952,7 +2121,7 @@ iiqmpi
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/pandas)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ pandas](http://pypi.python.org/pypi/pandas/)
+[ pandas](https://pypi.python.org/pypi/pandas/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PANDAseq)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1969,6 +2138,10 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/parallel)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ parallel](http://savannah.gnu.org/projects/parallel/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Parallel-ForkManager)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Parallel-ForkManager](http://search.cpan.org/~szabgab/Parallel-ForkManager-1.06/lib/Parallel/ForkManager.pm)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Paraview)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -1998,11 +2171,15 @@ iiqmpi
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/paycheck)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ paycheck](http://pypi.python.org/pypi/paycheck/)
+[ paycheck](https://pypi.python.org/pypi/paycheck/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/pbs_python)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ pbs_python](https://oss.trac.surfsara.nl/pbs_python)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/pBWA)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ pBWA](http://pbwa.sourceforge.net/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PCC)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2013,8 +2190,13 @@ iiqmpi
 [ PCRE](http://www.pcre.org/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PDT)
-&nbsp;&nbsp;&nbsp;&nbsp;
+[![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
+ (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/p/pdt.py)
 [ PDT](http://www.cs.uoregon.edu/research/pdt/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PeakSeq)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ PeakSeq](http://info.gersteinlab.org/PeakSeq)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Perl)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -2047,6 +2229,14 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ pigz](http://zlib.net/pigz/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Pillow)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Pillow](http://pillow.readthedocs.org/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Pindel)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Pindel](http://gmt.genome.wustl.edu/packages/pindel/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/pixman)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ pixman](http://www.pixman.org/)
@@ -2055,9 +2245,17 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ pkg-config](http://www.freedesktop.org/wiki/Software/pkg-config/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Platanus)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Platanus](http://platanus.bio.titech.ac.jp/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PLINK)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ PLINK](http://pngu.mgh.harvard.edu/~purcell/plink/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PLUMED)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ PLUMED](http://www.plumed-code.org)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Pmw)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2070,6 +2268,10 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/popt)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ popt](http://freecode.com/projects/popt)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PostgreSQL)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ PostgreSQL](http://www.mysql.com/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PP)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2096,6 +2298,10 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ problog](http://dtai.cs.kuleuven.be/problog/problog1.html)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PROJ)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ PROJ](http://trac.osgeo.org/proj/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/protobuf)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ protobuf](https://code.google.com/p/protobuf/)
@@ -2117,6 +2323,10 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ psmpi2](http://www.par-tec.com)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PyAMG)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ PyAMG](http://pyamg.org)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Pygments)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Pygments](https://pypi.python.org/pypi/requests/2.6.0)
@@ -2125,9 +2335,13 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ pyhull](http://pythonhosted.org/pyhull/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/Pyke)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Pyke](http://sourceforge.net/projects/pyke/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/pymatgen)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ pymatgen](http://pypi.python.org/pypi/pymatgen)
+[ pymatgen](https://pypi.python.org/pypi/pymatgen)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/p/PyQt)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2184,7 +2398,7 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/q/Qt)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/q/qt.py)
-[ Qt](http://qt-project.org/)
+[ Qt](http://qt.io/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/q/qtop)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2203,13 +2417,29 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Quip](http://homes.cs.washington.edu/~dcjones/quip)
 
-### R (17 packages) <a name='R'/>
+### R (22 packages) <a name='R'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/R)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/r/r.py)
 [ R](http://www.r-project.org/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/R-bundle-Bioconductor)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ R-bundle-Bioconductor](http://www.r-project.org/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/R-bundle-devtools)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ R-bundle-devtools](http://www.r-project.org/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/R-bundle-extra)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ R-bundle-extra](http://www.r-project.org/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/R-bundle-pbd)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ R-bundle-pbd](http://www.r-project.org/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/RAxML)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2261,6 +2491,10 @@ iiqmpi
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/r/rosetta.py)
 [ Rosetta](https://www.rosettacommons.org)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/rpy2)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ rpy2](http://rpy.sourceforge.net/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/rSeq)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ rSeq](http://www-personal.umich.edu/~jianghui/rseq/)
@@ -2270,14 +2504,15 @@ iiqmpi
 [ RSEQtools](http://rseqtools.gersteinlab.org)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/Ruby)
-&nbsp;&nbsp;&nbsp;&nbsp;
+[![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
+ (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/r/ruby.py)
 [ Ruby](https://www.ruby-lang.org)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/r/runjags)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ runjags](http://cran.r-project.org/web/packages/runjags)
 
-### S (50 packages) <a name='S'/>
+### S (59 packages) <a name='S'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/S-Lang)
@@ -2287,6 +2522,14 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/Sablotron)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Sablotron](http://sablotron.sourceforge.net/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SaguaroGW)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ SaguaroGW](http://sourceforge.net/projects/saguarogw/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/Sailfish)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Sailfish](http://www.cs.cmu.edu/~ckingsf/software/sailfish/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SAMtools)
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
@@ -2305,6 +2548,10 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SCALCE)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ SCALCE](http://scalce.sourceforge.net/Home)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SCANMS)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ SCANMS](http://compbio.ucmerced.edu/ardell/software/scanms/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/ScientificPython)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2345,6 +2592,10 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ SDPA](http://sdpa.sourceforge.net)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/Seaborn)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Seaborn](http://stanford.edu/~mwaskom/software/seaborn/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/sed)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ sed](http://www.gnu.org/software/sed/sed.html)
@@ -2359,7 +2610,7 @@ iiqmpi
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/setuptools)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ setuptools](http://pypi.python.org/pypi/setuptools/)
+[ setuptools](https://pypi.python.org/pypi/setuptools/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/Shapely)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2399,6 +2650,14 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ SMALT](http://www.sanger.ac.uk/resources/software/smalt/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/snappy)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ snappy](http://code.google.com/p/snappy/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/snpEff)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ snpEff](http://sourceforge.net/projects/snpeff/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SOAPaligner)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ SOAPaligner](http://soap.genomics.org.cn/soapaligner.html)
@@ -2415,6 +2674,10 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SOAPec)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ SOAPec](http://soap.genomics.org.cn/index.html)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SOBAcl)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ SOBAcl](http://www.sequenceontology.org/software/sobacl.html)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SPAdes)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2436,6 +2699,10 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Sphinx](http://sphinx.pocoo.org/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SPIDER)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ SPIDER](http://spider.wadsworth.org/spider_doc/spider/docs/spider.html)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/SPRNG)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ SPRNG](http://www.sprng.org/)
@@ -2452,9 +2719,13 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Stacks](http://creskolab.uoregon.edu/stacks/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/STAR)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ STAR](https://code.google.com/p/rna-star/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/stemming)
 &nbsp;&nbsp;&nbsp;&nbsp;
-[ stemming](http://pypi.python.org/pypi/stemming/)
+[ stemming](https://pypi.python.org/pypi/stemming/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/s/Stow)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2490,8 +2761,12 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Szip](http://www.hdfgroup.org/doc_resource/SZIP/)
 
-### T (22 packages) <a name='T'/>
+### T (24 packages) <a name='T'/>
 
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/t/tabix)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ tabix](http://samtools.sourceforge.net)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/t/TAMkin)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2521,6 +2796,10 @@ iiqmpi
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/t/tcsh)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ tcsh](http://www.tcsh.org)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/t/tecplot360ex)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ tecplot360ex](http://www.tecplot.com/products/tecplot-360/)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/t/Tesla-Deployment-Kit)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2607,12 +2886,20 @@ iiqmpi
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ util-linux](http://www.kernel.org/pub/linux/utils/util-linux)
 
-### V (13 packages) <a name='V'/>
+### V (16 packages) <a name='V'/>
 
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/v/Valgrind)
 &nbsp;&nbsp;&nbsp;&nbsp;
 [ Valgrind](http://valgrind.org/downloads/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/v/Vampir)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ Vampir](http://www.vampir.eu)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/v/VampirServer)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ VampirServer](http://www.vampir.eu)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/v/VCFtools)
 &nbsp;&nbsp;&nbsp;&nbsp;
@@ -2622,6 +2909,10 @@ iiqmpi
 [![EasyBlocks](http://hpc.ugent.be/easybuild/images/easyblocks_easyblocks_logo_16x16.png)] 
  (https://github.com/hpcugent/easybuild-easyblocks/tree/master/easybuild/easyblocks/v/velvet.py)
 [ Velvet](http://www.ebi.ac.uk/~zerbino/velvet/)
+* [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
+(https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/v/verifyBamID)
+&nbsp;&nbsp;&nbsp;&nbsp;
+[ verifyBamID](http://csg.sph.umich.edu/kang/verifyBamID/index.html)
 * [![EasyConfigs](http://hpc.ugent.be/easybuild/images/easyblocks_configs_logo_16x16.png)] 
 (https://github.com/hpcugent/easybuild-easyconfigs/tree/master/easybuild/easyconfigs/v/ViennaRNA)
 &nbsp;&nbsp;&nbsp;&nbsp;
