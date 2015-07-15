@@ -29,16 +29,14 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wednesday July 8th 2015, 3pm - 3.30pm CET
-    * 2015b common toolchains: GCC 5.1 or 5.2?
-    * making --robot aware of subtoolchains (update by Alan)
-    * outlook to EasyBuild v2.2.0 (Kenneth)
+ * Wednesday August 12th 2015, time TBD
+  * (no topics yet)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wednesday August 12th 2015, time TBD
+ * Wednesday August 26th 2015, time TBD
   * (no topics yet)
 
 ### Notes
