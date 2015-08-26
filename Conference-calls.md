@@ -31,6 +31,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
  * Wednesday August 26th 2015, 5pm-5.30pm CET
   * outlook to EasyBuild 2.3.0 (mostly bug fixes + 2015b toolchains)
+  * top features wishlist
   * revive work on support for 'fat' easyconfigs
 
 #### Future EasyBuild conference calls
