@@ -29,14 +29,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Tuesday or Wednesday August 25/26th 2015, time TBD
-  * (no topics yet)
+ * Wednesday August 26th 2015, 5pm-5.30pm CET
+  * outlook to EasyBuild 2.3.0 (mostly bug fixes + 2015b toolchains)
+  * revive work on support for 'fat' easyconfigs
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * (TBD)
+ * **Thu** September 10th 2015, 5pm-5.30pm CET
+ * Wed September 23rd 2015, 5pm-5.30pm CET
 
 ### Notes
 
