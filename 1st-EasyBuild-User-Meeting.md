@@ -1,4 +1,4 @@
-* **date**: Wednesday November 11th - Friday November 13th 2016
+* **date**: Wed-Fri Jan 27th-29th 2016
   * week before SC15, https://fosdem.org/2016
 * **venue**: ICT Department of Ghent University - Ghent, Belgium, see http://www.ugent.be/hpc/en/contact
   * hotel recommendation: http://www.nh-hotels.com/hotel/nh-gent-sint-pieters
