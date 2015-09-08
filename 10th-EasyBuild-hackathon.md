@@ -72,7 +72,10 @@ _(initial agenda, subject to change)_
 * 9am - 9.30am: **Introduction to Maali** (Chris Bording) **[to be confirmed]**
  * https://github.com/chrisbpawsey/maali
  * *Maali* is a software build and installation tool similar to EasyBuild
-* 9.30am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
+* 9.30am - 10am: **Introduction to Spack** (Todd Gamblin)
+ * http://scalability-llnl.github.io/spack
+ * *Spack* is a flexible package manager designed to support multiple versions, configurations, platforms, and compilers, developed at LLNL.
+* 10am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
 * 1.30pm - 5pm: **EasyBuild/Lmod hackathon** (*hands-on*)
 
