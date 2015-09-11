@@ -27,6 +27,7 @@ list of confirmed attendees (*subject to change*):
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild developer and release manager)
 * **Robert McLay** (TACC, Austin (TX), USA; Lmod developer)
 * **Jack Perdue** (Texas A&M University, USA; EasyBuild contributor)
+* **Guilherme Peretti Pezzi** (CSCS, Switzerland; EasyBuild contributor)
 * **Robert Schmidt** (OHRI, Canada; EasyBuild contributor)
 * **Tom Vander Aa** (IMEC, Belgium)
 
