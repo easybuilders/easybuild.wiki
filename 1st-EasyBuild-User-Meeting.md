@@ -29,7 +29,7 @@ _(initial agenda, subject to change)_
 
 * presentations [9am-12pm]
   * [9am - 10am] **EasyBuild: past, present and future**
-    * *Kenneth Hoste, EasyBuild lead developer/release manager*
+    * *Kenneth Hoste (HPC-UGent), EasyBuild lead developer/release manager*
   * (more later)
 * hands-on session [1pm - 5pm]
 
