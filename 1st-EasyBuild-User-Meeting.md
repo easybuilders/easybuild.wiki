@@ -1,3 +1,5 @@
+### Practical information
+
 * **date**: Wed-Fri Jan 27th-29th 2016
   * week before SC15, https://fosdem.org/2016
 * **venue**: ICT Department of Ghent University - Ghent, Belgium
@@ -25,7 +27,7 @@ _(initial agenda, subject to change)_
 
 **more details later**
 
-### Wednesday January 27th 2016
+#### Wednesday January 27th 2016
 
 * presentations [9am-12pm]
   * [9am - 10am] **EasyBuild: past, present and future**
@@ -33,14 +35,14 @@ _(initial agenda, subject to change)_
   * (more later)
 * hands-on session [1pm - 5pm]
 
-### Thursday January 28th 2016
+#### Thursday January 28th 2016
 
 
 * presentations [9am-12pm]
   * (more later)
 * hands-on session [1pm - 5pm]
 
-### Friday January 29th 2016
+#### Friday January 29th 2016
 
 * presentations [9am-12pm]
   * (more later)
