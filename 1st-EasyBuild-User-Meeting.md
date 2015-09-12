@@ -28,7 +28,8 @@ _(initial agenda, subject to change)_
 ### Wednesday January 27th 2016
 
 * presentations [9am-12pm]
-  * [9am - 10am] **EasyBuild: past, present and future** *(Kenneth Hoste, EasyBuild lead developer/release manager)*
+  * [9am - 10am] **EasyBuild: past, present and future**
+    * *Kenneth Hoste, EasyBuild lead developer/release manager*
   * (more later)
 * hands-on session [1pm - 5pm]
 
