@@ -1,14 +1,3 @@
-### Practical information
-
-* **date**: Wed-Fri Jan 27th-29th 2016
-  * week before FOSDEM'16, see https://fosdem.org/2016
-* **venue**: ICT Department of Ghent University - Ghent, Belgium
-  * see http://www.ugent.be/hpc/en/contact
-  * hotel recommendation: http://www.nh-hotels.com/hotel/nh-gent-sint-pieters
-* attendance is *free of charge*, but **registration is required**
-    * http://tokyoap2.ugent.be/eventManager/events/FirstEasyBuildUserMeeting
-* questions? contact kenneth.hoste@ugent.be
-
 ### Concept
 
 The EasyBuild User Meeting is an open and highly interactive event that provides a great opportunity to meet fellow EasyBuild enthusiasts, discuss related topics and learn about new aspects of the tool.
@@ -21,6 +10,17 @@ The presentations will cover how EasyBuild has been integrated into existing inf
 
 The hands-on sessions are intended for becoming more familiar with the practical aspects of EasyBuild, resolving problems with the help of others, and/or working together to further enhance EasyBuild. Participants decide for themselves what they work on during the hands-on sessions.
 
+### Practical information
+
+* **date**: Wed-Fri Jan 27th-29th 2016
+  * week before FOSDEM'16, see https://fosdem.org/2016
+* **venue**: ICT Department of Ghent University - Ghent, Belgium
+  * see http://www.ugent.be/hpc/en/contact
+  * hotel recommendation: http://www.nh-hotels.com/hotel/nh-gent-sint-pieters
+* attendance is *free of charge*, but **registration is required**
+    * http://tokyoap2.ugent.be/eventManager/events/FirstEasyBuildUserMeeting
+* questions? contact kenneth.hoste@ugent.be
+
 ### Agenda
 
 _(initial agenda, subject to change)_
@@ -30,8 +30,10 @@ _(initial agenda, subject to change)_
 #### Wednesday January 27th 2016
 
 * presentations [9am-12pm]
-  * [9am - 10am] **EasyBuild: past, present and future**
-    * *Kenneth Hoste (HPC-UGent), EasyBuild lead developer/release manager*
+  * [9am - 9.45am] **EasyBuild: past, present and future**
+    * *Kenneth Hoste*
+  * [9.45am - 10.15am] **EasyBuild on Cray systems: current status**
+    * *Petar Forai*
   * (more later)
 * hands-on session [1pm - 5pm]
 
@@ -39,6 +41,10 @@ _(initial agenda, subject to change)_
 
 
 * presentations [9am-12pm]
+  * [9am - 9.30am] **Why I like Lmod, and you should too**
+    * *Kenneth Hoste*
+  * [9.30am - 10am] **Lmod: recent developments**
+    * *Robert McLay*
   * (more later)
 * hands-on session [1pm - 5pm]
 
@@ -51,6 +57,8 @@ _(initial agenda, subject to change)_
 
 ### Attendees
 
-list of confirmed attendees (*subject to change*):
+list of registered attendees (*subject to change*):
 
-* **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild developer and release manager)
+* **Petar Forai** (IMP/IMBA, Austria; EasyBuild developer)
+* **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
+* **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer) **[to be confirmed]**
