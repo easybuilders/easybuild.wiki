@@ -3,8 +3,8 @@
 * **venue**: ICT Department of Ghent University - Ghent, Belgium
   * see http://www.ugent.be/hpc/en/contact
   * hotel recommendation: http://www.nh-hotels.com/hotel/nh-gent-sint-pieters
-* attendance is *free of charge*, but registration is required
-    * register via (coming soon)
+* attendance is *free of charge*, but registration is **required**
+    * register via http://tokyoap2.ugent.be/eventManager/events/FirstEasyBuildUserMeeting
 * questions? contact kenneth.hoste@ugent.be
 
 ### Attendees
