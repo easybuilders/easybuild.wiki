@@ -46,7 +46,7 @@ _(initial agenda, subject to change)_
 #### Friday January 29th 2016
 
 * presentations [9am-12pm]
-  * (more later)
+  * [09.00am - 09.30am] **XALT: a job level tracker and census taker** *(Robert McLay)*
 * hands-on session [1pm - 6pm]
 
 
@@ -57,3 +57,4 @@ list of registered attendees (*subject to change*):
 * **Petar Forai** (IMP/IMBA, Austria; EasyBuild developer)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
 * **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer) **[to be confirmed]**
+* **Georg Rath** *(IMP/IMBA, Austria)*
