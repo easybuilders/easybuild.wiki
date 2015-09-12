@@ -30,9 +30,9 @@ _(initial agenda, subject to change)_
 #### Wednesday January 27th 2016
 
 * presentations [9am-12pm]
-  * [9am - 9.45am] **EasyBuild: past, present and future**
+  * [09.00am - 09.45am] **EasyBuild: past, present and future**
     * *Kenneth Hoste*
-  * [9.45am - 10.15am] **EasyBuild on Cray systems: current status**
+  * [09.45am - 10.15am] **EasyBuild on Cray systems: current status**
     * *Petar Forai*
   * (more later)
 * hands-on session [1pm - 5pm]
@@ -41,9 +41,9 @@ _(initial agenda, subject to change)_
 
 
 * presentations [9am-12pm]
-  * [9am - 9.30am] **Why I like Lmod, and you should too**
+  * [09.00am - 09.30am] **Why I like Lmod, and you should too**
     * *Kenneth Hoste*
-  * [9.30am - 10am] **Lmod: recent developments**
+  * [09.30am - 10.00am] **Lmod: recent developments**
     * *Robert McLay*
   * (more later)
 * hands-on session [1pm - 5pm]
