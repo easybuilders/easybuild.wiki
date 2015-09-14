@@ -11,20 +11,22 @@ Goal: make a dent is the pile of open pull requests in the easybuild-easyconfigs
 | Name | Affiliation | Location | GitHub | IRC 
 | ----- | ----------- | ------- | ------ | --- 
 | Kenneth | HPC-UGent | .be | @boegel | boegel |
+| Thekla | UGent | .be | @tloizou | tloizou |
+| Ward | UGent | .be | @wpoel86 | wpoely |
 
 #### Timetable
 
 | Slot (CET)      | People           
 | --------------- | -----------------
 | 8am - 9am       | Kenneth
-| 9am - 10am      | Kenneth
-| 10am - 11am     | Kenneth
-| 11am - 12pm     | Kenneth
-| 12pm - 1pm      | Kenneth
-| 1pm - 2pm       | Kenneth
-| 2pm - 3pm       | Kenneth
-| 3pm - 4pm       | Kenneth
-| 4pm - 5pm       | Kenneth
+| 9am - 10am      | Kenneth, Thekla, Ward
+| 10am - 11am     | Kenneth, Thekla, Ward
+| 11am - 12pm     | Kenneth, Thekla, Ward
+| 12pm - 1pm      | Kenneth, Ward
+| 1pm - 2pm       | Kenneth, Ward
+| 2pm - 3pm       | Kenneth, Ward
+| 3pm - 4pm       | Kenneth, Ward
+| 4pm - 5pm       | Kenneth, Ward
 | 5pm - 6pm       | Kenneth
 | 6pm - 7pm       | Kenneth
 | 7pm - 8pm       | ~~Kenneth~~
@@ -35,9 +37,9 @@ Goal: make a dent is the pile of open pull requests in the easybuild-easyconfigs
 #### Tasks
 
  * **merging PRs**: Kenneth
- * **test reports**: (Kenneth)
- * **reviewing**: ?
- * **make own PRs eligible**: ?
+ * **test reports**: Ward, (Kenneth)
+ * **reviewing**: Ward, (Kenneth)
+ * **make own PRs eligible**: Thekla, Ward
 
 #### PRs of interest
 
@@ -49,3 +51,19 @@ https://github.com/hpcugent/easybuild-easyconfigs/pulls/boegel
 * OCaml stuff: https://github.com/hpcugent/easybuild-easyconfigs/pull/1056
 * QIIME: https://github.com/hpcugent/easybuild-easyconfigs/pull/1057
 * LAMMPS: https://github.com/hpcugent/easybuild-easyconfigs/pull/1559
+
+##### Thekla
+
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/tloizou
+
+* (ncview: https://github.com/hpcugent/easybuild-easyconfigs/pull/728)
+* (ncregrid: https://github.com/hpcugent/easybuild-easyconfigs/pull/729)
+* CP2K v2.4.0 w/ ipi: https://github.com/hpcugent/easybuild-easyconfigs/pull/993
+* Tk 8.6.1: https://github.com/hpcugent/easybuild-easyconfigs/pull/1005
+* Trim Galore: https://github.com/hpcugent/easybuild-easyconfigs/pull/1781
+
+##### Ward
+
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/wpoely86
+
+* fix issue with `UP` in libreadline: https://github.com/hpcugent/easybuild-easyconfigs/pull/1670
