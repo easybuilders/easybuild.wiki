@@ -4,11 +4,11 @@ The EasyBuild User Meeting is an open and highly interactive event that provides
 
 It is intended for people that are already familiar with EasyBuild, ranging from occasional users to EasyBuild core developers and experts.
 
-The program includes presentations by EasyBuild developers and users, next to hands-on sessions.
+The program includes presentations by EasyBuild users and developers, next to hands-on sessions.
 
-The presentations will cover how EasyBuild has been integrated into existing infrastructure, how it can be combined with other tools, (new) EasyBuild features that are considered particularly useful, or other tools that are somehow related to EasyBuild and could be of interest to attendees.
+The presentations will cover a wide variety of EasyBuild related topics, including how EasyBuild has been integrated into existing infrastructure, how it can be combined with other tools, (new) EasyBuild features that are considered particularly useful, or other tools that are somehow (loosely) related to EasyBuild and could be of interest to attendees.
 
-The hands-on sessions are intended for becoming more familiar with the practical aspects of EasyBuild, resolving problems with the help of others, and/or working together to further enhance EasyBuild. Participants decide for themselves what they work on during the hands-on sessions.
+The hands-on sessions are intended for becoming more familiar with the practical aspects of EasyBuild, resolving problems with the help of others, and/or working together to further enhance EasyBuild. Participants are expected to decide for themselves what they work on during the hands-on sessions.
 
 ### Practical information
 
