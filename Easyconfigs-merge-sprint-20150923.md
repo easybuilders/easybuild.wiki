@@ -47,7 +47,6 @@ Goal: make a dent is the pile of open pull requests in the easybuild-easyconfigs
 
 https://github.com/hpcugent/easybuild-easyconfigs/pulls/boegel
 
-* MUMPS 5.x: https://github.com/hpcugent/easybuild-easyconfigs/pull/1867
 * OCaml stuff: https://github.com/hpcugent/easybuild-easyconfigs/pull/1056
 * QIIME: https://github.com/hpcugent/easybuild-easyconfigs/pull/1057
 * LAMMPS: https://github.com/hpcugent/easybuild-easyconfigs/pull/1559
