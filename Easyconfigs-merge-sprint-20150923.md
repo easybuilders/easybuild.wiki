@@ -67,3 +67,4 @@ https://github.com/hpcugent/easybuild-easyconfigs/pulls/tloizou
 https://github.com/hpcugent/easybuild-easyconfigs/pulls/wpoely86
 
 * fix issue with `UP` in libreadline: https://github.com/hpcugent/easybuild-easyconfigs/pull/1670
+* Clang 3.7 (PR pending)
