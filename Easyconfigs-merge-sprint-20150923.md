@@ -1,3 +1,11 @@
+## 2nd easyconfigs merge sprint: Sept 23rd 2015
+
+Goal: make a dent is the pile of open pull requests in the easybuild-easyconfigs repository
+
+* https://github.com/hpcugent/easybuild-easyconfigs/pulls
+* http://users.ugent.be/~kehoste/easybuild-easyconfigs_pr_overview.html
+* http://users.ugent.be/~kehoste/easybuild-easyconfigs_PR_stats_year.pdf
+
 #### People
 
 | Name | Affiliation | Location | GitHub | IRC 
