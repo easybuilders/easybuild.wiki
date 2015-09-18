@@ -10,6 +10,7 @@ Goal: make a dent is the pile of open pull requests in the easybuild-easyconfigs
 
 | Name | Affiliation | Location | GitHub | IRC 
 | ----- | ----------- | ------- | ------ | --- 
+| Adam | Francis Crick Institute | .uk | @verdurin | verdurin |
 | Kenneth | HPC-UGent | .be | @boegel | boegel |
 | Thekla | UGent | .be | @tloizou | tloizou |
 | Ward | UGent | .be | @wpoel86 | wpoely |
@@ -42,6 +43,13 @@ Goal: make a dent is the pile of open pull requests in the easybuild-easyconfigs
  * **make own PRs eligible**: Thekla, Ward
 
 #### PRs of interest
+
+##### Adam
+
+https://github.com/hpcugent/easybuild-easyconfigs/pulls/verdurin
+
+* Bio-Samtools: https://github.com/hpcugent/easybuild-easyconfigs/pull/1080
+* Pandas: https://github.com/hpcugent/easybuild-easyconfigs/pull/694
 
 ##### Kenneth
 
