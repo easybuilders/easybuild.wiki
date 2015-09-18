@@ -24,9 +24,9 @@ Goal: make a dent is the pile of open pull requests in the easybuild-easyconfigs
 | 10am - 11am     | Kenneth, Thekla, Ward
 | 11am - 12pm     | Kenneth, Thekla, Ward
 | 12pm - 1pm      | Kenneth, Ward
-| 1pm - 2pm       | Kenneth, Ward
+| 1pm - 2pm       | Kenneth, Ward, Adam
 | 2pm - 3pm       | Kenneth, Ward
-| 3pm - 4pm       | Kenneth, Ward
+| 3pm - 4pm       | Kenneth, Ward, Adam
 | 4pm - 5pm       | Kenneth, Ward
 | 5pm - 6pm       | Kenneth
 | 6pm - 7pm       | Kenneth
