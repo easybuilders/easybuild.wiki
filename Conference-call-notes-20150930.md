@@ -18,6 +18,7 @@ Alphabetical list of attendees (??):
 * outlook to EasyBuild v2.4.0; candidate features/changes include:
   * support for ``eb --extended-dry-run``/``-x`` (see https://github.com/hpcugent/easybuild-framework/pull/1388)
   * subtoolchain-aware ``--robot`` (see https://github.com/hpcugent/easybuild-framework/pull/1306)
+    * (unrelated) bug hit during testing: https://github.com/hpcugent/easybuild-framework/issues/1402
   * support for specifying module name to install to eb (see https://github.com/hpcugent/easybuild-framework/pull/1374)
   * performance improvements
     * using ``python -O`` in eb wrapper script (see https://github.com/hpcugent/easybuild-framework/pull/1357)
