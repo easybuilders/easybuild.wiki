@@ -29,23 +29,14 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wednesday September 30th 2015, 5pm-5.30pm CET
-  * outlook to EasyBuild v2.4.0; *candidate* features/changes include:
-    * support for ``eb --extended-dry-run``/``-x`` (see https://github.com/hpcugent/easybuild-framework/pull/1388)
-    * subtoolchain-aware ``--robot`` (see https://github.com/hpcugent/easybuild-framework/pull/1306)
-    * support for specifying module name to install to `eb` (see https://github.com/hpcugent/easybuild-framework/pull/1374)
-    * performance improvements
-      * using `python -O` in `eb` wrapper script (see https://github.com/hpcugent/easybuild-framework/pull/1357)
-      * make EasyBuild work when installed as a zipped `.egg` (see https://github.com/hpcugent/easybuild-framework/pull/1399)
-    * support for PGI-based compiler toolchain(s) (https://github.com/hpcugent/easybuild-framework/pull/1342)
-  * discuss roadmap to add support for 'fat' easyconfigs in YAML syntax
-    * see https://github.com/hpcugent/easybuild-framework/issues/1407
+ * Wednesday October 14th 2015, **2pm-2.30pm CET**
+   * (agenda TBD)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed October 14th 2015, **2pm-2.30pm CET**
+ * Wed October 28th 2015, **(time TBD)**
 
 ### Notes
 
