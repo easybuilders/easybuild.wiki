@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the 35th EasyBuild conference call, Wednesday August 12th 2015 (5.00pm - 5.30pm CET)
+Notes on the 35th EasyBuild conference call, Wednesday August 26th 2015 (5.00pm - 5.30pm CET)
 
 #### Attendees
 
