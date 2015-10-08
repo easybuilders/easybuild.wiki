@@ -32,4 +32,10 @@ Alphabetical list of attendees (??):
 
 ##### Outlook to EasyBuild v2.4.0
 
+* killer feature: ``eb --extended-dry-run`` (``eb -x``)
+* lots of other good stuff too, unclear what will be finished in time
+
 ##### Roadmap for 'fat' easyconfigs in YAML syntax
+
+* see https://github.com/hpcugent/easybuild-framework/issues/1407
+* `.yeb` seems to make sense
