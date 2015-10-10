@@ -50,8 +50,8 @@ _(initial agenda, subject to change)_
 ### Wednesday November 11th 2015
 
 * 9am - 9.15am: **Welcome** (Kenneth Hoste & Robert McLay)
-* 9.15am - 10.30am: **EasyBuild: introduction & recent developments** (Kenneth Hoste)
-* 10.30am - 11.30am: **Lmod: introduction & recent developments** (Robert McLay)
+* 9.15am - 10.15am: **Lmod: introduction & recent developments** (Robert McLay)
+* 10.15am - 11.30am: **EasyBuild: introduction & recent developments** (Kenneth Hoste)
 * 11.30am - 12.30pm: **Installing and configuring EasyBuild/Lmod** (*hands-on*)
 * *(12.30pm - 1.30pm: lunch)*
 * 1.30pm - 2pm: **Packaging support in EasyBuild using FPM** (Robert Schmidt)
