@@ -29,8 +29,12 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wednesday October 14th 2015, **2pm-2.30pm CET**
-   * (agenda TBD)
+ * week of Oct 12-16 2015, time TBD (see  http://doodle.com/poll/txungifhpze3hrs4)
+   * discuss the output that the WIP --extended-dry-run implementation now produces
+     * see the 'Example' section at http://boegel-eb.readthedocs.org/en/extended_dry_run/Extended_dry_run.html (draft documentation)
+   * early look at basic implementation of support for easyconfigs in YAML syntax (.yeb)
+     * see http://caylo-easybuild.readthedocs.org/en/yeb-docs/Easyconfig_YEB_Format.html
+
 
 #### Future EasyBuild conference calls
 
