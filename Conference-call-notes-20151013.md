@@ -12,6 +12,8 @@ Alphabetical list of attendees (??):
 * Alan O'Cais (JSC, Germany)
 * Ward Poelmans (HPC-UGent, Belgium)
 * Robert Schmidt (OHRI, Canada)
+* Timothy Brown (University of Colorado @ Boulder)
+* Riccardo Murri (ETH Zurich)
 
 
 #### Agenda
@@ -28,6 +30,14 @@ Alphabetical list of attendees (??):
 
 ##### EasyBuild/Lmod workshop
 
+* move EasyBuild intro after Lmod intro, so TACC staff can join in after biweekly TACC meeting (ends ~10am)
+* AustinPy meeting on Wednesday evening?
+* social event on Sat: shooting range + visit San Antonio
+
 ##### `eb --extended-dry-run`
+
+* print build/install dir as they will be used (rather than using `/tmp/.../__ROOT__/...`)
+* print install prefix in dry run of sanity check
+* difference between `__ROOT__` and `__fake__` paths (see `setvar` lines for netCDF in WRF module in example)
 
 ##### support for .yeb easyconfigs
