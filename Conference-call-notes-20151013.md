@@ -4,16 +4,16 @@ Notes on the 37th EasyBuild conference call, Tuesday October 13th 2015 (5pm - 5.
 
 #### Attendees
 
-Alphabetical list of attendees (??):
+Alphabetical list of attendees (8):
 
 * Petar Forai (IMP/IMBA, Austria)
-* Fotis Georgatos (freelancer)
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Robert McLay (TACC)
+* Riccardo Murri (ETH Zurich)
 * Alan O'Cais (JSC, Germany)
 * Ward Poelmans (HPC-UGent, Belgium)
 * Robert Schmidt (OHRI, Canada)
 * Timothy Brown (University of Colorado @ Boulder)
-* Riccardo Murri (ETH Zurich)
 
 
 #### Agenda
