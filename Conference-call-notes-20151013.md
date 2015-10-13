@@ -41,3 +41,12 @@ Alphabetical list of attendees (??):
 * difference between `__ROOT__` and `__fake__` paths (see `setvar` lines for netCDF in WRF module in example)
 
 ##### support for .yeb easyconfigs
+
+* overview of roadmap
+* some concern w.r.t. lifetime of support for current .eb easyconfigs
+  * not going to disappear any time soon
+  * unclear right now whether .yeb files will provide some flexibility as current .eb files
+    * for example, "local variables" like `python_version`, string concatenation, ...?
+  * if support for .yeb is stable, may become recommended easyconfig format
+  * script will be implemented to help transitioning from .eb to .yeb
+  * Riccardo: Python syntax of .eb easyconfigs is a plus, e.g. rely on environment variables for site customisations
