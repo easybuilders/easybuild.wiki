@@ -28,6 +28,6 @@ Alphabetical list of attendees (??):
 
 ##### EasyBuild/Lmod workshop
 
-##### `eb --extended-dry-run
+##### `eb --extended-dry-run`
 
 ##### support for .yeb easyconfigs
