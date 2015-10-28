@@ -35,7 +35,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
        * see open pull request https://github.com/hpcugent/easybuild-framework/pull/1388
        * http://boegel-eb.readthedocs.org/en/extended_dry_run/Extended_dry_run.html
     * update on support for easyconfigs in YAML syntax (.yeb)
-        * http://caylo-easybuild.readthedocs.org/en/yeb-docs/Easyconfig_YEB_Format.html
+        * http://easybuild.readthedocs.org/en/latest/Writing_yeb_easyconfig_files.html
         * https://github.com/hpcugent/easybuild-framework/issues/1407
 
 
