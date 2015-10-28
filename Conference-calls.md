@@ -44,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
  * **Mon** November 9th 2015 (??), **(time TBD)**
+ * Wed November 25th 2015, **(time TBD)**
 
 ### Notes
 
