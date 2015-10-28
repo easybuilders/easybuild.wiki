@@ -29,21 +29,21 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * **Tue** Oct 13th 2015, 5pm CET
-    * agenda for the EasyBuild/Lmod workshop in Austin
-       * https://github.com/hpcugent/easybuild/wiki/10th-EasyBuild-hackathon
-    * discuss the output that the WIP --extended-dry-run implementation now produces
+ * Wed Oct 28th 2015, 5.15pm CET
+    * update on progress towards EasyBuild 2.4.0
+    * update on support for `eb --extended-dry-run`
        * see open pull request https://github.com/hpcugent/easybuild-framework/pull/1388
-       * see the 'Example' section at http://boegel-eb.readthedocs.org/en/extended_dry_run/Extended_dry_run.html (draft documentation)
-    * early look at support for easyconfigs in YAML syntax (.yeb)
-        * see http://caylo-easybuild.readthedocs.org/en/yeb-docs/Easyconfig_YEB_Format.html
+       * http://boegel-eb.readthedocs.org/en/extended_dry_run/Extended_dry_run.html
+    * update on support for easyconfigs in YAML syntax (.yeb)
+        * http://caylo-easybuild.readthedocs.org/en/yeb-docs/Easyconfig_YEB_Format.html
+        * https://github.com/hpcugent/easybuild-framework/issues/1407
 
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed October 28th 2015, **(time TBD)**
+ * **Mon** November 9th 2015 (??), **(time TBD)**
 
 ### Notes
 
