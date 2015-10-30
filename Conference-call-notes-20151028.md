@@ -26,3 +26,12 @@ Alphabetical list of attendees (??):
 #### Notes
 
 ##### EasyBuild v2.4.0
+
+* release will most likely happen (very) shortly before the hackathon in Austin (probably Nov 10th)
+* support for `--extended-dry-run` is about to be merged, awaiting finishing of docs update
+  * https://github.com/hpcugent/easybuild-framework/pull/1388
+  * https://github.com/hpcugent/easybuild/pull/159
+* only other major 'blocker' is support for subtoolchain-aware `--robot` (https://github.com/hpcugent/easybuild-framework/pull/1306)
+* experimental support for .yeb easyconfigs will be included as well
+  * roadmap: https://github.com/hpcugent/easybuild-framework/issues/1407
+  * http://easybuild.readthedocs.org/en/latest/Writing_yeb_easyconfig_files.html
