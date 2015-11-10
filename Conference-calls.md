@@ -30,6 +30,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
  * **Thu** Nov 12th 2015, 5.15pm CEST (9.15am Austin time)
+    * https://plus.google.com/events/cm9614rl395v0s9feuku7prdj24
     * EasyBuild v2.4.0 highlights
     * EasyBuild/Lmod hackathon: overview of stuff people want to work on
     * open Q&A
