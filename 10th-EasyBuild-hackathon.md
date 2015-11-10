@@ -63,7 +63,9 @@ _(initial agenda, subject to change)_
 
 ### Thursday November 12th 2015
 
-* 9am - 10am: **Introduction to XALT** (Robert McLay)
+* 9am: setup
+* 9.15am - 9.45am: **EasyBuild conference call**
+* 10am - 11am: **Introduction to XALT** (Robert McLay)
   * https://github.com/Fahey-McLay/xalt
   * XALT is a job level tracker and census taker that records which executables and libraries users run
 * 10am - 12.30pm: **EasyBuild/Lmod hackathon** (*hands-on*)
