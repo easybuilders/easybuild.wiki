@@ -60,6 +60,8 @@ _(initial agenda, subject to change)_
 * *(3pm - 3.15pm: coffee break)*
 * 3.15pm - 4.30pm: **EasyBuild/Lmod hackathon kickoff**
 * 4.30pm - 5pm: **tour of the TACC HPC infrastructure (Stampede)**
+* (dinner)
+* 7pm: Austin Python monthly meetup, see http://www.meetup.com/austinpython/
 
 ### Thursday November 12th 2015
 
