@@ -76,7 +76,7 @@ _(initial agenda, subject to change)_
 
 ### Friday November 13th 2015
 
-* 9am - 9.30am: **Introduction to Maali** (Chris Bording) **[to be confirmed]**
+* 9am - 9.30am: **Introduction to Maali** (Chris Bording)
  * https://github.com/chrisbpawsey/maali
  * *Maali* is a software build and installation tool similar to EasyBuild
 * 9.30am - 10am: **Introduction to Spack** (Todd Gamblin)
