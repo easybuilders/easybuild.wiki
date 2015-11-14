@@ -6,7 +6,7 @@ We'd love you to contribute back to EasyBuild, and here's how you can do it: the
 
 ### GitHub account
 
-If you do not have a (free) GitHub account yet, you'll need to get one via http://gtihub.com .
+If you do not have a (free) GitHub account yet, you'll need to get one via http://github.com .
 
 ### Fork EasyBuild
 
