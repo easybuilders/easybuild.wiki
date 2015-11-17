@@ -4,6 +4,8 @@
 
 BoF details on SC15 website @ [http://sc15.supercomputing.org/schedule/event_detail?evid=bof113](http://sc15.supercomputing.org/schedule/event_detail?evid=bof113).
 
+For questions related to this BoF, contact Kenneth Hoste via kenneth.hoste@ugent.be.
+
 #### Slides
 
  * [BoF slides](http://hpcugent.github.io/easybuild/files/SC15_BoF_Getting_Scientific_Software_Installed.pdf)
