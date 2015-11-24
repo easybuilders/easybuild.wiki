@@ -32,6 +32,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
  * Wed Nov 25th 2015, 5.15pm CET
     * https://plus.google.com/u/0/events/c6uudn85l8ur0nqbigkr2dn1qhs
     * report on 10th EasyBuild hackathon and SC15 news/activities
+    * discussing the issues related to supporting the 2016 versions of the Intel compilers/libraries
     * open Q&A
 
 #### Future EasyBuild conference calls
