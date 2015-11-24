@@ -1,3 +1,5 @@
+![EasyBuild hackathon @ TACC](http://hpcugent.github.io/easybuild/files/EasyBuild-hackathon-TACC_group-picture_20151113.jpg)
+
 ### Basic Information
 
 * **date**: Wednesday November 11th - Friday November 13th 2015 
