@@ -1,5 +1,4 @@
 ![EasyBuild hackathon @ TACC](http://hpcugent.github.io/easybuild/files/EasyBuild-hackathon-TACC_group-picture_20151113.jpg)
-*(note: Jack Perdue (Texas A&M) missing from group picture)*
 
 ### Basic Information
 
