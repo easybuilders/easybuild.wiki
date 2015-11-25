@@ -12,6 +12,7 @@ Alphabetical list of attendees (??):
 * Damian
 * Lumir
 * Martin
+* Fotis
 
 
 #### Agenda
