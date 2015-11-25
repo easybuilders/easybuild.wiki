@@ -59,3 +59,5 @@ Alphabetical list of attendees (6):
   * Bright Computing is actively looking into including EasyBuild in their environment, and switching to Lmod as the default modules tool
   * some incompatibilities with Tcl/C environment modules are preventing them from making a quick switch
   * Fotis is helping out with reporting problems and figuring out solutions
+* Alan: roadmap for EasyBuild v2.5.0
+  * Kenneth: before end of the year, most likely by Dec 16th
