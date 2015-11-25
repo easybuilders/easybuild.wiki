@@ -29,22 +29,23 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed Nov 25th 2015, 5.15pm CET
-    * https://plus.google.com/u/0/events/c6uudn85l8ur0nqbigkr2dn1qhs
-    * report on 10th EasyBuild hackathon and SC15 news/activities
-    * discussing the issues related to supporting the 2016 versions of the Intel compilers/libraries
+ * Wed December 9th 2015, 5.15pm CEST
+    * update on progress towards EasyBuild v2.5.0
     * open Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed December 9th 2015, 5.15pm CEST
+ * Wed January 6th 2016, 5.15pm CET
+ * Wed January 20th 2016, 5.15pm CET
+ * Wed February 3rd 2016, 5.15pm CET
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20151125]]
  * [[Conference call notes 20151028]]
  * [[Conference call notes 20151013]]
  * [[Conference call notes 20150930]]
