@@ -56,5 +56,5 @@ list of registered attendees (*subject to change*):
 
 * **Petar Forai** (IMP/IMBA, Austria; EasyBuild developer)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
+* **Andreas Karner** (IMP/IMBA, Austria)
 * **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer) **[to be confirmed]**
-* **Georg Rath** (IMP/IMBA, Austria)
