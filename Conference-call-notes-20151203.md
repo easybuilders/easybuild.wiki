@@ -50,5 +50,5 @@ Alphabetical list of attendees (8):
 ##### Action plan
 
 * Lumír: open PRs tbb/ipp/itac/vtune easyblocks
-* Kenneth/Ward: looks in easyblocks update + testing `intel/2016.*` toolchains
+* Kenneth/Ward: looks in easyblocks update + testing/updating PRs for `intel/2016.*` toolchain easyconfigs
 * should be possible by EasyBuild 2.5
