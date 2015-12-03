@@ -27,6 +27,13 @@ Alphabetical list of attendees (7):
 * 'fat' installations of icc/ifort: also include TBB, MKL, ... by default
 * broken versioning scheme
 * incompatibility of Intel 2016.0.109 (and earlier) with GCC 5.x (https://github.com/hpcugent/easybuild-easyconfigs/issues/2100)
+* issues with silent.cfg file
+  * non-rpm install option broken (missing files)
+  * doesn't work with tbb/ipp/itac(?)
+  * changes were required to tbb/ipp/itac easyblocks for Intel tools (Lumír)
+    * PR will be opened
+  * move contents of silent.cfg to easyconfig files?
+    * support this as an optional way, to override the logic in the easyblocks?
 
 ##### WIP
 
@@ -36,5 +43,11 @@ Alphabetical list of attendees (7):
     * update of `icc` easyblock: https://github.com/hpcugent/easybuild-easyblocks/pull/691 (@DirkDeDraak)
     * update for `imkl` 11.3.1: https://github.com/hpcugent/easybuild-easyblocks/pull/745 (Lumír, a.k.a. @jas02)
 * easyconfigs for new versions of `intel` toolchain:
-  * with 2016.0.109 compilers: https://github.com/hpcugent/easybuild-easyconfigs/pull/1973 (@DirkDeDraak)
-  * with 2016.1.150 compilers: https://github.com/hpcugent/easybuild-easyconfigs/pull/2148 (Lumír, a.k.a. @jas02)
+  * `intel/2016.00`, with 2016.0.109 compilers: https://github.com/hpcugent/easybuild-easyconfigs/pull/1973 (@DirkDeDraak)
+  * `intel/2016.01`, with 2016.1.150 compilers: https://github.com/hpcugent/easybuild-easyconfigs/pull/2148 (Lumír, a.k.a. @jas02)
+
+##### Action plan
+
+* Lumír: open PRs tbb/ipp/itac/vtune easyblocks
+* Kenneth/Ward: looks in easyblocks update + testing `intel/2016.*` toolchains
+* should be possible by EasyBuild 2.5
