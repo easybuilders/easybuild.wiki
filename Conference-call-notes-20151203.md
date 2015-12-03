@@ -4,7 +4,7 @@ Notes on the EasyBuild conference call dedicated to discussing installation issu
 
 #### Attendees
 
-Alphabetical list of attendees (7):
+Alphabetical list of attendees (8):
 
 * Damian Alvarez Mallon (JSC, Germany)
 * Fotis Georgatos (freelancer)
@@ -13,6 +13,7 @@ Alphabetical list of attendees (7):
 * Luca Marcella (CSCS, Switzerland)
 * Alan O'Cais (JSC, Germany)
 * Ward Poelmans (HPC-UGent, Belgium)
+* Martin Stachon (IIT4Innovations, Czech Republic)
 
 
 #### Agenda
