@@ -30,6 +30,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
  * Wed December 9th 2015, 5.15pm CEST
+    * update on support for 2016 versions of Intel tools
     * update on progress towards EasyBuild v2.5.0
     * open Q&A
 
