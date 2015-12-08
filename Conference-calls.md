@@ -32,7 +32,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
  * Wed December 9th 2015, 5.15pm CEST
     * https://plus.google.com/events/c212sk08kl16qj8jpt6ft53bftk
     * update on support for 2016 versions of Intel tools
+      * cfr. https://github.com/hpcugent/easybuild/wiki/Conference-call-notes-20151203
     * update on progress towards EasyBuild v2.5.0
+      * cfr. https://github.com/hpcugent/easybuild/issues/170
     * open Q&A
 
 #### Future EasyBuild conference calls
