@@ -18,7 +18,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * see http://www.ugent.be/hpc/en/contact
   * hotel recommendation: http://www.nh-hotels.com/hotel/nh-gent-sint-pieters
 * attendance is *free of charge*, but **registration is required**
-    * http://tokyoap2.ugent.be/eventManager/events/FirstEasyBuildUserMeeting
+    * http://webapps.ugent.be/eventManager/events/FirstEasyBuildUserMeeting
 * questions? contact kenneth.hoste@ugent.be
 
 ### Agenda
