@@ -2,10 +2,10 @@ This page gives a overview of previous and future EasyBuild releases, along with
 
 ## Next release
 
-Release schedule for **EasyBuild v2.5.0**:
+Release schedule for **EasyBuild v2.6.0**:
 
-* _feature freeze_: Wed Dec 9th 2015
-* _planned release_: Wed Dec 16th 2015
+* _feature freeze_: Wed Jan 20th 2015
+* _planned release_: Tue Jan 26th 2015
 
 ## Release planning
 
@@ -25,6 +25,7 @@ Once the full regression test passes, a release candidate is made available, sho
 
 ## Previous releases
 
+* EasyBuild v2.5.0: December 17th 2015
 * EasyBuild v2.4.0: November 10th 2015
 * EasyBuild v2.3.0: September 2nd 2015
 * EasyBuild v2.2.0: July 15th 2015
