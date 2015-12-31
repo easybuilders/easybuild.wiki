@@ -54,7 +54,13 @@ _(initial agenda, subject to change)_
 
 list of registered attendees (*subject to change*):
 
-* **Petar Forai** (IMP/IMBA, Austria; EasyBuild developer)
+* **Petar Forai** (IMP/IMBA, Austria; EasyBuild contributor)
+* **Damien François** (UCL, Belgium)
+* **Fotis Georgatos (freelancer; EasyBuild contributor)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
 * **Andreas Karner** (IMP/IMBA, Austria)
 * **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer) **[to be confirmed]**
+* **Alan O'Cais** (JSC, Germany; EasyBuild contributor)
+* **Ward Poelmans Hoste** (Hercules foundation/HPC-UGent, Belgium; EasyBuild contributor)
+* **Georg Rath** (IMP/IMBA, Austria)
+* **Bart Verleye** (ex-NeSI/VUB; EasyBuild contributor)
