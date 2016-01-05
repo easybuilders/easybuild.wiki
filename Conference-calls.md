@@ -29,21 +29,20 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed December 9th 2015, 5.15pm CEST
-    * https://plus.google.com/events/c212sk08kl16qj8jpt6ft53bftk
-    * update on support for 2016 versions of Intel tools
-      * cfr. https://github.com/hpcugent/easybuild/wiki/Conference-call-notes-20151203
-    * update on progress towards EasyBuild v2.5.0
-      * cfr. https://github.com/hpcugent/easybuild/issues/170
+ * Wed January 6th 2016, 5pm CEST
+    * https://plus.google.com/events/cv4pst7c0s9kbrgnofca4dkdgvs
+    * support for `eb --new-pr` (WIP)
+      * cfr. https://github.com/hpcugent/easybuild-framework/pull/1528
+    * workaround for issues with Python packages being picked up from the OS
+      * cfr. https://github.com/hpcugent/easybuild-easyblocks/pull/786
     * open Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed January 6th 2016, 5.15pm CET (https://plus.google.com/events/cv4pst7c0s9kbrgnofca4dkdgvs)
- * Wed January 20th 2016, 5.15pm CET (https://plus.google.com/events/c3qqe4ulbrv5716q0c17smko764)
- * Wed February 3rd 2016, 5.15pm CET (https://plus.google.com/events/cog3jrrb368tpmtrni65km891ao)
+ * Wed January 20th 2016, 5pm CET (https://plus.google.com/events/c3qqe4ulbrv5716q0c17smko764)
+ * Wed February 3rd 2016, 5pm CET (https://plus.google.com/events/cog3jrrb368tpmtrni65km891ao)
 
 ### Notes
 
