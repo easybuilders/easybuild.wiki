@@ -29,27 +29,21 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed January 6th 2016, 5pm CEST
-    * https://plus.google.com/events/cv4pst7c0s9kbrgnofca4dkdgvs
-    * `2016a` common toolchains
-    * support for RPATH linking
-    * support for `eb --new-pr` (WIP)
-      * cfr. https://github.com/hpcugent/easybuild-framework/pull/1528
-    * workaround for issues with Python packages being picked up from the OS
-      * cfr. https://github.com/hpcugent/easybuild-easyblocks/pull/786
-    * open Q&A
+ * Wed January 20th 2016, 5pm CEST
+   * https://plus.google.com/events/c3qqe4ulbrv5716q0c17smko764 [SUBJECT TO CHANGE]
+   * (topics TBD)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed January 20th 2016, 5pm CET (https://plus.google.com/events/c3qqe4ulbrv5716q0c17smko764)
  * Wed February 3rd 2016, 5pm CET (https://plus.google.com/events/cog3jrrb368tpmtrni65km891ao)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20160106]]
  * [[Conference call notes 20151209]]
  * [[Conference call notes 20151203]]
  * [[Conference call notes 20151203]]
