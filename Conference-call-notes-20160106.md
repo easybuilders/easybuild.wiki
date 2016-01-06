@@ -9,7 +9,6 @@ Alphabetical list of attendees (11):
 * Xavier Besseron (Uni.lu, Luxembourg)
 * Timothy Brown (Uni. of Colorado @ Boulder, US)
 * Pablo Escobar (UniBas, Switzerland)
-* Petar Forai (IMP/IMBA, AUstria)
 * Todd Gamblin (LLNL, US)
 * Fotis Georgatos (freelancer, Belgium)
 * Kenneth Hoste (HPC-UGent, Belgium)
