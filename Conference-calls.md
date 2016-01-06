@@ -32,6 +32,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
  * Wed January 6th 2016, 5pm CEST
     * https://plus.google.com/events/cv4pst7c0s9kbrgnofca4dkdgvs
     * `2016a` common toolchains
+    * support for RPATH linking
     * support for `eb --new-pr` (WIP)
       * cfr. https://github.com/hpcugent/easybuild-framework/pull/1528
     * workaround for issues with Python packages being picked up from the OS
