@@ -74,6 +74,13 @@ Alphabetical list of attendees (10):
   * very different from default on Linux
   * https://github.com/LLNL/spack/blob/develop/var/spack/packages/bzip2/package.py
 
+* RPATH & CMake (Todd)
+  * cmake by default will re-write RPATHs on install.
+  * so if you use an ld wrapper it will not cover CMake in the standard case
+  * (ironic b/c cmake has really good rpath support, but it requires a special case if YOU want to implement good RPATH support)
+  * so you have to set CMAKE_INSTALL_RPATH on your cmake builds to tell it to write the right thing:
+  * https://github.com/LLNL/spack/blob/develop/lib/spack/spack/build_environment.py#L215
+
 ##### Implementation
 
 * specify in easyconfigs which libraries to RPATH against it?
