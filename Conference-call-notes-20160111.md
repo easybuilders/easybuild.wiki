@@ -17,7 +17,6 @@ Alphabetical list of attendees (10):
 * Alan O'Cais (JSC, Germany)
 * Ward Poelmans (HPC-UGent, Belgium)
 
-
 #### Agenda
 
 * implementation of support for RPATH linking in EasyBuild
@@ -27,3 +26,23 @@ Alphabetical list of attendees (10):
 
 #### Notes
 
+##### Options
+
+* compiler wrapper script (cfr. Spack)
+  * https://github.com/LLNL/spack/tree/master/lib/spack/env
+  * may be overkill for only RPATH
+* `ld` wrapper script (cfr. Spack, script from Swedish colleagues)
+  * should be sufficient (?)
+* `patchelf`
+  * doesn't work on OS X
+  * 'dummy' values need to be included that are long enough to hold actual path
+
+* `$ORIGIN`
+  * can be used to support relative RPATH'ing
+  * allows relocating installations later
+  * advantage of Conda over Nix
+  * not used in Spack today
+
+* sanity check?
+  * match `ldd` & `readelf`
+  * Todd has something that works on Linux
