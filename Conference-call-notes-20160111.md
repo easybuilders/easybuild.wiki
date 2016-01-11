@@ -80,6 +80,8 @@ Alphabetical list of attendees (10):
   * (ironic b/c cmake has really good rpath support, but it requires a special case if YOU want to implement good RPATH support)
   * so you have to set CMAKE_INSTALL_RPATH on your cmake builds to tell it to write the right thing:
   * https://github.com/LLNL/spack/blob/develop/lib/spack/spack/build_environment.py#L215
+  * the reason it does that is b/c it sets the RPATH at build time to the build directory (nice for developers)
+  * but it rewrites on install so that the install works
 
 ##### Implementation
 
