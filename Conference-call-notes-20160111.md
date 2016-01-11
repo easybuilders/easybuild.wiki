@@ -60,7 +60,40 @@ Alphabetical list of attendees (10):
   * also allows using tools built with different toolchains/versions
     * linking to two different versions of a library in the same binary may not work though...
   * comes close to 'toolchain-neutral' software (cfr. https://github.com/hpcugent/easybuild-framework/issues/570)
+  * can also helps with keeping size of environment under controle
+    * important for MPI, job launchers, performance (library lookup)
+
+* RPATH vs RUNPATH
+  * if both are set, RUNPATH wins
+    * if you do RUNPATH, `ld` will actually do *both* (by default)
+  * $LD_LIBRARY_PATH wins over RUNPATH, so to much potential issues
+  * supporting both should be fairly trivial?
 
 * default on OS X is to use full paths to libraries
   * how is that different from RPATH?
   * very different from default on Linux
+  * https://github.com/LLNL/spack/blob/develop/var/spack/packages/bzip2/package.py
+
+##### Implementation
+
+* specify in easyconfigs which libraries to RPATH against it?
+* --rpath-deps?
+* also support to specify "RPATH all the things"
+* concern of reproducibility of build where RPATH was used
+* which deps were RPATH'ed should be dumped to the easyconfig copied in the install dir/archive
+
+##### Inspiration
+
+* Spack wrapper: https://github.com/LLNL/spack/blob/develop/lib/spack/env/cc
+  * see also open PR https://github.com/LLNL/spack/pull/248
+* ld wrapper by Swedish colleagues
+  * license?
+
+##### Who?
+
+* Rob
+* Ward (help with wrapper script)
+
+###### Follow-up
+
+* via https://github.com/hpcugent/easybuild-framework/issues/651 & EasyBuild mailing list
