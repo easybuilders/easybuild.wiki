@@ -46,3 +46,21 @@ Alphabetical list of attendees (10):
 * sanity check?
   * match `ldd` & `readelf`
   * Todd has something that works on Linux
+
+* RPATH support means sort of re-architecting EB design?
+  * RPATH support is step towards dropping modules as part of build process?
+  * modules are still useful for users
+
+* `$LD_LIBRARY_PATH` may still be needed
+  * e.g. for compilers (depends on how they were built)
+  * Intel compilers are patched at LLNL to use RPATH
+
+* use of RPATH will fix problems caused by loading modules
+  * loading CMake (which loads ncurses) breaks htop on the system
+  * also allows using tools built with different toolchains/versions
+    * linking to two different versions of a library in the same binary may not work though...
+  * comes close to 'toolchain-neutral' software (cfr. https://github.com/hpcugent/easybuild-framework/issues/570)
+
+* default on OS X is to use full paths to libraries
+  * how is that different from RPATH?
+  * very different from default on Linux
