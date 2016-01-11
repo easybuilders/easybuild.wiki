@@ -86,6 +86,7 @@ Alphabetical list of attendees (10):
 
 * Spack wrapper: https://github.com/LLNL/spack/blob/develop/lib/spack/env/cc
   * see also open PR https://github.com/LLNL/spack/pull/248
+  * slide @ https://tgamblin.github.io/files/Gamblin-Spack-SC15-Talk.pdf (slide 16)
 * ld wrapper by Swedish colleagues
   * license?
 
