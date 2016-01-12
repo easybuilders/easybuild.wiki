@@ -25,8 +25,6 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 _(initial agenda, subject to change)_
 
-**more details later**
-
 #### Wednesday January 27th 2016
 
 * [10.00am - 11.00am] **EasyBuild: past, present and future** *(Kenneth Hoste, HPC-UGent)*
