@@ -29,37 +29,42 @@ _(initial agenda, subject to change)_
 
 #### Wednesday January 27th 2016
 
-* presentations [9am-12pm]
-  * [09.00am - 09.45am] **EasyBuild: past, present and future** *(Kenneth Hoste)*
-  * [09.45am - 10.15am] **EasyBuild on Cray systems: current status** *(Petar Forai)*
-  * (more later)
-* hands-on session [1pm - 6pm]
+* [10.00am - 11.00am] **EasyBuild: past, present and future** *(Kenneth Hoste, HPC-UGent)*
+* [11.00am - 11.30am] **EasyBuild on Cray systems: current status** *(Petar Forai, IMP/IMBA)*
+* [11.30am - 12.00pm] **Site presentation: JSC** *(Alan O'Cais, JSC)*
+* lunch
+* [1pm - 6pm] hands-on session
 
 #### Thursday January 28th 2016
 
-* presentations [9am-12pm]
-  * [09.00am - 09.30am] **Why I like Lmod, and you should too** *(Kenneth Hoste)*
-  * [09.30am - 10.00am] **Lmod: recent developments** *(Robert McLay)*
-  * (more later)
-* hands-on session [1pm - 6pm]
+* [09.00am - 09.30am] **Why I like Lmod, and you should too** *(Kenneth Hoste, HPC-UGent)*
+* [09.30am - 10.00am] **Lmod: recent developments** *(Robert McLay, TACC)*
+* [10.00am - 10.30am] **Site presentation: IT4Innovations** *(Lumír Jasiok, IT4Innovations)*
+* [10am - 2pm] hands-on sessions + lunch
+* [2pm - 3pm] **Isolating builds and packaging using containers** *(Robert Schmidt, OHRI)* [REMOTE]
+* [3pm - 6pm] hands-on session
+* *group dinner*
 
 #### Friday January 29th 2016
 
-* presentations [9am-12pm]
-  * [09.00am - 09.30am] **XALT: a job level tracker and census taker** *(Robert McLay)*
-* hands-on session [1pm - 6pm]
+* [09.00am - 09.30am] **XALT: a job level tracker and census taker** *(Robert McLay)*
+* [9.30am - 10.00am] **How to stalk the users of your HPC cluster using OGRT** *(Georg Rath, IMBA)*
+* hands-on sessions + lunch [10am - 6pm]
 
 
 ### Attendees
 
 list of registered attendees (*subject to change*):
 
+* **Cabrera, Juan** (UCL)
 * **Petar Forai** (IMP/IMBA, Austria; EasyBuild contributor)
 * **Damien François** (UCL, Belgium)
 * **Fotis Georgatos** (freelancer; EasyBuild contributor)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
+* **Lumír Jasiok** (IT4Innovations, Czech Republic; EasyBuild contributor)
 * **Andreas Karner** (IMP/IMBA, Austria)
 * **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer) **[to be confirmed]**
+* **Filip Nollet** (Bayer CropScience, Belgium)
 * **Alan O'Cais** (JSC, Germany; EasyBuild contributor)
 * **Ward Poelmans Hoste** (Hercules foundation/HPC-UGent, Belgium; EasyBuild contributor)
 * **Georg Rath** (IMP/IMBA, Austria)
