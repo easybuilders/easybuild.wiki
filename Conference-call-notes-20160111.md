@@ -47,6 +47,7 @@ Alphabetical list of attendees (10):
 * sanity check?
   * match `ldd` & `readelf`
   * Todd has something that works on Linux
+    * https://github.com/LLNL/spack/blob/features/libs-command/lib/spack/spack/cmd/libs.py
 
 * RPATH support means sort of re-architecting EB design?
   * RPATH support is step towards dropping modules as part of build process?
