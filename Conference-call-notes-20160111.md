@@ -16,6 +16,7 @@ Alphabetical list of attendees (10):
 * Lumír Jasiok (IIT4Innovations, Czech Republic)
 * Alan O'Cais (JSC, Germany)
 * Ward Poelmans (HPC-UGent, Belgium)
+* Robert Schmidt (OHRI, Canada)
 
 #### Agenda
 
