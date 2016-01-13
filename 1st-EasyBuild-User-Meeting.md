@@ -66,3 +66,4 @@ list of registered attendees (*subject to change*):
 * **Ward Poelmans** (Hercules foundation/HPC-UGent, Belgium; EasyBuild contributor)
 * **Georg Rath** (IMP/IMBA, Austria)
 * **Bart Verleye** (ex-NeSI/VUB; EasyBuild contributor)
+* **Kenneth Waegeman** (HPC-UGent, Belgium)
