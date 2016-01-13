@@ -62,6 +62,6 @@ list of registered attendees (*subject to change*):
 * **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer)
 * **Filip Nollet** (Bayer CropScience, Belgium)
 * **Alan O'Cais** (JSC, Germany; EasyBuild contributor)
-* **Ward Poelmans Hoste** (Hercules foundation/HPC-UGent, Belgium; EasyBuild contributor)
+* **Ward Poelmans** (Hercules foundation/HPC-UGent, Belgium; EasyBuild contributor)
 * **Georg Rath** (IMP/IMBA, Austria)
 * **Bart Verleye** (ex-NeSI/VUB; EasyBuild contributor)
