@@ -55,7 +55,7 @@ list of registered attendees (*subject to change*):
 * **Cabrera, Juan** (UCL)
 * **Petar Forai** (IMP/IMBA, Austria; EasyBuild contributor)
 * **Damien François** (UCL, Belgium)
-* **Fotis Georgatos** (Illumina; EasyBuild contributor)
+* **Fotis Georgatos** (Illumina, UK; EasyBuild contributor)
 * **Balázs Hajgató** (VUB, Brussels; EasyBuild contributor)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
 * **Lumír Jasiok** (IT4Innovations, Czech Republic; EasyBuild contributor)
