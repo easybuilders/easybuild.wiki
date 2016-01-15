@@ -52,7 +52,8 @@ _(initial agenda, subject to change)_
 
 list of registered attendees (*subject to change*):
 
-* **Cabrera, Juan** (UCL)
+* **Damian Alvarez** (JSC, Germany; EasyBuild contributor)
+* **Juan Cabrera** (UCL)
 * **Petar Forai** (IMP/IMBA, Austria; EasyBuild contributor)
 * **Damien François** (UCL, Belgium)
 * **Fotis Georgatos** (Illumina, UK; EasyBuild contributor)
