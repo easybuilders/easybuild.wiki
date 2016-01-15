@@ -61,7 +61,7 @@ list of registered attendees (*subject to change*):
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
 * **Lumír Jasiok** (IT4Innovations, Czech Republic; EasyBuild contributor)
 * **Andreas Karner** (IMP/IMBA, Austria)
-* **Fokko Masselink** (Netherlands; EasyBuild contributor)
+* **Fokko Masselink** (Shell, The Netherlands; EasyBuild contributor)
 * **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer)
 * **Filip Nollet** (Bayer CropScience, Belgium)
 * **Alan O'Cais** (JSC, Germany; EasyBuild contributor)
