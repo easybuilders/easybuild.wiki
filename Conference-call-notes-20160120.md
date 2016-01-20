@@ -37,6 +37,7 @@ Alphabetical list of attendees (4):
 * required setup?
   * needs `GitPython` module + GitHub token
   * so GitHub account + forked repo + `keyring` module also required
+  * cfr. https://github.com/hpcugent/easybuild/wiki/Review-process-for-contributions#setting-things-up (for now, should be ported to readthedocs)
 * for now, only easyconfig files
   * patches?
     * right location can't derived reliably, will need to be specified
