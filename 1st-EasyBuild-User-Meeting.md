@@ -45,6 +45,7 @@ _(initial agenda, subject to change)_
 
 * [09.00am - 09.30am] **XALT: a job level tracker and census taker** *(Robert McLay)*
 * [9.30am - 10.00am] **How to stalk the users of your HPC cluster using OGRT** *(Georg Rath, IMBA)*
+* [10.00am - 10.30am] **Site presentation: CSCS** *(Guilherme Peretti Pezzi, IT4Innovations)*
 * [10am - 6pm] hands-on sessions + lunch
 
 
@@ -65,6 +66,7 @@ list of registered attendees (*subject to change*):
 * **Robert McLay** (TACC, USA; Lmod & XALT (co-)developer)
 * **Filip Nollet** (Bayer CropScience, Belgium)
 * **Alan O'Cais** (JSC, Germany; EasyBuild contributor)
+* **Guilherme Peretti Pezzi** (CSCS, Switzerland; EasyBuild contributor)
 * **Ward Poelmans** (Hercules foundation/HPC-UGent, Belgium; EasyBuild contributor)
 * **Georg Rath** (IMP/IMBA, Austria)
 * **Bart Verleye** (ex-NeSI/VUB; EasyBuild contributor)
