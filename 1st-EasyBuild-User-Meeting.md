@@ -20,10 +20,15 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * attendance is *free of charge*, but **registration is required**
     * http://webapps.ugent.be/eventManager/events/FirstEasyBuildUserMeeting
 * questions? contact kenneth.hoste@ugent.be
+* **live stream**: http://icto.ugent.be/nl/node/1451
+  * watch the presentations remotely, live!
+  * see agenda below for planned presentations
 
 ### Agenda
 
 _(initial agenda, subject to change)_
+
+**all times a Central European Time (CET)**
 
 #### Wednesday January 27th 2016
 
