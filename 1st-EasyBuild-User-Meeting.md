@@ -75,5 +75,6 @@ list of registered attendees (*subject to change*):
 * **Guilherme Peretti Pezzi** (CSCS, Switzerland; EasyBuild contributor)
 * **Ward Poelmans** (Hercules foundation/HPC-UGent, Belgium; EasyBuild contributor)
 * **Georg Rath** (IMP/IMBA, Austria)
+* **Tom Vander Aa** (IMEC, Belgium)
 * **Bart Verleye** (ex-NeSI/VUB; EasyBuild contributor)
 * **Kenneth Waegeman** (HPC-UGent, Belgium)
