@@ -45,7 +45,7 @@ _(initial agenda, subject to change)_
 * [10.30am - 2pm] hands-on sessions + lunch
 * [2pm - 3pm] **Isolating builds and packaging using containers** *(Robert Schmidt, OHRI)* [REMOTE]
 * [3pm - 6pm] hands-on session
-* [7pm] *group dinner*
+* [7pm] *group dinner* @ Het Pand (Onderbergen 1, http://www.ugent.be/het-pand/nl/restaurant/contact)
 
 #### Friday January 29th 2016
 
