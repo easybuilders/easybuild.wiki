@@ -50,7 +50,7 @@ _(initial agenda, subject to change)_
 #### Friday January 29th 2016
 
 * [09.00am - 09.30am] **XALT: a job level tracker and census taker** *(Robert McLay)*
-* [9.30am - 10.00am] **How to stalk the users of your HPC cluster using OGRT** *(Georg Rath, IMBA)*
+* [9.30am - 10.00am] **How to stalk the users of your cluster using OGRT** *(Georg Rath, IMBA)*
 * [10.00am - 10.30am] **Site presentation: CSCS** *(Guilherme Peretti Pezzi, CSCS)*
 * [10am - 6pm] hands-on sessions + lunch
 
