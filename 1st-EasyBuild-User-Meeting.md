@@ -41,8 +41,11 @@ _(initial agenda, subject to change)_
 #### Thursday January 28th 2016
 
 * [09.00am - 09.30am] **Why I like Lmod, and you should too** *(Kenneth Hoste, HPC-UGent)*
+  * **[slides](http://users.ugent.be/~kehoste/Why_I_like_Lmod_20160128.pdf)**
 * [09.30am - 10.00am] **Lmod: recent developments** *(Robert McLay, TACC)*
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_Lmod-McLay.pdf)**
 * [10.00am - 10.30am] **Site presentation: IT4Innovations** *(Lumír Jasiok, IT4Innovations)*
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_IT4Innovations.pdf)**
 * [10.30am - 2pm] hands-on sessions + lunch
 * [2pm - 3pm] **Isolating builds and packaging using containers** *(Robert Schmidt, OHRI)* [REMOTE]
   * http://reveal.ayr.ca/eb-usermeeting/#/
