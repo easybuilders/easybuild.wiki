@@ -36,6 +36,7 @@ _(initial agenda, subject to change)_
 * [10.00am - 11.00am] **EasyBuild: past, present and future** *(Kenneth Hoste, HPC-UGent)*
   * **[slides](http://users.ugent.be/~kehoste/EasyBuild_20160127.pdf)**
 * [11.00am - 11.30am] **Site presentation: JSC** *(Alan O'Cais, JSC)*
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160127_JSC.pdf)**
 * [11.30am - 6pm] hands-on sessions + lunch
 
 #### Thursday January 28th 2016
