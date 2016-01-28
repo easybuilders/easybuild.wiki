@@ -34,19 +34,19 @@ _(initial agenda, subject to change)_
 
 * [09.00am - 10.00am] *welcome & coffee*
 * [10.00am - 11.00am] **EasyBuild: past, present and future** *(Kenneth Hoste, HPC-UGent)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_20160127.pdf)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_20160127.pdf)** - *(no video recording :()*
 * [11.00am - 11.30am] **Site presentation: JSC** *(Alan O'Cais, JSC)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160127_JSC.pdf)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160127_JSC.pdf)** - **[video recording](http://ictooce.ugent.be/engage/ui/watch.html?id=d3dcd9fe-1e5b-4366-956f-715f1c822b57)**
 * [11.30am - 6pm] hands-on sessions + lunch
 
 #### Thursday January 28th 2016
 
 * [09.00am - 09.30am] **Why I like Lmod, and you should too** *(Kenneth Hoste, HPC-UGent)*
-  * **[slides](http://users.ugent.be/~kehoste/Why_I_like_Lmod_20160128.pdf)**
+  * **[slides](http://users.ugent.be/~kehoste/Why_I_like_Lmod_20160128.pdf)** - **[video](http://ictooce.ugent.be/engage/ui/watch.html?id=6867fbb8-3950-4dda-a6be-701187a3cfd0)**
 * [09.30am - 10.00am] **Lmod: recent developments** *(Robert McLay, TACC)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_Lmod-McLay.pdf)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_Lmod-McLay.pdf)** - **[video](http://ictooce.ugent.be/engage/ui/watch.html?id=6867fbb8-3950-4dda-a6be-701187a3cfd0)** *(starts at 54:00)*
 * [10.00am - 10.30am] **Site presentation: IT4Innovations** *(Lumír Jasiok, IT4Innovations)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_IT4Innovations.pdf)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_IT4Innovations.pdf)** - **[video](http://ictooce.ugent.be/engage/ui/watch.html?id=05379948-558b-48de-b0c3-c2170d673680)**
 * [10.30am - 2pm] hands-on sessions + lunch
 * [2pm - 3pm] **Isolating builds and packaging using containers** *(Robert Schmidt, OHRI)* [REMOTE]
   * http://reveal.ayr.ca/eb-usermeeting/#/
