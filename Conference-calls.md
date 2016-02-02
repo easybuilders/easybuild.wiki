@@ -29,22 +29,17 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed January 20th 2016, 5pm CEST
-   * https://plus.google.com/events/c3qqe4ulbrv5716q0c17smko764
-   * `2016a` update of common toolchains
-     * `foss/2016a`: https://github.com/hpcugent/easybuild-easyconfigs/pull/2310
-     * `intel/2016a`: https://github.com/hpcugent/easybuild-easyconfigs/pull/2311
-     * `foss/2015.12`: w/ GCC 5.3.0
-   * `eb --new-pr` demo & RFC
-     * include as experimental feature for now?
-   * outlook to EasyBuild v2.6.0
-     * see https://github.com/hpcugent/easybuild/issues/176
+ * Wed February 3rd 2016, 5pm CET
+   * https://plus.google.com/events/cog3jrrb368tpmtrni65km891ao
+   * report on EasyBuild User Meeting
+   * update on RPATH support (Robert Schmidt)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed February 3rd 2016, 5pm CET (https://plus.google.com/events/cog3jrrb368tpmtrni65km891ao)
+ * Wed February 17th 2016, 5pm CET (https://plus.google.com/events/FIXME)
+ * Wed March 2nd 2016, 5pm CET (https://plus.google.com/events/FIXME)
 
 ### Notes
 
