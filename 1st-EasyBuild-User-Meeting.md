@@ -42,9 +42,9 @@ _(initial agenda, subject to change)_
 #### Thursday January 28th 2016
 
 * [09.00am - 09.30am] **Why I like Lmod, and you should too** *(Kenneth Hoste, HPC-UGent)*
-  * **[slides](http://users.ugent.be/~kehoste/Why_I_like_Lmod_20160128.pdf)** - **[video recording](https://www.youtube.com/watch?v=DYx73k_bMr8)** (starts at 00:00)
+  * **[slides](http://users.ugent.be/~kehoste/Why_I_like_Lmod_20160128.pdf)** - **[video recording](https://www.youtube.com/watch?v=DYx73k_bMr8?t=0)** (starts at 00:00)
 * [09.30am - 10.00am] **Lmod: recent developments** *(Robert McLay, TACC)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_Lmod-McLay.pdf)** - **[video recording](https://www.youtube.com/watch?v=DYx73k_bMr8)** *(starts at 54:00)*
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_Lmod-McLay.pdf)** - **[video recording](https://youtu.be/DYx73k_bMr8?t=3244)** *(starts at 54:00)*
 * [10.00am - 10.30am] **Site presentation: IT4Innovations** *(Lumír Jasiok, IT4Innovations)*
   * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_IT4Innovations.pdf)** - **[video recording](https://www.youtube.com/watch?v=UxS1EPqFHYc)**
 * [10.30am - 2pm] hands-on sessions + lunch
