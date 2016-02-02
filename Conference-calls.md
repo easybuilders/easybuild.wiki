@@ -38,8 +38,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 **(note: subject to change)**
 
- * Wed February 17th 2016, 5pm CET (https://plus.google.com/events/FIXME)
- * Wed March 2nd 2016, 5pm CET (https://plus.google.com/events/FIXME)
+ * Wed February 17th 2016, 5pm CET (https://plus.google.com/events/ctcrtq4bk3737fglfnjh0affj4c)
+ * Wed March 2nd 2016, 5pm CET (https://plus.google.com/events/cc57a8c68fomqlp2b6m1so3b81k)
 
 ### Notes
 
