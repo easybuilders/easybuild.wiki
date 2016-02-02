@@ -32,7 +32,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
  * Wed February 3rd 2016, 5pm CET
    * https://plus.google.com/events/cog3jrrb368tpmtrni65km891ao
    * report on EasyBuild User Meeting
-   * update on RPATH support (Robert Schmidt)
+   * update on RPATH support
 
 #### Future EasyBuild conference calls
 
