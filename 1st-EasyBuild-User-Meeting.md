@@ -36,31 +36,32 @@ _(initial agenda, subject to change)_
 * [10.00am - 11.00am] **EasyBuild: past, present and future** *(Kenneth Hoste, HPC-UGent)*
   * **[slides](http://users.ugent.be/~kehoste/EasyBuild_20160127.pdf)** - *(no video recording :()*
 * [11.00am - 11.30am] **Site presentation: JSC** *(Alan O'Cais, JSC)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160127_JSC.pdf)** - **[video recording](http://ictooce.ugent.be/engage/ui/watch.html?id=d3dcd9fe-1e5b-4366-956f-715f1c822b57)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160127_JSC.pdf)** - **[video recording](https://www.youtube.com/watch?v=W7D2FkDLHtk)**
 * [11.30am - 6pm] hands-on sessions + lunch
 
 #### Thursday January 28th 2016
 
 * [09.00am - 09.30am] **Why I like Lmod, and you should too** *(Kenneth Hoste, HPC-UGent)*
-  * **[slides](http://users.ugent.be/~kehoste/Why_I_like_Lmod_20160128.pdf)** - **[video recording](http://ictooce.ugent.be/engage/ui/watch.html?id=6867fbb8-3950-4dda-a6be-701187a3cfd0)** (starts at 00:00)
+  * **[slides](http://users.ugent.be/~kehoste/Why_I_like_Lmod_20160128.pdf)** - **[video recording](https://www.youtube.com/watch?v=DYx73k_bMr8)** (starts at 00:00)
 * [09.30am - 10.00am] **Lmod: recent developments** *(Robert McLay, TACC)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_Lmod-McLay.pdf)** - **[video recording](http://ictooce.ugent.be/engage/ui/watch.html?id=6867fbb8-3950-4dda-a6be-701187a3cfd0)** *(starts at 54:00)*
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_Lmod-McLay.pdf)** - **[video recording](https://www.youtube.com/watch?v=DYx73k_bMr8)** *(starts at 54:00)*
 * [10.00am - 10.30am] **Site presentation: IT4Innovations** *(Lumír Jasiok, IT4Innovations)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_IT4Innovations.pdf)** - **[video recording](http://ictooce.ugent.be/engage/ui/watch.html?id=05379948-558b-48de-b0c3-c2170d673680)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160128_IT4Innovations.pdf)** - **[video recording](https://www.youtube.com/watch?v=UxS1EPqFHYc)**
 * [10.30am - 2pm] hands-on sessions + lunch
 * [2pm - 3pm] **Isolating builds and packaging using containers** *(Robert Schmidt, OHRI)* [REMOTE]
   * http://reveal.ayr.ca/eb-usermeeting/#/
+  * **[video recording](https://www.youtube.com/watch?v=sNcCXXxcmXQ)**
 * [3pm - 6pm] hands-on session
 * [7pm] *group dinner* @ Het Pand (Onderbergen 1, http://www.ugent.be/het-pand/nl/restaurant/contact)
 
 #### Friday January 29th 2016
 
 * [09.00am - 09.30am] **XALT: a job level tracker and census taker** *(Robert McLay)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_XALT.pdf)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_XALT.pdf)** - **[video recording](https://www.youtube.com/watch?v=rVzcQ8WtuGU)**
 * [9.30am - 10.00am] **How to stalk the users of your cluster using OGRT** *(Georg Rath, IMBA)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_OGRT.pdf)** - http://goo.gl/zbvChr
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_OGRT.pdf)** - http://goo.gl/zbvChr - **[video recording](https://www.youtube.com/watch?v=3l0eJq0nrOU)**
 * [10.00am - 10.30am] **Site presentation: CSCS** *(Guilherme Peretti Pezzi, CSCS)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_CSCS.pdf)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_CSCS.pdf)** - **[video recording](https://www.youtube.com/watch?v=C-oO4gBl4pE)**
 * [10am - 5pm] hands-on sessions + lunch
 
 
