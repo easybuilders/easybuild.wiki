@@ -62,7 +62,7 @@ _(initial agenda, subject to change)_
 * [9.30am - 10.00am] **How to stalk the users of your cluster using OGRT** *(Georg Rath, IMBA)*
   * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_OGRT.pdf)** - http://goo.gl/zbvChr - **[video recording](https://www.youtube.com/watch?v=3l0eJq0nrOU)**
 * [10.00am - 10.30am] **Site presentation: CSCS** *(Guilherme Peretti Pezzi, CSCS)*
-  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_CSCS.pdf)** - **[video recording](https://www.youtube.com/watch?v=C-oO4gBl4pE)**
+  * **[slides](http://users.ugent.be/~kehoste/EasyBuild_User_Meeting_20160129_CSCS.pdf)**
 * [10am - 5pm] hands-on sessions + lunch
 
 
