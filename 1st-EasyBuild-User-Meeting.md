@@ -23,6 +23,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * **live stream**: http://icto.ugent.be/nl/node/1451
   * watch the presentations remotely, live!
   * see agenda below for planned presentations
+* YouTube playlist: https://www.youtube.com/playlist?list=PLqxhJj6bcnY9g4vD3wjeLp56lUg9EE53b
 
 ### Agenda
 
