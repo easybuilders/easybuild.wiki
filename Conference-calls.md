@@ -29,16 +29,14 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed February 3rd 2016, 5pm CET
-   * https://plus.google.com/events/cog3jrrb368tpmtrni65km891ao
-   * report on EasyBuild User Meeting
-   * update on RPATH support
+ * Wed February 17th 2016, 5pm CET
+   * https://plus.google.com/events/ctcrtq4bk3737fglfnjh0affj4c
+   * (agenda TBD)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed February 17th 2016, 5pm CET (https://plus.google.com/events/ctcrtq4bk3737fglfnjh0affj4c)
  * Wed March 2nd 2016, 5pm CET (https://plus.google.com/events/cc57a8c68fomqlp2b6m1so3b81k)
 
 ### Notes
