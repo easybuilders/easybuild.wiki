@@ -1,0 +1,47 @@
+### Basic Information
+
+* **date**: Thursday March 24th - Friday March 25th 2016
+  * following the HPC Advisory Council workshop, see http://www.hpcadvisorycouncil.com/events/2016/swiss-workshop/
+* **venue**: CSCS - Lugano (Switzerland), see http://www.cscs.ch/about/visitor_information/index.html
+
+### Attendees
+
+For practical reasons, the number of participants is limited.
+
+Please contact Kenneth Hoste (kenneth.hoste@ugent.be) to register.
+
+
+list of confirmed attendees (*subject to change*):
+
+
+* **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild developer and release manager)
+* **Guilherme Peretti Pezzi** (CSCS, Switzerland; EasyBuild contributor)
+
+## Topics
+
+Attendees are free to work on what they want, but a couple of topics of interest are typically attached to each hackathon. The intention is to have discussions on these topics, and that some attendees work on these issues:
+
+* getting started with EasyBuild
+* usage of EasyBuild by end users 
+* EasyBuild on Cray systems
+
+## Agenda
+
+_(initial agenda, subject to change)_
+
+### Thursday March 24h 2016
+
+* 9am - 10am: **EasyBuild introduction** (Kenneth Hoste)
+* 10am - 12pm: **EasyBuild hackathon** (*hands-on*)
+* 12pm - 1pm: *lunch*
+* 1pm - 5pm: **EasyBuild hackathon** (*hands-on*)
+
+### Friday March 25th 2016
+
+* 9am - 12pm: **EasyBuild hackathon** (*hands-on*)
+* 12pm - 1pm: *lunch*
+* 1pm - 5pm: **EasyBuild hackathon** (*hands-on*)
+
+## Notes
+
+(none yet)
