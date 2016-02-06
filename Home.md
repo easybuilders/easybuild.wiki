@@ -87,7 +87,9 @@ The pages that are still available here are either not considered to be part of 
 * 7th EasyBuild hackathon: October 21-22 2014, Jülich (Germany)
 * [[8th EasyBuild hackathon]]: February 9-11 2015, Basel (Switzerland)
 * [[9th EasyBuild hackathon]]: May 4-5 2015, Espoo (Finland)
+* [internal hackathon @ CSCS](https://github.com/eth-cscs/tools/wiki/EasyBuild-Workshop): Sept 7-9 2015, Lugano (Switzerland)
 * [[10th EasyBuild hackathon]]: November 11-13 2015, Austin (TX), US
+* [[11th EasyBuild hackathon]]: March 24-25 2016, Lugano (Switzerland)
 
 ### Conferences and meetings
 
