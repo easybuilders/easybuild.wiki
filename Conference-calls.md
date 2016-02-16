@@ -31,7 +31,12 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
  * Wed February 17th 2016, 5pm CET
    * https://plus.google.com/events/ctcrtq4bk3737fglfnjh0affj4c
-   * (agenda TBD)
+   * overview of recently implemented/WIP features
+     * `eb --show-config`
+     * `%(pyver)s`, `%(pyshortver)s` etc. templates
+     * `eb --install-github-token` (WIP)
+     * `eb --check-github` (WIP)
+   * Q&A
 
 #### Future EasyBuild conference calls
 
