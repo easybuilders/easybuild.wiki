@@ -36,6 +36,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
      * `%(pyver)s`, `%(pyshortver)s` etc. templates
      * `eb --install-github-token` (WIP)
      * `eb --check-github` (WIP)
+   * update on RPATH support (WIP)
+     * https://github.com/hpcugent/easybuild-framework/pull/1613
    * Q&A
 
 #### Future EasyBuild conference calls
