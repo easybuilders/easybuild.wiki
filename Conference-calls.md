@@ -29,22 +29,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed February 17th 2016, 5pm CET
-   * https://plus.google.com/events/ctcrtq4bk3737fglfnjh0affj4c
-   * overview of recently implemented/WIP features
-     * `eb --show-config`
-     * `%(pyver)s`, `%(pyshortver)s` etc. templates
-     * `eb --install-github-token` (WIP)
-     * `eb --check-github` (WIP)
-   * update on RPATH support (WIP)
-     * https://github.com/hpcugent/easybuild-framework/pull/1613
-   * Q&A
+ * Wed March 2nd 2016, 5pm CET
+   * https://plus.google.com/events/cc57a8c68fomqlp2b6m1so3b81k
+   * agenda TBD
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
- * Wed March 2nd 2016, 5pm CET (https://plus.google.com/events/cc57a8c68fomqlp2b6m1so3b81k)
+ * Wed March 16th 2016, 5pm CET
+ * Wed March 30th 2016, 5pm CET
 
 ### Notes
 
