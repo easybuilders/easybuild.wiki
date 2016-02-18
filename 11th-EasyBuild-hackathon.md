@@ -33,7 +33,7 @@ _(initial agenda, subject to change)_
 
 For practical reasons, the number of participants is limited.
 
-Please contact Kenneth Hoste (kenneth.hoste@ugent.be) to register.
+Registration via http://www.cscs.ch/events/event_detail/index.html?tx_seminars_pi1%5BshowUid%5D=131 .
 
 
 list of confirmed attendees (*subject to change*):
