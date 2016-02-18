@@ -18,16 +18,25 @@ _(initial agenda, subject to change)_
 
 ### Thursday March 24h 2016
 
-* 9am - 10am: **EasyBuild introduction** (Kenneth Hoste)
-* 10am - 12pm: **EasyBuild hackathon** (*hands-on*)
-* 12pm - 1pm: *lunch*
-* 1pm - 5pm: **EasyBuild hackathon** (*hands-on*)
+* 9:30am - 10am: **EasyBuild introduction** (Kenneth Hoste)
+* 10am - 10:45am: **Overview of new features** (Kenneth Hoste)
+* 10:45am - 11am: Coffee Break
+* 11am - 11:30pm: **Improvements on the Cray support** (Petar Forai) 
+* 11:30am - 12pm: **CSCS Use Case: EB & Continuous Integration** (Guilherme Peretti Pezzi)
+* 12pm - 1pm: lunch
+* 1pm - 2:45pm: **EasyBuild hackathon** (hands-on)
+* 2:45pm - 3pm: Coffee Break
+* 3pm - 5pm: **EasyBuild hackathon** (hands-on)
 
 ### Friday March 25th 2016
 
-* 9am - 12pm: **EasyBuild hackathon** (*hands-on*)
-* 12pm - 1pm: *lunch*
-* 1pm - 5pm: **EasyBuild hackathon** (*hands-on*)
+* 9:30am - 10:45am: **EasyBuild hackathon** (hands-on)
+* 10:45am - 11am: Coffee Break
+* 11am - 12pm: **EasyBuild hackathon** (hands-on)
+* 12pm - 1pm: lunch
+* 1pm - 2:45pm: **EasyBuild hackathon** (hands-on)
+* 2:45pm - 3pm: Coffee Break
+* 3pm - 5pm: **EasyBuild hackathon** (hands-on)
 
 ### Attendees
 
