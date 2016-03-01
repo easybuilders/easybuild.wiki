@@ -31,7 +31,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
  * Wed March 2nd 2016, 5pm CET
    * https://plus.google.com/events/cc57a8c68fomqlp2b6m1so3b81k
-   * agenda TBD
+   * status update on Cray support (https://github.com/hpcugent/easybuild-framework/issues/1390)
+   * outlook to EasyBuild v2.7.0 (https://github.com/hpcugent/easybuild/issues/192)
+   * `intel/2016.02`: on top of GCC 4.9.3 or 5.3.0?
+   * Q&A
 
 #### Future EasyBuild conference calls
 
