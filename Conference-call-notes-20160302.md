@@ -63,6 +63,9 @@ Alphabetical list of attendees (7):
   * and also GCC v6.x in the future
   * relevant to CUDA which requires GCC v4.9
 
+* PR by Balazs on libX11 easyconfigs that do not depend on Python was merged recently
+  * https://github.com/hpcugent/easybuild-easyconfigs/pull/2549
+
 * update on RPATH support (Rob)
   * cfr. https://github.com/hpcugent/easybuild-framework/pull/1613
   * little progress (no time recently)
