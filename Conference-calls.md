@@ -41,7 +41,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
  * Wed March 16th 2016, 5pm CET
+  * https://plus.google.com/events/c6pmneiinuvf0jmlpkl38310hpg
  * Wed March 30th 2016, 5pm CET
+  * https://plus.google.com/events/cktk18q3ccfe713a85tkhi37390
 
 ### Notes
 
