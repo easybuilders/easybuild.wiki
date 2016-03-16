@@ -4,15 +4,12 @@ Notes on the 47th EasyBuild conference call, Wednesday March 16h 2016 (5pm - 5.3
 
 #### Attendees
 
-Alphabetical list of attendees (7):
+Alphabetical list of attendees (4):
 
 * Damian Alvarez Mallon (JSC, Germany)
-* Petar Forai (IMB/IMBA, Austria)
+* Xavier Besseron (Uni.lu, Luxembourg)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Adam Huffman (Francis Crick Institute, UK)
 * Alan O'Cais (JSC, Germany)
-* Guilherme Peretti Pezzi (CSCS, Switzerland)
-* Robert Schmidt (OHRI, Canada)
 
 
 #### Agenda
