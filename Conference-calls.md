@@ -31,7 +31,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
  * Wed March 16th 2016, 5pm CET
    * https://plus.google.com/events/c6pmneiinuvf0jmlpkl38310hpg
-   * (agenda TBD)
+   * EasyBuild v2.7.0
+   * extending the `<year>[ab]` naming scheme to toolchains other than foss/intel
+     * see https://github.com/hpcugent/easybuild-easyconfigs/pull/2589
+   * potential topics for a 'Best Practices' section in the documentation 
 
 #### Future EasyBuild conference calls
 
