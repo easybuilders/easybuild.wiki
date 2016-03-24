@@ -19,7 +19,10 @@ _(initial agenda, subject to change)_
 ### Thursday March 24h 2016
 
 * 9:30am - 10am: **EasyBuild introduction** (Kenneth Hoste)
+  * http://users.ugent.be/~kehoste/EasyBuild_HPCAC_intro_20160323.pdf
+  * http://users.ugent.be/~kehoste/EasyBuild_HPCAC_start_20160323.pdf
 * 10am - 10:45am: **Overview of new features** (Kenneth Hoste)
+  * http://easybuild.readthedocs.org/en/latest/Release_notes.html
 * 10:45am - 11am: Coffee Break
 * 11am - 11:30pm: **Improvements on the Cray support** (Petar Forai) 
 * 11:30am - 12pm: **CSCS Use Case: EB & Continuous Integration** (Guilherme Peretti Pezzi)
