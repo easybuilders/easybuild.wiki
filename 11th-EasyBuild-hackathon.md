@@ -1,3 +1,5 @@
+![EasyBuild hackathon @ CSCS](http://hpcugent.github.io/easybuild/files/EasyBuild-hackathon-CSCS_group-picture_20160325.jpg)
+
 ### Basic Information
 
 * **date**: Thursday March 24th - Friday March 25th 2016
