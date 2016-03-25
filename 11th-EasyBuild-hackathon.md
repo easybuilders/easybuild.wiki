@@ -24,10 +24,13 @@ _(initial agenda, subject to change)_
 * 10am - 10:45am: **Overview of new features** (Kenneth Hoste)
   * http://easybuild.readthedocs.org/en/latest/Release_notes.html
 * 10:45am - 11am: Coffee Break
-* 11am - 11:30pm: **Improvements on the Cray support** (Petar Forai) 
+* 11am - 11:30pm: **Improvements on the Cray support** (Petar Forai)
+  * http://users.ugent.be/~kehoste/EasyBuild_hackathon_CSCS_Cray-update_20160326.pdf
 * 11:30am - 12pm: **CSCS Use Case: EB & Continuous Integration** (Guilherme Peretti Pezzi)
+  * http://users.ugent.be/~kehoste/EasyBuild_hackathon_CSCS-site-update_20160326.pdf
 * 12pm - 1pm: lunch
 * 1pm - 2:45pm: **EasyBuild hackathon** (hands-on)
+  * https://github.com/eth-cscs/tools/issues/4
 * 2:45pm - 3pm: Coffee Break
 * 3pm - 5pm: **EasyBuild hackathon** (hands-on)
 
