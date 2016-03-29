@@ -31,11 +31,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
  * Wed March 30th 2016, 5pm CET
   * https://plus.google.com/events/cktk18q3ccfe713a85tkhi37390
-   * https://plus.google.com/events/c6pmneiinuvf0jmlpkl38310hpg
-   * support for using PGI in compiler toolchains
-     * https://github.com/hpcugent/easybuild-framework/pull/1342 (& co)
-   * automated style checking of (easyconfig) pull requests
-     * https://github.com/hpcugent/easybuild-framework/pull/1618
+  * support for using PGI in compiler toolchains
+    * https://github.com/hpcugent/easybuild-framework/pull/1342 (& co)
+  * automated style checking of (easyconfig) pull requests
+    * https://github.com/hpcugent/easybuild-framework/pull/1618
 
 #### Future EasyBuild conference calls
 
