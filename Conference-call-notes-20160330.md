@@ -22,9 +22,20 @@ Alphabetical list of attendees (5):
 
 #### Notes
 
-* PGI compiler already used at JSC in toolchain w/ MVAPICH2 (binary) * MKL
+* PGI compiler in toolchain
+  * support for PGI compiler in framework has been WIP for a long time
+     * https://github.com/hpcugent/easybuild-framework/pull/1342
+  * other PRs already building on top of it, should go in ASAP
+  * very close to being ready, needs some more attention to details + testing
+  * PGI compiler already used at JSC in toolchain w/ MVAPICH2 (binary) and Intel MKL
+    * issues with getting OpenBLAS(?) built
+  * also used at OHRI: MVAPICH2 built with PGI (no BLAS/LAPACK yet)
+  * goal would be to compose easyconfigs for PGI-based toolchain + HPL on top of it as a test case
 
 * automated style checking: needs to be followed up with Ward
+  * https://github.com/hpcugent/easybuild-framework/pull/1618
+  * needs a bit more work to 'mature'
+  * would be good to switch to this early in development cycle and enable style checks in test suite
 
 * switch to Travis for tests, cfr. https://travis-ci.org/boegel/easybuild-framework
   * WIP by Kenneth
