@@ -33,6 +33,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * https://plus.google.com/events/ct0u0pgovu5ftsd3uiomq1nalg4
   * extensive amount of `module use` leading to slowdowns
     * cfr. https://github.com/hpcugent/easybuild-framework/issues/1661
+  * support for hiding toolchains
+   * https://github.com/hpcugent/easybuild-framework/pull/1683
   * update on RPATH support + options for configuration interface
     * cfr. https://github.com/hpcugent/easybuild-framework/issues/651
   * update of support for PGI as toolchain compiler
