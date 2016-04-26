@@ -40,7 +40,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
 * Wed May 11th 2016, 5pm CET
+  * https://plus.google.com/events/c54sli3mc7ulhqp66krdaq8edjg
 * Wed May 25th 2016, 5pm CET
+  * https://plus.google.com/events/c45dmemh5uds3tilj9femfiuuco
 
 ### Notes
 
