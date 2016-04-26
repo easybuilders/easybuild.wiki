@@ -29,24 +29,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed April 13th 2016, 5pm CET
-  * https://plus.google.com/events/ct0u0pgovu5ftsd3uiomq1nalg4
-  * extensive amount of `module use` leading to slowdowns
-    * cfr. https://github.com/hpcugent/easybuild-framework/issues/1661
-  * support for hiding toolchains
-    * https://github.com/hpcugent/easybuild-framework/pull/1683
-  * update on RPATH support + options for configuration interface
-    * cfr. https://github.com/hpcugent/easybuild-framework/issues/651
-  * update of support for PGI as toolchain compiler
-    * https://github.com/hpcugent/easybuild-framework/pull/1342
+ * Wed April 27th 2016, 5pm CET
+  * https://plus.google.com/events/c3fvi0di95qm1ei006gja58hrt8
+  * ongoing switch from Jenkins to Travis as infrastructure for testing
+  * 'module use' PR (https://github.com/hpcugent/easybuild-framework/pull/1735)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed April 27th 2016, 5pm CET
-  * https://plus.google.com/events/c3fvi0di95qm1ei006gja58hrt8
+* Wed May 11th 2016, 5pm CET
+* Wed May 25th 2016, 5pm CET
 
 ### Notes
 
