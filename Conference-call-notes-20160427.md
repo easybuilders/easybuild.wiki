@@ -4,15 +4,16 @@ Notes on the **50th** EasyBuild conference call, Wednesday April 27th 2016 (5pm 
 
 #### Attendees
 
-Alphabetical list of attendees (5):
+Alphabetical list of attendees (8):
 
 * Damian Alvarez Mallon (JSC, Germany)
+* Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Francis Crick Institute, UK)
+* Gizo Navana (Leibniz Universität Hannover, Germany)
 * Alan O'Cais (JSC, Germany)
 * David Ramírez (HPCsia, Spain)
 * Robert Schmidt (OHRI, Canada)
-* Gizo Navana
 
 
 #### Agenda
