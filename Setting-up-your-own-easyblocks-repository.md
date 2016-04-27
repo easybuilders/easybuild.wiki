@@ -1,3 +1,9 @@
+**Note: using the ``--include-easyblocks`` configure option is highly recommended over manually setting up an easyblocks repository, see http://easybuild.readthedocs.org/en/latest/Including_additional_Python_modules.html**
+
+
+***
+
+
 EasyBuild allows you to host your own set of easyblocks, next to the ones that ship with the
 EasyBuild version you have installed.
 
@@ -133,4 +139,3 @@ Once you finish the work on an easyblock, i.e., it allows you to build a previou
 example easyconfig back to EasyBuild. 
 
 See the wiki page on [[Contributing back]] for more information.
-
