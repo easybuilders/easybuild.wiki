@@ -29,18 +29,15 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
- * Wed April 27th 2016, 5pm CET
-  * https://plus.google.com/events/c3fvi0di95qm1ei006gja58hrt8
-  * ongoing switch from Jenkins to Travis as infrastructure for testing
-  * 'module use' PR (https://github.com/hpcugent/easybuild-framework/pull/1735)
-  * Q&A
+* Wed May 11th 2016, 5pm CET
+  * https://plus.google.com/events/c54sli3mc7ulhqp66krdaq8edjg
+  * agenda: TBD
+    * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed May 11th 2016, 5pm CET
-  * https://plus.google.com/events/c54sli3mc7ulhqp66krdaq8edjg
 * Wed May 25th 2016, 5pm CET
   * https://plus.google.com/events/c45dmemh5uds3tilj9femfiuuco
 
@@ -48,6 +45,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20160427]]
  * [[Conference call notes 20160413]]
  * [[Conference call notes 20160330]]
  * [[Conference call notes 20160316]]
