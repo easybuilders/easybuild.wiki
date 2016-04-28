@@ -10,7 +10,7 @@ Alphabetical list of attendees (8):
 * Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Francis Crick Institute, UK)
-* Gizo Navana (Leibniz Universität Hannover, Germany)
+* Gizo Nanava (Leibniz Universität Hannover, Germany)
 * Alan O'Cais (JSC, Germany)
 * David Ramírez (HPCsia, Spain)
 * Robert Schmidt (OHRI, Canada)
