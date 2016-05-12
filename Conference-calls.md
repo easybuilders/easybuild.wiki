@@ -29,23 +29,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 11th 2016, 5pm CET
-  * https://plus.google.com/events/c54sli3mc7ulhqp66krdaq8edjg
+* Wed May 25th 2016, 5pm CET
+  * https://plus.google.com/events/c45dmemh5uds3tilj9femfiuuco
   * agenda:
-    * update on support for PGI as toolchain compiler
-      * https://github.com/hpcugent/easybuild/issues/211
-    * outlook to EasyBuild v2.8.0 (https://github.com/hpcugent/easybuild/issues/209)
-      * https://github.com/hpcugent/easybuild-framework/milestones/v2.8.0
-      * https://github.com/hpcugent/easybuild-easyblocks/milestones/v2.8.0
-      * https://github.com/hpcugent/easybuild-easyconfigs/milestones/v2.8.0
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed May 25th 2016, 5pm CET
-  * https://plus.google.com/events/c45dmemh5uds3tilj9femfiuuco
+* Wed June 8th 2016, 5pm CET
+* Wed June 22nd 2016, 5pm CET
 
 ### Notes
 
