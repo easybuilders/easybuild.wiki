@@ -77,6 +77,7 @@ Alphabetical list of attendees (6):
     * like Spack supports
     * https://release-monitoring.org/
   * Singularity support
+    * http://www.admin-magazine.com/HPC/Articles/Singularity-A-Container-for-HPC
     * needs a testcase to supply?
 
 # Q&A
