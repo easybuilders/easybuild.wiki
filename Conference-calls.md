@@ -47,6 +47,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20160525]]
  * [[Conference call notes 20160511]]
  * [[Conference call notes 20160427]]
  * [[Conference call notes 20160413]]
