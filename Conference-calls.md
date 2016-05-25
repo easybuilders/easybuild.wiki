@@ -32,7 +32,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed May 25th 2016, 5pm CET
   * https://plus.google.com/events/c45dmemh5uds3tilj9femfiuuco
   * agenda:
-    * (TBD)
+    * EasyBuild v2.8.1 bugfix release
+    * brainstorm on backwards incompatible changes for EasyBuild v3.0
     * Q&A
 
 #### Future EasyBuild conference calls
