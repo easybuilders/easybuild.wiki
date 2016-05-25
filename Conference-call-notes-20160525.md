@@ -1,16 +1,17 @@
 (back to [[Conference calls]])
 
-Notes on the **51th** EasyBuild conference call, Wednesday May 11th 2016 (5pm - 5.30pm CEST)
+Notes on the **52nd** EasyBuild conference call, Wednesday May 28th 2016 (5pm - 5.30pm CEST)
 
 #### Attendees
 
-Alphabetical list of attendees (5):
+Alphabetical list of attendees (6):
 
 * Damian Alvarez Mallon (JSC, Germany)
-* Markus Geimer (JSC, Germany)
+* Pablo Escobar (sciCORE, UniBas)
 * Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent)
-* Robert Schmidt (OHRI, Canada)
+* Adam Huffman (Francis Crick Institute, UK)
+* Alan O'Cais (JSC, Germany)
 
 
 #### Agenda
@@ -23,13 +24,14 @@ Alphabetical list of attendees (5):
 
 * v2.8.1
   * bugfix release: https://github.com/hpcugent/easybuild-framework/issues/1775
-  * maybe https://github.com/hpcugent/easybuild-easyblocks/issues/933
+  * maybe also https://github.com/hpcugent/easybuild-easyblocks/issues/933, not clear yet whether that's a bug
 
 * v2.9 end of June'16
-  * 2016b
+  * will include whatever is ready by then
+  * intention is to include 2016b toolchains (discussion to be opened soon on mailing list)
 
 * v3.0.0
-  * 10^3 supported software packages
+  * 1k (10^3) supported software packages!
   * Lmod by default, with Lua module files?
     * already used in production in JSC
     * issue with footer in older versions of Lmod (bump req version?)
@@ -50,6 +52,7 @@ Alphabetical list of attendees (5):
   * stable .yeb support
     * fat easyconfigs...
   * support for RPATH linking (default?)
+    * probably not enough time for thorough testing by EB v3.0 to make it default...
   * drop old/inactive toolchains: iqacml, goalf, ictce
     * 'archive' easyconfigs .archive, throw big fat warning when they're used
     * what about other easyconfigs, like CMake with intel toolchains
@@ -80,3 +83,4 @@ Alphabetical list of attendees (5):
 
 * Fotis: latest Intel toolchain 'just works' intel/2016.03-GCC-5.3
   * good candidate intel/2016b
+* mention of EasyBuild in HPC-SIG UK mailing list
