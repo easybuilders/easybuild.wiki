@@ -29,24 +29,24 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 25th 2016, 5pm CET
-  * https://plus.google.com/events/c45dmemh5uds3tilj9femfiuuco
+* Wed June 8th 2016, 5pm CET
+  * https://plus.google.com/events/cbq450l7g2hbfijaq2hqbufupqk
   * agenda:
-    * EasyBuild v2.8.1 bugfix release
-    * brainstorm on backwards incompatible changes for EasyBuild v3.0
+    * `2016b` toolchains
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed June 8th 2016, 5pm CET
+
 * Wed June 22nd 2016, 5pm CET
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20160608]]
  * [[Conference call notes 20160525]]
  * [[Conference call notes 20160511]]
  * [[Conference call notes 20160427]]
