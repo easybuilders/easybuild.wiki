@@ -41,6 +41,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 
 * Wed June 22nd 2016, 5pm CET
+  * https://plus.google.com/events/cct9h86bbc7ngrp8edfga26t32s
 
 ### Notes
 
