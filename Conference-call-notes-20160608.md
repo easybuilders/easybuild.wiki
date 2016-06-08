@@ -44,6 +44,7 @@ Alphabetical list of attendees (4):
    * Damian ported lots of stuff to a GCC v5 based toolchain @ JSC
    * Rob: software that may be a problem with GCC 5.x probably already requires GCC 4.8.x (so doesn't work with `2016a` toolchains anyway...)
      * 2nd/3rd point release should make compiler eligible for inclusion in common toolchains
+  * first GCC 4.9 release was April 2014... (cfr. https://gcc.gnu.org/develop.html#timeline)
 
 ##### Ideas `--new-pr` & `--update-pr`
 
@@ -69,7 +70,9 @@ Alphabetical list of attendees (4):
     * install in jail, push to production once validated
 
 * better structured log files, e.g. in YAML syntax: https://github.com/hpcugent/easybuild-framework/issues/1796
+  * example: http://bazaar.launchpad.net/~luigi-genovese/+junk/1.8/view/head:/bigdft/tests/DFT/cubic/C/C.out.ref.yaml
   * allows to support replaying of EB sessions
+    * very useful for debugging!
   * makes it easier to make sense from logs
 
 * JHBuild as an easier way to install X11 stack
@@ -77,7 +80,7 @@ Alphabetical list of attendees (4):
   * may help a lot https://github.com/hpcugent/easybuild-easyblocks/pull/843
 
 * use case for 'special' module/Lmod configs
-  * cfr. https://github.com/plabrop/bic
+  * cfr. https://github.com/plabrop/bic: repository for Bright-Illumina collaboration (Fotis & co) with lots of goodies related to Lmod
   * exchange info between Fotis & Alan on this
   * good resource for scripts/`.spec`s for Lmod packages
-    * Kenneth will share HPC-UGent efforts w/ Fotis
+    * Kenneth will share HPC-UGent efforts w/ Fotis (mostly housed in private repositories)
