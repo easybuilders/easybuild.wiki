@@ -16,9 +16,14 @@ Alphabetical list of attendees (6):
 
 #### Agenda
 
-* 2016b toolchains
-  * `foss/2016b` based on GCC 5.4, OpenMPI 1.10.3, OpenBLAS 0.2.18
-  * `intel/2016b` based on latest icc, ifort (2016 update 3) on top of GCC 5.4 & latest impi, imkl
+* discuss candidates for foss/2016b & intel/2016b common toolchains
+    * my proposals (currently being tested thoroughly):
+        * foss/2016b: foss/2016.06 (WIP), w/ GCC 5.4 & binutils 2.26+ OpenMPI 1.10.3
+        * intel/2016b: intel/2016.03-GCC-5.4 (latest Intel tools on top of GCC 5.4 & binutils 2.26)
+
+* ideas & suggestions for improvements to --new-pr & --update-pr
+    * cfr. http://easybuild.readthedocs.io/en/latest/Integration_with_GitHub.html & https://github.com/hpcugent/easybuild-framework/issues/1674
+
 * Q&A
 
 #### Notes
