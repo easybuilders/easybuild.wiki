@@ -23,7 +23,7 @@ Alphabetical list of attendees (6):
         * intel/2016b: intel/2016.03-GCC-5.4 (latest Intel tools on top of GCC 5.4 & binutils 2.26)
           * https://github.com/hpcugent/easybuild-easyconfigs/pull/3185
 
-* ideas & suggestions for improvements to --new-pr & --update-pr
+* ideas & suggestions for improvements to `--new-pr` & `--update-pr`
     * cfr. http://easybuild.readthedocs.io/en/latest/Integration_with_GitHub.html & https://github.com/hpcugent/easybuild-framework/issues/1674
 
 * Q&A
