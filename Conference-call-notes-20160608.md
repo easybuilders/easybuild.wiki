@@ -73,7 +73,7 @@ Alphabetical list of attendees (4):
   * makes it easier to make sense from logs
 
 * JHBuild as an easier way to install X11 stack
-  * cfr. https://developer.gnome.org/jhbuild/stable/
+  * cfr. https://developer.gnome.org/jhbuild/stable/ & https://wiki.gnome.org/HowDoI/Jhbuild
   * may help a lot https://github.com/hpcugent/easybuild-easyblocks/pull/843
 
 * use case for 'special' module/Lmod configs
