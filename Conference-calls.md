@@ -32,7 +32,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed June 8th 2016, 5pm CET
   * https://plus.google.com/events/cbq450l7g2hbfijaq2hqbufupqk
   * agenda:
-    * `2016b` toolchains
+    * discuss candidates for foss/2016b & intel/2016b common toolchains
+    * ideas & suggestions for improvements to --new-pr & --update-pr
     * Q&A
 
 #### Future EasyBuild conference calls
