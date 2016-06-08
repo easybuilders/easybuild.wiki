@@ -18,9 +18,9 @@ Alphabetical list of attendees (6):
 
 * discuss candidates for foss/2016b & intel/2016b common toolchains
     * my proposals (currently being tested thoroughly):
-        * foss/2016b: foss/2016.06 (WIP), w/ GCC 5.4 & binutils 2.26+ OpenMPI 1.10.3
+        * `foss/2016b: `foss/2016.06` (WIP), w/ GCC 5.4 & binutils 2.26+ OpenMPI 1.10.3
           * https://github.com/hpcugent/easybuild-easyconfigs/pull/3184
-        * intel/2016b: intel/2016.03-GCC-5.4 (latest Intel tools on top of GCC 5.4 & binutils 2.26)
+        * `intel/2016b`: `intel/2016.03-GCC-5.4` (latest Intel tools on top of GCC 5.4 & binutils 2.26)
           * https://github.com/hpcugent/easybuild-easyconfigs/pull/3185
 
 * ideas & suggestions for improvements to `--new-pr` & `--update-pr`
