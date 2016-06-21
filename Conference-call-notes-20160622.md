@@ -4,12 +4,9 @@ Notes on the **54th** EasyBuild conference call, Wednesday June 22nd 2016 (5pm -
 
 #### Attendees
 
-Alphabetical list of attendees (4):
+Alphabetical list of attendees (...):
 
-* Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent)
-* Alan O'Cais (JSC, Germany)
-* Robert Schmidt (OHRI, Canada)
 
 
 #### Agenda
@@ -69,13 +66,13 @@ Alphabetical list of attendees (4):
 
     * 11 failed builds + 18 more due to missing deps:
 
-        * HISAT2: failed due to linking with g++ to Intel-built libraries (easy fix?)
+        * HISAT2: failed due to linking with `g++` to Intel-built libraries (easy fix?)
         * Amber: failed due to hard check on GCC version (by CUDA)
-        * mysqlclient & MySQL-Python: weird symbol issue with libmysqlclient library (ld.gold issue?)
-        * PCMSolver: error: namespace "std" has no member "nullptr_t"
-        * GATE 7.2: error: no operator "<<" matches these operands (missing "#include <string>" ?)
-        * Qt 5.6.0: error #809: exception specification for virtual function ... is incompatible with that of overridden function
-        * HarfBuzz & GST-plugins: error: identifier "__builtin_uadd_overflow" is undefined (not implemented by Intel) 
+        * mysqlclient & MySQL-Python: weird symbol issue with `libmysqlclient` library (`ld.gold` issue?)
+        * PCMSolver: `error: namespace "std" has no member "nullptr_t"`
+        * GATE 7.2: `error: no operator "<<" matches these operands` (missing "`#include <string>`" ?)
+        * Qt 5.6.0: `error #809: exception specification for virtual function ... is incompatible with that of overridden function`
+        * HarfBuzz & GST-plugins: `error: identifier "__builtin_uadd_overflow" is undefined` (not implemented by Intel)
 
 ##### Other topics
 
