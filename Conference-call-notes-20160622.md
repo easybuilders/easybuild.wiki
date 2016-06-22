@@ -16,7 +16,7 @@ Alphabetical list of attendees (4):
 
 * outlook to future EasyBuild releases: v2.8.2 (July'16), v2.9.0 (Sept'16), v3.0.0 (Nov'16)
 
-* discuss test results for candidates for foss/2016b and intel/2016b common toolchain candidates
+* discuss test results for candidates for `foss/2016b` and `intel/2016b` common toolchain candidates
 
 * Q&A
 
