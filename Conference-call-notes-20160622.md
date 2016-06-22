@@ -4,9 +4,12 @@ Notes on the **54th** EasyBuild conference call, Wednesday June 22nd 2016 (5pm -
 
 #### Attendees
 
-Alphabetical list of attendees (...):
+Alphabetical list of attendees (4):
 
+* Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent)
+* Adam Huffman (Francis Crick Institute, UK)
+* Alan O'Cais (JSC, Germany)
 
 
 #### Agenda
