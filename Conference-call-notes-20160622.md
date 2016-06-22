@@ -25,8 +25,9 @@ Alphabetical list of attendees (4):
 ##### outlook to future EasyBuild releases
 
 * EasyBuild v2.8.2: (mostly) bug fix release before summer holidays
-  * most changes are bug fixes, so sticking with v2.8.x
-  * https://github.com/hpcugent/easybuild-framework/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc
+  * most changes are bug fixes, so sticking with v2.8.x for now
+      * https://github.com/hpcugent/easybuild-framework/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc
+  * `eb --check-conflicts` is the only new feature in `develop` now...
   * planned for early July'16
 
 * EasyBuild v2.9.0: feature release, preparing for v3.0.0
