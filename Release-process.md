@@ -76,12 +76,12 @@ Finally, announce the newly released version through the various channels, i.e.:
 * [Google+ page](https://plus.google.com/b/116140073126217770418/116140073126217770418/posts)
 * IRC channel #easybuild
 
-### Step 4: Update documentation
+### Step 5: Update documentation
 
 See http://easybuild.readthedocs.io and http://github.com/hpcugent/easybuild
 
 * release notes
-* update version-specific documentation using (make sure active `eb` version is clean `master`!):
+* update version-specific documentation using (**make sure active `eb` version is clean `master`!**):
 
 ```
 cd easybuild/docs
@@ -89,10 +89,10 @@ cd easybuild/docs
 git commit -am "update documentation for EasyBuild <version>
 ```
 
-### Step 5: Update list of supported software
+### Step 6: Update list of supported software
 
 See [[List of supported software packages]].
 
-### Step 6: Update release schedule
+### Step 7: Update release schedule
 
 See [[Release schedule]] .
