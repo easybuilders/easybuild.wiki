@@ -66,7 +66,7 @@ module load EasyBuild
 eb EasyBuild-1.0.0.eb --force
 ```
 
-### Step 3: Announce release
+### Step 4: Announce release
 
 Finally, announce the newly released version through the various channels, i.e.:
 
@@ -79,6 +79,15 @@ Finally, announce the newly released version through the various channels, i.e.:
 ### Step 4: Update documentation
 
 See http://easybuild.readthedocs.io and http://github.com/hpcugent/easybuild
+
+* release notes
+* update version-specific documentation using (make sure active `eb` version is clean `master`!):
+
+```
+cd easybuild/docs
+./update-all-docs.sh
+git commit -am "update documentation for EasyBuild <version>
+```
 
 ### Step 5: Update list of supported software
 
