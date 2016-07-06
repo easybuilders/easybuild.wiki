@@ -52,6 +52,7 @@ Alphabetical list of attendees (6):
 * also supports pre-downloading sources (nobuild in config file)
 * check with jhbuild community if installs can be done version-locked, i.e. with proper releases
 * pkgconfig should also be added as a build dep
+* see also recent PR by Ward on fixing lots of (build) dep issues: https://github.com/hpcugent/easybuild-easyconfigs/pull/3222
 
 ##### Q&A
 
