@@ -29,19 +29,19 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed June 22nd 2016, 5pm CET
-  * https://plus.google.com/events/cct9h86bbc7ngrp8edfga26t32s
+* Wed July 6th 2016, 5pm CET
+  * https://plus.google.com/events/c8kg79t22b6tbqndvarh9cm50ik
   * agenda:
-    * outlook to future EasyBuild releases: v2.8.2 (July'16), v2.9.0 (Sept'16), v3.0.0 (Nov'16)
-    * discuss test results for candidates for `foss/2016b` and `intel/2016b` common toolchain candidates
+    * update on next EasyBuild release (v2.8.2)
+    * discussion on EasyBuild in OpenHPC & Intel HPC Orchestrator
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed July 6th 2016, 5pm CET
-  * https://plus.google.com/events/c8kg79t22b6tbqndvarh9cm50ik
+* Wed August 3rd 2016, 5pm CET
+  * https://plus.google.com/events/chehh1fql7sdcvp1p3ugcdjei94
 
 ### Notes
 
