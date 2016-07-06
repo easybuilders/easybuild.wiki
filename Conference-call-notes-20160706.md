@@ -25,7 +25,10 @@ Alphabetical list of attendees (6):
 ##### EasyBuild v2.8.2
 
 * still WIP, mostly bug fixes
-* https://github.com/hpcugent/easybuild-framework/compare/develop...boegel:eb282
+* also support for auto-generating documentation, e.g.:   
+  * http://easybuild.readthedocs.io/en/develop/api/easybuild.tools.filetools.html
+  * http://easybuild.readthedocs.io/en/develop/version-specific/Generic_easyblocks.html
+* WIP release notes: https://github.com/hpcugent/easybuild-framework/compare/develop...boegel:eb282
 
 ##### OpenHPC
 
