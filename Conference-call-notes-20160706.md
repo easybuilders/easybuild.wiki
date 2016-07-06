@@ -4,9 +4,10 @@ Notes on the **55th** EasyBuild conference call, Wednesday July 6th 2016 (5pm - 
 
 #### Attendees
 
-Alphabetical list of attendees (5):
+Alphabetical list of attendees (6):
 
 * Damian Alvarez (JSC, Germany)
+* Pablo Escobar (sciCORE, UniBas, Switzerland)
 * Markus Geimer (JSC, Germany)
 * Kenneth Hoste (HPC-UGent)
 * Alan O'Cais (JSC, Germany)
