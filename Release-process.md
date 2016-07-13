@@ -86,7 +86,7 @@ See http://easybuild.readthedocs.io and http://github.com/hpcugent/easybuild
 ```
 cd easybuild/docs
 ./update-all-docs.sh
-git commit -am "update documentation for EasyBuild <version>
+git commit -am "update documentation for EasyBuild <version>"
 ```
 
 ### Step 6: Update list of supported software
