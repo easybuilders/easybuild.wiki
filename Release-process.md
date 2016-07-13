@@ -1,6 +1,6 @@
 This page describes the steps to be taken to release a new version of EasyBuild.
 
-Do make sure you have an account on PyPi, see [her](http://pypi.python.org/pypi?%3Aaction=register_form).
+Do make sure you have an account on PyPi, see [here](http://pypi.python.org/pypi?%3Aaction=register_form).
 
 ### Step 0: Make sure EasyBuild is release-ready
 
