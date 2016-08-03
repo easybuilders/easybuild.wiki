@@ -32,7 +32,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed August 3rd 2016, 5pm CET
   * https://plus.google.com/events/chehh1fql7sdcvp1p3ugcdjei94
   * agenda:
-    * (TBD)
+    * Q&A
 
 #### Future EasyBuild conference calls
 
