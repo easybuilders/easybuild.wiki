@@ -36,6 +36,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * support for using ccache/f90cache
     * support for eb --install-latest-eb-release
     * task force for RPATH support
+    * Q&A
 
 #### Future EasyBuild conference calls
 
