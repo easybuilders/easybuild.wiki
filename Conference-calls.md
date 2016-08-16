@@ -30,15 +30,19 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 * Wed August 17th 2016, 5pm CET
-  * https://plus.google.com/events/chehh1fql7sdcvp1p3ugcdjei94
+  * https://plus.google.com/events/cqcsif30kv2ciduoh85an78cjt4
   * agenda:
-    * Q&A
+    * updates to GitHub integration (--new-pr, --update-pr)
+    * support for using ccache/f90cache
+    * support for eb --install-latest-eb-release
+    * task force for RPATH support
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
 * Wed August 31st 2016, 5pm CET
+  * https://plus.google.com/events/cc7ls01idorl726i43l906qlg5o
 * Wed September 14th 2016, 5pm CET
 
 ### Notes
