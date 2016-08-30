@@ -29,21 +29,27 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed August 17th 2016, 5pm CET
-  * https://plus.google.com/events/cqcsif30kv2ciduoh85an78cjt4
+* Wed August 31st 2016, 5pm CET
+  * https://plus.google.com/events/cc7ls01idorl726i43l906qlg5o
   * agenda:
-    * updates to GitHub integration (--new-pr, --update-pr)
-    * support for using ccache/f90cache
-    * support for eb --install-latest-eb-release
-    * task force for RPATH support
+    * discussion of proposal for deprecating old/inactive toolchains
+      * which toolchains/versions + motivation
+      * procedure: archiving easyconfigs + clear warning
+    * installing X11 stack as a single module
+      * via 'components': https://github.com/hpcugent/easybuild-easyconfigs/pull/3440
+      * via jhbuild: https://github.com/hpcugent/easybuild-easyconfigs/pull/3463
+      * pros & cons for both approaches
+    * proposal by Ward to drop Tk from list of dependencies for Python by default
+      * since it requires the whole X11 stack underneath...
+      * cfr. other projects like Homebrew
+      * how much impact would this have, due to lack of `tcltk` support in Python
+      * is providing a separate easyconfig for Python with Tk sufficient, or do we need something better?
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed August 31st 2016, 5pm CET
-  * https://plus.google.com/events/cc7ls01idorl726i43l906qlg5o
 * Wed September 14th 2016, 5pm CET
 
 ### Notes
