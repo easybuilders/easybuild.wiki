@@ -30,7 +30,7 @@ Toolchains that were last active before Jan 1st 2015, and for which no response 
 
 ### Overview of toolchains that will be deprecated in EasyBuild v3.0.0
 
-* Clang+GCC-based toolchains (inactive since May'14)
+* Clang+GCC-based toolchains _(inactive since May'14)_
   * `cgmpolf-1.1.6`
   * `cgmvolf-1.1.12rc1`
   * `cgmvolf-1.2.7`
