@@ -43,13 +43,6 @@ Toolchains that were last active before Jan 1st 2015, and for which no response 
      * `cgmvapich2-1.2.7`
      * `cgompi-1.1.7`
 
-foss:
-    foss-2014b (55): 2015-02-27 (netCDF-Fortran)
-    2015* and newer: too recent to deprecate already
-
-gcccuda:
-    gcccuda-2.6.10 (7): 2014-02-16 (netloc)
-
 * `gimkl-1.5.9` (Aug'14, only HPL) + `gimpi-1.5.9` subtoolchain
 
 * `gmacml-1.7.0` (Dec'12)
@@ -72,117 +65,31 @@ gcccuda:
   * `gompi-1.4.12-no-OFED` (Apr'15)
   * `gompi-1.5.12` (Sept'13)
 
-
 * `goolfc` + `gompi(c)`
   * `goolfc-1.3.12` (Jan'15) + `gompi-1.3.12` subtoolchain
   * `goolfc-1.4.10` (Oct'14)
-  * `goolfc-2.6.10` (Oct'14) + `gompic-2.6.10` subtoolchain
+  * `goolfc-2.6.10` (Oct'14) + `gompic-2.6.10`/`gcccuda-2.6.10` subtoolchains
 
 * `gpsolf-2014.12` (Dec'14, only HPL) + `gpsmpi` subtoolchain
 
-ictce (iccifort, iimpi):
-    ictce-3.2.2.u3 (40): 2014-05-22 (OpenSSL)
-    ictce-4.0.6 (186): 2016-06-14 (Guile)
-    ictce-4.0.10 (9): 2013-02-20 (zlib)
-    ictce-4.1.13 (245): 2015-11-17 (libXtst)
-    ictce-5.1.1 (1): 2013-05-24 (LZO)
-    ictce-5.2.0 (25): 2015-06-03 (libxml2)
-    ictce-5.3.0 (453): 2016-06-15 (gputools)
-    ictce-5.4.0 (30): 2016-02-02 (Bison)
-    ictce-5.5.0 (178): 2016-02-22 (DB)
-    ictce-6.0.5 (1): 2013-12-21 (HPL)
-    ictce-6.1.5 (13): 2015-07-07 (NEMO)
-    ictce-6.2.5 (35): 2016-06-01 (MOSAIK)
-    ictce-6.3.5 (9): 2014-09-10 (zlib)
-    ictce-7.1.2 (27): 2015-06-03 (PLUMED)
-    ictce-7.3.5 (13): 2016-03-09 (CMake)
+* `ictce`, `iimpi`, `iccifort`
+  * `ictce-3.2.2.u3` (May'14) + `iimpi-3.2.2.u3` + `iccifort-11.1.073`
+  * `ictce-3.2.2.u3-32bit` + `iimpi-3.2.2.u3-32bit` + `iccifort-11.1.073-32bit`
+  * `ictce-4.0.6` (Mar'15) + `iimpi-4.0.6` + `iccifort-2011.6.233`
+  * `ictce-4.0.10` (Feb'13) + `iimpi-4.0.10` + `iccifort-2011.10.319`
+  * `ictce-4.1.13` (Nov'15) + `iimpi-4.1.13` + `iccifort-2011.13.367`
+  * `ictce-5.1.1` (May'13) + `iimpi-5.1.1` + `iccifort-2013.1.117`
+  * `ictce-6.0.5` (Dec'13) + `iimpi-6.0.5` + `iccifort-2013_sp1.0.080`
+  * `ictce-6.3.5` (Sept'14) + `iimpi-6.3.5` + `iccifort-2013_sp1.3.174`
 
-    iccifort-11.1.073 (1): 2014-09-06 (impi)
-    iccifort-2011.10.319 (1): 2014-09-06 (impi)
-    iccifort-2011.13.367 (6): 2015-03-05 (M4)
-    iccifort-2011.6.233 (1): 2014-09-06 (impi)
-    iccifort-2013.1.117 (1): 2014-09-06 (impi)
-    iccifort-2013.2.146 (1): 2014-09-06 (impi)
-    iccifort-2013.3.163 (1): 2014-09-06 (impi)
-    iccifort-2013.4.183 (1): 2014-09-06 (impi)
-    iccifort-2013.5.192 (1): 2014-09-06 (impi)
-    iccifort-2013.5.192-GCC-4.8.3 (2): 2015-04-22 (impi)
-    iccifort-2013_sp1.0.080 (1): 2014-09-06 (impi)
-    iccifort-2013_sp1.1.106 (1): 2014-09-06 (impi)
-    iccifort-2013_sp1.2.144 (3): 2014-09-06 (impi)
-    iccifort-2013_sp1.3.174 (1): 2014-09-06 (impi)
-    iccifort-2013_sp1.4.211 (5): 2014-11-28 (OpenMPI)
-    iccifort-2015.0.090 (1): 2014-09-02 (impi)
-    iccifort-2015.0.090-GCC-4.9.2 (1): 2014-12-02 (impi)
-    iccifort-2015.1.133 (5): 2016-03-03 (psmpi)
-    iccifort-2015.1.133-GCC-4.9.2 (3): 2015-01-22 (hwloc)
-    iccifort-2015.2.164-GCC-4.9.2 (3): 2015-02-12 (hwloc)
-    iccifort-2015.3.187 (2): 2015-07-14 (impi)
-    iccifort-2015.3.187-GNU-4.9.3-2.25 (5): 2015-12-02 (CUDA)
-    iccifort-2015.5.223-GCC-4.9.3-2.25 (1): 2015-12-08 (impi)
-    iccifort-2016.0.109-GCC-4.9.3-2.25 (1): 2015-12-13 (impi)
-    iccifort-2016.1.150-GCC-4.9.3-2.25 (1): 2015-12-13 (impi)
-    iccifort-2016.2.181-GCC-4.9.3-2.25 (1): 2016-03-14 (impi)
-    iccifort-2016.2.181-GCC-5.3.0-2.26 (1): 2016-02-27 (impi)
-    iccifort-2016.3.210-GCC-4.9.3-2.25 (1): 2016-05-20 (impi)
-    iccifort-2016.3.210-GCC-5.3.0-2.26 (1): 2016-05-07 (impi)
-    iccifort-2016.3.210-GCC-5.4.0-2.26 (1): 2016-06-06 (impi)
-
-    iimpi-2016.00-GCC-4.9.3-2.25 (1): 2015-12-13 (imkl)
-    iimpi-2016.01-GCC-4.9.3-2.25 (1): 2015-12-14 (imkl)
-    iimpi-2016.02-GCC-4.9.3-2.25 (1): 2016-03-14 (imkl)
-    iimpi-2016.02-GCC-5.3.0-2.26 (1): 2016-02-27 (imkl)
-    iimpi-2016.03-GCC-4.9.3-2.25 (1): 2016-05-20 (imkl)
-    iimpi-2016.03-GCC-5.3.0-2.26 (1): 2016-05-07 (imkl)
-    iimpi-2016.03-GCC-5.4.0-2.26 (1): 2016-06-06 (imkl)
-    iimpi-2016b (1): 2016-06-28 (imkl)
-    iimpi-3.2.2.u3 (1): 2014-09-06 (imkl)
-    iimpi-3.2.2.u3-32bit (1): 2014-09-06 (imkl)
-    iimpi-4.0.10 (1): 2014-09-06 (imkl)
-    iimpi-4.0.6 (1): 2014-09-06 (imkl)
-    iimpi-4.1.13 (1): 2014-09-06 (imkl)
-    iimpi-5.1.1 (1): 2014-09-06 (imkl)
-    iimpi-5.2.0 (1): 2014-09-06 (imkl)
-    iimpi-5.3.0 (1): 2014-09-06 (imkl)
-    iimpi-5.4.0 (1): 2014-09-06 (imkl)
-    iimpi-5.5.0 (1): 2014-09-06 (imkl)
-    iimpi-5.5.0-GCC-4.8.3 (1): 2015-04-22 (imkl)
-    iimpi-5.5.3-GCC-4.8.3 (1): 2014-09-06 (imkl)
-    iimpi-6.0.5 (1): 2014-0-906 (imkl)
-    iimpi-6.1.5 (1): 2014-09-06 (imkl)
-    iimpi-6.2.5 (1): 2014-09-06 (imkl)
-    iimpi-6.3.5 (1): 2014-09-06 (imkl)
-    iimpi-7.1.2 (1): 2014-09-02 (imkl)
-    iimpi-7.1.2-GCC-4.9.2 (1): 2014-12-02 (imkl)
-    iimpi-7.2.3-GCC-4.9.2 (1): 2014-1203 (imkl)
-    iimpi-7.2.5-GCC-4.9.2 (1): 2015-02-10 (imkl)
-    iimpi-7.3.5 (1): 2015-05-05 (imkl)
-    iimpi-7.3.5-GNU-4.9.3-2.25 (1): 2015-08-08 (imkl)
-    iimpi-7.5.5-GCC-4.9.3-2.25 (1): 2015-12-08 (imkl)
-    iimpi-8.1.5-GCC-4.9.3-2.25 (1): 2016-01-15 (imkl)
-
-iqacml/iiqmpi:
-    iqacml-3.7.3 (37): 2014-05-22 (OpenSSL)
-    iqacml-4.4.13 (5): 2013-05-23 (ncurses)
-
-    iiqmpi-3.3.0 (3): 2013-01-28 (ScaLAPACK)
-    iiqmpi-4.4.13 (2): 2013-05-21 (ScaLAPACK)
+* `iqacml` + `iiqmpi`:
+    `iqacml-3.7.3` (May'14) + `iiqmpi-3.3.0`
+    `iqacml-4.4.13` (May'13) + `iiqmpi-4.4.13`
     
-intel-para (ipsmpi):
-    intel-para-2014.12 (7): 2015-03-13 (Bison)
-    
-    ipsmpi-2014.12 (1): 2014-12-11 (imkl)
+* `intel-para-2014.12` + `ipsmpi-2014.12`
 
-iomkl (iompi):
-    iomkl-4.6.13 (9): 2015-10-06 (BEEF)
-    iomkl-6.6.2 (1): 2014-03-13 (gzip)
-    iomkl-2015.01 (1): 2015-01-22 (HPL)
-    iomkl-2015.02 (1): 2015-02-12 (HPL)
-    iomkl-2015.03 (1): 2015-11-26 (HPL)
-
-    iompi-4.6.13 (1): 2014-09-23 (imkl)
-    iompi-6.6.2 (1): 2014-09-23 (imkl)
-    iompi-6.6.4 (1): 2014-11-28 (imkl)
-    iompi-2015.01 (1): 2015-01-22 (imkl)
-    iompi-2015.02 (1): 2015-02-12 (imkl)
-    iompi-2015.03 (1): 2015-11-25 (imkl)
+* `iomkl` + `iompi`:
+  * `iomkl-4.6.13` (Oct'15) + `iompi-4.6.13`
+  * `iomkl-6.6.2` (Mar'14) + `iompi-6.6.2`
+  * `iompi-6.6.4`
+  * `iompi-6.6.4-no-OFED`
