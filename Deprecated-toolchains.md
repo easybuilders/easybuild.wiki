@@ -13,8 +13,8 @@ It does *not* mean that we will remove support for using these toolchains, altho
 ### Why are toolchains being deprecated?
 
 * using old toolchains (incl. old compiler and libraries) is likely to become more and more difficult on modern OSs
-* easyconfigs using old an unmaintained toolchains put a significant burden on regression testing
-
+* these toolchains put a significant burden on regression testing
+* easyconfigs using old toolchains are likely to be for old software versions, which may now be no long relevant
 
 ### What determines which toolchains get deprecated?
 
@@ -22,24 +22,26 @@ To determine which toolchains should be deprecated, we have tried to evaluate wh
 
 This was done by:
 
-* looking at when the most recent easyconfig for each toolchain was originally contributed
+* looking at how long ago the most recent easyconfig for each toolchain was originally contributed
 * consulting the community via the EasyBuild mailing list and conference calls
 * providing a clear warning in EasyBuild v2.9.0 that a toolchain will be deprecated soon
 
+Toolchains that were last active before Jan 1st 2015, and for which no response was received from the community, are considered for deprecation.
+
 ### Overview of toolchains that will be deprecated in EasyBuild v3.0.0
 
-* Clang+GCC-based toolchains:
-  `cgmpolf-1.1.6` (14): 2014-05-22 (OpenSSL)
-        cgmvolf-1.1.12rc1 (14): 2014-05-22 (OpenSSL)
-        cgmvolf-1.2.7 (14): 2014-05-22 (OpenSSL)
-        cgoolf-1.1.7 (15): 2014-05-22 (OpenSSL)
-    subtoolchains:
-        ClangGCC 1.1.3 (7): 2013-07-02 (M4)
-        ClangGCC 1.2.3 (3): 2013-07-04 (MVAPICH2)
-        cgmpich-1.1.6 (3): 2013-04-19 (ScaLAPACK)
-        cgmvapich2-1.1.12rc1 (3): 2013-04-19 (ScaLAPACK)
-        cgmvapich2-1.2.7 (3): 2013-07-04 (ScaLAPACK)
-        cgompi-1.1.7 (3): 2013-04-19 (ScaLAPACK)
+* Clang+GCC-based toolchains (inactive since May'14)
+  * `cgmpolf-1.1.6`
+  * `cgmvolf-1.1.12rc1`
+  * `cgmvolf-1.2.7`
+  * `cgoolf-1.1.7`
+  * + subtoolchains:
+     * `ClangGCC 1.1.3`
+     * `ClangGCC 1.2.3`
+     * `cgmpich-1.1.6`
+     * `cgmvapich2-1.1.12rc1`
+     * `cgmvapich2-1.2.7`
+     * `cgompi-1.1.7`
 
 CrayCEE, CrayGNY, CrayIntel: all recent
 
