@@ -42,7 +42,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * proposal by Ward to drop Tk from list of dependencies for Python by default
       * since it requires the whole X11 stack underneath...
       * cfr. other projects like Homebrew
-      * how much impact would this have, due to lack of `tcltk` support in Python
+      * how much impact would this have, due to lack of `Tkinter` support in Python
       * is providing a separate easyconfig for Python with Tk sufficient, or do we need something better?
     * Q&A
 
@@ -56,6 +56,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20160831]]
  * [[Conference call notes 20160817]]
  * [[Conference call notes 20160803]]
  * [[Conference call notes 20160706]]
