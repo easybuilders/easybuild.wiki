@@ -43,17 +43,6 @@ Toolchains that were last active before Jan 1st 2015, and for which no response 
      * `cgmvapich2-1.2.7`
      * `cgompi-1.1.7`
 
-CrayCEE, CrayGNY, CrayIntel: all recent
-
-GCC/GCCcore: all still potentially relevant
-
-GNU: too recent to deprecate already
-    GNU-4.9.2-2.25 (9): 2015-05-20 (numactl)
-    GNU-4.9.3-2.25 (52): 2015-11-24 (zsh)
-    GNU-5.1.0-2.25 (5): 2015-06-12 (libtool)
-
-PGI-based toolchains (pomkl, pompi): all sufficiently recent
-
 foss:
     foss-2014b (55): 2015-02-27 (netCDF-Fortran)
     2015* and newer: too recent to deprecate already
@@ -61,84 +50,35 @@ foss:
 gcccuda:
     gcccuda-2.6.10 (7): 2014-02-16 (netloc)
 
-gimkl:
-    gimkl-1.5.9 (1): 2014-08-01 (HPL)
-    gimkl-2.11.5: sufficiently recent (2016-03-08, libGLU)
-    gimpi subtoolchain:
-        gimpi-1.5.9 (1): 2014-10-03 (imkl)
-        gimpi-2.11.5 (1): sufficiently recent (2015-10-28, imkl)
+* `gimkl-1.5.9` (Aug'14, only HPL) + `gimpi-1.5.9` subtoolchain
 
-gmacml:
-    gmacml-1.7.0 (6): 2012-12-31 (libsmm)
+* `gmacml-1.7.0` (Dec'12)
 
-gmpich:
-    gmpich-1.4.8 (4): 2014-11-30 (ScaLAPACK)
-    gmpich-2016a: sufficiently recent (2016-03-01, ScaLAPACK)
+* `gmpolf-1.4.8` (Nov'15) + `gmpich-1.4.8` subtoolchain???
 
-gmpolf:
-    gmpolf-1.4.8 (34): 2015-11-11 (ParaView)
-    gmpolf-2016a (1): sufficiently recent (2016-03-16, HPL)
+* `gmvolf` + `gmvapich2`
+  * `gmvolf-1.7.12` (Sept'14) + `gmvapich2-1.7.12` subtoolchain
+  * `gmvolf-1.7.12rc1` (May'14) + `gmvapich2-1.7.12rc1` subtoolchain
+  * `gmvapich2-1.6.7` (Nov'12)
+  * `gmvapich2-1.7.9a2` (Apr'13)
 
-gmvolf:
-    deprecate:
-        gmvolf-1.7.12 (19): 2014-09-09 (NAMD)
-        gmvolf-1.7.12rc1 (14): 2014-05-22 (OpenSSL)
-    sufficiently recent:
-        gmvolf-1.7.20 (1): 2015-02-11 (HPL)
-        gmvolf-2016a (1): 2016-03-16 (HPL)
-    gmvapich2 subtoolchain:
-        deprecate:
-            gmvapich2-1.6.7 (2): 2013-11-04 (flex)
-            gmvapich2-1.7.9a2 (3): 2012-11-28 (ScaLAPACK)
-            gmvapich2-1.7.12rc1 (3): 2013-04-18 (ScaLAPACK)
-        sufficiently recent:
-            gmvapich2-1.7.12 (7): 2015-01-27 (zlib)
-            gmvapich2-1.7.20 (2): 2015-02-11 (ScaLAPACK)
-            gmvapich2-2016a (2): 2016-02-29 (ScaLAPACK)
+* `goalf`
+  * `goalf-1.1.0-no-OFED` (Mar'15) + `gompi-1.1.0-no-OFED` subtoolchain
+  * `goalf-1.5.12-no-OFED` (Feb'14) + `gompi-1.5.12-no-OFED` subtoolchain
 
-goalf:
-    goalf-1.1.0-no-OFED (268): 2016-06-14 (GnuTLS)
-    goalf-1.5.12-no-OFED (16): 2014-02-14 (zlib)
-
-gompi:
-    deprecate:
-        gompi-1.1.0-no-OFED (11): 2013-05-22 (FFTW)
-        gompi-1.3.12 (4): 2013-04-22 (ScaLAPACK)
-        gompi-1.4.10 (4): 2013-03-22 (ScaLAPACK)
-        gompi-1.4.10-no-OFED (3): 2014-03-13 (ScaLAPACK)
-        gompi-1.4.12-no-OFED (33): 2016-04-19 (VampirTrace)
-        gompi-1.5.12 (4): 2013-09-25 (ScaLAPACK)
-        gompi-1.5.12-no-OFED (4): 2013-09-25 (ScaLAPACK)
-        gompi-1.5.14 (3): 2014-03-22 (ScaLAPACK)
-        gompi-1.5.14-no-OFED (3): 2014-03-22 (ScaLAPACK)
-        gompi-1.6.10 (3): 2013-10-22 (ScaLAPACK)
-    sufficiently recent:
-        gompi-1.5.16 (12): 2015-06-02 (Tk)
-        gompi-1.7.20 (2): 2015-02-10 (ScaLAPACK)
-        gompi-2014b (2): 2014-06-20 (ScaLAPACK)
-        gompi 2015* and newer
+* `goolf` + `gompi`
+  * `goolf-1.4.10-no-OFED` (Mar'14) + `gompi-1.4.10-no-OFED` subtoolchain
+  * `goolf-1.5.14-no-OFED` (Jan'15) + `gompi-1.5.14-no-OFED` subtoolchain
+  * `gompi-1.4.12-no-OFED` (Apr'15)
+  * `gompi-1.5.12` (Sept'13)
 
 
-gompic:
-    gompic-2.6.10 (3): 2013-12-16 (ScaLAPACK)
+* `goolfc` + `gompi(c)`
+  * `goolfc-1.3.12` (Jan'15) + `gompi-1.3.12` subtoolchain
+  * `goolfc-1.4.10` (Oct'14)
+  * `goolfc-2.6.10` (Oct'14) + `gompic-2.6.10` subtoolchain
 
-goolf:
-    goolf-1.4.10 (662): 2016-06-14 (GnuTLS)
-    goolf-1.4.10-no-OFED (1): 2014-03-13 (gzip)
-    goolf-1.5.14 (94): 2016-02-02 (FreeXL)
-    goolf-1.5.14-no-OFED (3): 2015-01-07 (IMB)
-    goolf-1.5.16 (16): 2016-04-11 (Tcl)
-    goolf-1.6.10 (5): 2015-01-07 (IMB)
-    goolf-1.7.20 (101): 2016-07-09 (BEDTools)
-
-goolfc:
-    goolfc-1.3.12 (7): 2015-01-27 (zlib)
-    goolfc-1.4.10 (2): 2014-10-02 (HPL)
-    goolfc-2.6.10 (7): 2014-10-02 (HPL)
-
-gpsolf/gpsmpi:
-    gpsmpi-2014.12 (2): 2014-12-11 (ScaLAPACK)
-    gpsolf-2014.12 (1): 2014-12-11 (HPL)
+* `gpsolf-2014.12` (Dec'14, only HPL) + `gpsmpi` subtoolchain
 
 ictce (iccifort, iimpi):
     ictce-3.2.2.u3 (40): 2014-05-22 (OpenSSL)
@@ -227,14 +167,6 @@ iqacml/iiqmpi:
 
     iiqmpi-3.3.0 (3): 2013-01-28 (ScaLAPACK)
     iiqmpi-4.4.13 (2): 2013-05-21 (ScaLAPACK)
-
-intel:
-    intel-2014.06 (18): 2016-02-02 (FFmpeg)
-    intel-2014.10 (1): 2014-12-09 (HPL)
-    intel-2014.11 (1): 2014-12-09 (HPL)
-    intel-2014b (180): 2016-02-02 (FFmpeg)
-
-    intel 2015* & more recent: sufficiently recent
     
 intel-para (ipsmpi):
     intel-para-2014.12 (7): 2015-03-13 (Bison)
