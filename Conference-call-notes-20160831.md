@@ -4,15 +4,13 @@ Notes on the **58th** EasyBuild conference call, Wednesday August 31st 2016 (5pm
 
 #### Attendees
 
-Alphabetical list of attendees (7):
+Alphabetical list of attendees (5):
 
 * Damian Alvarez (JSC, Germany)
 * Pablo Escobar (sciCORE/UniBas, Switzerland)
-* Fotis Georgatos (Illumina, UK)
-* Joachim Hein (Lunarc, Lund University, Sweden)
+* Adam Huffman (Francis Crick Institute, UK)
 * Kenneth Hoste (HPC-UGent)
 * Alan O'Cais (JSC, Germany)
-* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
