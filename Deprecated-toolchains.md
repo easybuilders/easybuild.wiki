@@ -38,7 +38,7 @@ The following toolchain will be deprecated:
 * `gimkl` and `gimpi`: (only) version `1.5.9`
 * `gmacml`: (only) version `1.7.0`
 * `gmpolf` and `gmpich`: (only) version `1.4.8`
-* `gmvolf` + `gmvapich2: (only) versions `1.7.12`, `1.7.12rc1`, `1.6.7`, and `1.7.9a2`
+* `gmvolf` + `gmvapich2`: (only) versions `1.7.12`, `1.7.12rc1`, `1.6.7`, and `1.7.9a2`
 * `goalf`: *all* versions (`1.1.0-no-OFED`, `1.5.12-no-OFED`, `1.5.12`)
 * `goolf` and `gompi`: (only) versions `1.4.10-no-OFED`, `1.4.12-no-OFED`,`1.5.12`, and `1.5.14-no-OFED`
 * `goolfc`, `gompic`, `gcccuda`: *all* versions (`1.3.12`, `1.4.10`, `2.6.10`)
