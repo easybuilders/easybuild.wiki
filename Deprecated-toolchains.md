@@ -2,8 +2,8 @@ This page provides an overview of the toolchains and toolchain versions that we 
 
 ### What are deprecated toolchains?
 
-Deprecation here means that any easyconfig files that use these toolchains are archived in the `easybuild-easyconfigs` repository:
-  * i.e. they are moved to a hidden `.archive` directory
+Deprecation here means that any easyconfig files that use these toolchains are `archived` in the `easybuild-easyconfigs` repository:
+  * i.e. they are moved to a hidden `.archive` (or `.deprecated`?) directory
   * making `eb` still consider them will require enabling the configuration option `--consider-archived-easyconfigs`
 In addition, these easyconfigs will no longer be included in the regression test that is performed prior to every EasyBuild release.
 
