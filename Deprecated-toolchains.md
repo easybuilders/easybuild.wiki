@@ -27,7 +27,7 @@ This was done by:
 * consulting the community via the EasyBuild mailing list and conference calls
 * providing a clear warning in EasyBuild v2.9.0 that a toolchain will be deprecated soon
 
-Toolchains that were last active before Jan 1st 2015, and for which no response was received from the community, are considered for deprecation.
+Toolchains that were last active before mid-2015, and for which no response was received from the community, are considered for deprecation.
 
 ### Summary of toolchains that will be deprecated in EasyBuild v3.0.0
 
