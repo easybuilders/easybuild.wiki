@@ -15,7 +15,7 @@ For toolchains for which no active versions will be retained, it is possible tha
 
 * using old toolchains (incl. old compiler and libraries) is likely to become more and more difficult on modern OSs
 * these toolchains put a significant burden on regression testing
-* easyconfigs using old toolchains are likely to be for old software versions, which may now be no long relevant
+* easyconfigs using old toolchains are likely to be for old software versions, which may no longer be relevant anyway
 
 ### What determines which toolchains get deprecated?
 
