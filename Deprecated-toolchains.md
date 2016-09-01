@@ -7,7 +7,7 @@ Deprecation here means that any easyconfig files that use these toolchains are a
   * making `eb` still consider them will require enabling the configuration option `--consider-archived-easyconfigs`
 In addition, these easyconfigs will no longer be included in the regression test that is performed prior to every EasyBuild release.
 
-It does *not* mean that we will remove support for using these toolchains, although not testing them anymore may imply that using them may no longer work at some point in time.
+This does ***not*** mean that we will remove support for using these toolchains in the EasyBuild framework, although not testing them anymore may imply that using them may no longer work at some point in time.
 
 
 ### Why are toolchains being deprecated?
@@ -27,6 +27,26 @@ This was done by:
 * providing a clear warning in EasyBuild v2.9.0 that a toolchain will be deprecated soon
 
 Toolchains that were last active before Jan 1st 2015, and for which no response was received from the community, are considered for deprecation.
+
+### Summary of toolchains that will be deprecated in EasyBuild v3.0.0
+
+This is a summarised overview of the detailed overview included below.
+
+The following toolchain will be deprecated:
+
+* `cgmpolf`, `cgoolf`, `cgmpich`, `cgmvapich2`, `cgompi`, `ClangGCC`: *all* versions
+* `gimkl` and `gimpi`: (only) version `1.5.9`
+* `gmacml`: (only) version `1.7.0`
+* `gmpolf` and `gmpich`: (only) version `1.4.8`
+* `gmvolf` + `gmvapich2: (only) versions `1.7.12`, `1.7.12rc1`, `1.6.7`, and `1.7.9a2`
+* `goalf`: *all* versions (`1.1.0-no-OFED`, `1.5.12-no-OFED`, `1.5.12`)
+* `goolf` and `gompi`: (only) versions `1.4.10-no-OFED`, `1.4.12-no-OFED`,`1.5.12`, and `1.5.14-no-OFED`
+* `goolfc`, `gompic`, `gcccuda`: *all* versions (`1.3.12`, `1.4.10`, `2.6.10`)
+* `gpsolf` and `gpsmpi`: *all* versions (`2014.12`)
+* `ictce` and `iimpi` (+ matching `iccfort` versions): (only) versions `3.2.2.u3`, `3.2.2.u3-32bit`, `4.0.6`, `4.0.10`, `4.1.13`, `5.1.1`, `6.0.5`, `6.3.5`
+* `iqacml` + `iiqmpi`: *all* versions (`3.3.0`, `4.4.13`)
+* `intel-para` + `ipsmpi`: *all* versions (`2014.12`)
+* `iomkl` + `iompi`: `4.6.13`, `6.6.2`, `6.6.4`, `6.6.4-no-OFED`
 
 ### Overview of toolchains that will be deprecated in EasyBuild v3.0.0
 
