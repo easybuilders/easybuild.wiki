@@ -9,6 +9,7 @@ In addition, these easyconfigs will no longer be included in the regression test
 
 This does ***not*** mean that we will remove support for using these toolchains in the EasyBuild framework, although not testing them anymore may imply that using them may no longer work at some point in time.
 
+For toolchains for which no active versions will be retained, it is possible that they will be reactivated again if a new version is contributed.
 
 ### Why are toolchains being deprecated?
 
