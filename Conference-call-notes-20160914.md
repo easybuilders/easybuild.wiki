@@ -1,16 +1,16 @@
 (back to [[Conference calls]])
 
-Notes on the **58th** EasyBuild conference call, Wednesday August 31st 2016 (5pm - 6pm CET)
+Notes on the **59th** EasyBuild conference call, Wednesday September 12th 2016 (5pm - 6pm CET)
 
 #### Attendees
 
 Alphabetical list of attendees (5):
 
-* Damian Alvarez (JSC, Germany)
-* Pablo Escobar (sciCORE/UniBas, Switzerland)
-* Adam Huffman (Francis Crick Institute, UK)
+* Markus Geimer (JSC, Germany)
+* Joachim Hein (Lunarc, Lund University, Sweden)
 * Kenneth Hoste (HPC-UGent)
 * Alan O'Cais (JSC, Germany)
+* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
@@ -46,6 +46,7 @@ Alphabetical list of attendees (5):
 
 * Markus: progress on https://github.com/hpcugent/easybuild-framework/issues/1438 ?!
   * 'fix' in vsc-base didn't make it through, should be fixed 'properly' via an options serializer...
+    * cfr. https://github.com/hpcugent/vsc-base/pull/151
   * actually two separate issues, problem with combining `--try-*` and `--job` can be fixed fairly easily
     * see `submit_jobs` in `easybuild/tools/parallelbuild.py`
   * monkey patching of `shell_quote` in EB to dance around this until there's a proper fix in `vsc-base`?
