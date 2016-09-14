@@ -46,4 +46,6 @@ Alphabetical list of attendees (5):
 
 * Markus: progress on https://github.com/hpcugent/easybuild-framework/issues/1438 ?!
   * 'fix' in vsc-base didn't make it through, should be fixed 'properly' via an options serializer...
-  * monkey patching of `shell_quote` in EB to dance around this until there's a proper fix?
+  * actually two separate issues, problem with combining `--try-*` and `--job` can be fixed fairly easily
+    * see `submit_jobs` in `easybuild/tools/parallelbuild.py`
+  * monkey patching of `shell_quote` in EB to dance around this until there's a proper fix in `vsc-base`?
