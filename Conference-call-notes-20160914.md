@@ -22,6 +22,13 @@ Alphabetical list of attendees (5):
 
 #### Notes
 
+* easyconfigs test suite was sped up from ~10m to 3-5m
+  * thanks to https://github.com/hpcugent/easybuild-framework/pull/1897 and https://github.com/hpcugent/easybuild-easyconfigs/pull/3520
+
+* `eb --list-software`, `eb --list-software=detailed`
+  * see also http://boegel-eb.readthedocs.io/en/list_software/version-specific/Supported_software.html
+  * https://github.com/hpcugent/easybuild-framework/pull/1883
+
 * EasyBuild v2.9.0
   * hopefully by mid next week...
   * `rpath` support will not block this release any further
