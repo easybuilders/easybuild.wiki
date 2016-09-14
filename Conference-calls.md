@@ -33,6 +33,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * https://plus.google.com/events/crpfssgpmk0lidldq1cl2htejsg
   * agenda:
     * significant speedup of easyconfigs test suite
+    * (generated) list of supported software @ easybuild.readthedocs.io
+      * see http://boegel-eb.readthedocs.io/en/list_software/version-specific/Supported_software.html
     * (minor) update on support for rpath
     * Q&A
 
