@@ -33,7 +33,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * **Thu** September 29th 2016, 5pm CET
   * https://plus.google.com/events/c8tqca652anjfqblifjam5q9s6k
   * agenda:
-    * (very early) outlook to EasyBuild v3.0
+    * (very early) outlook to EasyBuild v3.0: default config changes, (minor) backwards-incompatible changes
     * depreacting toolchains: what & how
     * update on support for RPATH
       * https://github.com/hpcugent/easybuild-framework/compare/develop...boegel:rpath?expand=1
