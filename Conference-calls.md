@@ -34,7 +34,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * https://plus.google.com/events/c8tqca652anjfqblifjam5q9s6k
   * agenda:
     * (very early) outlook to EasyBuild v3.0: default config changes, (minor) backwards-incompatible changes
-    * depreacting toolchains: what & how
+    * deprecating toolchains: what & how
       * see also https://github.com/hpcugent/easybuild/wiki/Deprecated-toolchains
     * update on support for RPATH
       * https://github.com/hpcugent/easybuild-framework/compare/develop...boegel:rpath?expand=1
