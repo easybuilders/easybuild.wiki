@@ -29,23 +29,24 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed September 14th 2016, 5pm CET
-  * https://plus.google.com/events/crpfssgpmk0lidldq1cl2htejsg
+
+* **Thu** September 29th 2016, 5pm CET
+  * https://plus.google.com/events/c8tqca652anjfqblifjam5q9s6k
   * agenda:
-    * significant speedup of easyconfigs test suite
-    * (generated) list of supported software @ easybuild.readthedocs.io
-      * see http://boegel-eb.readthedocs.io/en/list_software/version-specific/Supported_software.html
-    * (minor) update on support for rpath
+    * (very early) outlook to EasyBuild v3.0
+    * depreacting toolchains: what & how
+    * update on support for RPATH
+      * https://github.com/hpcugent/easybuild-framework/compare/develop...boegel:rpath?expand=1
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* **Thu** September 29th 2016, 5pm CET
-  * https://plus.google.com/events/c8tqca652anjfqblifjam5q9s6k
 * Wed October 12th 2016, 5pm CET
+  * https://plus.google.com/events/cir0grjke0kbfutgmgp2v9nfm3s
 * Wed October 26th 2016, 5pm CET
+  * https://plus.google.com/events/cdhljiqd9fq2q4d42nq6hr55qoc
 
 ### Notes
 
