@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **59th** EasyBuild conference call, Wednesday September 12th 2016 (5pm - 6pm CET)
+Notes on the **59th** EasyBuild conference call, Wednesday September 14th 2016 (5pm - 6pm CET)
 
 #### Attendees
 
