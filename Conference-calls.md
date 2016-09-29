@@ -30,22 +30,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 
-* **Thu** September 29th 2016, 5pm CET
-  * https://plus.google.com/events/c8tqca652anjfqblifjam5q9s6k
+* Wed October 12th 2016, 5pm CET
+  * https://plus.google.com/events/cir0grjke0kbfutgmgp2v9nfm3s
   * agenda:
-    * (very early) outlook to EasyBuild v3.0: default config changes, (minor) backwards-incompatible changes
-    * deprecating toolchains: what & how
-      * see also https://github.com/hpcugent/easybuild/wiki/Deprecated-toolchains
-    * update on support for RPATH
-      * https://github.com/hpcugent/easybuild-framework/compare/develop...boegel:rpath?expand=1
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed October 12th 2016, 5pm CET
-  * https://plus.google.com/events/cir0grjke0kbfutgmgp2v9nfm3s
 * Wed October 26th 2016, 5pm CET
   * https://plus.google.com/events/cdhljiqd9fq2q4d42nq6hr55qoc
 
@@ -53,6 +47,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20160929]]
  * [[Conference call notes 20160914]]
  * [[Conference call notes 20160831]]
  * [[Conference call notes 20160817]]
