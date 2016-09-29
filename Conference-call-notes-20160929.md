@@ -1,16 +1,18 @@
 (back to [[Conference calls]])
 
-Notes on the **60** EasyBuild conference call, Wednesday September 12th 2016 (5pm - 6pm CET)
+Notes on the **60th** EasyBuild conference call, Wednesday September 29th 2016 (5pm - 6pm CET)
 
 #### Attendees
 
-Alphabetical list of attendees (5):
+Alphabetical list of attendees (7):
 
+* Damian Alvarez Mallon (JSC, Germany)
+* Pablo Escobar (sciCORE, UniBas)
 * Markus Geimer (JSC, Germany)
-* Joachim Hein (Lunarc, Lund University, Sweden)
+* Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent)
-* Alan O'Cais (JSC, Germany)
-* Åke Sandgren (Umeå University, Sweden)
+* Adam Huffman (Francis Crick Institute, UK)
+* Guilherme Peretti Pezzi (CSCS, Switzerland)
 
 #### Agenda
 
