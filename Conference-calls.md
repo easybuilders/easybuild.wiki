@@ -39,6 +39,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * call for testing enhanced bootstrap script
       * auto-skip stage0 when `setuptools` is already available
       * https://github.com/hpcugent/easybuild-framework/pull/1946
+    * demos in EasyBuild documentation
+      * http://easybuild.readthedocs.io/en/latest/demos
     * Q&A
 
 #### Future EasyBuild conference calls
