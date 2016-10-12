@@ -31,29 +31,25 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 
 * Wed October 12th 2016, 5pm CET
-  * https://plus.google.com/events/cir0grjke0kbfutgmgp2v9nfm3s
+  * https://plus.google.com/events/cdhljiqd9fq2q4d42nq6hr55qoc
   * agenda:
-    * update on RPATH support
-      * ready for review/testing, see https://github.com/hpcugent/easybuild-framework/pull/1942
-      * relation with `--filter-env-vars=LD_LIBRARY_PATH`
-    * call for testing enhanced bootstrap script
-      * auto-skip stage0 when `setuptools` is already available
-      * https://github.com/hpcugent/easybuild-framework/pull/1946
-    * demos in EasyBuild documentation
-      * http://easybuild.readthedocs.io/en/latest/demos
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed October 26th 2016, 5pm CET
-  * https://plus.google.com/events/cdhljiqd9fq2q4d42nq6hr55qoc
+* Wed November 9th 2016, 5pm CET
+  * https://plus.google.com/events/ci04ve2d8cadndia75g8jibp7hs
+* Wed November 23rd 2016, 5pm CET
+  * https://plus.google.com/events/clh1esssn9slathmmi1nan48mpk
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20161012]]
  * [[Conference call notes 20160929]]
  * [[Conference call notes 20160914]]
  * [[Conference call notes 20160831]]
