@@ -26,6 +26,7 @@ Alphabetical list of attendees (4):
 ##### EasyBuild 3.0 roadmap
 
 * https://github.com/hpcugent/easybuild/issues/255
+* some 'nice to have' changes will have to be postponed for v3.1 or after
 
 ##### RPATH support
 
@@ -43,8 +44,9 @@ Alphabetical list of attendees (4):
 
 * https://github.com/hpcugent/easybuild/wiki/Deprecated-toolchains
 * about 100 software pkgs would be lost because they're only available with old toolchains
+* because the projects are dead, or nobody cares about them anymore, or because they're "good enough"?
 * AP KH: open issue with a list
-* --try-toolchain=foss,2016a to the rescue?
+* `--try-toolchain=foss,2016a` to the rescue?
 
 ##### Cross compiling
 
