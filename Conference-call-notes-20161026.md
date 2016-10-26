@@ -69,14 +69,17 @@ Alphabetical list of attendees (4):
     * who has time to look into more frequent easyblocks/easyconfigs releases?
     * test reports should be done on top of EasyBuild framework `master` + easyblocks/easyconfigs `stable`
     * `develop` branch should be kept up-to-date with `stable`, ideally automagically...
+  * release process is documented at https://github.com/hpcugent/easybuild/wiki/Release-process
 
 * Joachim: HDF5 1.10 support?
   * no PRs yet for it, maybe because other projects are not compatible with it yet?
   * Joachim is planning to look into sending a PR for this
 
 * possible EasyBuild User Meeting coming up in Feb'17...
+  * same time period as FOSDEM'17 (https://hpc-bigdata-fosdem17.github.io/)
   * keynote?
   * tutorial on easyblocks would be nice
     * some (slightly outdated) docs available:
       * https://github.com/hpcugent/easybuild/wiki/Tutorial%3A-building-WRF-after-adding-support-for-it
       * http://users.ugent.be/~kehoste/EasyBuild-basics-CSCS_20150908.pdf
+  * previous edition: https://github.com/hpcugent/easybuild/wiki/1st-EasyBuild-User-Meeting
