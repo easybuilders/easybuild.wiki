@@ -38,6 +38,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * update on RPATH: still WIP, see https://github.com/hpcugent/easybuild-framework/pull/1942
       * compiling GCC 5.4.0 with `--rpath` enabled fails with a weird problem...
     * update on deprecating of old/inactive toolchains
+    * instruction set and cross compiling (e.g. --enable-avx2 for FFTW)
     * Q&A
 
 #### Future EasyBuild conference calls
