@@ -30,23 +30,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 
-* Wed October 26th 2016, 5pm CET
-  * https://plus.google.com/events/cdhljiqd9fq2q4d42nq6hr55qoc
+* Wed November 9th 2016, 5pm CET
+  * https://plus.google.com/events/ci04ve2d8cadndia75g8jibp7hs
   * agenda:
-    * update on EasyBuild 3.0 roadmap: https://github.com/hpcugent/easybuild/issues/255
-      * little progress during last couple of weeks...
-    * update on RPATH: still WIP, see https://github.com/hpcugent/easybuild-framework/pull/1942
-      * compiling GCC 5.4.0 with `--rpath` enabled fails with a weird problem...
-    * update on deprecating of old/inactive toolchains
-    * instruction set and cross compiling (e.g. --enable-avx2 for FFTW)
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed November 9th 2016, 5pm CET
-  * https://plus.google.com/events/ci04ve2d8cadndia75g8jibp7hs
 * Wed November 23rd 2016, 5pm CET
   * https://plus.google.com/events/clh1esssn9slathmmi1nan48mpk
 
