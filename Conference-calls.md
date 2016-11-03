@@ -29,11 +29,12 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-
 * Wed November 9th 2016, 5pm CET
   * https://plus.google.com/events/ci04ve2d8cadndia75g8jibp7hs
   * agenda:
-    * (TBD)
+    * enable `--minimal-toolchains` by default in EB v3.0, or not?
+      * makes sense in module hierarchy, but less so with flat module tree
+      * make default setting depends on which module naming scheme being used?
     * Q&A
 
 #### Future EasyBuild conference calls
