@@ -29,33 +29,24 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed November 9th 2016, 5pm CET
-  * https://plus.google.com/events/ci04ve2d8cadndia75g8jibp7hs
+* Wed November 23rd 2016, 5pm CET
+  * https://plus.google.com/events/clh1esssn9slathmmi1nan48mpk
   * agenda:
-    * update on RPATH support: good progress, close to being sufficiently stable to include under --experimental
-      * https://github.com/hpcugent/easybuild-framework/pull/1942
-    * update on EasyBuild v3.0 progress
-      * https://github.com/hpcugent/easybuild/issues/255
-    * update default config for EasyBuild v3.0
-      * Lmod + Lua module syntax as default
-      * GC3Pie as default job backend (rather than pbs_python)
-      * `--minimal-toolchains`: enable by default or not?
-        * http://easybuild.readthedocs.io/en/latest/Manipulating_dependencies.html#using-minimal-toolchains-for-dependencies
-        * makes sense in module hierarchy, but less so with flat module tree
-        * make default setting depends on which module naming scheme being used?
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed November 23rd 2016, 5pm CET
-  * https://plus.google.com/events/clh1esssn9slathmmi1nan48mpk
+* Wed December 7th 2016, 5pm CET
+* Wed December 21st 2016, 5pm CET
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20161109]]
  * [[Conference call notes 20161026]]
  * [[Conference call notes 20161012]]
  * [[Conference call notes 20160929]]
