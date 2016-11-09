@@ -32,7 +32,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed November 9th 2016, 5pm CET
   * https://plus.google.com/events/ci04ve2d8cadndia75g8jibp7hs
   * agenda:
-    * update on RPATH support
+    * update on RPATH support: good progress, close to being sufficiently stable to include under --experimental
+      * https://github.com/hpcugent/easybuild-framework/pull/1942
     * update on EasyBuild v3.0 progress
       * https://github.com/hpcugent/easybuild/issues/255
     * update default config for EasyBuild v3.0
