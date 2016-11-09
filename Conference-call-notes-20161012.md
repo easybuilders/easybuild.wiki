@@ -10,7 +10,7 @@ Alphabetical list of attendees (5):
 * Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Francis Crick Institute, UK)
 * Guilherme Peretti Pezzi (CSCS, Switzerland)
-* Robert Schmidt (Canada)
+* Robert Schmidt (OHRI, Canada)
 
 #### Agenda
 
