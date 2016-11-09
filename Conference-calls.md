@@ -32,9 +32,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed November 9th 2016, 5pm CET
   * https://plus.google.com/events/ci04ve2d8cadndia75g8jibp7hs
   * agenda:
-    * enable `--minimal-toolchains` by default in EB v3.0, or not?
-      * makes sense in module hierarchy, but less so with flat module tree
-      * make default setting depends on which module naming scheme being used?
+    * update on RPATH support
+    * update on EasyBuild v3.0 progress
+      * https://github.com/hpcugent/easybuild/issues/255
+    * update default config for EasyBuild v3.0
+      * Lmod + Lua module syntax as default
+      * GC3Pie as default job backend (rather than pbs_python)
+      * `--minimal-toolchains`: enable by default or not?
+        * http://easybuild.readthedocs.io/en/latest/Manipulating_dependencies.html#using-minimal-toolchains-for-dependencies
+        * makes sense in module hierarchy, but less so with flat module tree
+        * make default setting depends on which module naming scheme being used?
     * Q&A
 
 #### Future EasyBuild conference calls
