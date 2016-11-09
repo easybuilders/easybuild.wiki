@@ -4,9 +4,10 @@ Notes on the **63rd** EasyBuild conference call, Wednesday November 9th 2016 (5p
 
 #### Attendees
 
-Alphabetical list of attendees (4):
+Alphabetical list of attendees (5):
 
 * Damian Alvarez Mallon (JSC, Germany)
+* Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent)
 * Åke Sandgren (Umeå University, Sweden)
 * Robert Schmidt (OHRI, Canada)
@@ -15,14 +16,7 @@ Alphabetical list of attendees (4):
 
 * update on RPATH support
 * update on EasyBuild v3.0 progress
-    * update default config for EasyBuild v3.0
-      * Lmod + Lua module syntax as default
-      * GC3Pie as default job backend (rather than pbs_python)
-      * `--minimal-toolchains`: enable by default or not?
-        * http://easybuild.readthedocs.io/en/latest/Manipulating_dependencies.html#using-minimal-toolchains-for-dependencies
-        * makes sense in module hierarchy, but less so with flat module tree
-        * make default setting depends on which module naming scheme being used?
-    * Q&A
+* Q&A
 
 #### Notes
 
@@ -47,6 +41,12 @@ Alphabetical list of attendees (4):
   * merge RPATH support under `--experimental`
   * merge support for `log.devel`
   * smaller PRs left-and-right, e.g. support for Intel+CUDA toolchain
+  * change default config
+    * Lmod modules tool + Lua module syntax
+    * GC3Pie as default backend for `--job`
+    * (not enabling `--minimal-toolchains` for now)
+      * makes sense in module hierarchy, but less so with flat module tree
+      * make default setting depends on which module naming scheme being used?
 * ETA: mid Nov'16 (during SC16?)
 * some things will be postponed:
   * support for `system` toolchain + deprecating `dummy`
