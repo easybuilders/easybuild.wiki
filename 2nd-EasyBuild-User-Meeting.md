@@ -18,7 +18,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * see http://www.fz-juelich.de/portal/EN/AboutUs/_node.html
   * hotel recommendation: (coming up)
 * attendance is *free of charge*, but **registration is required**
-    * (coming up)
+    * (more information later)
 * questions? contact kenneth.hoste@ugent.be
 
 ### Agenda
