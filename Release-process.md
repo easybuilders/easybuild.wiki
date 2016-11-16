@@ -89,10 +89,8 @@ cd easybuild/docs
 git commit -am "update documentation for EasyBuild <version>"
 ```
 
-### Step 6: Update list of supported software
+See e.g. http://easybuild.readthedocs.io/en/latest/version-specific/Supported_software.html
 
-See [[List of supported software packages]].
-
-### Step 7: Update release schedule
+### Step 6: Update release schedule
 
 See [[Release schedule]] .
