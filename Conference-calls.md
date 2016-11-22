@@ -32,7 +32,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed November 23rd 2016, 5pm CET
   * https://plus.google.com/events/clh1esssn9slathmmi1nan48mpk
   * agenda:
-    * (TBD)
+    * report on EasyBuild-related activities @ SC16
+    * agenda for EasyBuild User Meeting (Feb 8-10 2017 @ JSC)
+      * https://github.com/hpcugent/easybuild/wiki/2nd-EasyBuild-User-Meeting
+    * RPATH support: known issues
+      * https://github.com/hpcugent/easybuild-framework/issues/1992
     * Q&A
 
 #### Future EasyBuild conference calls
