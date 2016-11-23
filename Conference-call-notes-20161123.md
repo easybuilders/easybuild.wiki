@@ -42,9 +42,10 @@ Alphabetical list of attendees (8):
 * Lmod/XALT talks by Robert McLay at TACC booth
   * update on Lmod v7 + XALT v2
 
-* Spack tutorial?
-  * http://spack.readthedocs.io/en/latest/tutorial_sc16.html
-  * consider submitting tutorial for ISC17 or SC17 on EasyBuild+Lmod
+* Spack tutorial
+  * http://spack.readthedocs.io/en/latest/tutorial_sc16.html => really nice tutorial!
+  * consider submitting tutorial for ISC17 or SC17 on EasyBuild+Lmod?
+    * tutorial materials mainly via EasyBuild documentation for maximum value after actual tutorial session
 
 ##### EasyBuild User Meeting
 
