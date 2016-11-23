@@ -16,28 +16,37 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * week after FOSDEM'17, see https://fosdem.org/2017
 * **venue**: Forschungszentrum Jülich - Jülich, Germany
   * see http://www.fz-juelich.de/portal/EN/AboutUs/_node.html
-  * hotel recommendation: (coming up)
-* attendance is *free of charge*, but **registration is required**
+  * hotel recommendation: http://www.stadthotel-juelich.de/
+* attendance is *free of charge*, but **registration is required** to get security clearance
     * (more information later)
 * questions? contact kenneth.hoste@ugent.be
 
 ### Agenda
 
-_(TBD)_
+*(subject to change)*
 
 **all times a Central European Time (CET)**
 
 #### Wednesday February 8th 2017
 
-*  _(TBD)_
+* [10am] keynote: Containers in HPC with Singularity (Michael Bauer, University of Michigan, US)
+    * introduction to Singularity, see http://singularity.lbl.gov/
+* [11pm] EasyBuild: past, present & future (Kenneth Hoste, HPC-UGent)
+    * update on recent developments + outlook into the (near) future
+* [1.30pm] EasyBuild vs The World of Shiny New Things (Robert Schmidt, OHRI, Canada)
+    * talk on how EasyBuild relates to containers (Docker, Singularity, rkt, ...), Nix, Spack, conda, ...
+* [2.30pm] site presentations by JSC, CSCS, & anyone interested
+    * how is EasyBuild being used at site X?
+* [4pm] Update on Lmod & XALT (Robert McLay, TACC) [remote presentation]
 
 #### Thursday February 9th 2017
 
-*  _(TBD)_
+* [9am] Tutorial: implementing easyblocks (Kenneth Hoste, HPC-UGent)
+* [10am - 5pm] hackathon (hands-on)
 
 #### Friday February 10th 2017
 
-*  _(TBD)_
+* [9am - 5pm] hackathon (hands-on)
 
 
 ### Attendees
