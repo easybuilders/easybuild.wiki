@@ -13,7 +13,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 ### Practical information
 
 * **date**: Wed-Fri Feb 8-10th 2017
-  * week before FOSDEM'17, see https://fosdem.org/2017
+  * week after FOSDEM'17, see https://fosdem.org/2017
 * **venue**: Forschungszentrum Jülich - Jülich, Germany
   * see http://www.fz-juelich.de/portal/EN/AboutUs/_node.html
   * hotel recommendation: (coming up)
