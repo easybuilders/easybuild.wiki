@@ -32,7 +32,7 @@ Alphabetical list of attendees (8):
   * http://hpcugent.github.io/easybuild/files/eb-jsc-hust16.pdf
   * focus on large use case, which was well received
   * Spack talk was more basic, less a 'real' use case
-    * **edit**: to clarify, the above does *not* imply that we don't consider Spack a real use case, but rather that the Spack talk was a basic introduction to Spack, as opposed to the EasyBuild talk which discussed an actual use case of deploying EasyBuild at a large HPC site (sorry Todd! ;))
+    * **edit**: to clarify, the above does *not* imply that we don't consider Spack a real use case, but rather that the Spack talk was more focused on the tool, not on how the tool is applied in a real production environment, as opposed to the EasyBuild talk which discussed an actual use case of deploying EasyBuild at a large HPC site (sorry Todd! ;))
   * interest from ORNL in deploying similar solution
   * opportunity for collaboration with Spack on support for pulling version updates?
     * already WIP in Spack?
