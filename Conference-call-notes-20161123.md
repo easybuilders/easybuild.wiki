@@ -111,4 +111,5 @@ Alphabetical list of attendees (8):
   * `--dep-graph` works, but more details text-only would be nice(r)
   * one way would be to include numbers for each entry + specify for all deps for which pkgs they are included as a dep
   * cfr. Spack output?
+    * http://spack.readthedocs.io/en/latest/packaging_guide.html#graphing-dependencies
   * Damian: https://github.com/mdr/ascii-graphs ?
