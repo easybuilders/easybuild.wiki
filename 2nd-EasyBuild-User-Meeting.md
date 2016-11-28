@@ -12,13 +12,14 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Practical information
 
+* event page: http://www.fz-juelich.de/ias/jsc/eum17
 * **date**: Wed-Fri Feb 8-10th 2017
   * week after FOSDEM'17, see https://fosdem.org/2017
 * **venue**: Forschungszentrum Jülich - Jülich, Germany
   * see http://www.fz-juelich.de/portal/EN/AboutUs/_node.html
   * hotel recommendation: http://www.stadthotel-juelich.de/
 * attendance is *free of charge*, but **registration is required** to get security clearance
-    * (more information later)
+    * register via https://indico-jsc.fz-juelich.de/event/30/registration/register
 * questions? contact kenneth.hoste@ugent.be
 
 ### Agenda
