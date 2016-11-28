@@ -30,20 +30,20 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Wednesday February 8th 2017
 
-* [10am] keynote: Containers in HPC with Singularity (Michael Bauer, University of Michigan, US)
+* [10am] Keynote: **Containers in HPC with Singularity** (Michael Bauer, University of Michigan, US)
     * introduction to Singularity, see http://singularity.lbl.gov/
-* [11pm] EasyBuild: past, present & future (Kenneth Hoste, HPC-UGent)
+* [11pm] **EasyBuild: past, present & future** (Kenneth Hoste, HPC-UGent)
     * update on recent developments + outlook into the (near) future
-* [1.30pm] EasyBuild vs The World of Shiny New Things (Robert Schmidt, OHRI, Canada)
+* [1.30pm] **EasyBuild vs The World of Shiny New Things** (Robert Schmidt, OHRI, Canada)
     * talk on how EasyBuild relates to containers (Docker, Singularity, rkt, ...), Nix, Spack, conda, ...
-* [2.30pm] "EasyBuild: A New Hope". Damian Alvarez, JSC (Germany)
+* [2.30pm] **EasyBuild: A New Hope** (Damian Alvarez, JSC, Germany)
     * update of EasyBuild at JSC, software management structure and recent improvements
-* [3.00pm] Other site presentations (to be decided)
-* [4pm] Update on Lmod & XALT (Robert McLay, TACC) [remote presentation]
+* [3.00pm] **Site presentations** (to be decided)
+* [4pm] **Update on Lmod & XALT** (Robert McLay, TACC) [remote presentation]
 
 #### Thursday February 9th 2017
 
-* [9am] Tutorial: implementing easyblocks (Kenneth Hoste, HPC-UGent)
+* [9am] **Tutorial: implementing easyblocks** (Kenneth Hoste, HPC-UGent)
 * [10am - 5pm] hackathon (hands-on)
 
 #### Friday February 10th 2017
