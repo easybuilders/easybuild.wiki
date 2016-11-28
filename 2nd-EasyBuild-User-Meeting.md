@@ -36,8 +36,9 @@ The hands-on sessions are intended for becoming more familiar with the practical
     * update on recent developments + outlook into the (near) future
 * [1.30pm] EasyBuild vs The World of Shiny New Things (Robert Schmidt, OHRI, Canada)
     * talk on how EasyBuild relates to containers (Docker, Singularity, rkt, ...), Nix, Spack, conda, ...
-* [2.30pm] site presentations by JSC, CSCS, & anyone interested
-    * how is EasyBuild being used at site X?
+* [2.30pm] "EasyBuild: A New Hope". Damian Alvarez, JSC (Germany)
+    * update of EasyBuild at JSC, software management structure and recent improvements
+* [3.00pm] Other site presentations (to be decided)
 * [4pm] Update on Lmod & XALT (Robert McLay, TACC) [remote presentation]
 
 #### Thursday February 9th 2017
