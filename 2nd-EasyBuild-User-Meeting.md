@@ -58,5 +58,6 @@ list of registered attendees (*subject to change*):
 * **Damian Alvarez** (JSC, Germany; EasyBuild contributor)
 * **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
 * **Markus Geimer** (JSC, Germany; EasyBuild contributor)
+* **Luca Marsella** (ETH/CSCS, Switzerland; EasyBuild user)
 * **Alan O'Cais** (JSC, Germany; EasyBuild contributor)
 * **Robert Schmidt** (OHRI, Canada; EasyBuild contributor)
