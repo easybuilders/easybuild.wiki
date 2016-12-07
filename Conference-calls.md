@@ -44,8 +44,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed December 21st 2016, 5pm CET
   * https://plus.google.com/events/c7t1ltkv1mju4n446mp3i1eukt0
 * Wed January 4th 2017, 5pm CET
+  * https://plus.google.com/events/cq01g7cen6opr4eqku69equav48
 * Wed January 18th 2017, 5pm CET
+  * https://plus.google.com/events/c9h22jgi3ntjt2smlfklfkefjvo
 * Wed Feburary 1st 2017, 5pm CET
+  * https://plus.google.com/events/comv4ri0hf3srvi2hb3m48vedjg
 
 ### Notes
 
