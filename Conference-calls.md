@@ -32,7 +32,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed December 7th 2016, 5pm CET
   * https://plus.google.com/events/c2n1qkbp1fhii89u647skiu5864
   * agenda:
-    * (TBD)
+    * common toolchains: `foss/2017a`, `intel/2017a`
+    * update on RPATH support
+      * https://github.com/hpcugent/easybuild-framework/issues/1992
     * Q&A
 
 #### Future EasyBuild conference calls
