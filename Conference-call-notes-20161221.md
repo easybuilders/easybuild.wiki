@@ -6,12 +6,8 @@ Notes on the **66th** EasyBuild conference call, Wednesday December 21st 2016 (5
 
 Alphabetical list of attendees (??):
 
-* Pablo Escobar (UniBas, Switzerland)
-* Markus Geimer (JSC, Germany)
-* Fotis Georgatos (Illumina, UK)
-* Adam Huffman  (Francis Crick Institute, UK)
 * Alan O'Cais (JSC, Germany)
-* Robert Schmidt (OHRI, Canada)
+* Fotis Georgatos (almost) (Illumina, UK)
 
 #### Agenda
 
@@ -23,9 +19,14 @@ Alphabetical list of attendees (??):
 #### Notes
 
 ##### EasyBuild v3.0.2
+[Framework release notes](https://github.com/hpcugent/easybuild-framework/pull/2066/files#diff-0)
+[Easyblock release notes](https://github.com/hpcugent/easybuild-easyblocks/pull/1075/files#diff-0) 
 
 ##### 2017a common toolchains
+Built on GCC6.3 due for release next week. Problem for PGI, they won't support GCC6 until next year
 
 ##### EasyBuild in bash @ Windows
+Successfully install `foss/2016.09`, a [small framework issue](https://github.com/hpcugent/easybuild-framework/issues/2036) now resolved and an [FS problem which have already been resolved](https://github.com/Microsoft/BashOnWindows/issues/1503) in their development release.
 
 ##### Other
+Nobody came that actually had working sound!
