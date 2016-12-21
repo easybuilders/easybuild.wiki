@@ -26,11 +26,11 @@ Alphabetical list of attendees (??):
 
 ##### 2017a common toolchains
 
-Built on GCC6.3 due for release next week. Problem for PGI, they won't support GCC6 until next year
+Built on GCC6.3 due for release next week. Problem for PGI, they won't support GCC6 until next year.
 
 ##### EasyBuild in bash @ Windows
 
-Successfully install `foss/2016.09`, a [small framework issue](https://github.com/hpcugent/easybuild-framework/issues/2036) now resolved and an [FS problem which have already been resolved](https://github.com/Microsoft/BashOnWindows/issues/1503) in their development release.
+Successful install of `foss/2016.09`, a [small framework issue](https://github.com/hpcugent/easybuild-framework/issues/2036) that is now resolved and an [FS problem which have already been resolved](https://github.com/Microsoft/BashOnWindows/issues/1503) in their development release.
 
 ##### Other
 Nobody came that actually had working sound!
