@@ -6,9 +6,10 @@ Notes on the **67th** EasyBuild conference call, Wednesday Jnauary 4th 2017 (5pm
 
 Alphabetical list of attendees (??):
 
-* 
+* Pablo Escobar (UniBas, Switzerland)
 * Kenneth Hoste (HPC-UGent)
 * Alan O'Cais (JSC, Germany)
+* Robert Schmidt (OHRI, Canada)
 
 #### Agenda
 
