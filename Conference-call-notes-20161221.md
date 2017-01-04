@@ -4,7 +4,7 @@ Notes on the **66th** EasyBuild conference call, Wednesday December 21st 2016 (5
 
 #### Attendees
 
-Alphabetical list of attendees (??):
+Alphabetical list of attendees (2):
 
 * Alan O'Cais (JSC, Germany)
 * Fotis Georgatos (almost) (Illumina, UK)
