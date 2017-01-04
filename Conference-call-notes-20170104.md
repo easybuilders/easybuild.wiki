@@ -22,9 +22,21 @@ Alphabetical list of attendees (??):
 
 ##### 2017a toolchains
 
+* `foss/2017a` WIP PR: https://github.com/hpcugent/easybuild-easyconfigs/pull/3968
+  * requires https://github.com/hpcugent/easybuild-easyblocks/pull/1077 for flex 2.6.3
+  * ~~still using LAPACK 3.6.1 because of problems with LAPACK 3.7.0 in combination with OpenBLAS 0.2.19~~
+    * cfr. https://github.com/xianyi/OpenBLAS/issues/1042
+  * still using OpenMPI 2.0.2rc2, should be updated to final 2.0.2 release (once it's there)
+
+* `intel/2017a` WIP PR: https://github.com/hpcugent/easybuild-easyconfigs/pull/3969
+
 ##### EasyBuild v3.0.3
 
+* minor release that includes `2017a` common toolchains
+
 ##### EasyBuild v3.1.0
+
+* feature release, with (slightly) enhanced framework
 
 ##### Long-term goals in 2017
 
