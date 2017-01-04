@@ -32,7 +32,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed January 4th 2017, 5pm CET
   * https://plus.google.com/events/cq01g7cen6opr4eqku69equav48
   * agenda:
-    * (TBD)
+    * final definition for `foss/2017a` and `intel/2017a` common toolchains
+    * upcoming releases: EasyBuild v3.0.3, EasyBuild v3.1.0
+    * long-term goals in 2017
     * Q&A
 
 #### Future EasyBuild conference calls
@@ -48,6 +50,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20170104]]
  * [[Conference call notes 20161221]]
  * [[Conference call notes 20161207]]
  * [[Conference call notes 20161123]]
