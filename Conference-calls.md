@@ -29,22 +29,25 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed January 4th 2017, 5pm CET
-  * https://plus.google.com/events/cq01g7cen6opr4eqku69equav48
+* Wed January 18th 2017, 5pm CET
+  * https://plus.google.com/events/c9h22jgi3ntjt2smlfklfkefjvo
   * agenda:
-    * final definition for `foss/2017a` and `intel/2017a` common toolchains
-    * upcoming releases: EasyBuild v3.0.3, EasyBuild v3.1.0
-    * long-term goals in 2017
+    * RHEL 7.3 incompatible with `intel/2016b` installations
+      * cfr. https://bugzilla.redhat.com/show_bug.cgi?id=1377895
+    * update on `2017a` common toolchains
+      * `foss/2017a`: https://github.com/hpcugent/easybuild-easyconfigs/pull/3968
+      * `intel/2017a`: https://github.com/hpcugent/easybuild-easyconfigs/pull/3969
+    * update on EasyBuild v3.1.0
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed January 18th 2017, 5pm CET
-  * https://plus.google.com/events/c9h22jgi3ntjt2smlfklfkefjvo
 * Wed Feburary 1st 2017, 5pm CET
   * https://plus.google.com/events/comv4ri0hf3srvi2hb3m48vedjg
+* Wed February 15th 2017, 5pm CET
+  * https://plus.google.com/events/c8p2bgfg5s3s9hkct7tbj2ktp40
 
 ### Notes
 
