@@ -20,7 +20,7 @@ Alphabetical list of attendees (10):
 #### Agenda
 
 * RHEL 7.3 incompatible with intel/2016b installations
-  * cfr. https://bugzilla.redhat.com/show_bug.cgi?id=1377895
+  * cfr. https://bugzilla.redhat.com/show_bug.cgi?id=1377895 (Red Hat issue opened by LLNL) + https://sourceware.org/bugzilla/show_bug.cgi?id=20019 (upstream glibc issue)
 * update on 2017a common toolchains
   * foss/2017a: https://github.com/hpcugent/easybuild-easyconfigs/pull/3968
   * intel/2017a: https://github.com/hpcugent/easybuild-easyconfigs/pull/3969
