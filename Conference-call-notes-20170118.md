@@ -33,11 +33,12 @@ Alphabetical list of attendees (10):
 
 * also happens on Ubuntu 16.04
 * issue with `libintlc.so.5` in Intel PSXE 2016.3 and 2016.4
-* copying this library from PSXE 2017.1 into 2016.3
+* copying this library from PSXE 2017.1 into 2016.3 seems to fix the problem (but is this OK?)
 * recompiling on RHEL 7.3 with 2016.3 doesn't fix this, still segfaults
 * Kenneth contacted Ben Woodard on LLNL w.r.t. suggested workaround from Intel support
 * Damian: JSC can open Intel support ticket too on this issue?
 * Rob: also contact TACC?
+* **[update 20170119]** Intel published an article where copying `libintlc.so.5` is a confirmed proper workaround, see https://software.intel.com/en-us/articles/intel-compiler-version-16-not-compatible-with-recent-libcso6
 
 ##### 2017a toolchains
 
