@@ -29,20 +29,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Feburary 1st 2017, 5pm CET
-  * https://plus.google.com/events/comv4ri0hf3srvi2hb3m48vedjg
+* Wed February 15th 2017, 5pm CET
+  * https://plus.google.com/events/c8p2bgfg5s3s9hkct7tbj2ktp40
   * agenda:
-    * `foss/2017a` & `intel/2017a` toolchain definitions set in stone
-    * EasyBuild v3.1.0 will be released later this week
-    * performance issues of out-of-the-box MPI installations (& beyond)
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed February 15th 2017, 5pm CET
-  * https://plus.google.com/events/c8p2bgfg5s3s9hkct7tbj2ktp40
+* Wed March 1st 2017, 5pm CET
+  * https://plus.google.com/events/ce5mo25p4i06kcbsk9tqjhg4tns
 
 ### Notes
 
