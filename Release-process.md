@@ -66,17 +66,7 @@ module load EasyBuild
 eb EasyBuild-1.0.0.eb --force
 ```
 
-### Step 4: Announce release
-
-Finally, announce the newly released version through the various channels, i.e.:
-
-* website http://hpcugent.github.com/easybuild
-* mailing list easybuild@lists.ugent.be
-* Twitter account [@easy_build](http://twitter.com/easy_build)
-* [Google+ page](https://plus.google.com/b/116140073126217770418/116140073126217770418/posts)
-* IRC channel #easybuild
-
-### Step 5: Update documentation
+### Step 4: Update documentation
 
 See http://easybuild.readthedocs.io and http://github.com/hpcugent/easybuild
 
@@ -85,11 +75,21 @@ See http://easybuild.readthedocs.io and http://github.com/hpcugent/easybuild
 
 ```
 cd easybuild/docs
-./update-all-docs.sh
+./scripts/update-all-docs.sh
 git commit -am "update documentation for EasyBuild <version>"
 ```
 
 See e.g. http://easybuild.readthedocs.io/en/latest/version-specific/Supported_software.html
+
+### Step 5: Announce release
+
+Finally, announce the newly released version through the various channels, i.e.:
+
+* website http://hpcugent.github.com/easybuild
+* mailing list easybuild@lists.ugent.be
+* Twitter account [@easy_build](http://twitter.com/easy_build)
+* [Google+ page](https://plus.google.com/b/116140073126217770418/116140073126217770418/posts)
+* IRC channel #easybuild
 
 ### Step 6: Update release schedule
 
