@@ -66,6 +66,15 @@ module load EasyBuild
 eb EasyBuild-1.0.0.eb --force
 ```
 
+### Step 5: Test `eb --install-latest-eb-release`, requires that PR for EasyBuild easyconfig file is merged into `develop`!
+
+Cfr. https://github.com/hpcugent/easybuild-easyconfigs/issues/4103
+
+```bash
+module load EasyBuild
+eb --install-latest-eb-release -f
+```
+
 ### Step 4: Update documentation
 
 See http://easybuild.readthedocs.io and http://github.com/hpcugent/easybuild
