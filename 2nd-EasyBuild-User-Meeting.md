@@ -24,40 +24,50 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Agenda
 
-*(subject to change)*
-
 **all times a Central European Time (CET)**
 
 #### Wednesday February 8th 2017
 
-* [10am] Keynote: **Containers in HPC with Singularity** (Michael Bauer, University of Michigan, US)
-    * introduction to Singularity, see http://singularity.lbl.gov/
-* [11pm] **EasyBuild: past, present & future** (Kenneth Hoste, HPC-UGent)
-    * update on recent developments + outlook into the (near) future
-* [1.30pm] **EasyBuild vs The World of Shiny New Things** (Robert Schmidt, OHRI, Canada)
-    * talk on how EasyBuild relates to containers (Docker, Singularity, rkt, ...), Nix, Spack, conda, ...
-* [2.30pm] **EasyBuild: A New Hope** (Damian Alvarez, JSC, Germany)
-    * update of EasyBuild at JSC, software management structure and recent improvements
-* [3.00pm] **Site presentations** (to be decided)
-* [4pm] **Update on Lmod & XALT** (Robert McLay, TACC) [remote presentation]
+* [10:00] Keynote: "Containers in HPC with Singularity". Michael Bauer, University of Michigan (US)
+  * Introduction to Singularity, see http://singularity.lbl.gov/
+* [11:00] "EasyBuild: past, present & future". Kenneth Hoste, HPC-UGent (Belgium)
+  * Update on recent developments + outlook into the (near) future
+* [12:00] Lunch break​
+* [12:45] Tour of JSC's facilities
+* [13:30] "EasyBuild vs The World of Shiny New Things". Robert Schmidt, OHRI (Canada)
+  * Talk on how EasyBuild relates to containers (Docker, Singularity, rkt, ...), Nix, Spack, conda, ...
+* [14:30] "EasyBuild: A New Hope". Damian Alvarez, JSC (Germany)
+  * Update of EasyBuild at JSC, software management structure and recent improvements
+* [15:00] Coffee break
+* [15:20] Hackathon roundtable: Who works on what?
+* [16:00] Remote presentation: "Update on Lmod & XALT". Robert McLay, TACC (US)
 
 #### Thursday February 9th 2017
 
-* [9am] **Tutorial: implementing easyblocks** (Kenneth Hoste, HPC-UGent)
-* [10am - 5pm] hackathon (hands-on)
+* [09:00] Tutorial: "Implementing easyblocks". Kenneth Hoste, HPC-UGent (Belgium)
+* [09:40] EasyBuild at NY UAD Center for Genomics and Systems Biology. Jillian Rowe.
+* [10:00] Coffee break
+* [10:20] EasyBuild at Francis Crick Institute. Adam Huffman
+* [10:40] EasyBuild at CSCS (also covers EB@Cray). Luca Marsella
+* [11:00] Hands-on: Hackathon
+* [12:00] Lunch break
+* [13:00] Remote presentation: "Combining CVMFS, Nix, Lmod, and EasyBuild at Compute Canada". Bart Oldeman, Compute Canada
+* [14:00] Hands-on: Hackathon
+* [15:00] Coffee break
+* [15:20] Hands-on: Hackathon
 
 #### Friday February 10th 2017
 
-* [9am - 5pm] hackathon (hands-on)
-
+* [9:00] Hands-on: Hackathon
+* [10:00] Coffee break
+* [10:20] Hands-on: Hackathon
+* [12:00] Lunch break
+* [13:00] Hands-on: Hackathon
+* [15:00] Coffee break
+* [15:20] Hands-on: Hackathon
 
 ### Attendees
 
 list of registered attendees (*subject to change*):
 
-* **Damian Alvarez** (JSC, Germany; EasyBuild contributor)
-* **Kenneth Hoste** (HPC-UGent, Belgium; EasyBuild lead developer and release manager)
-* **Markus Geimer** (JSC, Germany; EasyBuild contributor)
-* **Luca Marsella** (ETH/CSCS, Switzerland; EasyBuild user)
-* **Alan O'Cais** (JSC, Germany; EasyBuild contributor)
-* **Robert Schmidt** (OHRI, Canada; EasyBuild contributor)
+* see https://indico-jsc.fz-juelich.de/event/30/registration/registrants
