@@ -8,7 +8,7 @@ EasyBuild conference calls are intended to enable community members to **stay up
 
 The conference calls are planned well ahead (see below), and are held **bi-weekly** (i.e., every other week).
 
-The intention is to keep the calls **focused** and **fast-paced**, which is reflected in the fact that the **duration will be limited to 30 minutes**. The main **agenda points** will be available before the start of the meeting, with a small slot reserved for open questions/suggestions.
+The intention is to keep the calls **focused** and **fast-paced**, which is reflected in the fact that the **duration will be limited to ~~30 minutes~~ 1 hour**. The main **agenda points** will be available before the start of the meeting, with a small slot reserved for open questions/suggestions.
 
 ### Practical
 
@@ -30,7 +30,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed February 15th 2017, 5pm CET
   * https://plus.google.com/events/c8p2bgfg5s3s9hkct7tbj2ktp40
   * agenda:
-    * (TBD)
+    * short report on 2nd EasyBuild User Meeting
+      * slides & recordings at https://github.com/hpcugent/easybuild/wiki/2nd-EasyBuild-User-Meeting
+      * work on support for fat .yeb easyconfigs (Rob, Alan)
+      * fleshing out Tkinter from Python (Adam)
+      * more extensive `module help` output (Markus)
+      * support for `eb --try-dep-version` (Damian, Victor, Guilherme)
+      * EasyBuild as a conda package (Jillian)
+      * support for installing Octave extensions (toolboxes) (Lekshmi)
+      * ...
+    * sprint for easyconfigs using 2017a common toolchains
     * Q&A
 
 #### Future EasyBuild conference calls
