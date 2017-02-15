@@ -27,27 +27,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed February 15th 2017, 5pm CET
-  * https://plus.google.com/events/c8p2bgfg5s3s9hkct7tbj2ktp40
+* Wed March 1st 2017, 5pm CET
+  * https://plus.google.com/events/ce5mo25p4i06kcbsk9tqjhg4tns
   * agenda:
-    * short report on 2nd EasyBuild User Meeting
-      * slides & recordings at https://github.com/hpcugent/easybuild/wiki/2nd-EasyBuild-User-Meeting
-      * work on support for fat .yeb easyconfigs (Rob, Alan)
-      * fleshing out Tkinter from Python (Adam)
-      * more extensive `module help` output (Markus)
-      * support for `eb --try-dep-version` (Damian, Victor, Guilherme)
-      * EasyBuild as a conda package (Jillian)
-      * support for installing Octave extensions (toolboxes) (Lekshmi)
-      * ...
-    * sprint for easyconfigs using 2017a common toolchains
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed March 1st 2017, 5pm CET
-  * https://plus.google.com/events/ce5mo25p4i06kcbsk9tqjhg4tns
+* Wed March 15th 2017, 5pm CET
+  * https://plus.google.com/events/c1f3gt69hoashfluir48htdsols
 
 ### Notes
 
