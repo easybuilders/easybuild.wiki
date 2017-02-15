@@ -1,7 +1,5 @@
 To keep each other up-to-date with recent developments and ongoing efforts, we schedule an EasyBuild conference call regularly.
 
-**Note: Since this process is still quite new to us, we're still discovering a setup that works out well. Hence, the below is subject to change.**
-
 ### Format
 
 EasyBuild conference calls are intended to enable community members to **stay up-to-date with current and future development efforts** (who is working on what, what is the progress, etc.), both by HPC-UGent and others.
