@@ -48,7 +48,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [09:40] EasyBuild at NY UAD Center for Genomics and Systems Biology. Jillian Rowe ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-2_NYUAD-site-presentation.pdf) - [recording](https://www.youtube.com/watch?v=6ve8U4ph5eM))
 * [10:00] Coffee break
 * [10:20] EasyBuild at Francis Crick Institute. Adam Huffman ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-3_Francis-Crick-site-presentation.pdf) - [recording](https://youtu.be/6ve8U4ph5eM?t=1690))
-* [10:40] EasyBuild at CSCS (also covers EB@Cray). Luca Marsella ([slides]() - [recording](https://youtu.be/6ve8U4ph5eM?t=3460))
+* [10:40] EasyBuild at CSCS (also covers EB@Cray). Luca Marsella ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-4_CSCS-site-presentation.pdf) - [recording](https://youtu.be/6ve8U4ph5eM?t=3460))
 * [11:00] Hands-on: Hackathon
 * [12:00] Lunch break
 * [13:00] Remote presentation: "Combining CVMFS, Nix, Lmod, and EasyBuild at Compute Canada". Bart Oldeman, Compute Canada ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-4_CVMFS-Nix-Lmod-EasyBuild-Compute-Canada.pdf) - [recording](https://www.youtube.com/watch?v=5VcWnVbJIR0))
