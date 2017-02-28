@@ -30,7 +30,14 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed March 1st 2017, 5pm CET
   * https://plus.google.com/events/ce5mo25p4i06kcbsk9tqjhg4tns
   * agenda:
-    * (TBD)
+    * outlook to EasyBuild v3.1.1 (bugfix/update release)
+      * minor bug fixes in framework, cfr. https://github.com/hpcugent/easybuild-framework/milestone/44?closed=1
+      * minor bug fixes & enhancements in easyblocks, cfr. https://github.com/hpcugent/easybuild-easyblocks/milestone/36?closed=1
+      * minor bug fixes, style fixes, enhancements in existing + a bunch of new easyconfigs, cfr. https://github.com/hpcugent/easybuild-easyconfigs/milestone/39?closed=1
+    * allow running EasyBuild as root
+      * see https://github.com/hpcugent/easybuild-framework/pull/2123
+    * Python/R/Perl easyconfigs (& more) for 2017a toolchains
+      * see https://github.com/hpcugent/easybuild-easyconfigs/labels/2017a
     * Q&A
 
 #### Future EasyBuild conference calls
