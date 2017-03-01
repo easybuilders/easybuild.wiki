@@ -7,11 +7,12 @@ Notes on the **71st** EasyBuild conference call, Wednesday March 1st 2017 (5pm -
 Alphabetical list of attendees (7):
 
 * Damian Alvarez (JSC, Germany)
-* Markus Geimer (JSC, Germany)
+* Pablo Escobar (UniBas/sciCORE, Switzerland)
+* Fotis Georgatos (Illumina)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Alan O'Cais (JSC, Germany)
 * Bart Oldeman (McGill University, Canada)
-* Robert Schmidt (OHRI, Canada)
+* Åke Sandgren (Umeå University, Sweden) 
 * Davide Vanzo (Vanderbilt University)
 
 #### Agenda
