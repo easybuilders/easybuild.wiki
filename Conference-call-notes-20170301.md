@@ -4,7 +4,7 @@ Notes on the **71st** EasyBuild conference call, Wednesday March 1st 2017 (5pm -
 
 #### Attendees
 
-Alphabetical list of attendees (7):
+Alphabetical list of attendees (8):
 
 * Damian Alvarez (JSC, Germany)
 * Pablo Escobar (UniBas/sciCORE, Switzerland)
