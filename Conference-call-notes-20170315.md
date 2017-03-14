@@ -12,6 +12,7 @@ Alphabetical list of attendees (xxx):
 
 * outlook to EasyBuild v3.1.2 (bugfix/update release)
 * update on automatic style checking for easyconfig PRs
+* switch from IRC to slack
 * Q&A
 
 #### Notes
@@ -47,4 +48,7 @@ Alphabetical list of attendees (xxx):
   * now >90% done
 * `--check-style` should also check order/grouping of easyconfig parameters
   * cfr. https://github.com/hpcugent/easybuild-framework/pull/2165
+* Thoughts?
+
+##### Change from IRC to Slack
 * Thoughts?
