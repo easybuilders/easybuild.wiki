@@ -25,6 +25,7 @@ Alphabetical list of attendees (xxx):
       * see https://github.com/hpcugent/easybuild-framework/pull/2152
     * fix broken packaging support, changes made in EasyBuild v3.1.1 broke the way in which `fpm` was being called
       * see https://github.com/hpcugent/easybuild-framework/pull/2153
+    * fix broken `--try-software-version` (for some easyconfigs), cfr. https://github.com/hpcugent/easybuild-framework/pull/2166
     * fixes for framework test suite (cfr. https://github.com/hpcugent/easybuild-framework/issues/2154)
   * easyblocks: https://github.com/hpcugent/easybuild-easyblocks/milestone/37?closed=1
     * easyblock for QScintilla (https://github.com/hpcugent/easybuild-easyblocks/pull/1127)
