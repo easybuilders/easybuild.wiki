@@ -30,7 +30,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed March 15th 2017, 5pm CET
   * https://plus.google.com/events/c1f3gt69hoashfluir48htdsols
   * agenda:
-    * (TBD)
+    * outlook to EasyBuild v3.1.2
+    * update on automatic style checking for easyconfig PRs
     * Q&A
 
 #### Future EasyBuild conference calls
@@ -39,6 +40,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * Wed March 29th 2017, 5pm CET
   * https://plus.google.com/events/ctfejker527j88vq7sk7l8cmd0s
+* Wed April 12th 2017, 5pm CET
+  * https://plus.google.com/events/cq4rhunrfjf9ukl9forch31v540
+* Wed April 26th 2017, 5pm CET
 
 ### Notes
 
