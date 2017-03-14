@@ -32,6 +32,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * agenda:
     * outlook to EasyBuild v3.1.2
     * update on automatic style checking for easyconfig PRs
+    * IRC vs Slack for `#easybuild` chat channel
     * Q&A
 
 #### Future EasyBuild conference calls
