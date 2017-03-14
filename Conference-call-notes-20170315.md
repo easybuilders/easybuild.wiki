@@ -34,6 +34,8 @@ Alphabetical list of attendees (xxx):
     * fix `$PYTHONPATH` in ROOT easyconfigs
     * new supported software (11): DBG2OLC, disambiguate, fqtrim, GFOLD, LSMS, L_RNA_scaffolder, PileOMeth, psycopg2, QGIS, QJson, QScintilla
 
+ * Is there something that people would like to add to 3.1.2?
+
 ##### Automatic style checking for easyconfig PRs
 
 * goal is to soon require that all easyconfigs in repository pass `eb --check-style`
@@ -45,3 +47,4 @@ Alphabetical list of attendees (xxx):
   * now >90% done
 * `--check-style` should also check order/grouping of easyconfig parameters
   * cfr. https://github.com/hpcugent/easybuild-framework/pull/2165
+* Thoughts?
