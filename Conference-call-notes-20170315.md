@@ -18,6 +18,7 @@ Alphabetical list of attendees (xxx):
 
 ##### EasyBuild v3.1.2
 
+  * ETA: no later than end of this week
   * bug fixes in framework, cfr. https://github.com/hpcugent/easybuild-framework/milestone/45?closed=1
     * really fix problem of superfluous load statements with hierarchical module naming scheme
       * see https://github.com/hpcugent/easybuild-framework/pull/2152
