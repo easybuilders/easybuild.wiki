@@ -50,5 +50,8 @@ Alphabetical list of attendees (xxx):
   * cfr. https://github.com/hpcugent/easybuild-framework/pull/2165
 * Thoughts?
 
-##### Change from IRC to Slack
-* Thoughts?
+##### IRC vs Slack for `#easybuild`
+
+* switch away from IRC to Slack?
+* support both channels?
+  * OK for Kenneth, who is already using both IRC and Slack anyway
