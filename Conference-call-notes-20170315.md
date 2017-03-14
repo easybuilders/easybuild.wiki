@@ -52,6 +52,7 @@ Alphabetical list of attendees (xxx):
 
 ##### IRC vs Slack for `#easybuild`
 
+* obligatory XKCD: https://xkcd.com/1810
 * switch away from IRC to Slack?
 * support both channels?
   * OK for Kenneth, who is already using both IRC and Slack anyway
