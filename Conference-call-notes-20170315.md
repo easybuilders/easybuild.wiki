@@ -12,7 +12,7 @@ Alphabetical list of attendees (xxx):
 
 * outlook to EasyBuild v3.1.2 (bugfix/update release)
 * update on automatic style checking for easyconfig PRs
-* switch from IRC to slack
+* IRC vs Slack for `#easybuild` chat channel
 * Q&A
 
 #### Notes
