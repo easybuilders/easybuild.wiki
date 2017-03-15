@@ -13,6 +13,7 @@ Alphabetical list of attendees (xxx):
 * outlook to EasyBuild v3.1.2 (bugfix/update release)
 * update on automatic style checking for easyconfig PRs
 * IRC vs Slack for `#easybuild` chat channel
+* Python on `GCCcore`
 * Q&A
 
 #### Notes
