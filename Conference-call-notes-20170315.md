@@ -57,3 +57,7 @@ Alphabetical list of attendees (xxx):
 * switch away from IRC to Slack?
 * support both channels?
   * OK for Kenneth, who is already using both IRC and Slack anyway
+
+##### Python in `GCCcore` with `numpy`, `pandas`, etc at top level
+
+* Needs to redefine `LDSHARE`(https://github.com/hpcugent/easybuild-easyblocks/issues/1136)
