@@ -25,6 +25,7 @@ Once the full regression test passes, a release candidate is made available, sho
 
 ## Previous releases
 
+* EasyBuild v3.1.2: March 20th 2017
 * EasyBuild v3.1.1: March 7th 2017
 * EasyBuild v3.1.0: February 3rd 2017
 * EasyBuild v3.0.2: December 22nd 2016
