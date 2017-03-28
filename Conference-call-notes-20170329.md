@@ -20,7 +20,9 @@ Alphabetical list of attendees (??):
 
 ##### Benchmarking of Python/numpy
 
-* 
+* JSC is testing the performance of a python installation in GCCcore, but a numpy library in the top level of the toolchain hierarchy (in a bundle with other scipy-stack libraries).
+  * The benchmarking was done using https://github.com/serge-sans-paille/numpy-benchmarks
+  * Most benchmarks perform satisfactorily 
 
 ##### boegelbot reporting broken unit tests in PRs
 
