@@ -22,7 +22,17 @@ Alphabetical list of attendees (??):
 
 * JSC is testing the performance of a python installation in GCCcore, but a numpy library in the top level of the toolchain hierarchy (in a bundle with other scipy-stack libraries).
   * The benchmarking was done using https://github.com/serge-sans-paille/numpy-benchmarks
-  * Most benchmarks perform satisfactorily 
+  * Most benchmarks perform satisfactorily
+    * Significant slowdown in functions that rely on symbols defined by `libm`
+  * What happened before (interpreter compiled with icc):
+    * Everything was compiled with icc, so `libimf` was used instead of `libm`
+  * What happened after having a base python in `GCCcore`:
+    * Even though numpy itself was compiled with icc, when launching the interpreter (compiled with gcc), `libm` was loaded, and the `exp` and related symbols are picked from there, instead of the faster `libimf`
+  * Workaround at the moment:
+    * The python module defines `PYTHONPATH` (to use all the modules installed there)
+    * The SciPy-Stack bundle installs a python interpreter compiled with icc, that gets precedence over the one loaded in `GCCcore`
+  [[images/numpy_benchmarks.png]]
+  * See https://github.com/numpy/numpy/issues/8823
 
 ##### boegelbot reporting broken unit tests in PRs
 
