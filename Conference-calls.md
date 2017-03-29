@@ -27,26 +27,26 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed March 29th 2017, 5pm CET
-  * https://plus.google.com/events/ctfejker527j88vq7sk7l8cmd0s
+* Wed April 12th 2017, 5pm CET
+  * https://plus.google.com/events/cq4rhunrfjf9ukl9forch31v540
   * agenda:
-    * report on benchmarking of Python/numpy built with GCC/Intel compilers + Intel MKL by Damian
-    * `boegelbot` reporting broken unit tests in PRs
-    * moderator for EB conf calls on April 12th & 26th?
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed April 12th 2017, 5pm CET
-  * https://plus.google.com/events/cq4rhunrfjf9ukl9forch31v540
 * Wed April 26th 2017, 5pm CET
+  * https://plus.google.com/events/c0326noqnl7kl8ggb35684vjb8o
+* Wed May 10th 2017, 5pm CET
+  * https://plus.google.com/events/c6ij9rrt06hdq0ntri9i04ndoro
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20170329]]
  * [[Conference call notes 20170315]]
  * [[Conference call notes 20170301]]
  * [[Conference call notes 20170215]]
