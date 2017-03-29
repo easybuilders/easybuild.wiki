@@ -52,7 +52,10 @@ Alphabetical list of attendees (??):
 ##### boegelbot reporting broken unit tests in PRs
 
 * e.g. https://github.com/hpcugent/easybuild-easyconfigs/pull/4346#issuecomment-287622541
-* https://github.com/boegel/eb-scripts/blob/master/pr_check.py --travis
+* done with script available at https://github.com/boegel/eb-scripts/blob/master/pr_check.py
+  * `pr_check.py --travis`
+  * keep an eye on https://travis-ci.org/hpcugent/easybuild-easyconfigs/pull_requests
+  * reports back broken tests in PRs
 
 ##### Q&A
 
@@ -60,17 +63,26 @@ Alphabetical list of attendees (??):
   * mainly triggered for Python 3 which requires XZ, to dance around cyclic dep between XZ-gettext-ncurses
   * why was `--with-termlib` added to ncurses? because of `libreadline`? cfr. https://github.com/hpcugent/easybuild-easyconfigs/pull/3545
   * should figure out *why* ncurses is being picked up from `Core/` in the first place...
+    * `--minimal-toolchains` is enabled, but `--add-dummy-to-minimal-toolchains` was *not*
     * Lmod is loading `ncurses/6.0` from `Core` while it shouldn't? wrong `$MODULEPATH`?
   * possible solutions:
-    * add another 'configure' loop iteration without `--with-termlib` to installed
+    * add another 'configure' loop iteration without `--with-termlib` to installed => libncurses will not have termlib symbols stripped out, but `libtinfo` will be available...
     * give ncurses with `dummy` a specific `versionsuffix` to avoid it being picked up as `ncurses/6.0`
 
 * Davide: plan to enhance MATLAB easyblock to fix problems with recent versions
+  * cfr. https://lists.ugent.be/wws/arc/easybuild/2017-03/msg00111.html
 
-* Markus: feedback on https://github.com/hpcugent/easybuild-framework/pull/2113
-  * should be possible to get this in soon, in time for v3.2.0
+* Markus: feedback on extra parameters related to documentation?
+  * https://github.com/hpcugent/easybuild-framework/pull/2113
+  * should be possible to get this in soon, in time for v3.2.0 (ETA mid/end-April)
 
 * Markus: Clang as toolchain compiler without Fortran support
   * is Fortran support strictly required by the EasyBuild toolchain mechanism?
     * if it is, then we could make it more flexible
   * only for tools/apps that don't require Fortran support
+  * unclear error message blocked progress on this, Markus will come back to it
+
+* Markus: update on EasyBuild tutorial proposal for SC17?
+  * deadline is April 12th 2017, cfr. http://sc17.supercomputing.org/submitters/tutorials/
+  * Kenneth can help out with the proposal, but will most likely not be attending SC17...
+  * Markus will check with Damian/Alan
