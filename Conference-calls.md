@@ -30,7 +30,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed April 12th 2017, 5pm CET
   * https://plus.google.com/events/cq4rhunrfjf9ukl9forch31v540
   * agenda:
-    * (TBD)
+    * Update on EasyBuild tutorial application for SC17
+      * What advanced content is worth mentioning in a 1-day tutorial?
+    * PRs that people _really_ would like to see merged in EB 3.2
+    * Making `dummy` more intuitive
+      * See https://github.com/hpcugent/easybuild-framework/pull/1233
     * Q&A
 
 #### Future EasyBuild conference calls
