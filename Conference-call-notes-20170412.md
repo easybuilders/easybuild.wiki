@@ -25,8 +25,8 @@ Alphabetical list of attendees (??):
 
 * Application to be submitted this week
 * Mix tutorial full day of Lmod and EasyBuild
-* Don't miss out on the "easy" stuff: how to create and contribute an easyconfig
-  * Can highlight the git support
+  * Don't miss out on the "easy" stuff: how to create and contribute an easyconfig
+    * Can highlight the git support
 
 ##### PRs that people _really_ would like to see merged in EB 3.2
 
