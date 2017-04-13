@@ -1,4 +1,4 @@
-For our tutorial submission to the SC17 conference we would like to provide the following sample material.
+For our tutorial submission to the SC17 conference we would like to provide the following sample material:
 
 * An example of an introductory slide set for EasyBuild
 
