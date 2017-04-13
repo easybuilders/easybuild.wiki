@@ -8,7 +8,7 @@ For our tutorial submission to the SC17 conference we would like to provide the 
   
   "Implementing easyblocks". Kenneth Hoste, HPC-UGent (Belgium) ([**docs**](http://easybuild.readthedocs.io/en/latest/Implementing-easyblocks.html) - a [recording](https://www.youtube.com/watch?v=iDXsYP2PVJs) is also available)
 
-* A slide deck of the usage of EasyBuild at a large HPC site
+* A slide deck on the usage of EasyBuild at a large HPC site
   
   "Scientific Software Management in Real Life". Damian Alvarez, Juelich Supercomputing Centre (Germany) ([**slides**](http://hust16.github.io/presentations/eb-hust16.pdf)) 
 
