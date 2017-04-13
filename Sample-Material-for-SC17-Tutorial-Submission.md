@@ -12,4 +12,8 @@ For our tutorial submission to the SC17 conference we would like to provide the 
   
   "Scientific Software Management in Real Life". Damian Alvarez, Juelich Supercomputing Centre (Germany) ([slides](http://hust16.github.io/presentations/eb-hust16.pdf)) 
 
-* An example of an Lmod tutorial
+* Lmod introductory slide deck and tutorial
+  
+  "Lmod: A Modern Replacement for Environment Modules". Robert McLay, TACC (US) ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170208-5_Lmod.pdf))
+  
+  "Lmod Tutorial". Robert McLay, TACC (US) ([slides](https://sourceforge.net/projects/lmod/files/Lmod_tutorial_sea_2014.pdf))
