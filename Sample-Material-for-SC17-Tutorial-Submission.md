@@ -2,7 +2,7 @@ For our tutorial submission to the SC17 conference we would like to provide the 
 
 * An example of an introductory slide set for EasyBuild
 
-  "EasyBuild: past, present & future". Kenneth Hoste, HPC-UGent (Belgium) ([**slides**](http://hpcugent.github.io/easybuild/files/EUM17/20170208-2_EasyBuild_past_present_future.pdf){:target="_blank"} - a [recording](https://www.youtube.com/watch?v=Zczp0-YaPPI) is also available)
+  "EasyBuild: past, present & future". Kenneth Hoste, HPC-UGent (Belgium) ([**slides**](http://hpcugent.github.io/easybuild/files/EUM17/20170208-2_EasyBuild_past_present_future.pdf) - a [recording](https://www.youtube.com/watch?v=Zczp0-YaPPI) is also available)
 
 * An example of the EasyBuild documentation which will form the companion material for the tutorial
   
