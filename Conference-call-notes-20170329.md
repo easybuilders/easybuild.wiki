@@ -7,7 +7,7 @@ Notes on the **73rd** EasyBuild conference call, Wednesday March 29th 2017 (5pm 
 Alphabetical list of attendees (??):
 
 * Damian Alvarez (JSC, Germany)
-* Davide
+* Davide Vanzo (Vanderbilt University)
 * Markus Geimer (JSC, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Bart Oldeman
