@@ -4,7 +4,7 @@ Notes on the **73rd** EasyBuild conference call, Wednesday March 29th 2017 (5pm 
 
 #### Attendees
 
-Alphabetical list of attendees (??):
+Alphabetical list of attendees (5):
 
 * Damian Alvarez (JSC, Germany)
 * Davide Vanzo (Vanderbilt University)
