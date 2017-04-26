@@ -4,12 +4,12 @@ Notes on the **75th** EasyBuild conference call, Wednesday April 26th 2017 (5pm 
 
 #### Attendees
 
-Alphabetical list of attendees (??):
+Alphabetical list of attendees (4):
 
 * Damian Alvarez (JSC, Germany)
-* Fotis Georgatos ()
+* Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Adam Huffman ()
+* Adam Huffman (Francis Crick Institute, UK)
 
 #### Agenda
 
