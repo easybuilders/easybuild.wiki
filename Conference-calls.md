@@ -28,22 +28,15 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 * Wed April 12th 2017, 5pm CET
-  * https://plus.google.com/events/cq4rhunrfjf9ukl9forch31v540
+  * https://plus.google.com/events/c0326noqnl7kl8ggb35684vjb8o
   * agenda:
-    * Update on EasyBuild tutorial application for SC17
-      * What advanced content is worth mentioning in a 1-day tutorial?
-    * PRs that people _really_ would like to see merged in EB 3.2
-      * Need to increase the reviewer pool?
-    * Making `dummy` more intuitive
-      * See https://github.com/hpcugent/easybuild-framework/pull/1233
+    * outlook to EasyBuild v3.2.0
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed April 26th 2017, 5pm CET
-  * https://plus.google.com/events/c0326noqnl7kl8ggb35684vjb8o
 * Wed May 10th 2017, 5pm CET
   * https://plus.google.com/events/c6ij9rrt06hdq0ntri9i04ndoro
 
