@@ -21,7 +21,20 @@ Alphabetical list of attendees (4):
 ##### outlook to EasyBuild v3.2.0
 
 * hopefully to be released sometime next week
-* ...
+* noteworthy changes (already merged in `develop`):
+  * support for specifying easyconfig parameters on a per-extensions basis
+    * https://github.com/hpcugent/easybuild-framework/pull/2194
+  * additional functions in `filetools` module for copying of files/directories
+    * https://github.com/hpcugent/easybuild-framework/pull/2180
+  * support for allowing use of EasyBuild as root
+    * https://github.com/hpcugent/easybuild-framework/pull/2123
+  * support for marking new install module as default
+    * https://github.com/hpcugent/easybuild-framework/pull/2110
+  * verbose deprecation warnings
+    * https://github.com/hpcugent/easybuild-framework/pull/2179
+  * Python easyblock was enhanced to make installation of Tkinter optional (when Tk is not listed as a dep)
+    * https://github.com/hpcugent/easybuild-easyblocks/pull/1156
+  * support for VMD, WRF-Fire, Doris
 * Fotis: nominate a couple of PRs
   * PyCUDA: https://github.com/hpcugent/easybuild-easyconfigs/pull/4523
   * Singularity: https://github.com/hpcugent/easybuild-easyconfigs/pull/4350
