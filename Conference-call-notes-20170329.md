@@ -10,7 +10,7 @@ Alphabetical list of attendees (??):
 * Davide Vanzo (Vanderbilt University)
 * Markus Geimer (JSC, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Bart Oldeman
+* Bart Oldeman (McGill University, Canada)
 
 #### Agenda
 
