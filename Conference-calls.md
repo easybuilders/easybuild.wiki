@@ -27,23 +27,24 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed April 12th 2017, 5pm CET
-  * https://plus.google.com/events/c0326noqnl7kl8ggb35684vjb8o
+* Wed May 10th 2017, 5pm CET
+  * https://plus.google.com/events/c6ij9rrt06hdq0ntri9i04ndoro
   * agenda:
-    * outlook to EasyBuild v3.2.0
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed May 10th 2017, 5pm CET
-  * https://plus.google.com/events/c6ij9rrt06hdq0ntri9i04ndoro
+* Wed May 24th 2017, 5pm CET
+* Wed June 7th 2017, 5pm CET
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20170426]]
  * [[Conference call notes 20170412]]
  * [[Conference call notes 20170329]]
  * [[Conference call notes 20170315]]
