@@ -33,7 +33,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * outlook to EasyBuild v3.2.1 bugfix release
     * how to deal with modules being loaded manually before running EasyBuild
       * cfr. https://github.com/hpcugent/easybuild-framework/issues/153
-    * make specifying checksums mandatory (David)
+    * make specifying checksums mandatory
       * *cough* https://github.com/caskroom/homebrew-cask/pull/33354 *cough*
     * Q&A
 
