@@ -30,7 +30,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed May 10th 2017, 5pm CET
   * https://plus.google.com/events/c6ij9rrt06hdq0ntri9i04ndoro
   * agenda:
-    * outlook to EasyBuild v3.2.1 bugfix release
+    * outlook to EasyBuild v3.2.1 (bugfix/update release) & beyond (early outlook to EasyBuild v3.3.0)
     * how to deal with modules being loaded manually before running EasyBuild
       * cfr. https://github.com/hpcugent/easybuild-framework/issues/153
     * make specifying checksums mandatory
