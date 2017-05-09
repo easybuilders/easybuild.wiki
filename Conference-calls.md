@@ -30,7 +30,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed May 10th 2017, 5pm CET
   * https://plus.google.com/events/c6ij9rrt06hdq0ntri9i04ndoro
   * agenda:
-    * (TBD)
+    * outlook to EasyBuild v3.2.1 bugfix release
+    * how to deal with modules being loaded manually before running EasyBuild
+      * cfr. https://github.com/hpcugent/easybuild-framework/issues/153
+    * make specifying checksums mandatory (David)
+      * *cough* https://github.com/caskroom/homebrew-cask/pull/33354 *cough*
     * Q&A
 
 #### Future EasyBuild conference calls
@@ -38,7 +42,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
 * Wed May 24th 2017, 5pm CET
+  * https://plus.google.com/events/ck51k1e8bhope2atat89a5dt688
 * Wed June 7th 2017, 5pm CET
+  * https://plus.google.com/events/cic5f95gos2v5dqscs8nk1v7sho
 
 ### Notes
 
