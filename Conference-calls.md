@@ -27,24 +27,26 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* **Mon May 22nd 2017, 5.30pm CET** (time changed!)
-  * https://plus.google.com/events/ck51k1e8bhope2atat89a5dt688
+* **Fri June 9th 2017, 5pm CET** (time changed!)
+  * https://plus.google.com/events/cic5f95gos2v5dqscs8nk1v7sho
   * agenda:
-    * outlook to EasyBuild v3.3.0
-      * short overview of already merged changes (https://github.com/hpcugent/easybuild-framework/milestone/46?closed=1)
-      * support for renaming sources on download (https://github.com/hpcugent/easybuild-framework/pull/2223)
-      * support for detecting loaded modules (https://github.com/hpcugent/easybuild-framework/pull/2228)
-    * update on working towards SHA256 checksums in all easyconfigs
-      * support for SHA256 added in https://github.com/hpcugent/easybuild-framework/pull/2215
-      * now what...
+    * PR to add support for --detect-loaded-modules
+      * https://github.com/hpcugent/easybuild-framework/pull/2228
+    * PR to add support for renaming sources on download
+      * https://github.com/hpcugent/easybuild-framework/pull/2223
+    * update on working towards SHA256 chechksums everywhere
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed June 7th 2017, 5pm CET
-  * https://plus.google.com/events/cic5f95gos2v5dqscs8nk1v7sho
+* Wed June 21st 2017, 5pm CET
+  * https://plus.google.com/events/c9ruvk8f4vtpuirlo04pmlg0ghc
+* Wed July 5th 2017, 5pm CET
+* Wed July 19th 2017 (?), 5pm CET
+* Wed Aug 2nd 2017 (?), 5pm CET
+* Wed Aug 16th 2017, 5pm CET
 
 ### Notes
 
