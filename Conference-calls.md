@@ -30,6 +30,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * **Fri June 9th 2017, 5pm CET** (time changed!)
   * https://plus.google.com/events/cic5f95gos2v5dqscs8nk1v7sho
   * agenda:
+    * outlook to EasyBuild v3.3.0
     * PR to add support for --detect-loaded-modules
       * https://github.com/hpcugent/easybuild-framework/pull/2228
     * PR to add support for renaming sources on download
