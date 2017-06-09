@@ -53,6 +53,7 @@ Alphabetical list of attendees (5):
 * Davide: plotting support doesn't work with R installed on top of X11
   * see `capabilities()` in R shell
   * R is being configured with `--with-x=no` O_o
+     * see also https://github.com/hpcugent/easybuild-easyconfigs/pull/4641#issuecomment-305089845
   * PR to fix this coming up by Davide
 * Fotis: R v3.4.0 is failing because JasPer is failing to install?
   * due to LaTeX related problem?
