@@ -27,23 +27,14 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* **Fri June 9th 2017, 5pm CET** (time changed!)
-  * https://plus.google.com/events/cic5f95gos2v5dqscs8nk1v7sho
-  * agenda:
-    * outlook to EasyBuild v3.3.0
-    * PR to add support for --detect-loaded-modules
-      * https://github.com/hpcugent/easybuild-framework/pull/2228
-    * PR to add support for renaming sources on download
-      * https://github.com/hpcugent/easybuild-framework/pull/2223
-    * update on working towards SHA256 chechksums everywhere
+* Wed June 21st 2017, 5pm CET
+  * https://plus.google.com/events/c9ruvk8f4vtpuirlo04pmlg0ghc
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed June 21st 2017, 5pm CET
-  * https://plus.google.com/events/c9ruvk8f4vtpuirlo04pmlg0ghc
 * Wed July 5th 2017, 5pm CET
 * Wed July 19th 2017 (?), 5pm CET
 * Wed Aug 2nd 2017 (?), 5pm CET
@@ -53,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20170609]]
  * [[Conference call notes 20170522]]
  * [[Conference call notes 20170510]]
  * [[Conference call notes 20170426]]
