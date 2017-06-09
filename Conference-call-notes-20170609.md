@@ -24,13 +24,13 @@ Alphabetical list of attendees (5):
 
 #### Notes
 
-##### --detect-loaded-modules
+##### EasyBuild v3.3.0
 
-* include supported values for --detect-loaded-modules in error message?
-* also include link to documentation?
-* should we ignore EasyBuild by default?
-  * by default: `--allow-loaded-modules=EasyBuild`
-  * what if EasyBuild module, but different EasyBuild installation is loaded?
+* overview of already merged changes:
+  * framework: https://github.com/hpcugent/easybuild-framework/milestone/46?closed=1
+  * easyblocks: https://github.com/hpcugent/easybuild-easyblocks/milestone/38?closed=1
+  * https://github.com/hpcugent/easybuild-easyconfigs/milestone/41?closed=1
+* ETA week of June 19-23
 
 ##### SHA256 checksums
 
@@ -42,6 +42,21 @@ Alphabetical list of attendees (5):
   * Fotis: better to have dedicated --skip-checksums option?
   * Davide: also need a way to tell EB to ignore checksums for specific easyconfigs?
   * Fotis: support for providing site-specific checksums?
+
+##### --detect-loaded-modules
+
+* https://github.com/hpcugent/easybuild-framework/pull/2228
+* include supported values for --detect-loaded-modules in error message?
+* also include link to documentation?
+* should we ignore EasyBuild by default?
+  * by default: `--allow-loaded-modules=EasyBuild`
+  * what if EasyBuild module, but different EasyBuild installation is loaded?
+
+##### Support for renaming sources on download
+
+* https://github.com/hpcugent/easybuild-framework/pull/2223
+* PR will probably go in without support for specifying checksums within `sources` parameter for now, can be enhanced later
+* Damian has some feedback on exact names for dict keys, currently: `filename`, `extract_cmd`, `download_filename`
 
 ##### Other
 
