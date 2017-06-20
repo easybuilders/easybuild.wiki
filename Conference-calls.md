@@ -29,6 +29,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * Wed June 21st 2017, 5pm CET
   * https://plus.google.com/events/c9ruvk8f4vtpuirlo04pmlg0ghc
+    * outlook to EasyBuild v3.3.0
+    * moving EasyBuild repositories to https://github.com/easybuilders organisation
+    * `2017b` toolchains
     * Q&A
 
 #### Future EasyBuild conference calls
