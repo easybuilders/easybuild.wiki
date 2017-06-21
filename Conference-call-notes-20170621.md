@@ -31,15 +31,38 @@ Alphabetical list of attendees (XXX):
 
 ##### Moving to https://github.com/easybuilders
 
-*
+* before or after summer holidays (July 14th for @boegel)?
+  * Wed July 5th would be feasible, in hours before next conf call...
+* impact should be minimal, cfr. https://help.github.com/articles/about-repository-transfers/
+  * only http://hpcugent.github.io/easybuild/ affected, everything else redirects automagically?
 
-##### More helping hands for easyconfig PRs
+##### More helping hands for reviewing/testing/merging contributions
 
+* mainly for easyconfig PRs
 * checklist: https://gist.github.com/boegel/315385ae425268cb75ec583f451da88b
 
 ##### 2017b toolchains
 
-*
+* `intel/2017b`
+  * latest & greatest components:
+    * GCC 7.1.0 (20170502) + binutils 2.28 (20170302)
+    * Intel compilers 2017.4.196 (20170510)
+    * Intel MPI 2017.3.196 (20170506)
+    * Intel MKL 2017.3.196 (20170428)
+  * TODO:
+    * get confirmation from Intel about 2017.4.196 compilers on top of GCC 7.1
+    * prepare PR (based on https://github.com/hpcugent/easybuild-easyconfigs/pull/4618)
+    * test existing `intel/2017a` (& `intel/2016b`?) easyconfigs with proposed `intel/2017b`
+
+* `foss/2017b`
+  * latest & greatest components:
+    * GCC 7.1.0 (20170502) + binutils 2.28 (20170302)
+    * OpenMPI 2.1.1 (20170510)
+    * OpenBLAS 0.2.19 (20160901) (quite old...)
+    * FFTW 3.3.6(.pl2)
+  * TODO
+    * prepare PR
+    * test existing `foss/2017a` (& `foss/2016b`?) easyconfigs with proposed `foss/2017b`
 
 ##### Other
 
