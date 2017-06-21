@@ -27,18 +27,15 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed June 21st 2017, 5pm CET
-  * https://plus.google.com/events/c9ruvk8f4vtpuirlo04pmlg0ghc
-    * outlook to EasyBuild v3.3.0
-    * moving EasyBuild repositories to https://github.com/easybuilders organisation
-    * `2017b` toolchains
+* Wed July 5th 2017, 5pm CET
+  * https://plus.google.com/events/c88n8gcgqrrt8mchr9e0c9dph80
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed July 5th 2017, 5pm CET
 * Wed July 19th 2017 (?), 5pm CET
 * Wed Aug 2nd 2017 (?), 5pm CET
 * Wed Aug 16th 2017, 5pm CET
