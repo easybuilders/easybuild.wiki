@@ -91,7 +91,7 @@ Alphabetical list of attendees (7):
 ##### Other
 
 * near future: toolchain for new AMD systems
-  * Clang-based compiler (AOCC?) http://developer.amd.com/amd-optimizing-cc-compiler-aocc-technical-support/
+  * Clang-based compiler (AOCC?) http://developer.amd.com/tools-and-sdks/cpu-development/amd-aocc/
   * any test systems available for this?
 * also: Fortran compiler for Clang (beta), ARM Fortran compiler, ...
 * Alan: issues on OpenPOWER with `config.guess` and `config.sub`
