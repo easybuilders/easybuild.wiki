@@ -53,6 +53,7 @@ Alphabetical list of attendees (4):
 * PR to update docs: https://github.com/easybuilders/easybuild/pull/350
 * 8 maintainers now, spread across different repositories
 * see http://easybuild.readthedocs.io/en/develop/Maintainers.html (once docs PR is merged)
+* assigning write permissions via teams in github.com/easybuilders isn't working?!
 * TODO: figure out labels to organise issues/PRs better...
 
 ##### Host for next conf calls?
