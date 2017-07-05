@@ -1,4 +1,4 @@
-**replaced by http://easybuild.readthedocs.io/en/latest/Contributing.html**
+**REPLACED BY http://easybuild.readthedocs.io/en/latest/Contributing.html**
 ***
 
 
