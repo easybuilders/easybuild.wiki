@@ -1,3 +1,9 @@
+**replaced by http://easybuild.readthedocs.io/en/latest/Contributing.html**
+***
+
+
+
+
 **Note: this is a proposal, [feedback or suggestions](http://easybuild.readthedocs.org/en/latest/#getting-help) for improvement are much appreciated!**
 
 This is a policy to follow when issuing a pull request (PR) to the [easybuild-easyconfigs repository](https://github.com/hpcugent/easybuild-easyconfigs/pulls). It is intended to better structure the large amount of pull requests for easyconfig files, and help avoid duplicate work among contributors.
