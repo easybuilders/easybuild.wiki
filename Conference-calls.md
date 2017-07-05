@@ -27,27 +27,27 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed July 5th 2017, 5pm CET
-  * https://plus.google.com/events/c88n8gcgqrrt8mchr9e0c9dph80
-    * outlook to EasyBuild v3.3.1
-    * 2017b toolchains
-    * migration to github.com/easybuilders
-    * new team of EasyBuild maintainers
-    * host for next 2 conf calls?
+* Wed July 19th 2017, 5pm CEST (hosted by Damian @damianam)
+  * https://plus.google.com/events/cpof57ekded6ulvkt9vbh6i4tb4
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed July 19th 2017 (?), 5pm CET
-* Wed Aug 2nd 2017 (?), 5pm CET
-* Wed Aug 16th 2017, 5pm CET
+* Wed Aug 2nd 2017, 5pm CEST (hosted by Davide @vanzod)
+  * https://plus.google.com/events/c9ekgj5jfpkg5qo47rbp6q4fb0g
+* Wed Aug 16th 2017, 5pm CEST
+  * https://plus.google.com/events/crrvutfl9ifmnjb02v94d26g7qg
+* Wed Aug 30th 2017, 5pm CEST
+  * https://plus.google.com/events/cdn1pm82neeh70vpfcg24etvlig
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20170705]]
  * [[Conference call notes 20170621]]
  * [[Conference call notes 20170609]]
  * [[Conference call notes 20170522]]
