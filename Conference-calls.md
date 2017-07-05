@@ -33,7 +33,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * 2017b toolchains
     * migration to github.com/easybuilders
     * new team of EasyBuild maintainers
-    * host for next conf calls?
+    * host for next 2 conf calls?
     * Q&A
 
 #### Future EasyBuild conference calls
