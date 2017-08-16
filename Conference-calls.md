@@ -27,19 +27,24 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed July 19th 2017, 5pm CEST (hosted by Damian @damianam)
-  * https://plus.google.com/events/cpof57ekded6ulvkt9vbh6i4tb4
-    * (TBD)
+* Wed Aug 16th 2017, 5pm CEST
+  * https://plus.google.com/events/crrvutfl9ifmnjb02v94d26g7qg
+    * update on EasyBuild 3.4.0
+    * `intel/2017b` + `foss/2017b` toolchains
+      * still waiting on (non-buggy) OpenBLAS release for `foss/2017b`...
+    * new features (WIP)
+      * support for `eb --trace`
+        * https://github.com/easybuilders/easybuild-framework/pull/2286
+      * support for `eb --inject-checksums`
+        * https://github.com/easybuilders/easybuild-framework/pull/2285
+    * make SHA256 checksums required in easyconfig pull requests?
+      * https://github.com/easybuilders/easybuild-easyconfigs/pull/5005
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Aug 2nd 2017, 5pm CEST (hosted by Davide @vanzod)
-  * https://plus.google.com/events/c9ekgj5jfpkg5qo47rbp6q4fb0g
-* Wed Aug 16th 2017, 5pm CEST
-  * https://plus.google.com/events/crrvutfl9ifmnjb02v94d26g7qg
 * Wed Aug 30th 2017, 5pm CEST
   * https://plus.google.com/events/cdn1pm82neeh70vpfcg24etvlig
 
