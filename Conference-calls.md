@@ -29,8 +29,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * Wed Aug 16th 2017, 5pm CEST
   * https://plus.google.com/events/crrvutfl9ifmnjb02v94d26g7qg
-    * update on EasyBuild 3.4.0
-    * `intel/2017b` + `foss/2017b` toolchains
+    * update on upcoming EasyBuild 3.4.0
+    * update on intel/2017b + foss/2017b toolchainsupdate on EasyBuild 3.4.0
       * still waiting on (non-buggy) OpenBLAS release for `foss/2017b`...
     * new features (WIP)
       * support for `eb --trace`
