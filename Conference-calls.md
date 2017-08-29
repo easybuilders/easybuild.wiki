@@ -32,6 +32,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * agenda:
     * update on EasyBuild v3.4.0
     * ``2017b`` toolchains
+    * support for ``eb --trace`` (WIP PR at https://github.com/easybuilders/easybuild-framework/pull/2285)
     * Q&A
 
 #### Future EasyBuild conference calls
