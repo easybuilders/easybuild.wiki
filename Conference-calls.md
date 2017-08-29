@@ -29,6 +29,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * **Thu** Aug 31st 2017, 5pm CEST (note: rescheduled to **Thursday!**)
   * https://plus.google.com/events/cdn1pm82neeh70vpfcg24etvlig
+  * agenda:
+    * update on EasyBuild v3.4.0
+    * ``2017b`` toolchains
+    * Q&A
 
 #### Future EasyBuild conference calls
 
