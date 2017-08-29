@@ -27,7 +27,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Aug 30th 2017, 5pm CEST
+* **Thu** Aug 31st 2017, 5pm CEST (note: rescheduled to **Thursday!**)
   * https://plus.google.com/events/cdn1pm82neeh70vpfcg24etvlig
 
 #### Future EasyBuild conference calls
@@ -35,7 +35,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
 * Wed Sept 13th 2017
+  * https://plus.google.com/events/cubocbv6l8tg0tr9ecn235vp0r4
 * Wed Sept 27th 2017
+  * https://plus.google.com/events/c6grn2thsi658et394kqleliiv0
 
 ### Notes
 
