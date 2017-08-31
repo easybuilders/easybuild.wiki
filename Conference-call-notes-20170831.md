@@ -24,6 +24,7 @@ Alphabetical list of attendees (5):
 
 ##### EasyBuild v3.4.0
 
+* will hopefully be released sometime next week
 * support for --inject-checksums (merged into `develop`)
   * http://easybuild.readthedocs.io/en/develop/Writing_easyconfig_files.html#adding-or-replacing-checksums-using-inject-checksums
   * Pablo: enable automatically with --new-pr, but only if sources are there?
