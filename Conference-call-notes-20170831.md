@@ -76,7 +76,7 @@ Alphabetical list of attendees (5):
   * Bart: OpenFOAM basically always requires $LD_LIBRARY_PATH because of esoteric linking style (unless a lot of effort is put into it)
 
 * Bart: `depends_on` vs `load` supported by Lmod
-  * cfr. http://lmod.readthedocs.io/en/latest/098_dependent_modules.html?highlight=depends_on#depends-on-a
+  * cfr. http://lmod.readthedocs.io/en/latest/098_dependent_modules.html#depends-on-a
   * `depends_on` kind of fixes behaviour of `load`
   * could be done optionally via configuration setting
 
