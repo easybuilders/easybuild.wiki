@@ -88,7 +88,7 @@ Alphabetical list of attendees (5):
 
 * Alan: libtinfo split from ncurses @ dummy
   * Ubuntu 16.10 has libtinfo in OS, which should be shadowed in ncurses to avoid problems
-  * but, building ncurses using --with-termlib was created problems too
+  * but, building ncurses using `--with-termlib` was created problems too
     * see discussion at https://github.com/easybuilders/easybuild-easyconfigs/pull/3545#r132546663 + https://github.com/easybuilders/easybuild-easyblocks/pull/1088
   * fixed by symlinking libtinfo to libncurses https://github.com/easybuilders/easybuild-easyconfigs/pull/5067
   * should also be done for non-dummy ncurses?
