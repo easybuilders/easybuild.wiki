@@ -27,24 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* **Thu** Aug 31st 2017, 5pm CEST (note: rescheduled to **Thursday!**)
-  * https://plus.google.com/events/cdn1pm82neeh70vpfcg24etvlig
+* Wed Sept 13th 2017
+  * https://plus.google.com/events/cubocbv6l8tg0tr9ecn235vp0r4
   * agenda:
-    * update on EasyBuild v3.4.0
-    * ``2017b`` toolchains
-    * Python at `GCCcore`
-      * see discussions at:
-        * https://github.com/easybuilders/easybuild-easyconfigs/pull/4962
-        * https://github.com/easybuilders/easybuild-easyconfigs/pull/5072
-    * support for ``eb --trace`` (WIP PR at https://github.com/easybuilders/easybuild-framework/pull/2285)
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Sept 13th 2017
-  * https://plus.google.com/events/cubocbv6l8tg0tr9ecn235vp0r4
 * Wed Sept 27th 2017
   * https://plus.google.com/events/c6grn2thsi658et394kqleliiv0
 
