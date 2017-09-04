@@ -19,9 +19,9 @@ Alphabetical list of attendees (8):
 
 * report on EasyBuild-related activities @ SC16
 * agenda for EasyBuild User Meeting (Feb 8-10 2017 @ JSC)
-  * https://github.com/hpcugent/easybuild/wiki/2nd-EasyBuild-User-Meeting
+  * https://github.com/easybuilders/easybuild/wiki/2nd-EasyBuild-User-Meeting
 * RPATH support: known issues
-  * https://github.com/hpcugent/easybuild-framework/issues/1992
+  * https://github.com/easybuilders/easybuild-framework/issues/1992
 * Q&A
 
 #### Notes
@@ -29,7 +29,7 @@ Alphabetical list of attendees (8):
 ##### EasyBuild @ SC16
 
 * talk by Damian at HUST'16 workshop
-  * http://hpcugent.github.io/easybuild/files/eb-jsc-hust16.pdf
+  * http://easybuilders.github.io/easybuild/files/eb-jsc-hust16.pdf
   * focus on large use case, which was well received
   * Spack talk was more basic, less a 'real' use case
     * **edit**: to clarify, the above does *not* imply that we don't consider Spack a real use case, but rather that the Spack talk was more focused on the tool, not on how the tool is applied in a real production environment, as opposed to the EasyBuild talk which discussed an actual use case of deploying EasyBuild at a large HPC site (sorry Todd! ;))
@@ -50,7 +50,7 @@ Alphabetical list of attendees (8):
 
 ##### EasyBuild User Meeting
 
-* https://github.com/hpcugent/easybuild/wiki/2nd-EasyBuild-User-Meeting
+* https://github.com/easybuilders/easybuild/wiki/2nd-EasyBuild-User-Meeting
 * Feb 8-10 2017 @ Jülich Supercomputing Centre (Germany)
 * Damian: registration via indico, in the works
   * attendance is free, but registration is required to get security clearance
@@ -82,8 +82,8 @@ Alphabetical list of attendees (8):
 
 ##### RPATH support
 
-* https://github.com/hpcugent/easybuild-framework/issues/1992
-* limited 'fork bomb' when installing https://github.com/hpcugent/easybuild-framework/issues/2010
+* https://github.com/easybuilders/easybuild-framework/issues/1992
+* limited 'fork bomb' when installing https://github.com/easybuilders/easybuild-framework/issues/2010
 * opt-out option to avoid using RPATH for some easyconfigs?
   * in a fully automated way
   * support for a configure option to specify exceptions/site customisations
@@ -94,19 +94,19 @@ Alphabetical list of attendees (8):
 
 * Åke: infinite loop issue with Lmod & HMNS
   * will try to reproduce & open an issue
-* Markus: max loop count problem by robot, cfr. https://github.com/hpcugent/easybuild-easyconfigs/pull/3678
+* Markus: max loop count problem by robot, cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/3678
   * will try to reproduce & open an issue
 * Kenneth: EasyBuild v3.0.1 bugfix release, ETA mid next week
   * bug fixes w.r.t. RPATH support
-  * maybe also https://github.com/hpcugent/easybuild-framework/pull/2005 (needs more feedback)
+  * maybe also https://github.com/easybuilders/easybuild-framework/pull/2005 (needs more feedback)
   * some minor software updates
-* Markus: unclear why toolchain test is failing in https://github.com/hpcugent/easybuild-framework/pull/1974?
+* Markus: unclear why toolchain test is failing in https://github.com/easybuilders/easybuild-framework/pull/1974?
 * Åke: `--job` with GC3Pie
   * can we make 'eb' print a list of failed builds at the end?
   * workaround: check afterwards with -D (annoying when running multiple --job instances at the same time)
     * Damian: also copy back build logs for failed builds?
   * Markus: update on making GC3Pie cancel jobs if deps failed to install?
-    * https://github.com/hpcugent/easybuild-framework/issues/1441
+    * https://github.com/easybuilders/easybuild-framework/issues/1441
 * Pablo: include a trace of where dependencies come from in output of `--dry-run`
   * `--dep-graph` works, but more details text-only would be nice(r)
   * one way would be to include numbers for each entry + specify for all deps for which pkgs they are included as a dep

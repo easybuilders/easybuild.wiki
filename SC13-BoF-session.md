@@ -6,8 +6,8 @@ BoF details on SC'13 website @ [http://sc13.supercomputing.org/schedule/event_de
 
 #### Slides
 
- * [BoF slides](http://hpcugent.github.io/easybuild/files/SC13_BoF_Getting_Scientific_Software_Installed.pdf)
- * [Lmod lightning talk](http://hpcugent.github.io/easybuild/files/SC13_BoF_Lmod.pdf)
- * [HashDist lightning talk](http://hpcugent.github.io/easybuild/files/SC13_BoF_HashDist.pdf)
- * [EasyBuild lightning talk](http://hpcugent.github.io/easybuild/files/SC13_BoF_EasyBuild.pdf)
- * [results of show-of-hands part of the session that steered discussion](http://hpcugent.github.io/easybuild/files/SC13_BoF_show-of-hands-results.pdf)
+ * [BoF slides](http://easybuilders.github.io/easybuild/files/SC13_BoF_Getting_Scientific_Software_Installed.pdf)
+ * [Lmod lightning talk](http://easybuilders.github.io/easybuild/files/SC13_BoF_Lmod.pdf)
+ * [HashDist lightning talk](http://easybuilders.github.io/easybuild/files/SC13_BoF_HashDist.pdf)
+ * [EasyBuild lightning talk](http://easybuilders.github.io/easybuild/files/SC13_BoF_EasyBuild.pdf)
+ * [results of show-of-hands part of the session that steered discussion](http://easybuilders.github.io/easybuild/files/SC13_BoF_show-of-hands-results.pdf)

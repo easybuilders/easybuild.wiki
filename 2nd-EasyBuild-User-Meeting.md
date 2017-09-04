@@ -31,29 +31,29 @@ The hands-on sessions are intended for becoming more familiar with the practical
 #### Wednesday February 8th 2017
 
 * [10:00] Keynote: "Containers in HPC with Singularity". Michael Bauer, University of Michigan (US)
-  * Introduction to Singularity, see http://singularity.lbl.gov/ ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170208-1_Singularity.pdf) - [recording](https://www.youtube.com/watch?v=dzmr8pvcbmk))
-* [11:00] "EasyBuild: past, present & future". Kenneth Hoste, HPC-UGent (Belgium) ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170208-2_EasyBuild_past_present_future.pdf) - [recording](https://www.youtube.com/watch?v=Zczp0-YaPPI))
+  * Introduction to Singularity, see http://singularity.lbl.gov/ ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170208-1_Singularity.pdf) - [recording](https://www.youtube.com/watch?v=dzmr8pvcbmk))
+* [11:00] "EasyBuild: past, present & future". Kenneth Hoste, HPC-UGent (Belgium) ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170208-2_EasyBuild_past_present_future.pdf) - [recording](https://www.youtube.com/watch?v=Zczp0-YaPPI))
   * Update on recent developments + outlook into the (near) future
 * [12:00] Lunch break​
 * [12:45] Tour of JSC's facilities
-* [13:30] "EasyBuild vs The World of Shiny New Things". Robert Schmidt, OHRI (Canada) ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170208-3_software-curiosities.pdf) - [recording](https://www.youtube.com/watch?v=xHaZQH-xXbw))
+* [13:30] "EasyBuild vs The World of Shiny New Things". Robert Schmidt, OHRI (Canada) ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170208-3_software-curiosities.pdf) - [recording](https://www.youtube.com/watch?v=xHaZQH-xXbw))
   * Talk on how EasyBuild relates to containers (Docker, Singularity, rkt, ...), Nix, Spack, conda, ...
-* [14:30] "EasyBuild: A New Hope". Damian Alvarez, JSC (Germany) ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170208-4_EasyBuild_A_New_Hope) - [recording](https://www.youtube.com/watch?v=lg_RcLfzuxg))
+* [14:30] "EasyBuild: A New Hope". Damian Alvarez, JSC (Germany) ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170208-4_EasyBuild_A_New_Hope) - [recording](https://www.youtube.com/watch?v=lg_RcLfzuxg))
   * Update of EasyBuild at JSC, software management structure and recent improvements
 * [15:00] Coffee break
 * [15:20] Hackathon roundtable: Who works on what?
-* [16:00] Remote presentation: "Update on Lmod & XALT". Robert McLay, TACC (US) ([slides Lmod](http://hpcugent.github.io/easybuild/files/EUM17/20170208-5_Lmod.pdf) - [slides XALT](http://hpcugent.github.io/easybuild/files/EUM17/20170208-5_XALT.pdf) - [recording](https://www.youtube.com/watch?v=r4gH7cPt-UI))
+* [16:00] Remote presentation: "Update on Lmod & XALT". Robert McLay, TACC (US) ([slides Lmod](http://easybuilders.github.io/easybuild/files/EUM17/20170208-5_Lmod.pdf) - [slides XALT](http://easybuilders.github.io/easybuild/files/EUM17/20170208-5_XALT.pdf) - [recording](https://www.youtube.com/watch?v=r4gH7cPt-UI))
 
 #### Thursday February 9th 2017
 
 * [09:00] Tutorial: "Implementing easyblocks". Kenneth Hoste, HPC-UGent (Belgium) ([docs](http://easybuild.readthedocs.io/en/latest/Implementing-easyblocks.html) - [recording](https://www.youtube.com/watch?v=iDXsYP2PVJs))
-* [09:40] EasyBuild at NY UAD Center for Genomics and Systems Biology. Jillian Rowe ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-2_NYUAD-site-presentation.pdf) - [recording](https://www.youtube.com/watch?v=7bAbxvKEioE))
+* [09:40] EasyBuild at NY UAD Center for Genomics and Systems Biology. Jillian Rowe ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170209-2_NYUAD-site-presentation.pdf) - [recording](https://www.youtube.com/watch?v=7bAbxvKEioE))
 * [10:00] Coffee break
-* [10:20] EasyBuild at Francis Crick Institute. Adam Huffman ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-3_Francis-Crick-site-presentation.pdf) - [recording](https://www.youtube.com/watch?v=zgaMX93rReA))
-* [10:40] EasyBuild at CSCS (also covers EB@Cray). Luca Marsella ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-4_CSCS-site-presentation.pdf) - [recording](https://www.youtube.com/watch?v=aYP4Ibw1dhc))
+* [10:20] EasyBuild at Francis Crick Institute. Adam Huffman ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170209-3_Francis-Crick-site-presentation.pdf) - [recording](https://www.youtube.com/watch?v=zgaMX93rReA))
+* [10:40] EasyBuild at CSCS (also covers EB@Cray). Luca Marsella ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170209-4_CSCS-site-presentation.pdf) - [recording](https://www.youtube.com/watch?v=aYP4Ibw1dhc))
 * [11:00] Hands-on: Hackathon
 * [12:00] Lunch break
-* [13:00] Remote presentation: "Combining CVMFS, Nix, Lmod, and EasyBuild at Compute Canada". Bart Oldeman, Compute Canada ([slides](http://hpcugent.github.io/easybuild/files/EUM17/20170209-4_CVMFS-Nix-Lmod-EasyBuild-Compute-Canada.pdf) - [recording](https://www.youtube.com/watch?v=ldsXmIuowtc))
+* [13:00] Remote presentation: "Combining CVMFS, Nix, Lmod, and EasyBuild at Compute Canada". Bart Oldeman, Compute Canada ([slides](http://easybuilders.github.io/easybuild/files/EUM17/20170209-4_CVMFS-Nix-Lmod-EasyBuild-Compute-Canada.pdf) - [recording](https://www.youtube.com/watch?v=ldsXmIuowtc))
 * [14:00] Hands-on: Hackathon
 * [15:00] Coffee break
 * [15:20] Hands-on: Hackathon

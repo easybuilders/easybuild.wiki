@@ -6,8 +6,8 @@ BoF details on ISC'14 website @ [http://www.isc-events.com/isc14_ap/sessiondetai
 
 #### Slides
 
- * [BoF slides](http://hpcugent.github.io/easybuild/files/ISC14_BOF_Getting_Scientific_Software_Installed.pdf)
- * [HPC Advisory lightning talk](http://hpcugent.github.io/easybuild/files/ISC14_BOF_lightning_talk_HPC_Advisory_Council.pdf)
- * [Lmod lightning talk](http://hpcugent.github.io/easybuild/files/ISC14_BOF_lightning_talk_Lmod.pdf)
- * [EasyBuild lightning talk](http://hpcugent.github.io/easybuild/files/ISC14_BOF_lightning_talk_EasyBuild.pdf)
- * [results of show-of-hands part of the session that steered discussion](http://hpcugent.github.io/easybuild/files/ISC14_BoF_show-of-hands-results.pdf)
+ * [BoF slides](http://easybuilders.github.io/easybuild/files/ISC14_BOF_Getting_Scientific_Software_Installed.pdf)
+ * [HPC Advisory lightning talk](http://easybuilders.github.io/easybuild/files/ISC14_BOF_lightning_talk_HPC_Advisory_Council.pdf)
+ * [Lmod lightning talk](http://easybuilders.github.io/easybuild/files/ISC14_BOF_lightning_talk_Lmod.pdf)
+ * [EasyBuild lightning talk](http://easybuilders.github.io/easybuild/files/ISC14_BOF_lightning_talk_EasyBuild.pdf)
+ * [results of show-of-hands part of the session that steered discussion](http://easybuilders.github.io/easybuild/files/ISC14_BoF_show-of-hands-results.pdf)

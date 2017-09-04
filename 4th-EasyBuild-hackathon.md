@@ -36,12 +36,12 @@ We are thinking about setting up a way to allow people to remotely participate i
 ### Tuesday Oct 22nd 2013 (9am - 5pm)
  * [9.00am - 9.45am] **welcome, getting started**
   * [9.00am - 9.15am] setup for remote participation
-  * [9.15am - 9.30am] Welcome (Jens Wiegand) **([slides](http://hpcugent.github.io/easybuild/files/EasyBuild_hackathon_Cyprus_Oct13_welcome_LinkSCEEM.pdf))**
+  * [9.15am - 9.30am] Welcome (Jens Wiegand) **([slides](http://easybuilders.github.io/easybuild/files/EasyBuild_hackathon_Cyprus_Oct13_welcome_LinkSCEEM.pdf))**
   * [9.30am - 9.45am] round-table: introduce yourself
  * [9.45am - 11.30am] **presentations** on EasyBuild and UNITE
-  * [9.45am - 10.15am] Introduction to UNITE, current status and open issues (Dr. Bernd Mohr) **([slides](http://hpcugent.github.io/easybuild/files/EasyBuild_hackathon_Cyprus_Oct13_UNITE.pdf))**
-  * [10.15am - 11.00am] Introduction to EasyBuild (Kenneth Hoste) **([slides](http://hpcugent.github.io/easybuild/files/EasyBuild_introduction_hackathon-Cyprus-Oct13.pdf))** **(recorded presentation: [part 1](http://www.youtube.com/watch?v=bOeNsfLB2t4) - [part 2](http://www.youtube.com/watch?v=e7fyHtO8_qs))**
-  * [11.00am - 11.30am] EasyBuild status update (Kenneth Hoste) **([slides](http://hpcugent.github.io/easybuild/files/EasyBuild_status-update_hackathon-Cyprus-Oct13.pdf))** **([recorded presentation](http://www.youtube.com/watch?v=A140WvbqaNw))**
+  * [9.45am - 10.15am] Introduction to UNITE, current status and open issues (Dr. Bernd Mohr) **([slides](http://easybuilders.github.io/easybuild/files/EasyBuild_hackathon_Cyprus_Oct13_UNITE.pdf))**
+  * [10.15am - 11.00am] Introduction to EasyBuild (Kenneth Hoste) **([slides](http://easybuilders.github.io/easybuild/files/EasyBuild_introduction_hackathon-Cyprus-Oct13.pdf))** **(recorded presentation: [part 1](http://www.youtube.com/watch?v=bOeNsfLB2t4) - [part 2](http://www.youtube.com/watch?v=e7fyHtO8_qs))**
+  * [11.00am - 11.30am] EasyBuild status update (Kenneth Hoste) **([slides](http://easybuilders.github.io/easybuild/files/EasyBuild_status-update_hackathon-Cyprus-Oct13.pdf))** **([recorded presentation](http://www.youtube.com/watch?v=A140WvbqaNw))**
  * [11.45am - 1pm] explaining contribution workflow with `git`, tasks for EasyBuild hackathon
  * **[1pm - 2pm] lunch provided**
  * [2pm - 5pm] hands-on introductory EasyBuild sessions, getting the hackathon started
@@ -163,7 +163,7 @@ Cypriot time | potential remote attendees | notes
 
 ## Notes
 
- * [EasyBuild cheat sheet](http://hpcugent.github.io/easybuild/files/EasyBuild_cheatsheet_Oct13.pdf)
+ * [EasyBuild cheat sheet](http://easybuilders.github.io/easybuild/files/EasyBuild_cheatsheet_Oct13.pdf)
  * [Tuesday: presentations, discussions and first hands-on experiences](https://github.com/hpcugent/easybuild/wiki/4th-easybuild-hackathon---meeting-minutes-day-1)
  * [Wednesday: hackathon, discussions](https://github.com/hpcugent/easybuild/wiki/4th-easybuild-hackathon---meeting-minutes-day-2)
  * [Thursday: hackathon (continued), discussions](https://github.com/hpcugent/easybuild/wiki/4th-easybuild-hackathon---meeting-minutes-day-3)

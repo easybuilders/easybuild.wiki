@@ -1,4 +1,4 @@
-![EasyBuild hackathon @ CSCS](http://hpcugent.github.io/easybuild/files/EasyBuild-hackathon-CSCS_group-picture_20160325.jpg)
+![EasyBuild hackathon @ CSCS](http://easybuilders.github.io/easybuild/files/EasyBuild-hackathon-CSCS_group-picture_20160325.jpg)
 
 ### Basic Information
 

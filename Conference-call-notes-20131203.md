@@ -23,10 +23,10 @@ Alphabetical list of attendees (5):
 
 ##### EasyBuild @ SC13
 
-* BoF was very successful [slides](https://github.com/hpcugent/easybuild/wiki/SC13-BoF-session)
+* BoF was very successful [slides](https://github.com/easybuilders/easybuild/wiki/SC13-BoF-session)
  * ~75 attendees
  * first half: lightning talks on Lmod, `HashDist` & `EasyBuild` + questions
- * second half: show-of-hands via Socrative ([results](http://hpcugent.github.io/easybuild/files/SC13_BoF_show-of-hands-results.pdf))
+ * second half: show-of-hands via Socrative ([results](http://easybuilders.github.io/easybuild/files/SC13_BoF_show-of-hands-results.pdf))
 * possible future SPEC certification (AP Andy: follow-up)
 * pitched as a benchmarking framework, interest from people (Andy knows) at Google, UT Austin, Microsoft, DARPA
 * interest by Intel w.r.t. `Intel Cluster Ready` certification
@@ -51,7 +51,7 @@ Alphabetical list of attendees (5):
  * **strong focus on support for easyconfig format 2.0**
  * preparation for a possible EasyBuild tutorial at [HPCKP conference in Barcelona](http://hpckp.org/index.php/anual-meeting/hpckp14) Jan 13-14th 2014  (Jens): 'toy' toolchain including TinyCC compiler + default BLAS, maybe also C-only simple MPI library? (AP Kenneth, Fotis, Jordi)
  * preparation for EasyBuild hackathon / training event at Jülich Supercomputer Centre (JSC) in Jan/Feb'14 (Kenneth, Stijn?)
- * [HPC devroom at FOSDEM](hpcugent.github.io/easybuild/fosdem14.html) (Feb 2nd-3rd 2014)
+ * [HPC devroom at FOSDEM](easybuilders.github.io/easybuild/fosdem14.html) (Feb 2nd-3rd 2014)
  * completing fully featured support for custom module naming schemes
  * next: focus on support for site customizations
 
@@ -59,5 +59,5 @@ Alphabetical list of attendees (5):
 
 * Andreas: poor performance unless `--bind-to-core` mpirun is used with OpenMPI and MVAPICH2, should be default?
  * suggestion by Kenneth: look into `mympirun`, see https://github.com/hpcugent/vsc-mympirun
- * follow-up via https://github.com/hpcugent/easybuild-easyconfigs/issues/581
+ * follow-up via https://github.com/easybuilders/easybuild-easyconfigs/issues/581
 * Andreas: EasyBuild poster being presented at CSC'13 conference tomorrow (Dec 4th 2013), and at BBC'13 conference in Brussels by Fotis

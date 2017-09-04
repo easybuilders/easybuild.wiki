@@ -1,4 +1,4 @@
-![EasyBuild hackathon @ TACC](http://hpcugent.github.io/easybuild/files/EasyBuild-hackathon-TACC_group-picture_20151113.jpg)
+![EasyBuild hackathon @ TACC](http://easybuilders.github.io/easybuild/files/EasyBuild-hackathon-TACC_group-picture_20151113.jpg)
 
 ### Basic Information
 
