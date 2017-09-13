@@ -30,7 +30,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Sept 13th 2017
   * https://plus.google.com/events/cubocbv6l8tg0tr9ecn235vp0r4
   * agenda:
-    * (TBD)
+    * Python in GCCcore, to be used as build dependency
+    * feedback on --trace output
+    * labels for issues & pull requests
     * Q&A
 
 #### Future EasyBuild conference calls
