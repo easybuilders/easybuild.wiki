@@ -31,7 +31,8 @@ Alphabetical list of attendees (5):
   * relevant numpy issue: https://github.com/numpy/numpy/issues/8823
     * Intel `libm`, but only relevant for single-value variables (not for numpy arrays)
   * Bart: `python` provided via Nix
-    * Python packages made available via site-customise.py which modifies `sys.path` (vs `$PYTHONPATH`), to avoid issues with `virtualenv`
+    * Python packages made available via site-customise.py which modifies `sys.path` via `$EBPYTHONPREFIXES`
+     * alternate approach than using `$PYTHONPATH`, to avoid issues with `virtualenv`
   * also follow this approach in central repository?
     * Damian: yes, if there's a general policy to pull things down to the proper level
     * in EasyBuild v3.4.0: already a movement to pull things down to GCCcore, see easyconfigs that use GCCcore-6.4.0
