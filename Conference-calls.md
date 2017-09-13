@@ -27,20 +27,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Sept 13th 2017
-  * https://plus.google.com/events/cubocbv6l8tg0tr9ecn235vp0r4
+* Wed Sept 27th 2017
+  * https://plus.google.com/events/c6grn2thsi658et394kqleliiv0
   * agenda:
-    * Python in GCCcore, to be used as build dependency
-    * feedback on --trace output
-    * labels for issues & pull requests
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Sept 27th 2017
-  * https://plus.google.com/events/c6grn2thsi658et394kqleliiv0
+* Wed Oct 11th 2017
+* Wed Oct 25th 2017
 
 ### Notes
 
