@@ -33,7 +33,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * outlook to EasyBuild v3.4.1 or v3.5.0
       * bug fixes
       * minor enhancements incl. stable `--trace`, `--force-download`, `--ignore-checksums`
-    * how to handle changing checksums for tarballs downloaded from `github.com/.../.../archive`
+    * how to handle changing checksums for tarballs downloaded from `github.com/.../.../archive`?
       * cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/5151
       * known broken checksums fixed in https://github.com/easybuilders/easybuild-easyconfigs/pull/5162
     * Q&A
