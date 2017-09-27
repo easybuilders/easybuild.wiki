@@ -4,11 +4,11 @@ Notes on the **85th** EasyBuild conference call, Wednesday September 13th 2017 (
 
 #### Attendees
 
-Alphabetical list of attendees (5):
+Alphabetical list of attendees (4):
 
 * Damian Alvarez (JSC, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Davide Vanzo 
+* Davide Vanzo (Vanderbilt University)
 * Bart Oldeman (McGill University, Canada)
 
 #### Agenda
