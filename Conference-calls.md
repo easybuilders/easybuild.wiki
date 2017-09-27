@@ -27,23 +27,19 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Sept 27th 2017
-  * https://plus.google.com/events/c6grn2thsi658et394kqleliiv0
+* Wed Oct 11th 2017
+  * https://plus.google.com/events/c28h4u63qdhlk0pol10k67qt8ig
   * agenda:
-    * outlook to EasyBuild v3.4.1 or v3.5.0
-      * bug fixes
-      * minor enhancements incl. stable `--trace`, `--force-download`, `--ignore-checksums`
-    * how to handle changing checksums for tarballs downloaded from `github.com/.../.../archive`?
-      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/5151
-      * known broken checksums fixed in https://github.com/easybuilders/easybuild-easyconfigs/pull/5162
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Oct 11th 2017
-* Wed Oct 25th 2017
+* Wed Oct 25th 2017: https://plus.google.com/events/cq2o0il9k0rle35ih64k3cg38s8
+* Wed Nov 8th 2017: https://plus.google.com/events/ch00gknjq6eua2jpltts65m2r34
+* Wed Nov 22nd 2017: https://plus.google.com/events/cp4ohfs3qj8qlqmnioapmi4kcgs
 
 ### Notes
 
