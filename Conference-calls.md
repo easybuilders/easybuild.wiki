@@ -30,7 +30,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Oct 11th 2017
   * https://plus.google.com/events/c28h4u63qdhlk0pol10k67qt8ig
   * agenda:
-    * (TBD)
+    * update on next EasyBuild release
+    * (Damian) enabling vectorization in GCC
+    * (Damian) override architecture flags in easyconfig files
     * Q&A
 
 #### Future EasyBuild conference calls
