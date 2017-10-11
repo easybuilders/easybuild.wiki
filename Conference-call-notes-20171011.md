@@ -1,4 +1,4 @@
-> (back to [[Conference calls]])
+(back to [[Conference calls]])
 
 Notes on the **87th** EasyBuild conference call, Wednesday October 11th 2017 (5pm - 5.30pm CEST)
 
