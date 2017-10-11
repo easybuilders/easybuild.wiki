@@ -26,6 +26,7 @@ Alphabetical list of attendees (6):
 ##### Outlook to next EasyBuild release
 
 * ETA: EasyBuild v3.4.1 by mid next week
+* only a couple of minor things to be taken care of
   * framework done: https://github.com/easybuilders/easybuild-framework/milestone/51
   * easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/43
   * easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/46
