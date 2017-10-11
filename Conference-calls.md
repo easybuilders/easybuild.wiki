@@ -27,19 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Oct 11th 2017
-  * https://plus.google.com/events/c28h4u63qdhlk0pol10k67qt8ig
+* Wed Oct 25th 2017
+  * https://plus.google.com/events/cq2o0il9k0rle35ih64k3cg38s8
   * agenda:
-    * update on next EasyBuild release
-    * (Damian) enabling vectorization in GCC
-    * (Damian) override architecture flags in easyconfig files
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Oct 25th 2017: https://plus.google.com/events/cq2o0il9k0rle35ih64k3cg38s8
 * Wed Nov 8th 2017: https://plus.google.com/events/ch00gknjq6eua2jpltts65m2r34
 * Wed Nov 22nd 2017: https://plus.google.com/events/cp4ohfs3qj8qlqmnioapmi4kcgs
 
@@ -47,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20171011]]
  * [[Conference call notes 20170927]]
  * [[Conference call notes 20170913]]
  * [[Conference call notes 20170831]]
