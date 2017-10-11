@@ -79,6 +79,14 @@ Alphabetical list of attendees (6):
   * changes between versions...
   * self-picked tags like 'sandybridge' may be sufficient?
   * Davide: interesting in good ways to 'tag' architectures
+  * code provided by Fotis:
+
+    CPU_FLAGS_LIST="lm sse sse4_2 f16c avx avx2 avx512 avx512f avx512dq avx512cd avx512bw avx512vl eagerfpu epb ida epb fma" 
+    ## expand as needed
+    cpuflags="$(grep ^flags /proc/cpuinfo |uniq|cut -d: -f2-|xargs -n1|sort|comm -1 -2 - <(echo $CPU_FLAGS_LIST|xargs -n1|sort)|xargs|sed 's/ /:/g;s/$/:/g;s/^/:/g')"
+    march="$(gcc -march=native -Q --help=target | awk 'BEGIN { march="NA" } ; /^\ *-march= / { march=$2 } END { print march }')" ## changes among GCC/4.8 vs 4.9
+    unset CPU_FLAGS_LIST
+
 * Markus: anyone working on supporting the Clang Fortran compiler?
    * not really, other than briefly looking at it...
    * https://github.com/flang-compiler/flang
