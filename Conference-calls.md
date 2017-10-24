@@ -30,7 +30,13 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Oct 25th 2017
   * https://plus.google.com/events/cq2o0il9k0rle35ih64k3cg38s8
   * agenda:
-    * (TBD)
+    * Åke's PR to support use of an environment variable together with --subdir-user-modules
+      * https://github.com/easybuilders/easybuild-framework/pull/2330
+    * Miguel's PR to add support for --preview-pr
+      * https://github.com/easybuilders/easybuild-framework/pull/2331
+    * EasyBuild/Singularity integration
+      * first step would be to let EasyBuild generate a Singularity `.def` file that can be used to create a Singularity image with
+      * cfr. https://github.com/easybuilders/easybuild-framework/pull/2332
     * Q&A
 
 #### Future EasyBuild conference calls
