@@ -20,7 +20,6 @@ Alphabetical list of attendees (8):
 
 * Åke's PR to support use of an environment variable together with --subdir-user-modules
 * Miguel's PR to add support for --preview-pr
-  * https://github.com/easybuilders/easybuild-framework/pull/2331
 * EasyBuild/Singularity integration
   * first step would be to let EasyBuild generate a Singularity .def file that can be used to create a Singularity image with
   * cfr. https://github.com/easybuilders/easybuild-framework/pull/2332
@@ -44,6 +43,13 @@ Alphabetical list of attendees (8):
 * in configuration file: ``subdir-user-modules = Public/easybuild/modules/${SYSTEM_ARCH}``
   * we may also support use of environment variables that *are* resolved in EasyBuild configuration files
   * would require escaping of `${SYSTEM_ARCH}` to maybe `$${SYSTEM_ARCH}`?
+
+##### Support for --preview-pr
+
+* great idea by Miguel, cfr. https://github.com/easybuilders/easybuild-framework/pull/2331
+* equivalent to --review-pr, but for PRs that haven't been opened yet
+  * cfr. docs @ http://easybuild.readthedocs.io/en/latest/Contributing.html#contributing-review-process-review-pr
+  * demo for --review-pr @ http://easybuild.readthedocs.io/en/latest/demos/review_pr.html#demo-review-pr
 
 ##### EasyBuild/Singularity integration
 
