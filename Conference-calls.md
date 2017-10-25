@@ -27,29 +27,23 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Oct 25th 2017
-  * https://plus.google.com/events/cq2o0il9k0rle35ih64k3cg38s8
+* Wed Nov 8th 2017
+  * https://plus.google.com/events/ch00gknjq6eua2jpltts65m2r34
   * agenda:
-    * Åke's PR to support use of an environment variable together with --subdir-user-modules
-      * https://github.com/easybuilders/easybuild-framework/pull/2330
-    * Miguel's PR to add support for --preview-pr
-      * https://github.com/easybuilders/easybuild-framework/pull/2331
-    * EasyBuild/Singularity integration
-      * first step would be to let EasyBuild generate a Singularity `.def` file that can be used to create a Singularity image with
-      * cfr. https://github.com/easybuilders/easybuild-framework/pull/2332
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Nov 8th 2017: https://plus.google.com/events/ch00gknjq6eua2jpltts65m2r34
 * Wed Nov 22nd 2017: https://plus.google.com/events/cp4ohfs3qj8qlqmnioapmi4kcgs
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20171025]]
  * [[Conference call notes 20171011]]
  * [[Conference call notes 20170927]]
  * [[Conference call notes 20170913]]
