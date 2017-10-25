@@ -80,6 +80,7 @@ Alphabetical list of attendees (8):
     * sanity check could be done based on detected host architecture vs location of where software was installed
       * could signal incompatibility between system on which image was built and host,
         to warn about potential crash or loss of performance
+      * cfr. https://bitbucket.org/hpcnow/snow-tools/src/886787f00679bcfd76de4a5d61ca4ac2bcd6cc67/etc/cpu-id-map.conf?at=master&fileviewer=file-view-default, https://bitbucket.org/hpcnow/snow-tools/src/886787f00679bcfd76de4a5d61ca4ac2bcd6cc67/bin/easybuild-source.sh?at=master&fileviewer=file-view-default
 
 ##### Other
 
