@@ -30,7 +30,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Nov 8th 2017
   * https://plus.google.com/events/ch00gknjq6eua2jpltts65m2r34
   * agenda:
-    * (TBD)
+    * outlook to next EasyBuild release (v3.4.2 or v3.5.0)
+    * update on labels for issues & pull requests
+    * discussion on more flexibility for dependency versions
+      * cfr. discussion in https://github.com/easybuilders/easybuild-easyconfigs/pull/5203
     * Q&A
 
 #### Future EasyBuild conference calls
