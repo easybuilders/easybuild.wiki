@@ -27,25 +27,26 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Nov 8th 2017
-  * https://plus.google.com/events/ch00gknjq6eua2jpltts65m2r34
+* Wed Nov 22nd 2017
+  * https://plus.google.com/events/cp4ohfs3qj8qlqmnioapmi4kcgs
   * agenda:
-    * outlook to next EasyBuild release (v3.4.2 or v3.5.0)
-    * update on labels for issues & pull requests
-    * discussion on more flexibility for dependency versions
-      * cfr. discussion in https://github.com/easybuilders/easybuild-easyconfigs/pull/5203
+    * report on EasyBuild activity at SC17
+    * ...
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Nov 22nd 2017: https://plus.google.com/events/cp4ohfs3qj8qlqmnioapmi4kcgs
+* Wed Dec 6th 2017
+* Wed Dec 20th 2017
+* Wed Jan 3rd 2018
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20171108]]
  * [[Conference call notes 20171025]]
  * [[Conference call notes 20171011]]
  * [[Conference call notes 20170927]]
