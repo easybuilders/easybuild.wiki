@@ -13,7 +13,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 ### Practical information
 
 * event page: (coming soon)
-* **date**: Tue-Thu Jan 30th - Feb 1st 2018
+* **date**: Tue Jan 30th - Thu Feb 1st 2018
   * week *before* FOSDEM'18 in Brussels (Belgium), see https://fosdem.org/2018
   * see also HPC devroom at FOSDEM'18: https://hpc-bigdata-fosdem18.github.io
 * **venue**: SURFsara - Amsterdam, Netherlands
