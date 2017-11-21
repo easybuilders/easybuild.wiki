@@ -31,7 +31,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * https://plus.google.com/events/cp4ohfs3qj8qlqmnioapmi4kcgs
   * agenda:
     * report on EasyBuild activity at SC17
-    * ...
+    * outlook to EasyBuild v3.5.0
+    * discussion on (optionally) including `glibc` in toolchains
+      * workaround for future occurrences of RHEL vs Intel compilers issues?
     * Q&A
 
 #### Future EasyBuild conference calls
