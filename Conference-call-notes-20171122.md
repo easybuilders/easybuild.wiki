@@ -75,6 +75,7 @@ Alphabetical list of attendees (5):
   * less of an issue compared to system `glibc`, which is used for everything incl. stuff run as root
   * `glibc` used in toolchain & for scientific software is only used in 'user land'
 * is this going to be a problem in the future, are we solving a problem that won't happen again?
+* in any case, inclusion of `glibc` provided through EasyBuild should be made optional through configuration option?
 * compatibility of glibc in toolchain with Linux kernel on updates?
 * feedback from ComputeCanada who are using own glibc via Nix layer
 * Fotis: GNU Guix does a trick with including placeholder paths that are patched later...
