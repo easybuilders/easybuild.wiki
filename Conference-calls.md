@@ -38,7 +38,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
 * Wed Dec 20th 2017
+  * https://plus.google.com/events/coquueir7gbh0v3r7ntdbvfa7d8
 * Wed Jan 3rd 2018
+  * https://plus.google.com/events/cj3v6gtupe47qdf1uk6g11lqa5g
 
 ### Notes
 
