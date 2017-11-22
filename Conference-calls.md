@@ -27,20 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Nov 22nd 2017
-  * https://plus.google.com/events/cp4ohfs3qj8qlqmnioapmi4kcgs
+* Wed Dec 6th 2017
+  * -
   * agenda:
-    * report on EasyBuild activity at SC17
-    * outlook to EasyBuild v3.5.0
-    * discussion on (optionally) including `glibc` in toolchains
-      * workaround for future occurrences of RHEL vs Intel compilers issues?
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Dec 6th 2017
 * Wed Dec 20th 2017
 * Wed Jan 3rd 2018
 
@@ -48,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20171122]]
  * [[Conference call notes 20171108]]
  * [[Conference call notes 20171025]]
  * [[Conference call notes 20171011]]
