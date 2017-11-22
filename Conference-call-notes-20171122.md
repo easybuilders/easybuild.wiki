@@ -7,9 +7,9 @@ Notes on the **90th** EasyBuild conference call, Wednesday November 22nd 2017 (5
 Alphabetical list of attendees (5):
 
 * Damian Alvarez (JSC, Germany)
-* Markus Geimer (JSC, Germany)
 * Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Alan O'Cais (JSC, Germany)
 * Davide Vanzo (Vanderbilt University, USA)
 
 
@@ -74,8 +74,11 @@ Alphabetical list of attendees (5):
 * Damian: what about security aspects of this?
   * less of an issue compared to system `glibc`, which is used for everything incl. stuff run as root
   * `glibc` used in toolchain & for scientific software is only used in 'user land'
-* is this going to be a problem in the future, are we solving a problem that won't happen again?
+* Damian: is this going to be a problem in the future, are we solving a problem that won't happen again?
 * in any case, inclusion of `glibc` provided through EasyBuild should be made optional through configuration option?
+* should use RPATH for glibc libraries
+  * helps (a little bit) with security concerns
+  * avoids breaking system tools like `cp` & co
 * compatibility of glibc in toolchain with Linux kernel on updates?
 * feedback from ComputeCanada who are using own glibc via Nix layer
 * Fotis: GNU Guix does a trick with including placeholder paths that are patched later...
