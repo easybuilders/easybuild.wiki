@@ -20,7 +20,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * see https://www.surf.nl/en/about-surf/contact/directions-to-surfsara/index.html
   * hotel recommendations: (coming soon)
 * attendance is *free of charge*, but **registration is required** to get security clearance
-    * register via (coming soon)
+    * **register via https://tiny.cc/eum18**
+    * _if you don't have access to the `eduroam` wireless network, make sure you request a guest account!_
 * questions? contact kenneth.hoste@ugent.be
 
 ### Agenda
