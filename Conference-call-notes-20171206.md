@@ -103,5 +103,6 @@ Alphabetical list of attendees (8):
 
 ##### Other topics
 
+* issues with registration page for EasyBuild User Meeting in Amsterdam?
 * support for filtering dependencies based on version to be followed up in the issue
   * see https://github.com/easybuilders/easybuild-framework/issues/2351
