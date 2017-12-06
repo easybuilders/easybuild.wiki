@@ -33,6 +33,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * outlook to EasyBuild v3.5.0
       * recent changes in develop + overview of remaining PRs planned for v3.5.0
     * discussion on providing Python bindings for multiple Python versions in a single installation (Maxime, Compute Canada)
+    * early look at options for `2018a` common toolchains
     * Q&A
 
 #### Future EasyBuild conference calls
