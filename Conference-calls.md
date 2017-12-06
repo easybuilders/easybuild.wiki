@@ -30,7 +30,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Dec 6th 2017
   * https://plus.google.com/events/ccvvqp1l48ic4923m7qco0m3t1k
   * agenda:
-    * (TBD)
+    * outlook to EasyBuild v3.5.0
+      * recent changes in develop + overview of remaining PRs planned for v3.5.0
+    * discussion on providing Python bindings for multiple Python versions in a single installation (Maxime, Compute Canada)
     * Q&A
 
 #### Future EasyBuild conference calls
