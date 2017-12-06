@@ -27,21 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Dec 6th 2017
-  * https://plus.google.com/events/ccvvqp1l48ic4923m7qco0m3t1k
+* Wed Dec 20th 2017
+  * https://plus.google.com/events/coquueir7gbh0v3r7ntdbvfa7d8
   * agenda:
-    * outlook to EasyBuild v3.5.0
-      * recent changes in develop + overview of remaining PRs planned for v3.5.0
-    * discussion on providing Python bindings for multiple Python versions in a single installation (Maxime, Compute Canada)
-    * early look at options for `2018a` common toolchains
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Dec 20th 2017
-  * https://plus.google.com/events/coquueir7gbh0v3r7ntdbvfa7d8
 * Wed Jan 3rd 2018
   * https://plus.google.com/events/cj3v6gtupe47qdf1uk6g11lqa5g
 
@@ -49,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20171206]]
  * [[Conference call notes 20171122]]
  * [[Conference call notes 20171108]]
  * [[Conference call notes 20171025]]
