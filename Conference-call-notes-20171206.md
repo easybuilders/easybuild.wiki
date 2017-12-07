@@ -6,7 +6,7 @@ Notes on the **91st** EasyBuild conference call, Wednesday December 6th 2017 (5p
 
 Alphabetical list of attendees (8):
 
-* Damian Alvarez (JSC, Germany) + guest (CESGA)
+* Damian Alvarez (JSC, Germany) + guest Aurelio Rodriguez (CESGA)
 * Maxime Boissonneault (McGill University, Canada)
 * Fotis Georgatos (Illumina, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
