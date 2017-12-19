@@ -41,7 +41,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * ...
   * ...
 * [2.00pm-4.00pm] hands-on session
-* [4.30pm-5.00pm] *((remote) talk on Spack?)* **[to be confirmed]**
+* [5.00pm-5.30pm] **Spack** *(Todd Gamblin, LLNL) [remote]*
 
 #### Wednesday January 31st 2018
 
