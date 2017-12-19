@@ -27,19 +27,47 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Agenda
 
-**all times a Central European Time (CET)**
+(all times a Central European Time (CET))
+
+**Note: preliminary agenda, subject to change!** 
 
 #### Tuesday January 30th 2018
 
 * [10am] **EasyBuild: past present & future** *(Kenneth Hoste, HPC-UGent)*
+* [11am] **Modules v4** *(Xavier Delaruelle, CEA.fr)*
+* [12-1pm] *(lunch)*
+* [1pm-2pm] **site presentations** (15m each + time for Q&A)
+  * SurfSARA *(John Donners)*
+  * ...
+  * ...
+* [2pm-4pm] hands-on session
+* [4.30pm-5pm] *((remote) talk on Spack?)* **[to be confirmed]**
 
 #### Wednesday January 31st 2018
 
-* (coming soon)
+* [9am] **Nix as HPC package management system** *(Valentin Reis, Bruno Bzeznik)*
+* [9.30am] **EasyBuild + Nix + CVMFS @ ComputeCanada** *(Bart Oldeman, ComputeCanada)*
+* [10am] *(talk on Singularity?)* **[to be confirmed]**
+* [10.30am-12] hands-on session
+* [12-1pm] *(lunch)*
+* [1pm-2pm] **site presentations** (15m each + time for Q&A)
+  * ...
+  * ...
+  * ...
+* [2pm-4.30pm] hands-on session
+* [4.30pm-5pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]*
 
 #### Thursday February 1st 2018
 
-* (coming soon)
+* [9am] **Guix@HPC** *(Ricardo Wurmus)*
+* [9.30am] **Guix for complex software environments** *(Pjotr Prins)*
+* [10am-12] hands-on session
+* [12-1pm] *(lunch)*
+* [1pm-2pm] **site presentations** (15m each + time for Q&A)
+  * ...
+  * ...
+  * ...
+* [2pm-5pm] hands-on session
 
 ### Attendees
 
