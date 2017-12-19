@@ -29,7 +29,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 (all times a Central European Time (CET))
 
-**Note: preliminary agenda, subject to change!** 
+***Note: preliminary agenda, subject to change!*** 
 
 #### Tuesday January 30th 2018
 
