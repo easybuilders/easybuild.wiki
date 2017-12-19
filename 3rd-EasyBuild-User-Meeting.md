@@ -33,8 +33,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Tuesday January 30th 2018
 
-* [10am] **EasyBuild: past present & future** *(Kenneth Hoste, HPC-UGent)*
-* [11am] **Modules v4** *(Xavier Delaruelle, CEA.fr)*
+* [10am-11.30am] **EasyBuild: past present & future** *(Kenneth Hoste, HPC-UGent)*
+* [11.30am-12] **Modules v4** *(Xavier Delaruelle, CEA.fr)*
 * [12-1pm] *(lunch)*
 * [1pm-2pm] **site presentations** (15m each + time for Q&A)
   * SurfSARA *(John Donners)*
@@ -45,9 +45,9 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Wednesday January 31st 2018
 
-* [9am] **Nix as HPC package management system** *(Valentin Reis, Bruno Bzeznik)*
-* [9.30am] **EasyBuild + Nix + CVMFS @ ComputeCanada** *(Bart Oldeman, ComputeCanada)*
-* [10am] *(talk on Singularity?)* **[to be confirmed]**
+* [9am-9.30am] **Nix as HPC package management system** *(Valentin Reis, Bruno Bzeznik)*
+* [9.30am-10am] **EasyBuild + Nix + CVMFS @ ComputeCanada** *(Bart Oldeman, ComputeCanada)*
+* [10am-10.30am] *(talk on Singularity?)* **[to be confirmed]**
 * [10.30am-12] hands-on session
 * [12-1pm] *(lunch)*
 * [1pm-2pm] **site presentations** (15m each + time for Q&A)
@@ -59,8 +59,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Thursday February 1st 2018
 
-* [9am] **Guix@HPC** *(Ricardo Wurmus)*
-* [9.30am] **Guix for complex software environments** *(Pjotr Prins)*
+* [9am-9.30am] **Guix@HPC** *(Ricardo Wurmus)*
+* [9.30am-10am] **Guix for complex software environments** *(Pjotr Prins)*
 * [10am-12] hands-on session
 * [12-1pm] *(lunch)*
 * [1pm-2pm] **site presentations** (15m each + time for Q&A)
