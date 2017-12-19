@@ -31,7 +31,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Tuesday January 30th 2018
 
-* (coming soon)
+* [10am] **EasyBuild: past present & future** *(Kenneth Hoste, HPC-UGent)*
 
 #### Wednesday January 31st 2018
 
