@@ -55,7 +55,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * ...
   * ...
 * [2.00pm-4.30pm] hands-on session
-* [4.30pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]*
+* [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]*
 
 #### Thursday February 1st 2018
 
