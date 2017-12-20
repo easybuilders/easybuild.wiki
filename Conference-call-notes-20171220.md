@@ -27,7 +27,7 @@ Alphabetical list of attendees (5):
 * https://github.com/easybuilders/easybuild/wiki/3rd-EasyBuild-User-Meeting#agenda
 * open slots for site presentations
 * Alan: talk on uDocker rather than Singularity?
-  * https://www.hpcwire.com/2017/12/18/researchers-advance-user-level-container-solution-hpc/
+  * cfr. https://www.hpcwire.com/2017/12/18/researchers-advance-user-level-container-solution-hpc/
 
 ##### 2018a common toolchains
 
