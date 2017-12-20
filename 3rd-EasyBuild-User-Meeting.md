@@ -12,7 +12,6 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Practical information
 
-* event page: (coming soon)
 * **date**: Tue Jan 30th - Thu Feb 1st 2018
   * week *before* FOSDEM'18 in Brussels (Belgium), see https://fosdem.org/2018
   * see also HPC devroom at FOSDEM'18: https://fosdem.org/2018/schedule/track/hpc,_big_data,_and_data_science
@@ -40,7 +39,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * SurfSARA *(John Donners)*
   * ...
   * ...
-* [2.00pm-4.00pm] hands-on session
+* [2.00pm-5.00pm] hands-on session
 * [5.00pm-5.30pm] **Recent developments in Spack** *(Todd Gamblin, LLNL) [remote]*
 
 #### Wednesday January 31st 2018
@@ -54,7 +53,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * ...
   * ...
   * ...
-* [2.00pm-4.30pm] hands-on session
+* [2.00pm-4.00pm] hands-on session
 * [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]*
 
 #### Thursday February 1st 2018
