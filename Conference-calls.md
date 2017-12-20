@@ -27,25 +27,20 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Dec 20th 2017
-  * https://plus.google.com/events/coquueir7gbh0v3r7ntdbvfa7d8
+* Wed Jan 3rd 2018
+  * https://plus.google.com/events/cj3v6gtupe47qdf1uk6g11lqa5g
   * agenda:
-    * 2018a update of common toolchains
-    * discussion requirements & possible syntax for version ranges, relevant for:
-      * more flexible dependency specifications in easyconfig files
-        * cfr. https://github.com/easybuilders/easybuild-framework/issues/746
-      * guards on software version in easyconfig format v2
-        * cfr. https://github.com/easybuilders/easybuild-framework/blob/master/test/framework/easyconfigs/v2.0/toy-with-sections.eb
-      * enhanced --filter-deps
-        * cfr. https://github.com/easybuilders/easybuild-framework/issues/2351
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Jan 3rd 2018
-  * https://plus.google.com/events/cj3v6gtupe47qdf1uk6g11lqa5g
+* Wed Jan 17th 2018
+* (Wed Jan 31st 2018, cancelled due to EasyBuild User Meeting)
+* Feb 14th 2018
+* Feb 28th 2018
 
 ### Notes
 
