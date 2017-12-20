@@ -30,7 +30,15 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Dec 20th 2017
   * https://plus.google.com/events/coquueir7gbh0v3r7ntdbvfa7d8
   * agenda:
-    * (TBD)
+    * 2018a update of common toolchains
+    * discussion on syntax for version ranges, relevant for:
+      * more flexible dependency specifications in easyconfig files
+        * cfr. https://github.com/easybuilders/easybuild-framework/issues/746
+      * guards on software version in easyconfig format v2
+        * cfr. https://github.com/easybuilders/easybuild-framework/blob/master/test/framework/easyconfigs/v2.0/toy-with-sections.eb
+      * enhanced --filter-deps
+        * cfr. https://github.com/easybuilders/easybuild-framework/issues/2351
+* Q&A
     * Q&A
 
 #### Future EasyBuild conference calls
