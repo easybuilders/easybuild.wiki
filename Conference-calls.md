@@ -38,7 +38,6 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
         * cfr. https://github.com/easybuilders/easybuild-framework/blob/master/test/framework/easyconfigs/v2.0/toy-with-sections.eb
       * enhanced --filter-deps
         * cfr. https://github.com/easybuilders/easybuild-framework/issues/2351
-* Q&A
     * Q&A
 
 #### Future EasyBuild conference calls
