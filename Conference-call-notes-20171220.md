@@ -18,6 +18,8 @@ Alphabetical list of attendees (8):
 
 #### Agenda
 
+* agenda EasyBuild User Meeting
+  * https://github.com/easybuilders/easybuild/wiki/3rd-EasyBuild-User-Meeting#agenda
 * 2018a update of common toolchains
 * discussion requirements & possible syntax for version ranges, relevant for:
   * more flexible dependency specifications in easyconfig files
