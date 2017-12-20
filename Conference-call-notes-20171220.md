@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **92nd** EasyBuild conference call, Wednesday December 20th 2017 (5pm - 6pm CEST)
+Notes on the **92nd** EasyBuild conference call, Wednesday December 20th 2017 (5pm - 5.30pm CEST)
 
 #### Attendees
 
