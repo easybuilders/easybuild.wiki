@@ -31,7 +31,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * https://plus.google.com/events/coquueir7gbh0v3r7ntdbvfa7d8
   * agenda:
     * 2018a update of common toolchains
-    * discussion on syntax for version ranges, relevant for:
+    * discussion requirements & possible syntax for version ranges, relevant for:
       * more flexible dependency specifications in easyconfig files
         * cfr. https://github.com/easybuilders/easybuild-framework/issues/746
       * guards on software version in easyconfig format v2
