@@ -58,13 +58,13 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Thursday February 1st 2018
 
-* [9.00am-12.00] hands-on session
+* [9.00am-10.00am] **site presentations** (15m each + time for Q&A)
+  * ...
+  * ...
+  * ...
+* [10.00am-12.00] hands-on session
 * [12.00-1.00pm] *(lunch)*
-* [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
-  * ...
-  * ...
-  * ...
-
+* [1.00pm-2.00pm] hands-on session
 * [2.00pm-2.30pm] **Guix@HPC** *(Ricardo Wurmus)*
 * [2.30pm-3.00pm] **Guix for complex software environments** *(Pjotr Prins)*
 * [3.00pm-5.00pm] hands-on session
