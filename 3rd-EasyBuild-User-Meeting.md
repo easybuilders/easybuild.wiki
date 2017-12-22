@@ -20,6 +20,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * hotel recommendations: (coming soon)
 * attendance is *free of charge*, but **registration is required** for practical purposes
     * **register via https://tiny.cc/eum18**
+    * **registration will be closed Wed Jan 24th 2018**
     * _if you don't have access to the `eduroam` wireless network, make sure you request a guest account!_
     * provide your full name as stated on your passport if you'd like to join the data centre tour
 * questions? contact kenneth.hoste@ugent.be and/or john.donners@surfsara.nl
