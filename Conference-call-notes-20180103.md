@@ -26,6 +26,16 @@ Alphabetical list of attendees (5):
 
 ##### Outlook to EasyBuild v3.5.1
 
+* ETA: mid January 2018
+* framework (https://github.com/easybuilders/easybuild-framework/milestone/52)
+  * no changes worth mentioned merged yet compared to v3.5.0
+  * planned to go in for v3.5.1:
+    * support for Modules v4 (https://github.com/easybuilders/easybuild-framework/pull/2365)
+    * maybe some additional (very minor) bug fixes
+* easyblocks (https://github.com/easybuilders/easybuild-easyblocks/milestone/44)
+  * 
+* easyconfigs (https://github.com/easybuilders/easybuild-easyconfigs/milestone/47)
+
 ##### 2018a toolchains
 
 * `foss/2018a` and `intel/2018a` toolchain definitions
