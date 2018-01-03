@@ -93,6 +93,10 @@ Alphabetical list of attendees (8):
   * should start with `vsc-base`, cfr. https://github.com/hpcugent/vsc-base/pull/142
   * less easy to have Py2/Py3 compatible codebase when Python 2.6 also needs to be supported
     * probably too early to drop Python 2.6, see also Todd's poll on Twitter: https://twitter.com/tgamblin/status/947254477160988672
+  * Spack already support Python 3, cfr. https://github.com/spack/spack/pull/3395/files
+  * expected effort:
+    * shouldn't be too much work for framework (easy to test thanks to extensive unit test suite)
+    * less effort for easyblocks, but harder to test
   * will be discussed further during EasyBuild User Meeting
 
 * Davide: `eb --install-latest-eb-release` installed EasyBuild update in `Core/` rather than in 'neutral' zone
