@@ -30,7 +30,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Jan 3rd 2018
   * https://plus.google.com/events/cj3v6gtupe47qdf1uk6g11lqa5g
   * agenda:
-    * (TBD)
+    * outlook to EasyBuild v3.5.1
+    * 2018a toolchains
+      * PRs for `foss/2018a` and `intel/2018a` definitions
+      * test results (rebuilding `*-2017b` easyconfigs with `*/2018a`)
+      * stricter policy w.r.t. software versions to try and increase adoption?
     * Q&A
 
 #### Future EasyBuild conference calls
