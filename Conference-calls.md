@@ -39,7 +39,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * (Wed Jan 31st 2018, cancelled due to EasyBuild User Meeting)
 * Feb 14th 2018: https://plus.google.com/events/c629p68aso0ode75qf67r7stguk
-* Feb 28th 2018
+* Feb 28th 2018: https://plus.google.com/events/c5n9fhi0p9b9uidnf7km791u1ag
 
 ### Notes
 
