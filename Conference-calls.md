@@ -34,7 +34,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * 2018a toolchains
       * PRs for `foss/2018a` and `intel/2018a` definitions
       * test results (rebuilding `*-2017b` easyconfigs with `*/2018a`)
-      * stricter policy w.r.t. software versions to try and increase adoption?
+      * stricter policy w.r.t. software versions (one per toolchain) to try and increase adoption?
     * Q&A
 
 #### Future EasyBuild conference calls
