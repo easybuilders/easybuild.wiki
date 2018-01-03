@@ -27,23 +27,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Jan 3rd 2018
-  * https://plus.google.com/events/cj3v6gtupe47qdf1uk6g11lqa5g
+* Wed Jan 17th 2018
+  * https://plus.google.com/events/cncc13r08grs2j2o6aqv40aocfs
   * agenda:
-    * outlook to EasyBuild v3.5.1
-    * 2018a toolchains
-      * PRs for `foss/2018a` and `intel/2018a` definitions
-      * test results (rebuilding `*-2017b` easyconfigs with `*/2018a`)
-      * stricter policy w.r.t. software versions (one per toolchain) to try and increase adoption?
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Jan 17th 2018
 * (Wed Jan 31st 2018, cancelled due to EasyBuild User Meeting)
-* Feb 14th 2018
+* Feb 14th 2018: https://plus.google.com/events/c629p68aso0ode75qf67r7stguk
 * Feb 28th 2018
 
 ### Notes
