@@ -47,7 +47,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 * [9.00am-9.30am] **Nix as HPC package management system** *(Valentin Reis, Bruno Bzeznik - INRIA)*
 * [9.30am-10.00am] **EasyBuild + Nix + CVMFS @ ComputeCanada** *(Bart Oldeman, ComputeCanada)*
-* [10.00am-10.30am] **Introduction to uDocker** *(Luís ALves, LIP, Portugal) [remote]*
+* [10.00am-10.30am] **Introduction to uDocker** *(Luís ALves, LIP, Portugal)*
 * [10.30am-12.00] hands-on session
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
