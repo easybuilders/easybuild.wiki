@@ -30,7 +30,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Jan 17th 2018
   * https://plus.google.com/events/cncc13r08grs2j2o6aqv40aocfs
   * agenda:
-    * (TBD)
+    * EasyBuild v3.5.1
+    * EasyBuild tutorial proposal for ISC'18
     * Q&A
 
 #### Future EasyBuild conference calls
