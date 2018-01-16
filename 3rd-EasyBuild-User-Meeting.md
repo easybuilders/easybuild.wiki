@@ -53,7 +53,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
   * CSCS (Teo Ioannis)
   * CEA.fr (Laurent Nguyen)
-  * ...
+  * RUG.nl (Fokke Dijkstra)
 * [2.00pm-4.00pm] hands-on session
 * [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]*
 * [5.00pm-5.30pm] **Update on Singularity** *(Gregory Kurtzer, Sylabs Inc.) [remote]*
