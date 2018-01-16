@@ -1,4 +1,4 @@
-Contributions to EasyBuild, made via [pull requests](Contributing back), are thoroughly reviewed and evaluated before they are merged in to the `develop` branch, ready for being part of the next release of EasyBuild.
+Contributions to EasyBuild, made via [pull requests](https://github.com/easybuilders/easybuild/wiki/Contributing-back), are thoroughly reviewed and evaluated before they are merged in to the `develop` branch, ready for being part of the next release of EasyBuild.
 
 This process is important to **ensure stability of the `develop` branches, and high quality and timely releases**.
 
