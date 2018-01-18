@@ -33,6 +33,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Tuesday January 30th 2018
 
+* [9.30am] Welcome & coffee (optional)
 * [10.00am-11.30am] **EasyBuild: past present & future** *(Kenneth Hoste, HPC-UGent)*
 * [11.30am-12.00] **Modules v4** *(Xavier Delaruelle, CEA.fr)*
 * [12.00-1.00pm] *(lunch)*
@@ -40,7 +41,9 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * SurfSARA *(John Donners)*
   * ...
   * ...
-* [2.00pm-5.00pm] hands-on session
+* [2.00pm-3.00pm] hands-on session
+* [3.00pm-3.30pm] *(coffee break)*
+* [3.30pm-5.00pm] hands-on session
 * [5.00pm-5.30pm] **Recent developments in Spack** *(Todd Gamblin, LLNL - USA) [remote]*
 
 #### Wednesday January 31st 2018
@@ -48,13 +51,16 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [9.00am-9.30am] **Nix as HPC package management system** *(Valentin Reis, Bruno Bzeznik - INRIA)*
 * [9.30am-10.00am] **EasyBuild + Nix + CVMFS @ ComputeCanada** *(Bart Oldeman, ComputeCanada)*
 * [10.00am-10.30am] **Introduction to uDocker** *(Luís ALves, LIP, Portugal)*
-* [10.30am-12.00] hands-on session
+* [10.30am-11.00pm] *(coffee break)*
+* [11.00am-12.00] hands-on session
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
   * CSCS (Teo Ioannis)
   * CEA.fr (Laurent Nguyen)
   * RUG.nl (Fokke Dijkstra)
-* [2.00pm-4.00pm] hands-on session
+* [2.00pm-3.00pm] hands-on session
+* [3.00pm-3.30pm] *(coffee break)*
+* [3.30pm-4.00pm] hands-on session
 * [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]*
 * [5.00pm-5.30pm] **Update on Singularity** *(Gregory Kurtzer, Sylabs Inc.) [remote]*
 
@@ -64,12 +70,14 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * ...
   * ...
   * ...
-* [10.00am-12.00] hands-on session
+* [10.00am-10.30am] *(coffee break)*
+* [10.30am-12.00] hands-on session
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] hands-on session
 * [2.00pm-2.30pm] **Guix@HPC** *(Ricardo Wurmus)*
 * [2.30pm-3.00pm] **Guix for complex software environments** *(Pjotr Prins)*
-* [3.00pm-5.00pm] hands-on session
+* [3.00pm-3.30pm] *(coffee break)*
+* [3.30pm-5.00pm] hands-on session
 
 ### Attendees
 
