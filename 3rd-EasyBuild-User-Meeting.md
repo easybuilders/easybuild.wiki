@@ -33,7 +33,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Tuesday January 30th 2018
 
-* [9.30am] Welcome & coffee (optional)
+* [9.30am-10.00am] Welcome & coffee (optional)
 * [10.00am-11.30am] **EasyBuild: past present & future** *(Kenneth Hoste, HPC-UGent)*
 * [11.30am-12.00] **Modules v4** *(Xavier Delaruelle, CEA.fr)*
 * [12.00-1.00pm] *(lunch)*
