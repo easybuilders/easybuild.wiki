@@ -15,8 +15,9 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * **date**: Tue Jan 30th - Thu Feb 1st 2018
   * (week *before* FOSDEM'18 (https://fosdem.org/2018), see also HPC devroom at FOSDEM'18: https://fosdem.org/2018/schedule/track/hpc,_big_data,_and_data_science)
 * **venue**: SURFsara - Amsterdam, Netherlands
+  * **Euler meeting room (CWI building), Amsterdam Science Park 123, 1098 XG Amsterdam, The Netherlands**
   * see https://www.surf.nl/en/about-surf/contact/directions-to-surfsara/index.html
-  * hotel recommendations: (coming soon)
+  * hotel recommendations: https://www.q-factory-hotel.nl
 * attendance is *free of charge*, but **registration is required** for practical purposes
     * **register via https://tiny.cc/eum18**
     * **registration will be closed Wed Jan 24th 2018**
