@@ -41,6 +41,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * SurfSARA *(John Donners)*
   * JSC *(Damian Alvarez)*
   * ...
+* **[2.00pm] datacenter tour (group I)**
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
 * [3.30pm-5.00pm] hands-on session
@@ -58,6 +59,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * CSCS (Teo Ioannis)
   * CEA.fr (Laurent Nguyen)
   * RUG.nl (Fokke Dijkstra)
+* **[2.00pm] datacenter tour (group II)**
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
 * [3.30pm-4.00pm] hands-on session
@@ -74,6 +76,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [10.30am-12.00] hands-on session
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] hands-on session
+* **[2.00pm] datacenter tour (group III)**
 * [2.00pm-2.30pm] **Guix@HPC** *(Ricardo Wurmus)*
 * [2.30pm-3.00pm] **Guix for complex software environments** *(Pjotr Prins)*
 * [3.00pm-3.30pm] *(coffee break)*
