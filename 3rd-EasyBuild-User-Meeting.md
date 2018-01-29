@@ -40,7 +40,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
   * SurfSARA *(John Donners)*
   * JSC *(Damian Alvarez)*
-  * ...
+  * University of Muenster *(Holger Angenent)*
 * **[2.00pm] datacenter tour (group I)**
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
