@@ -59,6 +59,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * CSCS (Teo Ioannis)
   * CEA.fr (Laurent Nguyen)
   * RUG.nl (Fokke Dijkstra)
+  * Bright Computing (Panos Lampropoulos)
 * **[2.00pm] datacenter tour (group II)**
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
