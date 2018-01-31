@@ -67,7 +67,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [3.00pm-3.30pm] *(coffee break)*
 * [3.30pm-4.00pm] hands-on session
 * [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]* [[slides Lmod](http://users.ugent.be/~kehoste/eum18/lmod_robert_mclay.pdf) - [slides XALT](http://users.ugent.be/~kehoste/eum18/xalt_robert_mclay.pdf)]
-* [5.00pm-5.30pm] **Update on Singularity** *(Dave Godlove, Sylabs Inc.) [remote]* (http://users.ugent.be/~kehoste/eum18/Singularity_Dave_Godlove.pdf)]
+* [5.00pm-5.30pm] **Update on Singularity** *(Dave Godlove, Sylabs Inc.) [remote]* [[slides](http://users.ugent.be/~kehoste/eum18/Singularity_Dave_Godlove.pdf)]
 
 #### Thursday February 1st 2018
 
