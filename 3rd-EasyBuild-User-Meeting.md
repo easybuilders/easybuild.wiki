@@ -33,12 +33,12 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Tuesday January 30th 2018
 
-* [9.30am-10.00am] Welcome & coffee (optional)
+* [9.30am-10.00am] Welcome & coffee (optional) [[slides](http://users.ugent.be/~kehoste/eum18/EUM2018_welcome.pdf)]
 * [10.00am-11.30am] **EasyBuild: past present & future** *(Kenneth Hoste, HPC-UGent)* [[slides](http://users.ugent.be/~kehoste/eum18/eum18_easybuild_past_present_future_20180130.pdf)]
 * [11.30am-12.00] **Modules v4** *(Xavier Delaruelle, CEA.fr)* [[slides](http://users.ugent.be/~kehoste/eum18/modules_v4_xavier_delaruelle.pdf)]
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
-  * SurfSARA *(John Donners)*
+  * SurfSARA *(John Donners)* [[slides](http://users.ugent.be/~kehoste/eum18/SURFsara_site_presentation.pdf)]
   * JSC *(Damian Alvarez)*
   * University of Muenster *(Holger Angenent)*
 * **[2.00pm] datacenter tour (group I)**
@@ -56,7 +56,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [11.00am-12.00] hands-on session
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
-  * CSCS (Guilherme Peretti Pezzi, Teo Ioannis) 
+  * CSCS (Guilherme Peretti Pezzi, Teo Ioannis) [[slides](http://users.ugent.be/~kehoste/eum18/CSCS_site_presentation.pdf)]
   * CEA.fr (Laurent Nguyen)
   * RUG.nl (Fokke Dijkstra)
   * Bright Computing (Panos Lampropoulos)
