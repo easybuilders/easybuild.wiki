@@ -39,8 +39,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
   * SurfSARA *(John Donners)* [[slides](http://users.ugent.be/~kehoste/eum18/SURFsara_site_presentation.pdf)]
-  * JSC *(Damian Alvarez)*
-  * University of Muenster *(Holger Angenent)*
+  * JSC *(Damian Alvarez)* [[slides](http://users.ugent.be/~kehoste/eum18/JSC_site_presentation)]
+  * University of Muenster *(Holger Angenent)* [[slides](http://users.ugent.be/~kehoste/eum18/uni_muenster_site_presentation.pdf)]
 * **[2.00pm] datacenter tour (group I)**
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
@@ -64,7 +64,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
 * [3.30pm-4.00pm] hands-on session
-* [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]*
+* [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]* [[slides Lmod](http://users.ugent.be/~kehoste/eum18/lmod_robert_mclay.pdf) - [slides XALT](http://users.ugent.be/~kehoste/eum18/xalt_robert_mclay.pdf)]
 * [5.00pm-5.30pm] **Update on Singularity** *(Gregory Kurtzer, Sylabs Inc.) [remote]*
 
 #### Thursday February 1st 2018
