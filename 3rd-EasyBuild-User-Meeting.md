@@ -58,14 +58,16 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
   * CSCS (Guilherme Peretti Pezzi, Teo Ioannis) [[slides](http://users.ugent.be/~kehoste/eum18/CSCS_site_presentation.pdf)]
   * CEA.fr (Laurent Nguyen)
-  * RUG.nl (Fokke Dijkstra)
-  * Bright Computing (Panos Lampropoulos)
+  * RUG.nl (Fokke Dijkstra) [[slides](http://users.ugent.be/~kehoste/eum18/RUG_site_presentation.pdf)]
+  * CEA.fr (Laurent Nguyen)
+  * Bright Computing (Panos Labropoulos) [[slides](http://users.ugent.be/~kehoste/eum18/Bright_Computing_Panos_Labropoulos.pdf)]
+  * CEA.fr (Laurent Nguyen)
 * **[2.00pm] datacenter tour (group II)**
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
 * [3.30pm-4.00pm] hands-on session
 * [4.00pm-5.00pm] **Update on Lmod + XALT** *(Robert McLay, TACC) [remote]* [[slides Lmod](http://users.ugent.be/~kehoste/eum18/lmod_robert_mclay.pdf) - [slides XALT](http://users.ugent.be/~kehoste/eum18/xalt_robert_mclay.pdf)]
-* [5.00pm-5.30pm] **Update on Singularity** *(Gregory Kurtzer, Sylabs Inc.) [remote]*
+* [5.00pm-5.30pm] **Update on Singularity** *(Dave Godlove, Sylabs Inc.) [remote]* (http://users.ugent.be/~kehoste/eum18/Singularity_Dave_Godlove.pdf)]
 
 #### Thursday February 1st 2018
 
