@@ -49,14 +49,14 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 #### Wednesday January 31st 2018
 
-* [9.00am-9.30am] **Nix as HPC package management system** *(Valentin Reis, Bruno Bzeznik - INRIA)* 
+* [9.00am-9.30am] **Nix as HPC package management system** *(Valentin Reis, Bruno Bzeznik - INRIA)* [[slides](http://users.ugent.be/~kehoste/eum18/nix_hpc_pkg_mgmt_valentin_reis.pdf)]
 * [9.30am-10.00am] **EasyBuild + Nix + CVMFS @ ComputeCanada** *(Bart Oldeman, ComputeCanada)* [[slides](http://users.ugent.be/~kehoste/eum18/easybuild_nix_cvmfs_compute_canada_bart_oldeman.pdf)]
 * [10.00am-10.30am] **Introduction to uDocker** *(Luís ALves, LIP, Portugal)* [[slides](http://users.ugent.be/~kehoste/eum18/udocker_luis_alves.pdf)]
 * [10.30am-11.00pm] *(coffee break)*
 * [11.00am-12.00] hands-on session
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
-  * CSCS (Teo Ioannis)
+  * CSCS (Guilherme Peretti Pezzi, Teo Ioannis) 
   * CEA.fr (Laurent Nguyen)
   * RUG.nl (Fokke Dijkstra)
   * Bright Computing (Panos Lampropoulos)
