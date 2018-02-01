@@ -57,11 +57,9 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [12.00-1.00pm] *(lunch)*
 * [1.00pm-2.00pm] **site presentations** (15m each + time for Q&A)
   * CSCS (Guilherme Peretti Pezzi, Teo Ioannis) [[slides](http://users.ugent.be/~kehoste/eum18/CSCS_site_presentation.pdf)]
-  * CEA.fr (Laurent Nguyen)
+  * CEA.fr (Laurent Nguyen) [[slides](http://users.ugent.be/~kehoste/eum18/CEA_site_presentation.pdf)]
   * RUG.nl (Fokke Dijkstra) [[slides](http://users.ugent.be/~kehoste/eum18/RUG_site_presentation.pdf)]
-  * CEA.fr (Laurent Nguyen)
   * Bright Computing (Panos Labropoulos) [[slides](http://users.ugent.be/~kehoste/eum18/Bright_Computing_Panos_Labropoulos.pdf)]
-  * CEA.fr (Laurent Nguyen)
 * **[2.00pm] datacenter tour (group II)**
 * [2.00pm-3.00pm] hands-on session
 * [3.00pm-3.30pm] *(coffee break)*
@@ -80,7 +78,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * [12.00-1.00pm] *(lunch)*
 * **[1.00pm] datacenter tour (group III)**
 * [1.00pm-2.00pm] hands-on session
-* [2.00pm-2.30pm] **Guix@HPC** *(Ricardo Wurmus)*
+* [2.00pm-2.30pm] **Guix@HPC** *(Ricardo Wurmus)* [[slides](http://users.ugent.be/~kehoste/eum18/guix_hpc_ricardo_wurmus.pdf)]
 * [2.30pm-3.00pm] **Guix for complex software environments** *(Pjotr Prins)*
 * [3.00pm-3.30pm] *(coffee break)*
 * [3.30pm-5.00pm] hands-on session
