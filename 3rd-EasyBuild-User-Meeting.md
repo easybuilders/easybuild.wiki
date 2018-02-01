@@ -72,7 +72,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 #### Thursday February 1st 2018
 
 * [9.00am-10.00am] **site presentations** (15m each + time for Q&A)
-  * Experiences with RPATH support in EasyBuild" (Pablo Escobar, sciCORE/UniBas/SIB)
+  * Experiences with RPATH support in EasyBuild" (Pablo Escobar, sciCORE/UniBas/SIB) [[slides](https://pescobar.github.io/easybuild-user-meeting-slides/)]
   * ...
   * ...
 * [10.00am-10.30am] *(coffee break)*
