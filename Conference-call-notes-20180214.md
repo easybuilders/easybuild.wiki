@@ -12,7 +12,11 @@ Alphabetical list of attendees (XXX):
 
 #### Agenda
 
-* report on EasyBuild User Meeting
+* Report on EasyBuild User Meeting
+* Update on Tensorflow build
+* Adding vectorisation as default GCC option - https://github.com/easybuilders/easybuild-framework/pull/2388
+* Allow basic compiler modulenames to be specified as keys in optarch - https://github.com/easybuilders/easybuild-framework/pull/2387
+* Update on Singularity integration - https://github.com/easybuilders/easybuild-framework/pull/2332
 * Q&A
 
 #### Notes
