@@ -15,7 +15,7 @@ Alphabetical list of attendees (XXX):
 * Report on EasyBuild User Meeting
 * Update on Tensorflow build
 * Adding vectorisation as default GCC option - https://github.com/easybuilders/easybuild-framework/pull/2388
-* Adding a `builddeps` bundle (see [discussion on the mailing list](https://www.mail-archive.com/easybuild@lists.ugent.be/msg04271.html)) as part of a toolchain
+* Adding a `builddeps` bundle as part of a toolchain (see [discussion on the mailing list](https://www.mail-archive.com/easybuild@lists.ugent.be/msg04271.html))
 * Allow basic compiler modulenames to be specified as keys in optarch - https://github.com/easybuilders/easybuild-framework/pull/2387
 * Update on Singularity integration - https://github.com/easybuilders/easybuild-framework/pull/2332
 * Q&A
