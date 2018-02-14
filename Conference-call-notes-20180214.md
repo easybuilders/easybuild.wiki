@@ -35,7 +35,7 @@ Alphabetical list of attendees (XXX):
   * Keep the discussion going in the ticket
 * Adding a `builddeps` bundle as part of a toolchain (see [discussion on the mailing list](https://www.mail-archive.com/easybuild@lists.ugent.be/msg04271.html))
   * For Cray this doesn't help at all
-    * Could just use filter-deps on the bundle
+    * Could just use `--filter-deps` on the bundle
 * Allow basic compiler modulenames to be specified as keys in optarch - https://github.com/easybuilders/easybuild-framework/pull/2387
 * Update on Singularity integration - https://github.com/easybuilders/easybuild-framework/pull/2332
   * Pretty feature complete
