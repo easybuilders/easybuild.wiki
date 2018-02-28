@@ -56,7 +56,7 @@ Alphabetical list of attendees (9):
       * occurs with TensorFlow (bug in TF, not in compiler), also occurs with intel/2018a (Åke)
       * can be fixed with -march=native -mno-avx512f (when using foss/2017b + TF 1.4/1.5)
         * forcing AVX2 resulted in TF complaining about not using AVX512
-      * issue for this?
+      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/5936
     * compilation issues may be fixed with intel/2018a
   * recommendation is to use */2018a on Skylake if possible
       * Victor: GCC 5.4 in foss/2016b may not support AVX-512 yet (same for icc in intel/2016b?)
