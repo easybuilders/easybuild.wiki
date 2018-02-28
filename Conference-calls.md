@@ -27,19 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Feb 28th 2018
-  * https://plus.google.com/events/c5n9fhi0p9b9uidnf7km791u1ag
+* Wed Mar 14th 2018, 5pm CET
+  * (event to be created)
   * agenda:
-    * update on upcoming EasyBuild v3.5.2 release
-    * (very) early outlook to EasyBuild v3.6.0
-    * best practices on Intel Skylake systems
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Mar 14th 2018, 5pm CET
 * Wed Mar 28th 2018, 5pm CET
 * Wed Apr 11th 2018, 5pm CET
 * Wed Apr 25th 2018, 5pm CET
@@ -48,6 +45,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20180228]]
  * [[Conference call notes 20180214]]
  * [[Conference call notes 20180117]]
  * [[Conference call notes 20180103]]
