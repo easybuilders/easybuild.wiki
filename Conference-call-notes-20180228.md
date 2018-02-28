@@ -48,7 +48,7 @@ Alphabetical list of attendees (9):
     * intel/2016b, intel/2017a, intel/2017b
   * heterogenous setup
   * problems
-    * sometimes compiler gets stuck in infinite loop when building on Skylake (ref GDAL PR)
+    * sometimes compiler gets stuck in infinite loop when building on Skylake (cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5915)
       * can be fixed with forcing AVX2 or -O1
     * Intel Compiler Error (ICE) when building with -O2 on Skylake
       * can be fixed with forcing AVX2 or -O1
