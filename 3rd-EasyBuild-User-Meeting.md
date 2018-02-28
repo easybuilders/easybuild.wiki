@@ -1,3 +1,5 @@
+![Group picture at 3rd EasyBuild User Meeting @ SurfSARA](http://users.ugent.be/~kehoste/group_picture_eum18_trimmed.png)
+
 ### Concept
 
 The EasyBuild User Meeting is an open and highly interactive event that provides a great opportunity to meet fellow EasyBuild enthusiasts, discuss related topics and learn about new aspects of the tool.
