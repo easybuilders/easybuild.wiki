@@ -27,21 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Mar 14th 2018, 5pm CET
-  * https://plus.google.com/events/c0e32t778u4ma05bnegpigb0kb0
+* Wed Mar 28th 2018, 5pm CET
+  * https://plus.google.com/events/cps6t73lb5esi7aksiit67agf6s
   * agenda:
-    * added check to ensure one single dependency "variant" for easyconfigs using a '2018a' toolchain
-      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5970
-    * discussion w.r.t. including -ftree-vectorize to default list of compiler options for GCC-based toolchains
-      * cfr. https://github.com/easybuilders/easybuild-framework/pull/2388
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Mar 28th 2018, 5pm CET
-  * https://plus.google.com/events/cps6t73lb5esi7aksiit67agf6s
 * Wed Apr 11th 2018, 5pm CET
   * https://plus.google.com/events/c60go5e8df20fato00k5t6g8f74
 * Wed Apr 25th 2018, 5pm CET
