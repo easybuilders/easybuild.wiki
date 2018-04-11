@@ -21,7 +21,7 @@ Alphabetical list of attendees (4):
 * Fotis suggests a different toolchain approach where MPI is replaced with a "fat toolchain". Just an idea...
 
 #### Software stack on cloud burst
-* Davide: How to seamlessly provide the software stack on containerized instances in the cloud for job bursting
+* Davide: How to seamlessly provide the software stack on containerized instances in the cloud for job bursting?
 * Fotis: Bright Computing and GridEngine provide solutions for transparent cloud bursting (or they claim so)
 * The whole stack or layers of the stacks can be containerized and deployed through docker registry (e.g. Artifactory)
 
