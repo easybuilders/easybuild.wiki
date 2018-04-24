@@ -35,7 +35,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
       * see docs update @ https://github.com/easybuilders/easybuild/pull/414
     * discussion on enabling automatic fallback to lib64 in sanity check by default (or not)
       * cfr. https://github.com/easybuilders/easybuild-framework/pull/2477
-    * including support in `PythonPackage` easyblock to detect auto-downloading of dependencies
+    * feedback on including support in `PythonPackage` easyblock to detect auto-downloading of dependencies
       * cfr. https://github.com/easybuilders/easybuild-easyblocks/pull/1377
     * proposal by Jack to handle Java security updates using wrapper module
       * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5203
