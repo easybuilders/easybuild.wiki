@@ -27,17 +27,28 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Apr 11th 2018, 5pm CET
-  * https://plus.google.com/events/c60go5e8df20fato00k5t6g8f74
+* Wed Apr 25th 2018, 5pm CET
+  * https://plus.google.com/events/cdn3m0j87koh45ge0sjakp2oj1c
   * agenda:
-    * (TBD)
+    * outlook to upcoming EasyBuild v3.6.0
+      * incl. initial integration with Singularity: creating container recipes & images
+      * see docs update @ https://github.com/easybuilders/easybuild/pull/414
+    * discussion on enabling automatic fallback to lib64 in sanity check by default (or not)
+      * cfr. https://github.com/easybuilders/easybuild-framework/pull/2477
+    * including support in `PythonPackage` easyblock to detect auto-downloading of dependencies
+      * cfr. https://github.com/easybuilders/easybuild-easyblocks/pull/1377
+    * proposal by Jack to handle Java security updates using wrapper module
+      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5203
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Apr 25th 2018, 5pm CET
+* Wed May 9th 2018, 5pm CET (https://plus.google.com/events/cvpstjh6p6bhao6j243ihd6oqsg)
+* Wed May 23rd 2018, 5pm CET
+* Wed June 6th 2018, 5pm CET
+* Wed June 20th 2018, 5pm CET
 
 ### Notes
 
