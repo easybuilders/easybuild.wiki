@@ -94,3 +94,4 @@ Alphabetical list of attendees (10):
 * Åke: SCons easyblock: to build SCons itself, or to build with SCons?
   * the generic `SCons` easyblock is for building *with* `SCons`
   * `SCons` itself is installed using `PythonPackage` easyblock
+  * will need to use it for Scipion, a Cryo-EM framework
