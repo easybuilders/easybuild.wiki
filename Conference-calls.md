@@ -30,7 +30,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed May 9th 2018, 5pm CET
   * https://plus.google.com/events/cvpstjh6p6bhao6j243ihd6oqsg
   * agenda:
-    * (TBD)
+    * outlook to EasyBuild v3.6.1
+    * to AVX512 or not to AVX512?
+      * discussion on trade-offs for building software using AVX-512 instructions or not on Intel Skylake
     * Q&A
 
 #### Future EasyBuild conference calls
