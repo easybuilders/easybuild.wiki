@@ -27,19 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 9th 2018, 5pm CET
-  * https://plus.google.com/events/cvpstjh6p6bhao6j243ihd6oqsg
+* Wed May 23rd 2018, 5pm CET
+  * https://plus.google.com/events/cs6s54ee42d30jc2mu3v354u6no
   * agenda:
-    * outlook to EasyBuild v3.6.1
-    * to AVX512 or not to AVX512?
-      * discussion on trade-offs for building software using AVX-512 instructions or not on Intel Skylake
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed May 23rd 2018, 5pm CET
 * Wed June 6th 2018, 5pm CET
 * Wed June 20th 2018, 5pm CET
 
