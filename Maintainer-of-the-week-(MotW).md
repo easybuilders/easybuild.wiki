@@ -40,3 +40,20 @@ Most recently updated issues/PRs:
   * PRs: https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc
 
 ## Overview of previous MotW roles
+
+### Total (2018)
+
+* Adam: 0
+* Alan: 0
+* Damian: 0 (+ 1)
+* Davide: 1
+* Pablo: 0
+* Miguel: 0 (+ 1)
+* Ward: 0
+
+### Details (2018)
+
+* May 2018:
+  * May 14-18: Davide
+  * May 21-25: Damian(?)
+  * May 28 - Jun 1: Miguel
