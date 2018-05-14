@@ -9,8 +9,8 @@
 planning doodle for May'18: https://doodle.com/poll/mxefy642za2csmic
 
 * May 14-18: Davide (`@vanzod`)
-* May 21-25: Damian (`@damianam`)?
-* May 28 - Jun 1: Miguel (`@migueldiascosta`)
+* May 21-25: Miguel (`@migueldiascosta`)?
+* May 28 - Jun 1: Pablo (`@pescobar`)? 
 
 ## Goals
 
@@ -45,9 +45,9 @@ Most recently updated issues/PRs:
 
 * Adam: 0
 * Alan: 0
-* Damian: 0 (+ 1)
+* Damian: 0
 * Davide: 1
-* Pablo: 0
+* Pablo: 0 (+ 1)
 * Miguel: 0 (+ 1)
 * Ward: 0
 
