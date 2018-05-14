@@ -1,3 +1,9 @@
+## Disclaimer
+
+**This is an experiment, started mid-May 2018. The intention is to keep is going for a couple of weeks, and then evaluate whether it is worthwhile to keep this going or not.**
+
+**MotW roles are done on a voluntary basis, no maintainers will be forced to be a MotW.**
+
 ## Planning
 
 planning doodle for May'18: https://doodle.com/poll/mxefy642za2csmic
@@ -9,6 +15,8 @@ planning doodle for May'18: https://doodle.com/poll/mxefy642za2csmic
 ## Goals
 
 * MotW aims to spend ~1h each (working) day looking at incoming questions/problems/contributions
+  * **this is only a rule of thumb!**, spending less (or more) time on MotW activities is totally fine!
+  * it is entirely up to the MotW whether how this time is organized (a single sprint, bite-size chunks of time thorughout the day, etc.)
 * more structured follow up of contributor activity
 * spreading the load across maintainers
 * quicker turnaround for questions & contributions
@@ -30,3 +38,5 @@ Most recently updated issues/PRs:
 * docs:
   * issues: https://github.com/easybuilders/easybuild/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc
   * PRs: https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc
+
+## Overview of previous MotW roles
