@@ -13,10 +13,6 @@
 * Jun 18 - 22: Damian (`@damianam`) - *PROPOSAL*
 * Jun 25 - 29: Miguel (`@migueldiascosta`) - *PROPOSAL*
 
-### Previous
-
-* May 14 - 18: Davide (`@vanzod`) - *done*
-
 ## Goals
 
 * MotW aims to spend ~1h each (working) day looking at incoming questions/problems/contributions
@@ -59,6 +55,6 @@ Most recently updated issues/PRs:
 ### Details (2018)
 
 * May 2018:
-  * May 14-18: Davide
-  * May 21-25: Damian(?)
-  * May 28 - Jun 1: Miguel
+  * May 14-18: Davide (*done*)
+  * May 21-25: Miguel (*ongoing*)
+  * May 28 - Jun 1: Pablo (*todo*)
