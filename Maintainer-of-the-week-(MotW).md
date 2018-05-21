@@ -6,9 +6,16 @@
 
 ## Planning
 
-* May 14-18: Davide (`@vanzod`) - *confirmed*
-* May 21-25: Miguel (`@migueldiascosta`) - *confirmed*
+* May 21 - 25: Miguel (`@migueldiascosta`) - *confirmed*
 * May 28 - Jun 1: Pablo (`@pescobar`) - *confirmed*
+* Jun 4 - 8: Adam (`@verdurin`) - *PROPOSAL*
+* Jun 11 - 15: Ward (`@wpoely86`) - *PROPOSAL*
+* Jun 18 - 22: Damian (`@damianam`) - *PROPOSAL*
+* Jun 25 - 29: Miguel (`@migueldiascosta`) - *PROPOSAL*
+
+### Previous
+
+* May 14 - 18: Davide (`@vanzod`) - *done*
 
 ## Goals
 
