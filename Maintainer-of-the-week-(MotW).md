@@ -38,7 +38,7 @@ Most recently updated issues/PRs:
   * PRs: https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc
 * docs:
   * issues: https://github.com/easybuilders/easybuild/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc
-  * PRs: https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc
+  * PRs: https://github.com/easybuilders/easybuild/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc
 
 ## Overview of previous MotW roles
 
