@@ -30,7 +30,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed May 23rd 2018, 5pm CET
   * https://plus.google.com/events/cs6s54ee42d30jc2mu3v354u6no
   * agenda:
-    * (TBD)
+    * outlook to EasyBuild v3.6.1
+    * progress towards making EasyBuild compatible with Python 3.x
     * Q&A
 
 #### Future EasyBuild conference calls
