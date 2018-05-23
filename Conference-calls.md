@@ -27,19 +27,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 23rd 2018, 5pm CET
-  * https://plus.google.com/events/cs6s54ee42d30jc2mu3v354u6no
+* Wed June 6th 2018, 5pm CET
+  * https://plus.google.com/events/ckql7jmlpbbvs49p469di3nja4c
   * agenda:
-    * outlook to EasyBuild v3.6.1
-    * progress towards making EasyBuild compatible with Python 3.x
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed June 6th 2018, 5pm CET
 * Wed June 20th 2018, 5pm CET
+  * https://plus.google.com/events/cnjb8l143ogb8stokfq6hok0fq4
 
 ### Notes
 
