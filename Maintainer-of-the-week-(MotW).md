@@ -10,7 +10,7 @@
 * May 28 - Jun 1: Pablo (`@pescobar`) - *confirmed*
 * Jun 4 - 8: Adam (`@verdurin`) - *PROPOSAL*
 * Jun 11 - 15: Ward (`@wpoely86`) - *PROPOSAL*
-* Jun 18 - 22: Damian (`@damianam`) - *PROPOSAL*
+* Jun 18 - 22: Damian (`@damianam`) - *confirmed*
 * Jun 25 - 29: Miguel (`@migueldiascosta`) - *PROPOSAL*
 
 ## Goals
