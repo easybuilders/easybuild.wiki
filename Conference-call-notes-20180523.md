@@ -59,7 +59,7 @@ Alphabetical list of attendees (6):
   
 #### Progress towards making EasyBuild compatible with Python 3.x
 
-* Vanessa Soch started looking into making vsc-base compatible with Python 3.x
+* Vanessa Sochat started looking into making vsc-base compatible with Python 3.x
   * https://github.com/hpcugent/vsc-base/pull/258
   * after making vsc-install Py3 compatible
     * see https://github.com/hpcugent/vsc-install/pull/83
