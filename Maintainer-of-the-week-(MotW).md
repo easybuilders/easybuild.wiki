@@ -7,9 +7,9 @@
 ## Planning
 
 * Jun 4 - 8: Adam (`@verdurin`) - *confirmed*
-* Jun 11 - 15: Ward (`@wpoely86`) - *PROPOSAL*
+* Jun 11 - 15: Ward (`@wpoely86`) - *confirmed*
 * Jun 18 - 22: Damian (`@damianam`) - *confirmed*
-* Jun 25 - 29: Miguel (`@migueldiascosta`) - *PROPOSAL*
+* Jun 25 - 29: Miguel (`@migueldiascosta`) - *confirmed*
 
 ## Goals
 
