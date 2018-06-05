@@ -30,7 +30,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed June 6th 2018, 5pm CET
   * https://plus.google.com/events/ckql7jmlpbbvs49p469di3nja4c
   * agenda:
-    * (TBD)
+    * 2018b common toolchains
+      * `foss/2018b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/6424
+      * `intel/2018b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/6409
+    * Python at GCCcore
+      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5072 
     * Q&A
 
 #### Future EasyBuild conference calls
