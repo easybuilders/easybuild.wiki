@@ -27,27 +27,23 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed June 6th 2018, 5pm CET
-  * https://plus.google.com/events/ckql7jmlpbbvs49p469di3nja4c
+* Wed June 20th 2018, 5pm CET
+  * https://plus.google.com/events/cnjb8l143ogb8stokfq6hok0fq4
   * agenda:
-    * 2018b common toolchains
-      * `foss/2018b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/6424
-      * `intel/2018b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/6409
-    * Python at GCCcore
-      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5072 
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed June 20th 2018, 5pm CET
-  * https://plus.google.com/events/cnjb8l143ogb8stokfq6hok0fq4
+* (TBD)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20180606]]
  * [[Conference call notes 20180523]]
  * [[Conference call notes 20180509]]
  * [[Conference call notes 20180425]]
