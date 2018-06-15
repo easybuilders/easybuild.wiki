@@ -37,8 +37,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 **(note: subject to change)**
 
-* Wed July 11th 2018
-* Wed July 25th 2018
+* Wed July 11th 2018 *(hosted by Davide Vanzo)*
+* Wed July 25th 2018 *(hosted by Alan O'Cais)*
 * Wed Aug 8th 2018
 * Wed Aug 22nd 2018
 * Wed Sept 5th 2018
