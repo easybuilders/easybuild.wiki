@@ -6,9 +6,21 @@
 
 ## Planning
 
-* Jun 11 - 15: Ward (`@wpoely86`) - *confirmed*
-* Jun 18 - 22: Damian (`@damianam`) - *confirmed*
-* Jun 25 - 29: Miguel (`@migueldiascosta`) - *confirmed*
+* June'18
+  * Jun 11 - 15: Ward (`@wpoely86`) - *confirmed*
+  * Jun 18 - 22: Damian (`@damianam`) - *confirmed*
+  * Jun 25 - 29: Miguel (`@migueldiascosta`) - *confirmed*
+* July'18
+  * Jul 2 - 6: 
+  * Jul 9 - 13: 
+  * Jul 16 - 20:
+  * Jul 23 - 27: Alan (`@ocaisa`) - *confirmed*
+* August'18
+  * Jul 30 - Aug 3: 
+  * Aug 6 - 10: 
+  * Aug 13 - 17:
+  * Aug 20 - 24:
+  * Aug 27 - 31:
 
 ## Goals
 
