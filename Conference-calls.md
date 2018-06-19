@@ -30,7 +30,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed June 20th 2018, 5pm CET
   * https://plus.google.com/events/cnjb8l143ogb8stokfq6hok0fq4
   * agenda:
-    * (TBD)
+    * report on testing of proposed 2018b common toolchains
+    * outlook to next EasyBuild release (3.6.2)
     * Q&A
 
 #### Future EasyBuild conference calls
