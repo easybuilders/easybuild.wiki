@@ -27,21 +27,22 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed June 20th 2018, 5pm CET
-  * https://plus.google.com/events/cnjb8l143ogb8stokfq6hok0fq4
+* Wed July 11th 2018 *(hosted by Davide Vanzo)*
+  * https://plus.google.com/events/ctbcs6ocbe2gq8f55kslbqfs87g
   * agenda:
-    * report on testing of proposed 2018b common toolchains
-    * outlook to next EasyBuild release (3.6.2)
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed July 11th 2018 *(hosted by Davide Vanzo)*
 * Wed July 25th 2018 *(hosted by Alan O'Cais)*
+  * https://plus.google.com/events/cpq2nqo8spt1u9uemvjkhgat9t8
 * Wed Aug 8th 2018
+  * https://plus.google.com/events/c4r6batgtuohvp564v93lmahvec
 * Wed Aug 22nd 2018
+  * https://plus.google.com/events/cn6s7opf3a4cjf5jchjrf0cjni4
 * Wed Sept 5th 2018
 * Wed Sept 19th 2018
 
@@ -49,6 +50,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20180620]]
  * [[Conference call notes 20180606]]
  * [[Conference call notes 20180523]]
  * [[Conference call notes 20180509]]
