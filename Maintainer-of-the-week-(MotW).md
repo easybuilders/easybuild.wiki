@@ -7,7 +7,6 @@
 ## Planning
 
 * June'18
-  * Jun 18 - 22: Damian (`@damianam`) - *confirmed*
   * Jun 25 - 29: Miguel (`@migueldiascosta`) - *confirmed*
 * July'18
   * Jul 2 - 6: 
@@ -54,7 +53,7 @@ Most recently updated issues/PRs:
 
 * Adam: 1
 * Alan: 0
-* Damian: 0 (+ 1)
+* Damian: 1
 * Davide: 1
 * Pablo: 1
 * Miguel: 1 (+ 1)
@@ -69,3 +68,4 @@ Most recently updated issues/PRs:
 * June 2018:
   * Jun 4 - 8: Adam (*done*)
   * Jun 11 - 15: Ward (*done*)
+  * Jun 18 - 22: Damian (*done*)
