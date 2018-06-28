@@ -14,11 +14,11 @@
   * Jul 16 - 20: Ward (*proposal*)
   * Jul 23 - 27: Alan (`@ocaisa`) - *confirmed*
 * August'18
-  * Jul 30 - Aug 3: Miguel (*proposal*)
+  * Jul 30 - Aug 3: Miguel (`@migueldiascosta`) - *confirmed*
   * Aug 6 - 10: Pablo (*proposal*)
-  * Aug 13 - 17: Adam (*proposal*)
+  * Aug 13 - 17: Adam (`@verdurin`) - *confirmed*
   * Aug 20 - 24: Damian (*proposal*)
-  * Aug 27 - 31: Åke (*proposal*)
+  * Aug 27 - 31: Åke (`@akesandgren`) - *confirmed*
 
 ## Goals
 
