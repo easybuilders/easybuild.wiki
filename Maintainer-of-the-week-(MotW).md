@@ -10,7 +10,7 @@
   * Jun 25 - 29: Miguel (`@migueldiascosta`) - *confirmed*
 * July'18
   * Jul 2 - 6: Davide (`@vanzod`) - *confirmed*
-  * Jul 9 - 13: Bart (*proposal*)
+  * Jul 9 - 13: Bart (`@bartoldeman`) - *confirmed*
   * Jul 16 - 20: Ward (`@wpoely86`) - *confirmed*
   * Jul 23 - 27: Alan (`@ocaisa`) - *confirmed*
 * August'18
