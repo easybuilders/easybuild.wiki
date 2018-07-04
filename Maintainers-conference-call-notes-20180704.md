@@ -17,19 +17,13 @@ Alphabetical list of attendees (7):
 #### Agenda
 
 * early evaluation of MotW experiment
-  * https://github.com/easybuilders/easybuild/wiki/Maintainer-of-the-week-(MotW)
-
 * fixing 2018b toolchains
-  * https://github.com/easybuilders/easybuild-easyconfigs/labels/2018b
-
 * outlook to EasyBuild 3.6.2: what's left to do
-    * framework: https://github.com/easybuilders/easybuild-framework/milestone/57
-    * easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/49
-    * easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/52
 
 #### MotW experiments
 
-* mostly positive?
+* https://github.com/easybuilders/easybuild/wiki/Maintainer-of-the-week-(MotW)
+* feedback after MotW duty was mostly positive
 * Damian: haven't spent time I was hoping yet
 * Åke: more activity?
 * Miguel: more focus
@@ -39,19 +33,39 @@ Alphabetical list of attendees (7):
   * Miguel: can be done automatically via `--close-pr`
     * REFERENCE
 * Åke: may be helpful to document what to do during MotW duty?
-* for now, let's try to keep it up...
+* conclusion: for now, let's try to keep it up...
 
 #### 2018b toolchains
 
-* PRs are good to go
+* https://github.com/easybuilders/easybuild-easyconfigs/labels/2018b
+* `foss/2018b` was updated to include OpenBLAS 0.3.1 & OpenMPI 3.1.1
+* `2018b` toolchains can be considered fixed now, will be included with EasyBuild v3.6.2
+* easyconfigs for Perl, Python 2 & 3 and R 3.5.1 using 2018b toolchains will be included too
+* Åke will try to look into `fosscuda/2018b`
 
 #### EasyBuild 3.6.2
 
 * framework
-  * https://github.com/easybuilders/easybuild-framework/pull/2395
+  * https://github.com/easybuilders/easybuild-framework/milestone/57
+  * update for containers support that makes it Docker-aware should be good to go
+    * https://github.com/easybuilders/easybuild-framework/pull/2479
+  * Åke: would be nice to get https://github.com/easybuilders/easybuild-framework/pull/2395 merged too
+* easyblocks
+  * https://github.com/easybuilders/easybuild-easyblocks/milestone/49
+  * no blockers for EasyBuild v3.6.2
 * easyconfigs
+  * https://github.com/easybuilders/easybuild-easyconfigs/milestone/52
+  * biggest focus will be on 2018b toolchains + PRs for easyconfigs using it
+    * cfr. https://github.com/easybuilders/easybuild-easyconfigs/labels/2018b
+  * PRs to fix missing dependencies for Perl extensions should definitely go in too
+   * Perl 5.26.1: https://github.com/easybuilders/easybuild-easyconfigs/pull/6532
+   * Perl 5.28.0: https://github.com/easybuilders/easybuild-easyconfigs/pull/6533
+   * corresponding fix for `Perl` easyblock will be included later
+     * cfr. https://github.com/easybuilders/easybuild-easyblocks/pull/1449
+     * need to figure out how to deal with fallout first, mainly w.r.t. older `Perl` easyconfigs
   * Åke: fix for OpenMPI 3.1.1?
     * https://github.com/easybuilders/easybuild-easyconfigs/pull/6519#issuecomment-402405668
+    * fix for OpenMPI hangs?
     * *not* specific to POWER
 
 #### Other
