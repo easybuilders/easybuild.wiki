@@ -4,13 +4,15 @@ Notes on the **1st** EasyBuild maintainers conference call, Wednesday July 4th 2
 
 #### Attendees
 
-Alphabetical list of attendees (3):
+Alphabetical list of attendees (7):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
 * Damian Alvarez (JSC, Germany)
+* Miguel Dias Costa (National University of Singapore)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Ward Poelmans (VUB, Belgium)
-* Bart Oldeman
-* Alan O'Cais
+* Bart Oldeman (ComputeCanada)
+* Alan O'Cais (JSC, Germany)
+* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
