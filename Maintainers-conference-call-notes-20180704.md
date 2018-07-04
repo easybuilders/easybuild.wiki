@@ -4,10 +4,13 @@ Notes on the **1st** EasyBuild maintainers conference call, Wednesday July 4th 2
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (3):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-* 
+* Damian Alvarez (JSC, Germany)
+* Ward Poelmans (VUB, Belgium)
+* Bart Oldeman
+* Alan O'Cais
 
 #### Agenda
 
@@ -22,4 +25,36 @@ Alphabetical list of attendees (XXX):
     * easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/49
     * easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/52
 
-#### 
+#### MotW experiments
+
+* mostly positive?
+* Damian: haven't spent time I was hoping yet
+* Åke: more activity?
+* Miguel: more focus
+* Ward: difficult to combine due to cluster problems
+* tags for abandoned PRs?
+  * will be picked during cleanup of old PRs
+  * Miguel: can be done automatically via `--close-pr`
+    * REFERENCE
+* Åke: may be helpful to document what to do during MotW duty?
+* for now, let's try to keep it up...
+
+#### 2018b toolchains
+
+* PRs are good to go
+
+#### EasyBuild 3.6.2
+
+* framework
+  * https://github.com/easybuilders/easybuild-framework/pull/2395
+* easyconfigs
+  * Åke: fix for OpenMPI 3.1.1?
+    * https://github.com/easybuilders/easybuild-easyconfigs/pull/6519#issuecomment-402405668
+    * *not* specific to POWER
+
+#### Other
+
+* Bart: OpenBLAS doesn't support Skylake X (AVX-512) well yet, cfr. https://github.com/xianyi/OpenBLAS/issues/1643 (FYI)
+  * should be easy to see with HPL with foss/2018b vs intel/2018b on Skylake systems
+  * (real) alternatives for OpenBLAS?
+    * BLIS?, ATLAS?
