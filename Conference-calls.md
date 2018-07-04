@@ -157,6 +157,6 @@ Notes on previous conference calls are available here:
  * [[Conference call notes 20131119]]
  * [[Conference call notes 20131105]]
 
-### Maintainers conf call
+### Maintainers conf calls
 
 * [[Maintainers conference call notes 20180704]]
