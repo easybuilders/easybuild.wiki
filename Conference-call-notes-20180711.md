@@ -4,12 +4,12 @@ Notes on the **104th** EasyBuild conference call, Wednesday June 20th 2018 (5pm 
 
 #### Attendees
 
-Alphabetical list of attendees ():
+Alphabetical list of attendees (4):
 
 * Davide Vanzo (Vanderbilt University, US)
 * Bart Oldeman (ComputeCanada)
 * Mikael Öhman (C3SE, Sweden)
-* Fotis Georgatos
+* Fotis Georgatos (SDSC, Switzerland)
 
 
 #### Agenda
