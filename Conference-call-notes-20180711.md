@@ -33,3 +33,4 @@ Alphabetical list of attendees (4):
     * Totally behind any attempt to push Python down to GCCcore.
     * PR represents a good starting point to reach convergence. Maybe create a Python interest group?
     * Adopt JSC approach for SciPy performance issue with Intel compiler.
+    * Will try to keep high attention on the PR by the maintainers.
