@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **104th** EasyBuild conference call, Wednesday June 20th 2018 (5pm - 6pm CEST)
+Notes on the **105th** EasyBuild conference call, Wednesday June 20th 2018 (5pm - 6pm CEST)
 
 #### Attendees
 
