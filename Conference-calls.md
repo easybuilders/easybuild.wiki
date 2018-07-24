@@ -27,18 +27,20 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed July 11th 2018 *(hosted by Davide Vanzo)*
-  * https://plus.google.com/events/ctbcs6ocbe2gq8f55kslbqfs87g
+* Wed July 25th 2018 *(hosted by Alan O'Cais)*
+  * https://plus.google.com/events/cpq2nqo8spt1u9uemvjkhgat9t8
   * agenda:
-    * (TBD)
-    * Q&A
+    * Improving `--try-toolchain`
+    * Static linking in Amber easyblock
+    * Supporting Go packages
+    * Resolving errors with `test_dep_versions_per_toolchain_generation`
+    * Adding `lib64/stubs` to `LIBRARY_PATH` for Cuda
+    * Q&A(TBD)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed July 25th 2018 *(hosted by Alan O'Cais)*
-  * https://plus.google.com/events/cpq2nqo8spt1u9uemvjkhgat9t8
 * Wed Aug 8th 2018
   * https://plus.google.com/events/c4r6batgtuohvp564v93lmahvec
 * Wed Aug 22nd 2018
