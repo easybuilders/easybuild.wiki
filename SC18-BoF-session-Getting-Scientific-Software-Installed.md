@@ -1,0 +1,1 @@
+*(placeholder for SC18 BoF session entitled "Getting Scientific Software Installed")*
