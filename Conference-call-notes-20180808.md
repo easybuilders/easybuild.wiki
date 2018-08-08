@@ -88,7 +88,7 @@ Alphabetical list of attendees (6):
     * Victor: didn't work out-of-the-box on ARM Calvium X2 after a quick try...
 
 * Victor: support for Docker containers?
-  * now covered by --containerize since EB v3.6.2 (but docs need updating)
+  * now covered by --containerize since EB v3.6.2 (but docs @ http://easybuild.readthedocs.io/en/latest/Containers.html need updating)
 
 * Davide: deadline for Python@GCCcore + Java/JDK bundle?
   * try to set up a working group in maintainers mailing list for these?
