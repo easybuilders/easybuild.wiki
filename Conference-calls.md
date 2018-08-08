@@ -27,24 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Aug 8th 2018
-  * https://plus.google.com/events/c4r6batgtuohvp564v93lmahvec
+* Wed Aug 22nd 2018
+  * https://plus.google.com/events/cn6s7opf3a4cjf5jchjrf0cjni4
   * agenda:
-    * long-term outlook to EasyBuild v4
-      * goals
-      * brainstorm on potential backwards-incompatible changes that could/should be included
-    * more automation to make handling of incoming contributions less time-consuming
-      * what can `boegelbot` do more than it does now?
-    * more organized testing of contributions
-      * use standardized Singularity images to test in isolation of OS?
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Aug 22nd 2018
-  * https://plus.google.com/events/cn6s7opf3a4cjf5jchjrf0cjni4
 * Wed Sept 5th 2018
 * Wed Sept 19th 2018
 
@@ -52,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20180808]]
  * [[Conference call notes 20180725]]
  * [[Conference call notes 20180711]]
  * [[Conference call notes 20180620]]
