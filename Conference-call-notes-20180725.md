@@ -4,7 +4,7 @@ Notes on the **106th** EasyBuild conference call, Wednesday July 25th 2018 (5pm 
 
 #### Attendees
 
-Alphabetical list of attendees (4):
+Alphabetical list of attendees (6):
 
 * Alan O'Cais (JSC, Germany)
 * Davide Vanzo (Vanderbilt University, US)
