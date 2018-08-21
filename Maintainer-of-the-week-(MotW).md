@@ -6,15 +6,7 @@
 
 ## Planning
 
-* July'18
-  * Jul 2 - 6: Davide (`@vanzod`) - *confirmed*
-  * Jul 9 - 13: Bart (`@bartoldeman`) - *confirmed*
-  * Jul 16 - 20: Ward (`@wpoely86`) - *confirmed*
-  * Jul 23 - 27: Alan (`@ocaisa`) - *confirmed*
 * August'18
-  * Jul 30 - Aug 3: Miguel (`@migueldiascosta`) - *confirmed*
-  * Aug 6 - 10: Pablo (`@pescobar`) - *confirmed*
-  * Aug 13 - 17: Adam (`@verdurin`) - *confirmed*
   * Aug 20 - 24: Damian (`@damianam`) - *confirmed*
   * Aug 27 - 31: Åke (`@akesandgren`) - *confirmed*
 * September'18
@@ -54,13 +46,15 @@ Most recently updated issues/PRs:
 
 ### Total (2018)
 
-* Adam: 1
-* Alan: 0
-* Damian: 1
-* Davide: 1
-* Pablo: 1
-* Miguel: 1 (+ 1)
-* Ward: 1
+* Adam: 2
+* Åke: 0 (+1)
+* Alan: 1
+* Bart: 1
+* Damian: 1 (+1)
+* Davide: 2
+* Pablo: 2
+* Miguel: 3
+* Ward: 2
 
 ### Details (2018)
 
@@ -73,3 +67,12 @@ Most recently updated issues/PRs:
   * Jun 11 - 15: Ward (*done*)
   * Jun 18 - 22: Damian (*done*)
   * Jun 25 - 29: Miguel (*done*)
+* July 2018
+  * Jul 2 - 6: Davide (*done*)
+  * Jul 9 - 13: Bart (*done*)
+  * Jul 16 - 20: Ward (*done*)
+  * Jul 23 - 27: Alan (*done*)
+* August 2018
+  * Jul 30 - Aug 3: Miguel (*done*)
+  * Aug 6 - 10: Pablo (*done*)
+  * Aug 13 - 17: Adam (*done*)
