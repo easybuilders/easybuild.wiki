@@ -17,6 +17,11 @@
   * Aug 13 - 17: Adam (`@verdurin`) - *confirmed*
   * Aug 20 - 24: Damian (`@damianam`) - *confirmed*
   * Aug 27 - 31: Åke (`@akesandgren`) - *confirmed*
+* September'18
+  * Sep 3-7: TBD
+  * Sep 10-14: TBD
+  * Sep 17-21: TBD
+  * Sep 24-28: TBD
 
 ## Goals
 
