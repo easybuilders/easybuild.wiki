@@ -50,6 +50,7 @@ Alphabetical list of attendees (6):
   * Kenneth: not being worked on right now, shouldn't block progress with EB v4
 * stable --containerize support?
 * will be discussed in depth at next EasyBuild User Meeting
+* follow-up via https://github.com/easybuilders/easybuild/issues/447
 
 #### More automation to deal with incoming contributions
 
