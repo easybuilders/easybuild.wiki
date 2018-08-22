@@ -30,7 +30,12 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Aug 22nd 2018
   * https://plus.google.com/events/cn6s7opf3a4cjf5jchjrf0cjni4
   * agenda:
-    * (TBD)
+    * outlook to upcoming EasyBuild 3.7.0
+      * ETA: by end of Aug'18
+    * in-place updating of Java dependencies
+      * cfr. discussion in https://github.com/easybuilders/easybuild-easyconfigs/pull/6712
+    * enabling automated checking of SHA256 checksums in easyconfig PRs
+      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5005
     * Q&A
 
 #### Future EasyBuild conference calls
