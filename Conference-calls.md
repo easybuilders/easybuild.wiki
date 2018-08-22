@@ -36,6 +36,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
       * cfr. discussion in https://github.com/easybuilders/easybuild-easyconfigs/pull/6712
     * enabling automated checking of SHA256 checksums in easyconfig PRs
       * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/5005
+    * document which dependency versions to use per common toolchain somewhere?
     * Q&A
 
 #### Future EasyBuild conference calls
