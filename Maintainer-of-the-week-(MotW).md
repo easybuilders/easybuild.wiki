@@ -11,6 +11,12 @@
   * Sep 10-14: Alan (*proposal*)
   * Sep 17-21: Bart (*proposal*)
   * Sep 24-28: Pablo (*proposal*)
+* October'18
+  * Oct 1-5: *(TBD)*
+  * Oct 8-12: *(TBD)*
+  * Oct 15-19: *(TBD)*
+  * Oct 22-26: *(TBD)*
+  * Oct 29 - Nov 2: *(TBD)*
 
 ## Goals
 
