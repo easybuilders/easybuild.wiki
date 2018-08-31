@@ -6,14 +6,11 @@
 
 ## Planning
 
-* August'18
-  * Aug 20 - 24: Damian (`@damianam`) - *confirmed*
-  * Aug 27 - 31: Åke (`@akesandgren`) - *confirmed*
 * September'18
-  * Sep 3-7: TBD
-  * Sep 10-14: TBD
-  * Sep 17-21: TBD
-  * Sep 24-28: TBD
+  * Sep 3-7: Davide (*confirmed*)
+  * Sep 10-14: Alan (*proposal*)
+  * Sep 17-21: Bart (*proposal*)
+  * Sep 24-28: Pablo (*proposal*)
 
 ## Goals
 
@@ -47,12 +44,12 @@ Most recently updated issues/PRs:
 ### Total (2018)
 
 * Adam: 2
-* Åke: 0 (+1)
-* Alan: 1
-* Bart: 1
-* Damian: 1 (+1)
-* Davide: 2
-* Pablo: 2
+* Åke: 1
+* Alan: 1 (+1)
+* Bart: 1 (+1)
+* Damian: 2
+* Davide: 2 (+1)
+* Pablo: 2 (+1)
 * Miguel: 3
 * Ward: 2
 
@@ -76,3 +73,5 @@ Most recently updated issues/PRs:
   * Jul 30 - Aug 3: Miguel (*done*)
   * Aug 6 - 10: Pablo (*done*)
   * Aug 13 - 17: Adam (*done*)
+  * Aug 20 - 24: Damian ((*done*)
+  * Aug 27 - 31: Åke (*done*)
