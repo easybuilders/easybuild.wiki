@@ -10,7 +10,7 @@
   * Sep 3-7: Davide (*confirmed*)
   * Sep 10-14: Alan (*proposal*)
   * Sep 17-21: Bart (*proposal*)
-  * Sep 24-28: Pablo (*proposal*)
+  * Sep 24-28: Pablo (*confirmed*)
 * October'18
   * Oct 1-5: *(TBD)*
   * Oct 8-12: *(TBD)*
