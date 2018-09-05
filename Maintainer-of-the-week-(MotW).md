@@ -12,11 +12,11 @@
   * Sep 17-21: Bart (*confirmed*)
   * Sep 24-28: Pablo (*confirmed*)
 * October'18
-  * Oct 1-5: *(TBD)*
-  * Oct 8-12: *(TBD)*
-  * Oct 15-19: *(TBD)*
-  * Oct 22-26: *(TBD)*
-  * Oct 29 - Nov 2: *(TBD)*
+  * Oct 1-5: *Adam*
+  * Oct 8-12: *Damian*
+  * Oct 15-19: *Davide*
+  * Oct 22-26: *Bart*
+  * Oct 29 - Nov 2: *Åke*
 
 ## Goals
 
@@ -49,12 +49,12 @@ Most recently updated issues/PRs:
 
 ### Total (2018)
 
-* Adam: 2
-* Åke: 1
+* Adam: 2 (+1)
+* Åke: 1 (+1)
 * Alan: 1 (+1)
-* Bart: 1 (+1)
-* Damian: 2
-* Davide: 2 (+1)
+* Bart: 1 (+2)
+* Damian: 2 (+1)
+* Davide: 2 (+2)
 * Pablo: 2 (+1)
 * Miguel: 3
 * Ward: 2
