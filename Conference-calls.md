@@ -27,22 +27,19 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Sept 5th 2018
-  * https://plus.google.com/events/cpahr0kk2da3dbolpleldljndgg
+* Wed Sept 19th 2018
+  * https://plus.google.com/events/c0f36i3067hrlkch1csblljcqf0
   * agenda:
-    * update on upcoming EasyBuild v3.7.0
-    * automagic checking of SHA256 checksums in easyconfig PRs will be enabled soon
-      * see https://github.com/easybuilders/easybuild-easyconfigs/pull/5005
-    * better support for tweaking easyconfig file via hooks?
-      * cfr. https://github.com/easybuilders/easybuild-framework/issues/2557
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Sept 19th 2018
-  * https://plus.google.com/events/c0f36i3067hrlkch1csblljcqf0
+* Wed Oct 3rd 2018
+* Wed Oct 17th 2018
+* Wed Oct 31st 2018
 
 ### Notes
 
