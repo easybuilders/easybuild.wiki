@@ -59,6 +59,8 @@ Alphabetical list of attendees (6):
     * error could be clearer there
   * distinction between 'extensions' (e.g. Python packages, which sit on top of something else, e.g. Python), and stand-alone software being installed in the same installation prefix
   * to combine nodejs & JupyterLab into a single installation prefix, the `Bundle` easyblock could be used, see use of `components` in `X11` easyconfigs
+  * `exts_classmap` should be deprecated & removed in EasyBuild 4.0?
+    * cfr. https://github.com/easybuilders/easybuild-framework/issues/506
 
 * Fotis: `.ebp` concept vs new `parse_hook` (https://github.com/easybuilders/easybuild-framework/pull/2562)
   * cfr. https://github.com/easybuilders/easybuild-framework/issues/544
