@@ -16,7 +16,7 @@
   * Oct 8-12: *Damian* (*proposal*)
   * Oct 15-19: *Davide* (*proposal*)
   * Oct 22-26: *Bart* (*proposal*)
-  * Oct 29 - Nov 2: *Åke* (*proposal*)
+  * Oct 29 - Nov 2: *Åke* (*confirmed*)
 
 ## Goals
 
