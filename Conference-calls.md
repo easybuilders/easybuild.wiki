@@ -31,6 +31,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * https://plus.google.com/events/cpahr0kk2da3dbolpleldljndgg
   * agenda:
     * update on upcoming EasyBuild v3.7.0
+    * automagic checking of SHA256 checksums in easyconfig PRs will be enabled soon
+      * see https://github.com/easybuilders/easybuild-easyconfigs/pull/5005
     * better support for tweaking easyconfig file via hooks?
       * cfr. https://github.com/easybuilders/easybuild-framework/issues/2557
     * Q&A
