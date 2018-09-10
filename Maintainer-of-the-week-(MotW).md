@@ -12,10 +12,10 @@
   * Sep 17-21: Bart (*confirmed*)
   * Sep 24-28: Pablo (*confirmed*)
 * October'18
-  * Oct 1-5: *Adam* (*proposal*)
-  * Oct 8-12: *Damian* (*proposal*)
+  * Oct 1-5: *Adam* (*confirmed*)
+  * Oct 8-12: *Damian* (*confirmed*)
   * Oct 15-19: *Davide* (*confirmed*)
-  * Oct 22-26: *Bart* (*proposal*)
+  * Oct 22-26: *Bart* (*confirmed*)
   * Oct 29 - Nov 2: *Åke* (*confirmed*)
 
 ## Goals
