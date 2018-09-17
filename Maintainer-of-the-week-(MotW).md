@@ -7,8 +7,6 @@
 ## Planning
 
 * September'18
-  * Sep 3-7: Davide (*confirmed*)
-  * Sep 10-14: Alan (*confirmed*)
   * Sep 17-21: Bart (*confirmed*)
   * Sep 24-28: Pablo (*confirmed*)
 * October'18
@@ -51,10 +49,10 @@ Most recently updated issues/PRs:
 
 * Adam: 2 (+1)
 * Åke: 1 (+1)
-* Alan: 1 (+1)
+* Alan: 2
 * Bart: 1 (+2)
 * Damian: 2 (+1)
-* Davide: 2 (+2)
+* Davide: 3 (+1)
 * Pablo: 2 (+1)
 * Miguel: 3
 * Ward: 2
@@ -81,3 +79,6 @@ Most recently updated issues/PRs:
   * Aug 13 - 17: Adam (*done*)
   * Aug 20 - 24: Damian ((*done*)
   * Aug 27 - 31: Åke (*done*)
+* September 2018
+  * Sep 3-7: Davide (*done*)
+  * Sep 10-14: Alan (*done*)
