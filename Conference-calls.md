@@ -30,7 +30,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Sept 19th 2018
   * https://plus.google.com/events/c0f36i3067hrlkch1csblljcqf0
   * agenda:
-    * (TBD)
+    * update on EasyBuild v3.7.0
     * Q&A
 
 #### Future EasyBuild conference calls
