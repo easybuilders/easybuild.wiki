@@ -27,17 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Sept 19th 2018
-  * https://plus.google.com/events/c0f36i3067hrlkch1csblljcqf0
+* Wed Oct 3rd 2018
+  * https://plus.google.com/events/cdh4nm4jf5obt7bfhtpekk2vgqc
   * agenda:
-    * update on EasyBuild v3.7.0
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Oct 3rd 2018 (https://plus.google.com/events/cdh4nm4jf5obt7bfhtpekk2vgqc)
 * Wed Oct 17th 2018 (https://plus.google.com/events/cgr37as2nnl9kd5h63rbtetudfs)
 * Wed Oct 31st 2018 (https://plus.google.com/events/c6fgrmjuqigogsq5fghdn2cit48)
 
@@ -45,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20180919]]
  * [[Conference call notes 20180905]]
  * [[Conference call notes 20180822]]
  * [[Conference call notes 20180808]]
