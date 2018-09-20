@@ -10,7 +10,7 @@
   * Sep 17-21: Bart (*confirmed*)
   * Sep 24-28: Pablo (*confirmed*)
 * October'18
-  * Oct 1-5: *Adam* (*confirmed*)
+  * Oct 1-5: *Miguel* (*confirmed*)
   * Oct 8-12: *Damian* (*confirmed*)
   * Oct 15-19: *Davide* (*confirmed*)
   * Oct 22-26: *Bart* (*confirmed*)
@@ -47,14 +47,14 @@ Most recently updated issues/PRs:
 
 ### Total (2018)
 
-* Adam: 2 (+1)
+* Adam: 2
 * Åke: 1 (+1)
 * Alan: 2
 * Bart: 1 (+2)
 * Damian: 2 (+1)
 * Davide: 3 (+1)
 * Pablo: 2 (+1)
-* Miguel: 3
+* Miguel: 3 (+1)
 * Ward: 2
 
 ### Details (2018)
