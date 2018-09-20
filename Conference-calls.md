@@ -29,6 +29,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * Wed Oct 3rd 2018
   * https://plus.google.com/events/cdh4nm4jf5obt7bfhtpekk2vgqc
+  * hosted by Bart Oldeman
   * agenda:
     * (TBD)
     * Q&A
