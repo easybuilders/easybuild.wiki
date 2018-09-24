@@ -7,7 +7,6 @@
 ## Planning
 
 * September'18
-  * Sep 17-21: Bart (*confirmed*)
   * Sep 24-28: Pablo (*confirmed*)
 * October'18
   * Oct 1-5: *Miguel* (*confirmed*)
@@ -50,7 +49,7 @@ Most recently updated issues/PRs:
 * Adam: 2
 * Åke: 1 (+1)
 * Alan: 2
-* Bart: 1 (+2)
+* Bart: 2 (+1)
 * Damian: 2 (+1)
 * Davide: 3 (+1)
 * Pablo: 2 (+1)
@@ -82,3 +81,4 @@ Most recently updated issues/PRs:
 * September 2018
   * Sep 3-7: Davide (*done*)
   * Sep 10-14: Alan (*done*)
+  * Sep 17-21: Bart (*done*)
