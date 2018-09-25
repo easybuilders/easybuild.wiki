@@ -96,7 +96,7 @@ See e.g. http://easybuild.readthedocs.io/en/latest/version-specific/Supported_so
 
 Finally, announce the newly released version through the various channels, i.e.:
 
-* website http://easybuiders.github.com/easybuild
+* website http://easybuilders.github.com/easybuild
 * mailing list easybuild@lists.ugent.be
 * Twitter account [@easy_build](http://twitter.com/easy_build)
 * [Google+ page](https://plus.google.com/b/116140073126217770418/116140073126217770418/posts)
