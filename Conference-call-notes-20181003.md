@@ -22,9 +22,8 @@ Alphabetical list of attendees (8):
 
 #### EasyBuild v3.7.1
 
-* Bullet 1
-  * bullet 1a
-    * bullet 1c
+* problems with `Java/1.8` wrapper via `.modulerc` in HMNS setting and with Lmod 6.x
+* bug in TensorFlow easyblock
 
 #### Other
 
