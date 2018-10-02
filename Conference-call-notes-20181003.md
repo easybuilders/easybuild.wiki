@@ -24,6 +24,9 @@ Alphabetical list of attendees (8):
 
 * problems with `Java/1.8` wrapper via `.modulerc` in HMNS setting and with Lmod 6.x
 * bug in TensorFlow easyblock
+  * https://github.com/easybuilders/easybuild-easyblocks/issues/1536
+  * https://github.com/easybuilders/easybuild-easyblocks/pull/1537
+  * https://github.com/easybuilders/easybuild-easyconfigs/pull/6940
 
 #### Other
 
