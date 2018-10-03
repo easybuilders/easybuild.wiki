@@ -4,11 +4,12 @@ Notes on the **111th** EasyBuild conference call, Wednesday Oct 3rd 2018 (17:00 
 
 #### Attendees
 
-Alphabetical list of attendees (3):
+Alphabetical list of attendees (4):
 
 * Fotis Georgatos (SDSC, Switzerland)
-* Davide Vanzo (Vanderbilt University, US)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Bart Oldeman (Compute Canada)
+* Davide Vanzo (Vanderbilt University, US)
 
 #### Agenda
 
@@ -18,26 +19,33 @@ Alphabetical list of attendees (3):
 #### EasyBuild v3.7.1
 
 * framework (https://github.com/easybuilders/easybuild-framework/milestone/59)
-  * problems with `Java/1.8` wrapper via `.modulerc` in HMNS setting and with Lmod 6.x
+  * problems with `Java/1.8` wrapper via `.modulerc` in HMNS setting and with Lmod 6.x:
     https://github.com/easybuilders/easybuild-framework/issues/2601
-    Good resolution on that by explicitly checking .modulerc{.lua} files.
+    We have a good resolution on that by explicitly checking .modulerc{.lua} files.
   * Other issue with Lmod 6 still in Lars' hands.
-  * Fotis: add option to skip module tool version check.
-  * --try-toolchain overly picky
+  * Fotis: should add option to skip module tool version check.
+  * Bart working on solution for
+    https://github.com/easybuilders/easybuild-framework/issues/2592 (`--try-toolchain` overly picky)
 * easyblocks (https://github.com/easybuilders/easybuild-easyblocks/milestone/51)
-  * bug in TensorFlow easyblock
-    * https://github.com/easybuilders/easybuild-easyblocks/issues/1536
-    * https://github.com/easybuilders/easybuild-easyblocks/pull/1537
-    * TensorFlow forum: https://groups.google.com/a/tensorflow.org/forum/#!forum/build
-  * configure make issue with --host
+  * Issue with ModuleRC easyblock when using HierarchicalMNS in
+    https://github.com/easybuilders/easybuild-easyblocks/issues/1534 fixed in
+    https://github.com/easybuilders/easybuild-easyblocks/pull/1535
+  * TensorFlow easyblock: was downloading binary packages for dependencies such as numpy:
+    * Issue https://github.com/easybuilders/easybuild-easyblocks/issues/1536
+      fixed in https://github.com/easybuilders/easybuild-easyblocks/pull/1537
+      but needs adapting various easyconfigs to deal with protobuf dependency.
+    * Related: TensorFlow forum: https://groups.google.com/a/tensorflow.org/forum/#!forum/build
+  * When side-stepping config.guess in ConfigureMake easyblock, we if setting `--build` (as done in 3.7.0)
+    one also needs `--host`: https://github.com/easybuilders/easybuild-easyblocks/pull/1532
+    Fixes building Hypre.
 * easyconfigs (https://github.com/easybuilders/easybuild-easyconfigs/milestone/54)
-  * More TensorFlow:
+  * TensorFlow easyconfig changes referred to above:
     * https://github.com/easybuilders/easybuild-easyconfigs/pull/6940
 
 #### Other
 
 * Kenneth:
-  * segfaults for Fortran code when using system tap for CVE.
+  * segmentation faults for Fortran code when using system tap for CVE.
   * SLURM: how well do jobs use resources. Davide: something is in the works.
      https://github.com/nss-data-science-cohort-2/data-question-2-lethal-storm/blob/master/accre-combined.ipynb
   * Fotis: http://renkulab.io (register yourself there, in case you are looking for a jupyterhub instance, for notebook experimentation)
