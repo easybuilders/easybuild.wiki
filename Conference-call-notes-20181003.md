@@ -12,7 +12,7 @@ Alphabetical list of attendees (8):
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, University of Oxford, UK)
 * Davide Vanzo (Vanderbilt University, US)
-* Bart Oldeman (ComputeCanada)
+* Bart Oldeman (Compute Canada)
 * Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
@@ -22,11 +22,16 @@ Alphabetical list of attendees (8):
 
 #### EasyBuild v3.7.1
 
-* problems with `Java/1.8` wrapper via `.modulerc` in HMNS setting and with Lmod 6.x
-* bug in TensorFlow easyblock
-  * https://github.com/easybuilders/easybuild-easyblocks/issues/1536
-  * https://github.com/easybuilders/easybuild-easyblocks/pull/1537
-  * https://github.com/easybuilders/easybuild-easyconfigs/pull/6940
+* framework (https://github.com/easybuilders/easybuild-framework/milestone/59)
+  * problems with `Java/1.8` wrapper via `.modulerc` in HMNS setting and with Lmod 6.x
+    https://github.com/easybuilders/easybuild-framework/issues/2601
+* easyblocks (https://github.com/easybuilders/easybuild-easyblocks/milestone/51)
+  * bug in TensorFlow easyblock
+    * https://github.com/easybuilders/easybuild-easyblocks/issues/1536
+    * https://github.com/easybuilders/easybuild-easyblocks/pull/1537
+* easyconfigs (https://github.com/easybuilders/easybuild-easyconfigs/milestone/54)
+  * More TensorFlow:
+    * https://github.com/easybuilders/easybuild-easyconfigs/pull/6940
 
 #### Other
 
