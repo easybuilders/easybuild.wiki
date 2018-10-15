@@ -7,7 +7,6 @@
 ## Planning
 
 * October'18
-  * Oct 8-12: *Damian* (*confirmed*)
   * Oct 15-19: *Davide* (*confirmed*)
   * Oct 22-26: *Bart* (*confirmed*)
   * Oct 29 - Nov 2: *Åke* (*confirmed*)
@@ -47,7 +46,7 @@ Most recently updated issues/PRs:
 * Åke: 1 (+1)
 * Alan: 2
 * Bart: 2 (+1)
-* Damian: 2 (+1)
+* Damian: 3
 * Davide: 4 (+1)
 * Pablo: 2
 * Miguel: 4
@@ -82,3 +81,4 @@ Most recently updated issues/PRs:
   * Sep 24-28: Davide (*done*) (replaced Pablo)
 * October 2018
   * Oct 1-5: Miguel (*done*)
+  * Oct 8-12: *Damian* (*done*)
