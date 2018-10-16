@@ -31,7 +31,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * https://plus.google.com/events/cgr37as2nnl9kd5h63rbtetudfs
   * hosted by Kenneth Hoste
   * agenda:
-    * (TBD)
+    * update on EasyBuild v3.7.1
+    * alternatives to Google Hangouts for conf calls?
     * Q&A
 
 #### Future EasyBuild conference calls
