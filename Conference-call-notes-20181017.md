@@ -63,6 +63,7 @@ Alphabetical list of attendees (4):
   * not perfect, but good enough to be useful
   * next step could be to query upstream for available versions & pick latest when --update-deps is used
     * see also https://github.com/easybuilders/easybuild-framework/pull/2386
+    * how is this done in Google, just picked up from Wikipedia?
     * cfr. way Spack does it based on URL + version
     * good topic to discuss at user meeting
   * related to eb_update for updating extensions (John's script)
