@@ -7,8 +7,6 @@
 ## Planning
 
 * October'18
-  * Oct 15-19: *Davide* (*confirmed*)
-  * Oct 22-26: *Bart* (*confirmed*)
   * Oct 29 - Nov 2: *Åke* (*confirmed*)
 
 ## Goals
@@ -45,9 +43,9 @@ Most recently updated issues/PRs:
 * Adam: 2
 * Åke: 1 (+1)
 * Alan: 2
-* Bart: 2 (+1)
+* Bart: 3
 * Damian: 3
-* Davide: 4 (+1)
+* Davide: 5
 * Pablo: 2
 * Miguel: 4
 * Ward: 2
@@ -82,3 +80,5 @@ Most recently updated issues/PRs:
 * October 2018
   * Oct 1-5: Miguel (*done*)
   * Oct 8-12: *Damian* (*done*)
+  * Oct 15-19: *Davide* (*done*)
+  * Oct 22-26: *Bart* (*done*)
