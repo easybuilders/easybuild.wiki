@@ -27,20 +27,17 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Oct 17nd 2018
-  * https://plus.google.com/events/cgr37as2nnl9kd5h63rbtetudfs
-  * hosted by Kenneth Hoste
+* Wed Nov 14th 2018
+  * (event URL coming up)
   * agenda:
-    * update on EasyBuild v3.7.1
-    * alternatives to Google Hangouts for conf calls?
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Oct 31st 2018 (https://plus.google.com/events/c6fgrmjuqigogsq5fghdn2cit48)
-* Wed Oct 17th 2018 (https://plus.google.com/events/cgr37as2nnl9kd5h63rbtetudfs)
+* (to be planned)
 
 ### Notes
 
