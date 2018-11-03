@@ -6,8 +6,11 @@
 
 ## Planning
 
-* October'18
-  * Oct 29 - Nov 2: *Åke* (*confirmed*)
+* November'18
+  * Nov 5-10: *Alan* (*confirmed*)
+  * Nov 12-16: *Bart* (*proposed*)
+  * Nov 19-23: *Damian* (*proposed*)
+  * Nov 26-30: *Adam* (*proposed*)
 
 ## Goals
 
@@ -40,11 +43,11 @@ Most recently updated issues/PRs:
 
 ### Total (2018)
 
-* Adam: 2
-* Åke: 1 (+1)
-* Alan: 2
-* Bart: 3
-* Damian: 3
+* Adam: 2 (+1)
+* Åke: 2
+* Alan: 2 (+1)
+* Bart: 3 (+1)
+* Damian: 3 (+1)
 * Davide: 5
 * Pablo: 2
 * Miguel: 4
@@ -82,3 +85,4 @@ Most recently updated issues/PRs:
   * Oct 8-12: *Damian* (*done*)
   * Oct 15-19: *Davide* (*done*)
   * Oct 22-26: *Bart* (*done*)
+  * Oct 29 - Nov 2: *Åke* (*done*)
