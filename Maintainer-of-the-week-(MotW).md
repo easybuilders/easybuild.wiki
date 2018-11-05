@@ -10,7 +10,7 @@
   * Nov 5-10: *Alan* (*confirmed*)
   * Nov 12-16: *Bart* (*confirmed*)
   * Nov 19-23: *Damian* (*confirmed*)
-  * Nov 26-30: *Adam* (*proposed*)
+  * Nov 26-30: *Adam* (*confirmed*)
 
 ## Goals
 
