@@ -28,7 +28,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 * Wed Nov 14th 2018
-  * (event URL coming up)
+  * https://plus.google.com/events/chjrrjepjbovsq43u2j17ueo5gc
   * agenda:
     * (TBD)
     * Q&A
@@ -37,7 +37,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 **(note: subject to change)**
 
-* (to be planned)
+* Wed Nov 28th 2018
+* Wed Dec 12th 2018
+* Wed Jan 9th 2019
 
 ### Notes
 
