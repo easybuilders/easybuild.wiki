@@ -7,7 +7,6 @@
 ## Planning
 
 * November'18
-  * Nov 5-10: *Alan* (*confirmed*)
   * Nov 12-16: *Bart* (*confirmed*)
   * Nov 19-23: *Damian* (*confirmed*)
   * Nov 26-30: *Adam* (*confirmed*)
@@ -45,7 +44,7 @@ Most recently updated issues/PRs:
 
 * Adam: 2 (+1)
 * Åke: 2
-* Alan: 2 (+1)
+* Alan: 3
 * Bart: 3 (+1)
 * Damian: 3 (+1)
 * Davide: 5
@@ -86,3 +85,5 @@ Most recently updated issues/PRs:
   * Oct 15-19: *Davide* (*done*)
   * Oct 22-26: *Bart* (*done*)
   * Oct 29 - Nov 2: *Åke* (*done*)
+* November 2018
+  * Nov 5-10: *Alan* (*done*)
