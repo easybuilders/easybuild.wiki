@@ -8,4 +8,4 @@
     * *EasyBuild, Spack, Lmod, XALT, Singularity, HPCCM, etc.*
   * [12.30pm - 1.15pm] **interactive poll & discussion**
 * materials
-  * **(will be posted here after the BoF session)
+  * **(will be posted here after the BoF session)**
