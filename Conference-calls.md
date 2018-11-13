@@ -30,7 +30,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Nov 14th 2018
   * https://plus.google.com/events/chjrrjepjbovsq43u2j17ueo5gc
   * agenda:
-    * (TBD)
+    * updates on upcoming EasyBuild v3.8.0
+    * best approach to fix version/download bug in SCOTCH 6.0.5 easyconfigs
+      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/7154
+    * changes in impi 2019.x that require updates to easyblock
+      * cfr. https://github.com/easybuilders/easybuild-easyblocks/pull/1546
     * Q&A
 
 #### Future EasyBuild conference calls
