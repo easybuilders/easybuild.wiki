@@ -7,5 +7,5 @@
   * [12.15pm - 12.35pm] **"The HPC Software Builders Toolbox"**
     * *EasyBuild, Spack, Lmod, XALT, Singularity, HPCCM, etc.*
   * [12.30pm - 1.15pm] **interactive poll & discussion**
-* materials
+* materials & survey results
   * **(will be posted here after the BoF session)**
