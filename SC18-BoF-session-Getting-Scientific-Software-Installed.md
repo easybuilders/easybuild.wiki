@@ -8,4 +8,7 @@
     * *EasyBuild, Spack, Lmod, XALT, Singularity, HPCCM, etc.*
   * [12.30pm - 1.15pm] **interactive poll & discussion**
 * materials & survey results
-  * **(will be posted here after the BoF session)**
+  * [slides for "The HPC Software Builder's Toolbox" (part 1)](http://users.ugent.be/~kehoste/SC18_BoF/SC18_BoF_GSSI.pdf)
+  * [slides for "The HPC Software Builder's Toolbox" (part 2 - Lmod & XALT)](http://users.ugent.be/~kehoste/SC18_BoF/SC18_BoF_Lmod_XALT.pdf)
+  * [SC18 survey results (raw)](http://users.ugent.be/~kehoste/SC18_BoF/SC18_BoF_Survey_results.pdf)
+
