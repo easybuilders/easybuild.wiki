@@ -27,21 +27,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Nov 14th 2018
-  * https://plus.google.com/events/chjrrjepjbovsq43u2j17ueo5gc
+* Wed Nov 28th 2018
+  * *(event URL to be added)*
   * agenda:
-    * updates on upcoming EasyBuild v3.8.0
-    * best approach to fix version/download bug in SCOTCH 6.0.5 easyconfigs
-      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/7154
-    * changes in impi 2019.x that require updates to easyblock
-      * cfr. https://github.com/easybuilders/easybuild-easyblocks/pull/1546
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Nov 28th 2018
 * Wed Dec 12th 2018
 * Wed Jan 9th 2019
 
@@ -49,6 +44,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20181114]]
  * [[Conference call notes 20181031]]
  * [[Conference call notes 20181017]]
  * [[Conference call notes 20181003]]
