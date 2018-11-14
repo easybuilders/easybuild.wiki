@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **112** EasyBuild conference call, Wednesday Oct 17th 2018 (17:00 - 18:00 CEST)
+Notes on the **112th** EasyBuild conference call, Wednesday Oct 17th 2018 (17:00 - 18:00 CEST)
 
 #### Attendees
 
