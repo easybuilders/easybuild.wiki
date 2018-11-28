@@ -39,6 +39,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
 * Wed Dec 12th 2018
+  * https://umu.zoom.us/j/561463243
 * Wed Jan 9th 2019
 
 ### Notes
