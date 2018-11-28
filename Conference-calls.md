@@ -28,9 +28,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 * Wed Nov 28th 2018
-  * *(event URL to be added)*
+  * join via https://umu.zoom.us/j/119868692
   * agenda:
-    * (TBD)
+    * update on upcoming EasyBuild v3.8.0
+    * deprecating of old toolchains: `ictce`, `goolf` + oldest `intel` toolchains
     * Q&A
 
 #### Future EasyBuild conference calls
