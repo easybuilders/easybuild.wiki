@@ -30,6 +30,7 @@ Alphabetical list of attendees (8):
   * highlights:
       * support use of version ranges in `--filter-deps`
         * see https://github.com/easybuilders/easybuild-framework/pull/2357
+        * see documentation at https://easybuild.readthedocs.io/en/develop/Manipulating_dependencies.html#filtering-dependencies-based-on-version
       * support for --list-prs
         * see https://github.com/easybuilders/easybuild-framework/pull/2400
       * archiving of easyblocks in `reprod` dir
