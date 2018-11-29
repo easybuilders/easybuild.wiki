@@ -78,7 +78,7 @@ Alphabetical list of attendees (8):
 #### Other
 
 * EUM19: https://tiny.cc/eum19
-  * OpenHPC, Singularity 3.0, RAPIDS.ai, Spack (remote), Lmod/XALT (remote), Bazel, ReFrame, ...
+  * OpenHPC, Singularity 3.0, RAPIDS.ai, Spack (remote), Lmod/XALT (remote), Bazel, ReFrame, CK (https://github.com/ctuning/ck), ...
     * @boegel could ask at TF SIG Build w.r.t. talk about Bazel at EUM
 * MotW planning for Dec: doodle is due!
 * Davide: how to work around version conflicts for 2017b/2018a easyconfigs
