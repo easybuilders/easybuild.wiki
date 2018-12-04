@@ -8,7 +8,7 @@
 
 * December'18
   * Dec 3-7: Miguel (*confirmed*)
-  * Dec 10-14: Bart (*proposal*)
+  * Dec 10-14: Bart (*confirmed*)
   * Dec 17-21: Ward (*proposal*)
   * Dec 24-28: *(none)*
 
@@ -17,7 +17,7 @@
   * Jan 7-11: Adam (*proposal*)
   * Jan 14-18: Åke (*proposal*)
   * Jan 21-25: Alan (*proposal*)
-  * Jan 28-Feb 1: Davide (*proposal*)
+  * Jan 28-Feb 1: Davide (*confirmed*)
 
 ## Goals
 
