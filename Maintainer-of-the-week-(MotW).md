@@ -6,15 +6,18 @@
 
 ## Planning
 
-* November'18
-  * Nov 19-23: *Damian* (*confirmed*)
-  * Nov 26-30: *Adam* (*confirmed*)
-
 * December'18
-  * Dec 3-7: ??
-  * Dec 10-14: ??
-  * Dec 17-21: ??
-  * Dec 24-28: ??
+  * Dec 3-7: Miguel (*confirmed*)
+  * Dec 10-14: Bart (*proposal*)
+  * Dec 17-21: Ward (*proposal*)
+  * Dec 24-28: *(none)*
+
+* January'19
+  * Dec 31-Jan 4: *(none)*
+  * Jan 7-11: Adam (*proposal*)
+  * Jan 14-18: Åke (*proposal*)
+  * Jan 21-25: Alan (*proposal*)
+  * Jan 28-Feb 1: Davide (*proposal*)
 
 ## Goals
 
@@ -47,15 +50,15 @@ Most recently updated issues/PRs:
 
 ### Total (2018)
 
-* Adam: 2 (+1)
-* Åke: 2
-* Alan: 3
-* Bart: 4
-* Damian: 3 (+1)
-* Davide: 5
+* Adam: 3 (+1)
+* Åke: 2 (+1)
+* Alan: 3 (+1)
+* Bart: 4 (+1)
+* Damian: 4
+* Davide: 5 (+1)
 * Pablo: 2
-* Miguel: 4
-* Ward: 2
+* Miguel: 4 (+1)
+* Ward: 2 (+1)
 
 ### Details (2018)
 
@@ -93,3 +96,5 @@ Most recently updated issues/PRs:
 * November 2018
   * Nov 5-10: *Alan* (*done*)
   * Nov 12-16: *Bart* (*done*)
+  * Nov 19-23: *Damian* (*done*)
+  * Nov 26-30: *Adam* (*done*)
