@@ -14,7 +14,7 @@
 
 * January'19
   * Dec 31-Jan 4: *(none)*
-  * Jan 7-11: Adam (*proposal*)
+  * Jan 7-11: Adam (*confirmed*)
   * Jan 14-18: Åke (*confirmed*)
   * Jan 21-25: Alan (*confirmed*)
   * Jan 28-Feb 1: Davide (*confirmed*)
