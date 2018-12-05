@@ -9,7 +9,7 @@
 * December'18
   * Dec 3-7: Miguel (*confirmed*)
   * Dec 10-14: Bart (*confirmed*)
-  * Dec 17-21: Ward (*proposal*)
+  * Dec 17-21: Ward (*confirmed*)
   * Dec 24-28: *(none)*
 
 * January'19
