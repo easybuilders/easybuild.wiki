@@ -7,7 +7,6 @@
 ## Planning
 
 * December'18
-  * Dec 3-7: Miguel (*confirmed*)
   * Dec 10-14: Bart (*confirmed*)
   * Dec 17-21: Ward (*confirmed*)
   * Dec 24-28: *(none)*
@@ -57,7 +56,7 @@ Most recently updated issues/PRs:
 * Damian: 4
 * Davide: 5 (+1)
 * Pablo: 2
-* Miguel: 4 (+1)
+* Miguel: 5
 * Ward: 2 (+1)
 
 ### Details (2018)
@@ -98,3 +97,5 @@ Most recently updated issues/PRs:
   * Nov 12-16: *Bart* (*done*)
   * Nov 19-23: *Damian* (*done*)
   * Nov 26-30: *Adam* (*done*)
+* December 2018
+  * Dec 3-7: Miguel (*done*)
