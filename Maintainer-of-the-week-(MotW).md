@@ -6,13 +6,7 @@
 
 ## Planning
 
-* December'18
-  * Dec 10-14: Bart (*confirmed*)
-  * Dec 17-21: Ward (*confirmed*)
-  * Dec 24-28: *(none)*
-
 * January'19
-  * Dec 31-Jan 4: *(none)*
   * Jan 7-11: Adam (*confirmed*)
   * Jan 14-18: Åke (*confirmed*)
   * Jan 21-25: Alan (*confirmed*)
@@ -49,15 +43,27 @@ Most recently updated issues/PRs:
 
 ### Total (2018)
 
-* Adam: 3 (+1)
-* Åke: 2 (+1)
-* Alan: 3 (+1)
-* Bart: 4 (+1)
+* Adam: 3
+* Åke: 2
+* Alan: 3
+* Bart: 5
 * Damian: 4
-* Davide: 5 (+1)
+* Davide: 5
 * Pablo: 2
 * Miguel: 5
-* Ward: 2 (+1)
+* Ward: 3
+
+### Total (2019)
+
+* Adam: 0 (+1)
+* Åke: 0 (+1)
+* Alan: 0 (+1)
+* Bart: 0
+* Damian: 0
+* Davide: 0 (+1)
+* Pablo: 0
+* Miguel: 0
+* Ward: 0
 
 ### Details (2018)
 
@@ -99,3 +105,11 @@ Most recently updated issues/PRs:
   * Nov 26-30: *Adam* (*done*)
 * December 2018
   * Dec 3-7: Miguel (*done*)
+  * Dec 10-14: Bart (*done*)
+  * Dec 17-21: Ward (*done*)
+  * Dec 24-28: *(none)*
+
+### Details (2019)
+
+* January'19
+  * Dec 31-Jan 4: *(none)*
