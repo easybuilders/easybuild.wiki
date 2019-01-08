@@ -30,7 +30,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Jan 9th 2019
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * (TBD)
+    * update on upcoming EasyBuild v3.8.1 release
+    * 2019a update of common toolchains
+    * update on porting EasyBuild to Python 3
     * Q&A
 
 #### Future EasyBuild conference calls
