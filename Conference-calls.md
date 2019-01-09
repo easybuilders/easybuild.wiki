@@ -27,25 +27,24 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Jan 9th 2019
+* Wed Jan 23rd 2019
   * join via https://umu.zoom.us/j/561463243
   * agenda:
     * update on upcoming EasyBuild v3.8.1 release
-    * 2019a update of common toolchains
-    * update on porting EasyBuild to Python 3
+    * follow-up on moving Python to GCCcore 
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Jan 23rd 2019
 * Wed Feb 6th 2019
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20190109]]
  * [[Conference call notes 20181212]]
  * [[Conference call notes 20181128]]
  * [[Conference call notes 20181114]]
