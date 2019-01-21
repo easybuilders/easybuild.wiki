@@ -7,7 +7,6 @@
 ## Planning
 
 * January'19
-  * Jan 14-18: Åke (*confirmed*)
   * Jan 21-25: Alan (*confirmed*)
   * Jan 28-Feb 1: Davide (*confirmed*)
 
@@ -55,7 +54,7 @@ Most recently updated issues/PRs:
 ### Total (2019)
 
 * Adam: 1
-* Åke: 0 (+1)
+* Åke: 1
 * Alan: 0 (+1)
 * Bart: 0
 * Damian: 0
@@ -112,4 +111,5 @@ Most recently updated issues/PRs:
 
 * January'19
   * Dec 31-Jan 4: *(none)*
-  * Jan 7-11: Adam (*confirmed*)
+  * Jan 7-11: Adam (*done*)
+  * Jan 14-18: Åke (*done*)
