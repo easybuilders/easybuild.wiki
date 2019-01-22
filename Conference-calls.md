@@ -43,6 +43,14 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
 * Wed Feb 6th 2019
+* Wed Feb 20th 2019
+* Wed Mar 6th 2019
+* Wed Mar 20th 2019
+* Wed Apr 3rd 2019
+* Wed Apr 17th 2019
+* Wed May 1st 2019
+* Wed May 15th 2019
+* Wed May 29th 2019
 
 ### Notes
 
