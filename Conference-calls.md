@@ -31,7 +31,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * join via https://umu.zoom.us/j/561463243
   * agenda:
     * update on upcoming EasyBuild v3.8.1 release
-    * follow-up on moving Python to GCCcore 
+    * test report for proposed 2019a common toolchains
+       * `foss/2019a`: https://github.com/easybuilders/easybuild-easyconfigs/pull/7371
+       * `intel/2019a`: https://github.com/easybuilders/easybuild-easyconfigs/pull/7372
+    * follow-up on moving Python to GCCcore
+      * cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/7463 
     * Q&A
 
 #### Future EasyBuild conference calls
