@@ -121,5 +121,7 @@ Alphabetical list of attendees (9):
   * Kenneth: could be best handled via login in an OpenMPI easyblock...
     * dedicated docs on how to configure OpenMPI would be great
 
+* Victor (CSCS) expressed interest in helping out with porting of EasyBuild to Python 3
+
 * all talks at EasyBuild User Meeting will be streamed & recorded
   * see the EasyBuild YouTube channel: https://www.youtube.com/channel/UCqPyXwACj3sjtOho7m4haVA
