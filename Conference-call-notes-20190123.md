@@ -6,15 +6,15 @@ Notes on the **118th** EasyBuild conference call, Wednesday Jan 23rd 2019 (17:00
 
 Alphabetical list of attendees (9):
 
-* Alan (JSC, Germany)
-* Damian (JSC, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Damian Alvarez (JSC, Germany)
+* Fotis Georgatos (EPFL)
 * Victor Holanda (CSCS, Switzerland)
-* Kenneth Hoste (HPC-UGent, Belgium)  
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, UK)
+* Alan O'Cais (JSC, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (ComputeCanada)
 * Davide Vanzo (Vanderbilt University, US)
-* Adam Huffman (Big Data Institute, UK)
-* Fotis Georgatos (EPFL)
 
 #### Agenda
 
