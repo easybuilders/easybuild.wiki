@@ -67,4 +67,5 @@ Alphabetical list of attendees (XXX):
 
 #### Other
 
+* Åke: UCX and PMI for OpenMPI: include in OpenMPI easyconfigs in the future?
 * 
