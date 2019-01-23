@@ -60,6 +60,8 @@ Alphabetical list of attendees (9):
 * Victor: why is ELPA needed as dependency for QuantumESPRESSO?
   * Alan: extra capabilities/performance improvements?
 
+* **no objections were raised to go forward with current** `foss/2019a` and `intel/2019a` **proposals based on test report**
+
 * unclear which Python 3.x to go with for 2019a generation of easyconfigs (3.6 vs 3.7)?
   * still some Python packages not compatible yet with Python 3.7 (e.g. TensorFlow)?
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/6682 for list of problematic packages (needs to be revisited/updated)
