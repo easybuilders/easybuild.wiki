@@ -7,7 +7,7 @@ Notes on the **118th** EasyBuild conference call, Wednesday Jan 23rd 2019 (17:00
 Alphabetical list of attendees (9):
 
 * Damian Alvarez (JSC, Germany)
-* Fotis Georgatos (EPFL)
+* Fotis Georgatos (SDSC, Switzerland)
 * Victor Holanda (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, UK)
