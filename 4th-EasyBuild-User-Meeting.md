@@ -23,22 +23,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Agenda
 
-(all times a Central European Time (CET))
-
-#### Wednesday January 30th 2019
-
-* [10am-5pm] *(pending)*
-
-#### Thursday January 31st 2019
-
-* [9am-5pm] *(pending)*
-
-#### Friday February 1st 2019
-
-* [9am-5pm] *(pending)*
+see https://indico.cism.ucl.ac.be/event/4/timetable/#all.detailed
 
 ### Attendees
 
-list of registered attendees (*subject to change*):
-
-* (coming soon)
+see https://indico.cism.ucl.ac.be/event/4/registrations/participants
