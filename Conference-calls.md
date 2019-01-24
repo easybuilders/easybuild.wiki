@@ -1,4 +1,4 @@
-To keep each other up-to-date with recent developments and ongoing efforts, we schedule an EasyBuild conference call regularly.
+To keep each other up-to-date with recent developments and ongoing efforts, we schedule an EasyBuild conference call regularly (every other week).
 
 ### Format
 
@@ -8,16 +8,15 @@ EasyBuild conference calls are intended to enable community members to **stay up
 
 The conference calls are planned well ahead (see below), and are held **bi-weekly** (i.e., every other week).
 
-The intention is to keep the calls **focused** and **fast-paced**, which is reflected in the fact that the **duration will be limited to ~~30 minutes~~ 1 hour**. The main **agenda points** will be available before the start of the meeting, with a small slot reserved for open questions/suggestions.
+The intention is to keep the calls **focused** and **fast-paced**. The intention is to keep the calls under 1 hour. The main **agenda points** will be available before the start of the meeting, with a small slot reserved for open questions/suggestions.
 
 ### Practical
 
-The conference calls are done by means of a **Google Hangout**. We opted for this approach since hangouts are 100% free (as in beer), as opposed to Skype Premium which is required for group calls and screen sharing.
+The conference calls are done by means of a **zoom.us conference call**. 
 
-**To be able to join the conference calls, you need inform Kenneth Hoste (@boegel), so he can invite to the [(private) EasyBuild community on Google+](https://plus.google.com/communities/107060659541429449722)**.
+**To join the conference calls, use this link: [https://tiny.cc/eb_conf_call](https://tiny.cc/eb_conf_call) (which redirects to [https://umu.zoom.us/j/561463243](https://umu.zoom.us/j/561463243)).**
 
-To avoid making the Google Hangout public (which usually results in random people being bored joining in and disrupting the meeting), only people who are a member of the dedicated (private) EasyBuild community for EasyBuild conference calls will be invited.
-Use the link in `Video calls in this community` box on the [private EasyBuild community page](https://plus.google.com/communities/107060659541429449722) shortly before the start of the conference call.
+To get invites for the conference calls, you can join the Google+ community via [https://plus.google.com/communities/107060659541429449722](https://plus.google.com/communities/107060659541429449722).
 
 ### Planning
 
