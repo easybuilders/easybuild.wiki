@@ -71,7 +71,10 @@ The pages that are still available here are either not considered to be part of 
 
 ### EasyBuild User Meetings
 
-* [[3rd EasyBuild User Meeting]]: Jan 30th - Thu Feb 1st 2018, SurfSARA (Amsterdam, Netherlands)
+* [[1st EasyBuild User Meeting]]: Jan 27th-29th 2016 HPC-UGent (Ghent, Belgium)
+* [[2nd EasyBuild User Meeting]]: Feb 8-10th 2017, JSC (Jülich, Germany)
+* [[3rd EasyBuild User Meeting]]: Jan 30th - Feb 1st 2018, SurfSARA (Amsterdam, Netherlands)
+* [[4th EasyBuild User Meeting]]: Jan 30th - Feb 1st 2019, UCLouvain (Louvain-la-Neuve, Belgium)
 
 ### EasyBuild hackathons
 
