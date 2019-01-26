@@ -63,9 +63,7 @@ The pages that are still available here are either not considered to be part of 
 
 ## Videos
 
- * [Introduction to EasyBuild](http://www.youtube.com/watch?v=bOeNsfLB2t4) (Oct'13, EasyBuild v1.8.2)
- * [WRF example use case](http://www.youtube.com/watch?v=e7fyHtO8_qs) (Oct'13, EasyBuild v1.8.2)
- * [EasyBuild status update](http://www.youtube.com/watch?v=A140WvbqaNw) (Oct'13, EasyBuild v1.8.2)
+ * https://www.youtube.com/channel/UCqPyXwACj3sjtOho7m4haVA/playlists
 
 ## Meetings
 
