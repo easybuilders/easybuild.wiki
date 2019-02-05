@@ -6,9 +6,16 @@
 
 ## Planning
 
-* January'19
-  * Jan 21-25: Alan (*confirmed*)
-  * Jan 28-Feb 1: Davide (*confirmed*)
+* February'19
+  * Feb 4-8: ??? (*proposal*)
+  * Feb 11-15: ??? (*proposal*)
+  * Feb 18-22: ??? (*proposal*)
+  * Feb 25 - Mar 1: ??? (*proposal*)
+
+* March'19
+  * Mar 4-8: ??? (*proposal*)
+
+
 
 ## Goals
 
@@ -113,3 +120,5 @@ Most recently updated issues/PRs:
   * Dec 31-Jan 4: *(none)*
   * Jan 7-11: Adam (*done*)
   * Jan 14-18: Åke (*done*)
+  * Jan 21-25: Alan (*done*)
+  * Jan 28-Feb 1: Davide (*done*)
