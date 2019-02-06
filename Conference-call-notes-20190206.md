@@ -46,10 +46,13 @@ Alphabetical list of attendees (XXX):
 #### Standard (container-based) testing environment
 
 * Singularity image(s)?
+  * clear MOTD to explain usage + pointer to dedicated docs
 * OS:
   * CentOS 7.x (cfr. EUM survey) 
   * OpenHPC based?
   * more later?
+* arch: only x86_64 initially
+  * can also consider POWER (via Micael's boxes and/or QEMU) and ARM (QEMU)
 * EasyBuild installation
   * inside or outside container?
   * latest release vs current `develop` (there are use cases for both)
@@ -60,7 +63,7 @@ Alphabetical list of attendees (XXX):
   * standard setup, e.g.:
     * `/apps` installation prefix which can be bind-mounted into container?
     * build dir in `/tmp` (or optionally `/dev/shm`)
-* clear MOTD to explain usage + point to dedicated docs
+
 
 #### Other
 
