@@ -40,12 +40,13 @@ Alphabetical list of attendees (XXX):
 
 #### Follow-up on moving Python to GCCcore
 
-* 
+* cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/7463 
 
 
 #### Standard (container-based) testing environment
 
 * Singularity image(s)?
+  * starting point: https://github.com/boegel/sandbox/tree/master/easybuild-testing
   * clear MOTD to explain usage + pointer to dedicated docs
 * OS:
   * CentOS 7.x (cfr. EUM survey) 
