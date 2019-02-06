@@ -54,6 +54,7 @@ Alphabetical list of attendees (XXX):
   * more later?
 * arch: only x86_64 initially
   * can also consider POWER (via Micael's boxes and/or QEMU) and ARM (QEMU)
+    * cfr. setup at CÉCI (Frédéric Wautelet, UNamur)
 * EasyBuild installation
   * inside or outside container?
   * latest release vs current `develop` (there are use cases for both)
