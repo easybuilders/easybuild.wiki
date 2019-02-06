@@ -64,4 +64,6 @@ Alphabetical list of attendees (XXX):
 
 #### Other
 
+* (Kenneth) `intel/2019` vs Intel 2019 update 2 releases
+  * ship has sailed?
 * 
