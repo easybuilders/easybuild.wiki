@@ -35,6 +35,8 @@ Alphabetical list of attendees (XXX):
 
 * Spack talk
 
+* query about progress with `.yeb` easyconfigs (YAML syntax)
+
 #### Follow-up on moving Python to GCCcore
 
 * 
