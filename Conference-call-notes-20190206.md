@@ -42,6 +42,20 @@ Alphabetical list of attendees (XXX):
 
 * 
 
+
+#### Standard (container-based) testing environment
+
+* Singularity image(s)?
+* OS:
+  * CentOS 7.x (cfr. EUM survey)
+  * more later?
+* EasyBuild installation
+  * inside or outside container?
+  * latest release vs current `develop` (there are use cases for both)
+* minimal vs fat installation
+  * both are needed for good test "coverage" (cfr. problems with Boost system installation)
+  * slightly less minimal environment needed to build GCCcore, can be stripped down later (no g++, etc.)
+
 #### Other
 
 * 
