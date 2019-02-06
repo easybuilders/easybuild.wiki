@@ -33,6 +33,8 @@ Alphabetical list of attendees (XXX):
 
 * integration with ReFrame
 
+* Spack talk
+
 #### Follow-up on moving Python to GCCcore
 
 * 
