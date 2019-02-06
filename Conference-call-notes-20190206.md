@@ -47,7 +47,7 @@ Alphabetical list of attendees (XXX):
 
 * Singularity image(s)?
 * OS:
-  * CentOS 7.x (cfr. EUM survey)
+  * CentOS 7.x (cfr. EUM survey) 
   * more later?
 * EasyBuild installation
   * inside or outside container?
@@ -55,6 +55,11 @@ Alphabetical list of attendees (XXX):
 * minimal vs fat installation
   * both are needed for good test "coverage" (cfr. problems with Boost system installation)
   * slightly less minimal environment needed to build GCCcore, can be stripped down later (no g++, etc.)
+* software/modules installation prefix outside of container
+  * standard setup, e.g.:
+    * `/apps` installation prefix which can be bind-mounted into container?
+    * build dir in `/tmp` (or optionally `/dev/shm`)
+* clear MOTD to explain usage + point to dedicated docs
 
 #### Other
 
