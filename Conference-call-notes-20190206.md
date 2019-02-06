@@ -48,6 +48,7 @@ Alphabetical list of attendees (XXX):
 * Singularity image(s)?
 * OS:
   * CentOS 7.x (cfr. EUM survey) 
+  * OpenHPC based?
   * more later?
 * EasyBuild installation
   * inside or outside container?
