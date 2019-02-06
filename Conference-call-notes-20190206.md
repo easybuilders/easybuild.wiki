@@ -20,6 +20,7 @@ Alphabetical list of attendees (XXX):
 
 * report on 4th EasyBuild User Meeting
 * follow-up on moving Python to GCCcore
+* standard (container-based) testing environment
 * Q&A
 
 #### Report on 4th EasyBuild User Meeting
