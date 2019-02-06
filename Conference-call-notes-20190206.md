@@ -70,7 +70,7 @@ Alphabetical list of attendees (8):
 * Singularity image(s)?
   * starting point: https://github.com/boegel/sandbox/tree/master/easybuild-testing
   * clear MOTD to explain usage + pointer to dedicated docs
-  * leverage HPCCM NVIDIA tool?
+  * leverage HPCCM NVIDIA tool to avoid duplicating effort to get both Singularity/Docker images?
 * OS:
   * CentOS 7.x (cfr. EUM survey) 
   * OpenHPC based?
