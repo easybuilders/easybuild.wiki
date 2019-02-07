@@ -9,14 +9,14 @@
 * February'19
   * Feb 4-8: (none)
   * Feb 11-15: Miguel (*proposal*)
-  * Feb 18-22: Bart (*proposal*)
+  * Feb 18-22: Bart (*confirmed*)
   * Feb 25 - Mar 1: Åke (*confirmed*)
 
 * March'19
   * Mar 4-8: Davide (*proposal*)
   * Mar 11-15: Ward (*proposal*)
   * Mar 18-22: Alan (*proposal*)
-  * Mar 25-29: Damian (*proposal*)
+  * Mar 25-29: Damian (*confirmed*)
 
 
 
