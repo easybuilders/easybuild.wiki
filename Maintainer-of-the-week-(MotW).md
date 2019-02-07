@@ -7,16 +7,16 @@
 ## Planning
 
 * February'19
-  * Feb 4-8: ??? (*proposal*)
-  * Feb 11-15: ??? (*proposal*)
-  * Feb 18-22: ??? (*proposal*)
-  * Feb 25 - Mar 1: ??? (*proposal*)
+  * Feb 4-8: (none)
+  * Feb 11-15: Miguel (*proposal*)
+  * Feb 18-22: Bart (*proposal*)
+  * Feb 25 - Mar 1: Åke (*proposal*)
 
 * March'19
-  * Mar 4-8: ??? (*proposal*)
-  * Mar 11-15: ??? (*proposal*)
-  * Mar 18-22: ??? (*proposal*)
-  * Mar 25-29: ??? (*proposal*)
+  * Mar 4-8: Davide (*proposal*)
+  * Mar 11-15: Ward (*proposal*)
+  * Mar 18-22: Alan (*proposal*)
+  * Mar 25-29: Damian (*proposal*)
 
 
 
