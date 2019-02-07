@@ -10,7 +10,7 @@
   * Feb 4-8: (none)
   * Feb 11-15: Miguel (*proposal*)
   * Feb 18-22: Bart (*proposal*)
-  * Feb 25 - Mar 1: Åke (*proposal*)
+  * Feb 25 - Mar 1: Åke (*confirmed*)
 
 * March'19
   * Mar 4-8: Davide (*proposal*)
