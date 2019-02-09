@@ -64,14 +64,14 @@ Most recently updated issues/PRs:
 ### Total (2019)
 
 * Adam: 1
-* Åke: 1
-* Alan: 0 (+1)
-* Bart: 0
-* Damian: 0
-* Davide: 0 (+1)
+* Åke: 1 (+1)
+* Alan: 1 (+1)
+* Bart: 0 (+1)
+* Damian: 0 (+1)
+* Davide: 1 (+1)
 * Pablo: 0
-* Miguel: 0
-* Ward: 0
+* Miguel: 0 (+1)
+* Ward: 0 (+1)
 
 ### Details (2018)
 
