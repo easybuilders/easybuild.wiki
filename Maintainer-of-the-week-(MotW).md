@@ -7,8 +7,6 @@
 ## Planning
 
 * February'19
-  * Feb 4-8: (none)
-  * Feb 11-15: Miguel (*confirmed*)
   * Feb 18-22: Bart (*confirmed*)
   * Feb 25 - Mar 1: Åke (*confirmed*)
 
@@ -70,7 +68,7 @@ Most recently updated issues/PRs:
 * Damian: 0 (+1)
 * Davide: 1 (+1)
 * Pablo: 0
-* Miguel: 0 (+1)
+* Miguel: 1
 * Ward: 0 (+1)
 
 ### Details (2018)
@@ -125,3 +123,7 @@ Most recently updated issues/PRs:
   * Jan 14-18: Åke (*done*)
   * Jan 21-25: Alan (*done*)
   * Jan 28-Feb 1: Davide (*done*)
+
+* February'19
+  * Feb 4-8: (none)
+  * Feb 11-15: Miguel (*done*)
