@@ -24,11 +24,20 @@ Alphabetical list of attendees (5):
 
 * ETA: early March
 * framework
-  * iterative build deps: https://github.com/easybuilders/easybuild-framework/pull/2741
-  * Alan's PR: https://github.com/easybuilders/easybuild-framework/pull/2599
+  * cfr. https://github.com/easybuilders/easybuild-framework/milestone/65?closed=1
+  * bunch of (minor) bug fixes
+  * TODO:
+    * iterative build deps: https://github.com/easybuilders/easybuild-framework/pull/2741
+    * Alan's PR: https://github.com/easybuilders/easybuild-framework/pull/2599
 * easyblocks
+  * https://github.com/easybuilders/easybuild-easyblocks/milestone/56
+  * minor updates/fixes to existing easyblocks
+  * new easyblock for TensorRT (+ enhancement for TensorFlow)
 * easyconfigs
-  * Miguel's cleanup
+  * https://github.com/easybuilders/easybuild-easyconfigs/milestone/59
+  * mostly large bunch of software updates + some new software
+  * (mostly) Miguel's cleanup effort: ~150 open PRs down!
+  * large surge of incoming PRs by Åke
 
 #### Follow-up on moving Python to GCCcore + multi-Python installations of Python packages
 
