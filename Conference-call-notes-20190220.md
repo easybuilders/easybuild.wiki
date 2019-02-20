@@ -4,17 +4,13 @@ Notes on the **119th** EasyBuild conference call, Wednesday Feb 20th 2019 (17:00
 
 #### Attendees
 
-Alphabetical list of attendees (8):
+Alphabetical list of attendees (5):
 
-* Eduardo Arango (Sylabs)
-* x Fotis Georgatos (SDSC, Switzerland)
-* Adam Huffman (Big Data Institute, UK)
-* Victor Holanda (CSCS, Switzerland)
-* x Kenneth Hoste (HPC-UGent, Belgium)
-* x Mikael Öhman (Chalmers University of Technology, Sweden)
-* x Bart Oldeman (ComputeCanada)
-* x Davide Vanzo (Vanderbilt University, US)
-* (+1 more?)
+* Fotis Georgatos (SDSC, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
+* Davide Vanzo (Vanderbilt University, US)
 
 
 #### Agenda
