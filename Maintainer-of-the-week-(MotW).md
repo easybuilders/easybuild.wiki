@@ -7,7 +7,6 @@
 ## Planning
 
 * February'19
-  * Feb 18-22: Bart (*confirmed*)
   * Feb 25 - Mar 1: Åke (*confirmed*)
 
 * March'19
@@ -64,7 +63,7 @@ Most recently updated issues/PRs:
 * Adam: 1
 * Åke: 1 (+1)
 * Alan: 1 (+1)
-* Bart: 0 (+1)
+* Bart: 1
 * Damian: 0 (+1)
 * Davide: 1 (+1)
 * Pablo: 0
@@ -127,3 +126,4 @@ Most recently updated issues/PRs:
 * February'19
   * Feb 4-8: (none)
   * Feb 11-15: Miguel (*done*)
+  * Feb 18-22: Bart (*done*)
