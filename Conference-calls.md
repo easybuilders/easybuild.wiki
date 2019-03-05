@@ -29,7 +29,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Mar 6th 2019
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * (TBD)
+    * outlook to next EasyBuild release
+    * update on porting EasyBuild to Python 3
+    * update on Python @ GCCcore
     * Q&A
 
 #### Future EasyBuild conference calls
