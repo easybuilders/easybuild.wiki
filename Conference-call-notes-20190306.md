@@ -142,10 +142,12 @@ Alphabetical list of attendees (7):
           * better performance when using `numexpr`
         * Mikael: could consider defining an alias for "fast" `python` with `$LD_PRELOAD` set?
         * Damian: no complaints w.r.t. performance issues
-          * except one case, which is probably related to `numba`  
-
+          * except one case, which is probably related to `numba`
+        * still unclear whether these performance differences are actually relevant for real-world applications
+          * software that heavily depends on `numpy.sin` & co is doing it wrong...  
   * TODO:
-    * Damian: look into precision when preloading $LD_PRELOAD `libimf.so` (run `numpy`/`scipy` benchmarks)
+    * Damian: look into precision when preloading $LD_PRELOAD `libimf.so`
+      * Kenneth will run `numpy`/`scipy` test suites with `libimf.so` preloaded
    
 
 #### Other
@@ -164,3 +166,5 @@ Alphabetical list of attendees (7):
 * Mikael: `Python 3.6` or 3.7 for `2019a`?
   * needs more testing
   * problems with `TensorFlow` and Python 3.7 are resolved, need to look into other packages
+    * earlier testing with Python 3.7.2 did reveal problem in `pip`: https://github.com/pypa/setuptools/issues/1694
+     * fairly easy to work around by letting `pip install` use `--no-use-pep517` 
