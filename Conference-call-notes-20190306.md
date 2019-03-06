@@ -48,7 +48,7 @@ Alphabetical list of attendees (XXX):
     * (1) `Python/2.7.15-intel-2019a`
     * (2) `SciPy/2019a-intel-2019a-Python-2.7.15`
   * Intel Skylake (idle nodes, Intel Xeon Gold)
-
+```
 |                              | (1)      | (2) | (3) | (4) | |------------------------------|----------|-----|-----|-----|
 | 5k x 5x numpy.dot            | 211.33ms |     |     |     |
 | numpy.sin                    | 8.73s    |     |     |     |
@@ -59,6 +59,7 @@ Alphabetical list of attendees (XXX):
 | ibench fft (large)           | 26.17s   |     |     |     |
 | ibench blacksch (large)      | 21.14s   |     |     |     |
 | ibench sklearn  (large)      |          |     |     |     |
+```
 
     * 
 
