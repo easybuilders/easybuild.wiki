@@ -7,12 +7,9 @@
 ## Planning
 
 * March'19
-  * Mar 4-8: Davide (*confirmed*)
   * Mar 11-15: Ward (*confirmed*)
   * Mar 18-22: Alan (*confirmed*)
   * Mar 25-29: Damian (*confirmed*)
-
-
 
 ## Goals
 
@@ -62,7 +59,7 @@ Most recently updated issues/PRs:
 * Alan: 1 (+1)
 * Bart: 1
 * Damian: 0 (+1)
-* Davide: 1 (+1)
+* Davide: 2
 * Pablo: 0
 * Miguel: 1
 * Ward: 0 (+1)
@@ -125,3 +122,6 @@ Most recently updated issues/PRs:
   * Feb 11-15: Miguel (*done*)
   * Feb 18-22: Bart (*done*)
   * Feb 25 - Mar 1: Åke (*done*)
+
+* March'19
+  * Mar 4-8: Davide (*done*)
