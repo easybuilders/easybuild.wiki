@@ -26,20 +26,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Mar 20th 2019
+* Wed Apr 3rd 2019
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * update on next EB release
-    * update Python @ GCCcore
-    * update on porting of EasyBuild to Python 3
-    * update on multi_deps support
+    * 
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Apr 3rd 2019
 * Wed Apr 17th 2019
 * Wed May 1st 2019
 * Wed May 15th 2019
@@ -49,6 +45,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20190320]]
  * [[Conference call notes 20190306]]
  * [[Conference call notes 20190220]]
  * [[Conference call notes 20190206]]
