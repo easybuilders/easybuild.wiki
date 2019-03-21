@@ -11,11 +11,11 @@
   * Mar 25-29: Damian (*confirmed*)
 
 * April'19
-  * Apr 1-5: ??
-  * Apr 8-12: ??
-  * Apr 15-19: ??
-  * Apr 22-26: ??
-  * Apr 29-May 3: ??
+  * Apr 1-5: _easyconfigs_: Åke (*proposal*)  - _everything else_: Davide (*proposal*)
+  * Apr 8-12: _easyconfigs_: Miguel (*proposal*)  - _everything else_: Bart (*proposal*)
+  * Apr 15-19: _easyconfigs_: Adam (*proposal*)  - _everything else_: Ward (*proposal*)
+  * Apr 22-26: _easyconfigs_: Sam (*proposal*)  - _everything else_: Alan (*proposal*)
+  * Apr 29-May 3: _easyconfigs_: Davide (*proposal*)  - _everything else_: Damian (*proposal*)
 
 ## Goals
 
@@ -62,13 +62,14 @@ Most recently updated issues/PRs:
 
 * Adam: 1
 * Åke: 2
-* Alan: 2
+* Alan: 1 (+1)
 * Bart: 1
 * Damian: 0 (+1)
 * Davide: 2
-* Pablo: 0
 * Miguel: 1
-* Ward: 0 (+1)
+* Pablo: 0
+* Sam: 0
+* Ward: 1
 
 ### Details (2018)
 
