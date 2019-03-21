@@ -14,10 +14,18 @@
   * Apr 1-5:
     * _easyconfigs_: Åke (*proposal*)
     * _everything else_: Davide (*proposal*)
-  * Apr 8-12: _easyconfigs_: Miguel (*proposal*)  - _everything else_: Bart (*proposal*)
-  * Apr 15-19: _easyconfigs_: Adam (*proposal*)  - _everything else_: Ward (*proposal*)
-  * Apr 22-26: _easyconfigs_: Sam (*proposal*)  - _everything else_: Alan (*proposal*)
-  * Apr 29-May 3: _easyconfigs_: Davide (*proposal*)  - _everything else_: Damian (*proposal*)
+  * Apr 8-12:
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * Apr 15-19:
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Ward (*proposal*)
+  * Apr 22-26:
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Alan (*proposal*)
+  * Apr 29-May 3:
+    * _easyconfigs_: Davide (*proposal*)
+    * _everything else_: Damian (*proposal*)
 
 ## Goals
 
