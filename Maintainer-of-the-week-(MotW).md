@@ -7,19 +7,18 @@
 ## Planning
 
 * March'19
-  * Mar 18-22: Alan (*confirmed*)
   * Mar 25-29: Damian (*confirmed*)
 
 * April'19
   * Apr 1-5:
-    * _easyconfigs_: Åke (*proposal*)
+    * _easyconfigs_: Åke (*confirmed*)
     * _everything else_: Davide (*proposal*)
   * Apr 8-12:
-    * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Ward (*proposal*)
+    * _easyconfigs_: Miguel (*confirmed*)
+    * _everything else_: Ward (*confirmed*)
   * Apr 15-19:
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Adam (*confirmed*)
+    * _everything else_: Åke (*confirmed*)
   * Apr 22-26:
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Bart (*proposal*)
@@ -143,3 +142,4 @@ Most recently updated issues/PRs:
 * March'19
   * Mar 4-8: Davide (*done*)
   * Mar 11-15: Ward (*done*)
+  * Mar 18-22: Alan (*done*)
