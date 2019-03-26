@@ -21,7 +21,7 @@
     * _everything else_: Åke (*confirmed*)
   * Apr 22-26:
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*confirmed*)
   * Apr 29-May 3:
     * _easyconfigs_: Davide (*proposal*)
     * _everything else_: Alan (*confirmed*)
