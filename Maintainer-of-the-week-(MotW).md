@@ -24,7 +24,7 @@
     * _everything else_: Bart (*proposal*)
   * Apr 29-May 3:
     * _easyconfigs_: Davide (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*confirmed*)
 
 ## Goals
 
