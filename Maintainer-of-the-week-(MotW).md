@@ -12,7 +12,7 @@
 * April'19
   * Apr 1-5:
     * _easyconfigs_: Åke (*confirmed*)
-    * _everything else_: Davide (*proposal*)
+    * _everything else_: Davide (*confirmed*)
   * Apr 8-12:
     * _easyconfigs_: Miguel (*confirmed*)
     * _everything else_: Ward (*confirmed*)
@@ -23,7 +23,7 @@
     * _easyconfigs_: Sam (*confirmed*)
     * _everything else_: Bart (*confirmed*)
   * Apr 29-May 3:
-    * _easyconfigs_: Davide (*proposal*)
+    * _easyconfigs_: Davide (*confirmed*)
     * _everything else_: Alan (*confirmed*)
 
 ## Goals
