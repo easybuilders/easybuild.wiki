@@ -20,7 +20,7 @@
     * _easyconfigs_: Adam (*confirmed*)
     * _everything else_: Åke (*confirmed*)
   * Apr 22-26:
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*confirmed*)
     * _everything else_: Bart (*confirmed*)
   * Apr 29-May 3:
     * _easyconfigs_: Davide (*proposal*)
