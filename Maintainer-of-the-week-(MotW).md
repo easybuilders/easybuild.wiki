@@ -6,9 +6,6 @@
 
 ## Planning
 
-* March'19
-  * Mar 25-29: Damian (*confirmed*)
-
 * April'19
   * Apr 1-5:
     * _easyconfigs_: Åke (*confirmed*)
@@ -69,16 +66,16 @@ Most recently updated issues/PRs:
 
 ### Total (2019)
 
-* Adam: 1
-* Åke: 2
-* Alan: 1 (+1)
-* Bart: 1
-* Damian: 0 (+1)
-* Davide: 2
-* Miguel: 1
+* Adam: 1 (+1)
+* Åke: 2 (+2)
+* Alan: 2 (+1)
+* Bart: 1 (+1)
+* Damian: 1
+* Davide: 2 (+2)
+* Miguel: 1 (+1)
 * Pablo: 0
-* Sam: 0
-* Ward: 1
+* Sam: 0 (+1)
+* Ward: 1 (+1)
 
 ### Details (2018)
 
@@ -143,3 +140,4 @@ Most recently updated issues/PRs:
   * Mar 4-8: Davide (*done*)
   * Mar 11-15: Ward (*done*)
   * Mar 18-22: Alan (*done*)
+  * Mar 25-29: Damian (*done*)
