@@ -29,7 +29,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Apr 3rd 2019
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * 
+    * outlook to EasyBuild v3.9.0
+      * incl. updates on support for multi-Python installations
+    * update on progress towards support for "eb --remove"
+      * cfr. https://github.com/easybuilders/easybuild-framework/pull/2783
+    * the road towards EasyBuild 4.0
     * Q&A
 
 #### Future EasyBuild conference calls
@@ -45,6 +49,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20190403]]
  * [[Conference call notes 20190320]]
  * [[Conference call notes 20190306]]
  * [[Conference call notes 20190220]]
