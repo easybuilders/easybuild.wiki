@@ -26,22 +26,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Apr 3rd 2019
+* Wed May 1st 2019
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * outlook to EasyBuild v3.9.0
-      * incl. updates on support for multi-Python installations
-    * update on progress towards support for "eb --remove"
-      * cfr. https://github.com/easybuilders/easybuild-framework/pull/2783
-    * the road towards EasyBuild 4.0
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Apr 17th 2019
-* Wed May 1st 2019
 * Wed May 15th 2019
 * Wed May 29th 2019
 
