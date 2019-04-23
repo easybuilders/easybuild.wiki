@@ -7,9 +7,6 @@
 ## Planning
 
 * April'19
-  * Apr 15-19:
-    * _easyconfigs_: Adam (*confirmed*)
-    * _everything else_: Åke (*confirmed*)
   * Apr 22-26:
     * _easyconfigs_: Sam (*confirmed*)
     * _everything else_: Bart (*confirmed*)
@@ -60,8 +57,8 @@ Most recently updated issues/PRs:
 
 ### Total (2019)
 
-* Adam: 1 (+1)
-* Åke: 3 (+1)
+* Adam: 2
+* Åke: 4
 * Alan: 2 (+1)
 * Bart: 1 (+1)
 * Damian: 1
@@ -143,3 +140,6 @@ Most recently updated issues/PRs:
   * Apr 8-12:
     * _easyconfigs_: Miguel (*done*)
     * _everything else_: Ward (*done*)
+  * Apr 15-19:
+    * _easyconfigs_: Adam (*done*)
+    * _everything else_: Åke (*done*)
