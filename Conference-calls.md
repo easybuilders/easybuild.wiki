@@ -28,6 +28,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * Wed May 1st 2019
   * join via https://umu.zoom.us/j/561463243
+  * hosted by Davide Vanzo (Vanderbilt University)
   * agenda:
     * (TBD)
     * Q&A
