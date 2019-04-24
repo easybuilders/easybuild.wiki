@@ -1,3 +1,5 @@
+![Group picture at 4th EasyBuild User Meeting @ UC Louvain](http://users.ugent.be/~kehoste/EUM19_group_pic.jpg)
+
 ### Concept
 
 The EasyBuild User Meeting is an open and highly interactive event that provides a great opportunity to meet fellow EasyBuild enthusiasts, discuss related topics and learn about new aspects of the tool.
