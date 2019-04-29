@@ -1,15 +1,10 @@
 ## Disclaimer
 
-**This is an experiment, started mid-May 2018. The intention is to keep is going for a couple of weeks, and then evaluate whether it is worthwhile to keep this going or not.**
-
 **MotW roles are done on a voluntary basis, no maintainers will be forced to be a MotW.**
 
 ## Planning
 
 * April'19
-  * Apr 22-26:
-    * _easyconfigs_: Sam (*confirmed*)
-    * _everything else_: Bart (*confirmed*)
   * Apr 29-May 3:
     * _easyconfigs_: Davide (*confirmed*)
     * _everything else_: Alan (*confirmed*)
@@ -60,12 +55,12 @@ Most recently updated issues/PRs:
 * Adam: 2
 * Åke: 4
 * Alan: 2 (+1)
-* Bart: 1 (+1)
+* Bart: 2
 * Damian: 1
 * Davide: 3 (+1)
 * Miguel: 2
 * Pablo: 0
-* Sam: 0 (+1)
+* Sam: 1
 * Ward: 2
 
 ### Details (2018)
@@ -143,3 +138,6 @@ Most recently updated issues/PRs:
   * Apr 15-19:
     * _easyconfigs_: Adam (*done*)
     * _everything else_: Åke (*done*)
+  * Apr 22-26:
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Bart (*done*)
