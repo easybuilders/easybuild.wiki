@@ -26,10 +26,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 1st 2019
+* Wed May 15th 2019
   * join via https://umu.zoom.us/j/561463243
-  * hosted by Davide Vanzo (Vanderbilt University)
   * agenda:
+    * update on EasyBuild 3.9.1
+    * update on road to EasyBuild 4.0
     * (TBD)
     * Q&A
 
@@ -37,7 +38,6 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 **(note: subject to change)**
 
-* Wed May 15th 2019
 * Wed May 29th 2019
 
 ### Notes
