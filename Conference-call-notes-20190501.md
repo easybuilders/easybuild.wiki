@@ -8,7 +8,7 @@ Alphabetical list of attendees (6):
 
 * Fotis Georgatos (SDSC, Switzerland)
 * Kenneth Hoste (HPC-UGent)
-* Mikael Öhman ()
+* Mikael Öhman (Chalmers, Sweden)
 * Bart Oldeman (ComputeCanada)
 * Åke Sandgren (Umeå University, Sweden)
 * Davide Vanzo (Vanderbilt University)
