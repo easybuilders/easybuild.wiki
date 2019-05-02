@@ -8,6 +8,32 @@
   * Apr 29-May 3:
     * _easyconfigs_: Davide (*confirmed*)
     * _everything else_: Alan (*confirmed*)
+* May'19
+  * May 6-10:
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Åke (*proposal*)
+  * May 13-17:
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Ward (*proposal*)
+  * May 20-24:
+    * _easyconfigs_: Davide (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * May 27-31:
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Damian (*proposal*)
+* June'19
+  * June 3-7:
+    * _easyconfigs_: Åke (*proposal*)
+    * _everything else_: Alan (*proposal*)
+  * June 10-14:
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * June 17-21:
+    * _easyconfigs_: Davide (*proposal*)
+    * _everything else_: Damian (*proposal*)
+  * June 24-28:
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Alan (*proposal*)
 
 ## Goals
 
@@ -52,16 +78,17 @@ Most recently updated issues/PRs:
 
 ### Total (2019)
 
-* Adam: 2
-* Åke: 4
-* Alan: 2 (+1)
-* Bart: 2
-* Damian: 1
-* Davide: 3 (+1)
-* Miguel: 2
+* Adam: 2 (+2)
+* Åke: 4 (+2)
+* Alan: 2 (+3)
+* Bart: 2 (+2)
+* Damian: 1 (+2)
+* Davide: 3 (+3)
+* Miguel: 2 (+1)
+* Mikael: 0
 * Pablo: 0
-* Sam: 1
-* Ward: 2
+* Sam: 1 (+2)
+* Ward: 2 (+1)
 
 ### Details (2018)
 
