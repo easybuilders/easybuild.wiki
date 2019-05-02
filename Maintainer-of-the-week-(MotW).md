@@ -14,26 +14,26 @@
     * _everything else_: Åke (*proposal*)
   * May 13-17:
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Ward (*proposal*)
+    * _everything else_: Ward (*confirmed*)
   * May 20-24:
     * _easyconfigs_: Davide (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*confirmed*)
   * May 27-31:
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Damian (*proposal*)
 * June'19
   * June 3-7:
     * _easyconfigs_: Åke (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*confirmed*)
   * June 10-14:
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*confirmed*)
   * June 17-21:
     * _easyconfigs_: Davide (*proposal*)
     * _everything else_: Damian (*proposal*)
   * June 24-28:
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*confirmed*)
 
 ## Goals
 
