@@ -10,7 +10,7 @@
     * _everything else_: Alan (*confirmed*)
 * May'19
   * May 6-10:
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*confirmed*)
     * _everything else_: Åke (*confirmed*)
   * May 13-17:
     * _easyconfigs_: Adam (*proposal*)
