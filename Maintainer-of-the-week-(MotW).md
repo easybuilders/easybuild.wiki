@@ -4,10 +4,6 @@
 
 ## Planning
 
-* April'19
-  * Apr 29-May 3:
-    * _easyconfigs_: Davide (*confirmed*)
-    * _everything else_: Alan (*confirmed*)
 * May'19
   * May 6-10:
     * _easyconfigs_: Miguel (*confirmed*)
@@ -80,59 +76,15 @@ Most recently updated issues/PRs:
 
 * Adam: 2 (+2)
 * Åke: 4 (+2)
-* Alan: 2 (+3)
+* Alan: 3 (+2)
 * Bart: 2 (+2)
 * Damian: 1 (+2)
-* Davide: 3 (+3)
+* Davide: 4 (+2)
 * Miguel: 2 (+1)
 * Mikael: 0
 * Pablo: 0
 * Sam: 1 (+2)
 * Ward: 2 (+1)
-
-### Details (2018)
-
-* May 2018:
-  * May 14-18: Davide (*done*)
-  * May 21-25: Miguel (*done*)
-  * May 28 - Jun 1: Pablo (*done*)
-* June 2018:
-  * Jun 4 - 8: Adam (*done*)
-  * Jun 11 - 15: Ward (*done*)
-  * Jun 18 - 22: Damian (*done*)
-  * Jun 25 - 29: Miguel (*done*)
-* July 2018
-  * Jul 2 - 6: Davide (*done*)
-  * Jul 9 - 13: Bart (*done*)
-  * Jul 16 - 20: Ward (*done*)
-  * Jul 23 - 27: Alan (*done*)
-* August 2018
-  * Jul 30 - Aug 3: Miguel (*done*)
-  * Aug 6 - 10: Pablo (*done*)
-  * Aug 13 - 17: Adam (*done*)
-  * Aug 20 - 24: Damian ((*done*)
-  * Aug 27 - 31: Åke (*done*)
-* September 2018
-  * Sep 3-7: Davide (*done*)
-  * Sep 10-14: Alan (*done*)
-  * Sep 17-21: Bart (*done*)
-  * Sep 24-28: Davide (*done*) (replaced Pablo)
-* October 2018
-  * Oct 1-5: Miguel (*done*)
-  * Oct 8-12: *Damian* (*done*)
-  * Oct 15-19: *Davide* (*done*)
-  * Oct 22-26: *Bart* (*done*)
-  * Oct 29 - Nov 2: *Åke* (*done*)
-* November 2018
-  * Nov 5-10: *Alan* (*done*)
-  * Nov 12-16: *Bart* (*done*)
-  * Nov 19-23: *Damian* (*done*)
-  * Nov 26-30: *Adam* (*done*)
-* December 2018
-  * Dec 3-7: Miguel (*done*)
-  * Dec 10-14: Bart (*done*)
-  * Dec 17-21: Ward (*done*)
-  * Dec 24-28: *(none)*
 
 ### Details (2019)
 
@@ -168,3 +120,6 @@ Most recently updated issues/PRs:
   * Apr 22-26:
     * _easyconfigs_: Sam (*done*)
     * _everything else_: Bart (*done*)
+  * Apr 29-May 3:
+    * _easyconfigs_: Davide (*done*)
+    * _everything else_: Alan (*done*)
