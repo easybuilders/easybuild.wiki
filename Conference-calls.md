@@ -31,7 +31,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
   * agenda:
     * update on EasyBuild 3.9.1
     * update on road to EasyBuild 4.0
-    * (TBD)
+    * dealing with the OpenBLAS problems in foss/2018b on Intel Skylake
     * Q&A
 
 #### Future EasyBuild conference calls
@@ -39,6 +39,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 **(note: subject to change)**
 
 * Wed May 29th 2019
+* Wed Jun 12th 2019
+* Wed Jun 26th 2019
 
 ### Notes
 
