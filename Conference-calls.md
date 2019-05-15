@@ -33,6 +33,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
     * update on road to EasyBuild 4.0
     * dealing with the OpenBLAS problems in foss/2018b on Intel Skylake
     * Q&A
+      * embedded of zlib in binutils: https://github.com/easybuilders/easybuild-easyblocks/issues/1350
 
 #### Future EasyBuild conference calls
 
