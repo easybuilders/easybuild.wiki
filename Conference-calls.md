@@ -26,20 +26,18 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 15th 2019
+* Wed May 29th 2019
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * update on EasyBuild 3.9.1
+    * update on next release
     * update on road to EasyBuild 4.0
-    * dealing with the OpenBLAS problems in foss/2018b on Intel Skylake
+    * (TBD)
     * Q&A
-      * embedded of zlib in binutils: https://github.com/easybuilders/easybuild-easyblocks/issues/1350
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed May 29th 2019
 * Wed Jun 12th 2019
 * Wed Jun 26th 2019
 
@@ -47,6 +45,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20190515]]
  * [[Conference call notes 20190501]]
  * [[Conference call notes 20190403]]
  * [[Conference call notes 20190320]]
