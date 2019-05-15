@@ -4,14 +4,13 @@ Notes on the **124th** EasyBuild conference call, Wednesday May 15th 2019 (17:00
 
 #### Attendees
 
-Alphabetical list of attendees (8):
+Alphabetical list of attendees (7):
 
 * Damian Alvarez (Jülich Supercomputing Centre)
 * Markus Geimer (Jülich Supercomputing Centre)
 * Fotis Georgatos (SDSC, Switzerland)
 * Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Big Data Institute, Oxford)
-* Mikael Öhman (Chalmers, Sweden)
 * Bart Oldeman (ComputeCanada)
 * Davide Vanzo (Vanderbilt University
 
