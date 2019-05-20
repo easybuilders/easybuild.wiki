@@ -99,8 +99,7 @@ Finally, announce the newly released version through the various channels, i.e.:
 * website https://easybuilders.github.io/easybuild/
 * mailing list easybuild@lists.ugent.be
 * Twitter account [@easy_build](http://twitter.com/easy_build)
-* [Google+ page](https://plus.google.com/b/116140073126217770418/116140073126217770418/posts)
-* IRC channel #easybuild
+* IRC/Slack channel
 
 ### Step 6: Update release schedule
 
