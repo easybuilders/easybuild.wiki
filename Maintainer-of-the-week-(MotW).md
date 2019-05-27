@@ -5,9 +5,6 @@
 ## Planning
 
 * May'19
-  * May 20-24:
-    * _easyconfigs_: Davide (*confirmed*)
-    * _everything else_: Bart (*confirmed*)
   * May 27-31:
     * _easyconfigs_: Sam (*confirmed*)
     * _everything else_: Damian (*confirmed*)
@@ -71,9 +68,9 @@ Most recently updated issues/PRs:
 * Adam: 3 (+1)
 * Åke: 5 (+1)
 * Alan: 3 (+2)
-* Bart: 2 (+2)
+* Bart: 3 (+1)
 * Damian: 1 (+2)
-* Davide: 4 (+2)
+* Davide: 5 (+1)
 * Miguel: 3
 * Mikael: 0
 * Pablo: 0
@@ -124,3 +121,6 @@ Most recently updated issues/PRs:
   * May 13-17:
     * _easyconfigs_: Adam (*done*)
     * _everything else_: Ward (*done*)
+  * May 20-24:
+    * _easyconfigs_: Davide (*done*)
+    * _everything else_: Bart (*done*)
