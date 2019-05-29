@@ -51,17 +51,24 @@ Alphabetical list of attendees (7):
 
 * NAMD recommends more aggressive optimizations than we have.
   * But there is no test suite
+  * Davide: It is always difficult with MD codes
+  * Damian: tough call
+    * Davide: If the developers say it....
+    * Damian: Yes, but the build is very brittle, minor changes in compiler version releases break it
 
 #### New option to skip `-Ox` flags?
 
 * Some packages specify their own `CFLAGS`, `CXXFLAGS`, etc.
   * New option to avoid EB-defined `-Ox` flags?
+  * Damian: In `toolchainopts`?
 
 #### Changing $HOME in the CUDA easyblock
 
 * The CUDA installer attempts to write in `$HOME`
   * Should we fix it?
   * `$TMPDIR` or `$EASYBUILD_BUILDPATH`?
+  * Davide and Bart: No strong feelings regarding where, but should be fixed
+  * Damian: Other packages could also need it (eg: Jupyter with extensions)
 
 #### Q&A
 
