@@ -6,13 +6,9 @@ Notes on the **125th** EasyBuild conference call, Wednesday May 29th 2019 (17:00
 
 Alphabetical list of attendees (7):
 
+* Davide Vanzo (Vanderbilt University)
 * Damian Alvarez (Jülich Supercomputing Centre)
-* Markus Geimer (Jülich Supercomputing Centre)
-* Fotis Georgatos (SDSC, Switzerland)
-* Kenneth Hoste (HPC-UGent)
-* Adam Huffman (Big Data Institute, Oxford)
 * Bart Oldeman (ComputeCanada)
-* Davide Vanzo (Vanderbilt University
 
 
 #### Agenda
