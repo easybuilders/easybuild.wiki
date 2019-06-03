@@ -4,10 +4,6 @@
 
 ## Planning
 
-* May'19
-  * May 27-31:
-    * _easyconfigs_: Sam (*confirmed*)
-    * _everything else_: Damian (*confirmed*)
 * June'19
   * June 3-7:
     * _easyconfigs_: Åke (*confirmed*)
@@ -124,3 +120,6 @@ Most recently updated issues/PRs:
   * May 20-24:
     * _easyconfigs_: Davide (*done*)
     * _everything else_: Bart (*done*)
+  * May 27-31:
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Damian (*done*)
