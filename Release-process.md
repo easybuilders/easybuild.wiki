@@ -35,7 +35,10 @@ The first time, you'll need to enter your PyPi login information, which will the
 To upload the new version of an EasyBuild package to PyPi, use:
 
 ```bash
-python setup.py sdist upload
+python setup.py sdist && twine upload dist/easybuild-framework-3.9.2.tar.gz
+python setup.py sdist && twine upload dist/easybuild-easyblocks-3.9.2.tar.gz
+python setup.py sdist && twine upload dist/easybuild-easyconfigs-3.9.2.tar.gz
+python setup.py sdist && twine upload dist/easybuild-3.9.2.tar.gz
 ```
 
 ### Step 2: Tag released version in git
