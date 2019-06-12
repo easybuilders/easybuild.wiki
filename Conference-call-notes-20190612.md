@@ -33,4 +33,4 @@ Alphabetical list of attendees:
 #### Update on progress towards EasyBuild 4.0
 
 * Fotis: Any news on the support for YAML easyconfig files?
- * Since YAML is a broader standard, input for EB could be dumped directly from other tools written in different languages.
+  * Since YAML is a broader standard, input for EB could be dumped directly from other tools written in different languages.
