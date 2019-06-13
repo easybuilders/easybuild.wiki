@@ -26,8 +26,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 29th 2019, 5pm CEST
-  * hosted by Damian @ JSC
+* Wed Jun 26th 2019, 5pm CEST
   * join via https://umu.zoom.us/j/561463243
   * agenda:
     * update on next release
@@ -39,8 +38,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 **(note: subject to change)**
 
-* Wed Jun 12th 2019
-* Wed Jun 26th 2019
+* Wed July 10th 2019
+* Wed July 24th 2019 (?)
+* Wed Aug 7th 2019
+* Wed Aug 21st 2019
+* Wed Sept 4th 2019
 
 ### Notes
 
