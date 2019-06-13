@@ -4,7 +4,7 @@ Notes on the **126th** EasyBuild conference call, Wednesday June 12th 2019 (17:0
 
 #### Attendees
 
-Alphabetical list of attendees:
+Alphabetical list of attendees (4):
 
 * Adam Huffman (Big Data Institute, Oxford)
 * Damian Alvarez (Jülich Supercomputing Centre)
