@@ -5,12 +5,38 @@
 ## Planning
 
 * June'19
-  * June 17-21:
-    * _easyconfigs_: Davide (*confirmed*)
-    * _everything else_: Damian (*confirmed*)
   * June 24-28:
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Alan (*confirmed*)
+* July'19
+  * July 1-5:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * July 8-12:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * July 15-19:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * July 22-26:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * July 29-Aug 2:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+* Aug'19
+  * Aug 5-9:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Aug 12-16:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Aug 19-23:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Aug 26-30:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 ## Goals
 
@@ -59,8 +85,8 @@ Most recently updated issues/PRs:
 * Åke: 6
 * Alan: 4 (+1)
 * Bart: 4
-* Damian: 1 (+2)
-* Davide: 5 (+1)
+* Damian: 2
+* Davide: 6
 * Miguel: 3
 * Mikael: 0
 * Pablo: 0
@@ -123,3 +149,6 @@ Most recently updated issues/PRs:
   * June 10-14:
     * _easyconfigs_: Sam (*done*)
     * _everything else_: Bart (*done*)
+  * June 17-21:
+    * _easyconfigs_: Davide (*done*)
+    * _everything else_: Damian (*done*)
