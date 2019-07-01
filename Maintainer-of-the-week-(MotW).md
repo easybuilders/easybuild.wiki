@@ -13,12 +13,12 @@
     * _everything else_: Bart (*proposal*)
   * July 15-19:
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*confirmed*)
   * July 22-26:
     * _easyconfigs_: Davide (*confirmed*)
     * _everything else_: Miguel (*confirmed*)
   * July 29-Aug 2:
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*confirmed*)
     * _everything else_: Damian (*proposal*)
 * Aug'19
   * Aug 5-9:
