@@ -19,7 +19,7 @@
     * _everything else_: Miguel (*confirmed*)
   * July 29-Aug 2:
     * _easyconfigs_: Adam (*confirmed*)
-    * _everything else_: Damian (*proposal*)
+    * _everything else_: Damian (*confirmed*)
 * Aug'19
   * Aug 5-9:
     * _easyconfigs_: Pablo (*confirmed*)
