@@ -10,7 +10,7 @@
     * _everything else_: Ward (*confirmed*)
   * July 8-12:
     * _easyconfigs_: Miguel (*confirmed*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*confirmed*)
   * July 15-19:
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Alan (*confirmed*)
@@ -32,7 +32,7 @@
     * _everything else_: (Kenneth) (Davide?)
   * Aug 26-30:
     * _easyconfigs_: Åke (*confirmed*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*confirmed*)
 
 ## Goals
 
