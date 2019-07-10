@@ -29,7 +29,6 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Jun 26th 2019, 5pm CEST
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * update on next release
     * update on road to EasyBuild 4.0
     * (TBD)
     * Q&A
