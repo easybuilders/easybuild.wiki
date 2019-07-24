@@ -4,14 +4,14 @@ Notes on the **129th** EasyBuild conference call, Wednesday July 24th 2019 (17:0
 
 #### Attendees
 
-Alphabetical list of attendees (?):
+Alphabetical list of attendees (6):
 
+* John Dey (Fred Hutchinson Cancer Research Center, USA)
+* Fotis Georgatos (SDSC, Switzerland)
+* Adam Huffman (Big Data Institute, Oxford)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Davide Vanzo (Vanderbilt University, USA)
 * Lars Viklund (Umeå University, Sweden)
-* Fotis Georgatos (SDSC, Switzerland)
-* John Dey (Fred Hutchinson Cancer Research Center, USA)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Adam Huffman (Big Data Institute, Oxford)
 
 #### Agenda
 
