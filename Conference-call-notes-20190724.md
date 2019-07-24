@@ -34,7 +34,8 @@ Alphabetical list of attendees (?):
 
 * Mikael: Are we going for `8.3.0` or `9.x` for `GCC`?
   * Davide: It depends on which version of `GCC` is supported by the Intel compilers.
-  * Fotis: Aldo consider `DDT` and `TotalView` support.
+  * Fotis: Also consider `DDT` and `TotalView` support.
+  * Davide: Moreover, jumping on a new version at early minor release could expose us to potential bugs. It would be better to wait at least `2020a` for version `9.x`.
 
 #### Software naming conflicts (capitalization)
 
