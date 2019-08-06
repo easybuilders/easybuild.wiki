@@ -26,19 +26,17 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Jul 10th 2019, 5pm CEST
+* Wed Aug 7th 2019, 5pm CEST
   * join via https://umu.zoom.us/j/561463243
   * agenda:
     * update on road to EasyBuild 4.0
-    * (TBD)
+    * 2019b update of common toolchains
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed July 24th 2019 (hosted by Davide Vanzo)
-* Wed Aug 7th 2019
 * Wed Aug 21st 2019
 * Wed Sept 4th 2019
 
