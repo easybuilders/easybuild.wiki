@@ -16,8 +16,6 @@ The conference calls are done by means of a **zoom.us conference call**.
 
 **To join the conference calls, use this link: [https://tiny.cc/eb_conf_call](https://tiny.cc/eb_conf_call) (which redirects to [https://umu.zoom.us/j/561463243](https://umu.zoom.us/j/561463243)).**
 
-To get invites for the conference calls, you can join the Google+ community via [https://plus.google.com/communities/107060659541429449722](https://plus.google.com/communities/107060659541429449722).
-
 ### Planning
 
 EasyBuild conference calls are planned **every other Wednesday**.
@@ -26,25 +24,23 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Aug 7th 2019, 5pm CEST
-  * join via https://umu.zoom.us/j/561463243
+* Wed Aug 21st 2019, 5pm CEST
+  * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * outlook to next EasyBuild release
-    * update on progress to EasyBuild 4.0
-    * 2019b update of common toolchains
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Aug 21st 2019
 * Wed Sept 4th 2019
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20190807]]
  * [[Conference call notes 20190724]]
  * [[Conference call notes 20190710]]
  * [[Conference call notes 20190626]]
