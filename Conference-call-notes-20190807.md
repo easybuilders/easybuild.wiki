@@ -48,6 +48,8 @@ Alphabetical list of attendees (XXX):
   * easyconfigs to clean up:
     * any using local variables that don't use recommended naming scheme
     * incl. toolchain easyconfigs, easyconfigs for Python packages that are not using `%(pyver)s` template values yet, ...
+  * PR to kickstart the effort: https://github.com/easybuilders/easybuild-easyconfigs/pull/8682
+
 * support `system` toolchain as alias for `dummy` in EasyBuild 3.x: https://github.com/easybuilders/easybuild-framework/pull/2960
   * require to ensure smooth transition to EasyBuild 4.0 via `eb --install-latest-eb-release`
 * TODO:
