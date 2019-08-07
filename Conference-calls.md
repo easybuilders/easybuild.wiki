@@ -29,7 +29,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Aug 7th 2019, 5pm CEST
   * join via https://umu.zoom.us/j/561463243
   * agenda:
-    * update on road to EasyBuild 4.0
+    * outlook to next EasyBuild release
+    * update on progress to EasyBuild 4.0
     * 2019b update of common toolchains
     * Q&A
 
