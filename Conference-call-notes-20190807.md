@@ -57,10 +57,12 @@ Alphabetical list of attendees (2):
 
 * `foss/2019b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/8567
 * `intel/2019b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/8681
-   * Davide: drop `-GCC-*` from `versionsuffix`?
+   * Davide: drop `-GCC-*` from `versionsuffix` for? `iccifort`
+     * also drop `-OpenBLAS-*` suffix for `ScaLAPACK`?
 * note: `binutils` version dropped from `versionsuffix` in subtoolchain: `GCC/8.3.0` (rather than `GCC/8.3.0-2.32`)
 * some further testing needed to vet these proposals...
 * include in next EasyBuild 3.x, or only in EasyBuild 4.0 as incentive to make the jump?
+  * EasyBuild 4.0 will not include any actual (major) *breaking* changes, so that shouldn't hold back sites from picking up on `2019b` toolchains
 
 
 #### Q&A
