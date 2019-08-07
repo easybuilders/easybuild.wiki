@@ -12,7 +12,7 @@ Alphabetical list of attendees (2):
 #### Agenda
 
 * outlook to next EasyBuild release
-* update on progress towards EasyBuild 4.0 
+* update on progress towards EasyBuild 4.0
 * `2019b` update of common toolchains
 * Q&A
 
@@ -43,6 +43,9 @@ Alphabetical list of attendees (2):
     * any using local variables that don't use recommended naming scheme
     * incl. toolchain easyconfigs, easyconfigs for Python packages that are not using `%(pyver)s` template values yet, ...
   * PR to kickstart the effort: https://github.com/easybuilders/easybuild-easyconfigs/pull/8682
+  * warning will be printed for every easyconfig file you hit, incl. dependencies & toolchain (especially when using HMNS)
+    * option to silence warning?
+    * option to only print warning for easyconfigs being installed?
 
 * support `system` toolchain as alias for `dummy` in EasyBuild 3.x: https://github.com/easybuilders/easybuild-framework/pull/2960
   * require to ensure smooth transition to EasyBuild 4.0 via `eb --install-latest-eb-release`
@@ -54,10 +57,12 @@ Alphabetical list of attendees (2):
 
 * `foss/2019b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/8567
 * `intel/2019b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/8681
+   * Davide: drop `-GCC-*` from `versionsuffix`?
 * note: `binutils` version dropped from `versionsuffix` in subtoolchain: `GCC/8.3.0` (rather than `GCC/8.3.0-2.32`)
 * some further testing needed to vet these proposals...
+* include in next EasyBuild 3.x, or only in EasyBuild 4.0 as incentive to make the jump?
 
 
 #### Q&A
 
-* 
+* *(none)*
