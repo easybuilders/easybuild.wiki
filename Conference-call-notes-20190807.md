@@ -4,16 +4,10 @@ Notes on the **130th** EasyBuild conference call, Wednesday Aug 7th 2019 (17:00 
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (2):
 
 * Kenneth Hoste (HPC-UGent)
-
-* John Dey (Fred Hutchinson Cancer Research Center, USA)
-* Fotis Georgatos (SDSC, Switzerland)
-* Adam Huffman (Big Data Institute, Oxford)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Davide Vanzo (Vanderbilt University, USA)
-* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
