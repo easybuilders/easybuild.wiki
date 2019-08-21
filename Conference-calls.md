@@ -27,7 +27,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Aug 21st 2019, 5pm CEST
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * (TBD)
+    * update on 2019b toolchains
+      * `foss/2019b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/8567
+      * `intel/2019b` proposal: https://github.com/easybuilders/easybuild-easyconfigs/pull/8681
+    * outlook to next EasyBuild releases: v3.9.4 & v4.0.0
     * Q&A
 
 #### Future EasyBuild conference calls
