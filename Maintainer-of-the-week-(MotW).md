@@ -5,18 +5,22 @@
 ## Planning
 
 * Aug'19
-  * Aug 5-9:
-    * _easyconfigs_: Pablo (*confirmed*)
-    * _everything else_: (Kenneth) (Davide?)
-  * Aug 12-16:
-    * _easyconfigs_: Pablo (*confirmed*)
-    * _everything else_: (Kenneth) (Davide?)
-  * Aug 19-23:
-    * _easyconfigs_: Sam (*confirmed*)
-    * _everything else_: (Kenneth) (Davide?)
   * Aug 26-30:
     * _easyconfigs_: Åke (*confirmed*)
     * _everything else_: Bart (*confirmed*)
+* Sept'19
+  * Sept 2-6:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Sept 9-13:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Sept 16-20:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Sept 23-27:
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 ## Goals
 
@@ -69,8 +73,8 @@ Most recently updated issues/PRs:
 * Davide: 8
 * Miguel: 5
 * Mikael: 0
-* Pablo: 0 (+2)
-* Sam: 4 (+1)
+* Pablo: 2
+* Sam: 5
 * Ward: 4
 
 ### Details (2019)
@@ -148,7 +152,16 @@ Most recently updated issues/PRs:
   * July 22-26:
     * _easyconfigs_: Davide (*confirmed*)
     * _everything else_: Miguel (*confirmed*)
-
   * July 29-Aug 2:
     * _easyconfigs_: Adam (*confirmed*)
     * _everything else_: Damian (*confirmed*)
+* Aug'19
+  * Aug 5-9:
+    * _easyconfigs_: Pablo (*confirmed*)
+    * _everything else_: (Kenneth) (Davide?)
+  * Aug 12-16:
+    * _easyconfigs_: Pablo (*confirmed*)
+    * _everything else_: (Kenneth) (Davide?)
+  * Aug 19-23:
+    * _easyconfigs_: Sam (*confirmed*)
+    * _everything else_: (Kenneth) (Davide?)
