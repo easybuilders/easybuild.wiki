@@ -4,23 +4,16 @@
 
 ## Planning
 
-* Aug'19
-  * Aug 26-30:
-    * _easyconfigs_: Åke (*confirmed*)
-    * _everything else_: Bart (*confirmed*)
 * Sept'19
-  * Sept 2-6:
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
   * Sept 9-13:
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * Sept 16-20:
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Sept 23-27:
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Mikael (*proposal*)
+    * _everything else_: Damian (*proposal*)
 
 ## Goals
 
@@ -165,3 +158,10 @@ Most recently updated issues/PRs:
   * Aug 19-23:
     * _easyconfigs_: Sam (*confirmed*)
     * _everything else_: (Kenneth) (Davide?)
+  * Aug 26-30:
+    * _easyconfigs_: Åke (*confirmed*)
+    * _everything else_: Bart (*confirmed*)
+* Sept'19
+  * Sept 2-6:
+    * _easyconfigs_: *(none)*
+    * _everything else_: *(none)*
