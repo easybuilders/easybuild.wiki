@@ -12,7 +12,7 @@
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Bart (*proposal*)
   * Sept 23-27:
-    * _easyconfigs_: Mikael (*proposal*)
+    * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Damian (*proposal*)
 
 ## Goals
