@@ -10,7 +10,7 @@
     * _everything else_: Åke (*proposal*)
   * Sept 16-20:
     * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Sept 23-27:
     * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Damian (*proposal*)
