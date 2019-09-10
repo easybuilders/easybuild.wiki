@@ -6,8 +6,8 @@
 
 * Sept'19
   * Sept 9-13:
-    * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Åke (*OK*)
   * Sept 16-20:
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Bart (*OK*)
