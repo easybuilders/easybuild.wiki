@@ -4,12 +4,13 @@ Notes on the **132nd** EasyBuild conference call, Wednesday Sep 18th 2019 (17:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (6):
 
+* Markus Geimer (Jülich Supercomputing Centre)
 * Kenneth Hoste (HPC-UGent)
-* Alan O'Cais (Jülich Supercomputing Centre)
+* Adam Huffman (Big Data Institute, Oxford)
+* Hugo Meilan (Microsoft HPC)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (ComputeCanada)
 * Davide Vanzo (Vanderbilt University, USA)
 
 #### Agenda
@@ -37,6 +38,7 @@ Alphabetical list of attendees (XXX):
   * no more GCC/binutils version in `versionsuffix`
   * both will be included with EasyBuild v4.0 release
   * also: updated easyconfigs for `Perl`, `Python` (2.7.16 & 3.7.4), `X11`, ...
+  * Davide: was already using OpenMPI 3.1.4 in foss/2019a because of spurious errors confusing users
 
 ### EasyBuild 4.0
 
@@ -50,6 +52,7 @@ Alphabetical list of attendees (XXX):
   * `2019b` update of common toolchains
   * no more `setuptools` required for installing EasyBuild
   * custom easyblock for `OpenMPI`
+    * should be more verbose about not enabled IB support...
   * overview of major changes documented at https://easybuild.readthedocs.io/en/develop/EasyBuild4-overview-of-changes.html
   * extensive testing with EasyBuild on top of Python 3(.6)
   * minor bug fixes that were uncovered thanks to regtest
@@ -62,4 +65,10 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Davide: problems with impi 2018.x with UCX
+  * suggestion by Intel was to use latest impi 2019
+* Markus: OpenMPI 4.0.1 w/ UCX
+  * use case: test suite of Scalasca tool (40-50 short MPI jobs in single job)
+  * occasional issues when launching MPI calculations in Slurm jobs
+    * Kenneth: error messages?
+  * Davide: only known issues with 3.1.4
