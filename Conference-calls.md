@@ -24,18 +24,16 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Sept 18th 2019, 5pm CEST
+* Wed Oct 2nd 2019, 5pm CEST
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * update on 2019b common toolchains
-    * update on progress towards EasyBuild 4.0: ETA, overview of major changes 
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Oct 2nd 2019
 * Oct 16th 2019
 * Oct 30th 2019
 * Nov 13th 2019
@@ -44,6 +42,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20190918]]
  * [[Conference call notes 20190904]]
  * [[Conference call notes 20190821]]
  * [[Conference call notes 20190807]]
