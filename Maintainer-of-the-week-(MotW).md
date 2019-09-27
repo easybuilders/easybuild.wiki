@@ -8,6 +8,22 @@
   * Sept 23-27:
     * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Damian (*OK*)
+* Oct'19
+  * Sept 30 - Oct 4:
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
+  * Oct 7-11:
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
+  * Oct 14-18:
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
+  * Oct 21-25:
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
+  * Oct 28 - Nov 1:
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
 
 ## Goals
 
