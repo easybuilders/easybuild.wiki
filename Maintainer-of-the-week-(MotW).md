@@ -12,7 +12,7 @@
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Åke (*proposal*)
   * Oct 14-18:
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Bart (*proposal*)
   * Oct 21-25:
     * _easyconfigs_: Pablo (*proposal*)
