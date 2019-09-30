@@ -9,7 +9,7 @@
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Ward (*OK*)
   * Oct 7-11:
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Åke (*OK*)
   * Oct 14-18:
     * _easyconfigs_: Miguel (*OK*)
