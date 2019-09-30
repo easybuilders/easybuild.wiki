@@ -7,16 +7,16 @@
 * Oct'19
   * Sept 30 - Oct 4:
     * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Ward (*proposal*)
+    * _everything else_: Ward (*OK*)
   * Oct 7-11:
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * Oct 14-18:
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Bart (*proposal*)
   * Oct 21-25:
-    * _easyconfigs_: Pablo (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Pablo (*OK*)
+    * _everything else_: Åke (*OK*)
   * Oct 28 - Nov 1:
     * _easyconfigs_: Mikael (*proposal*)
     * _everything else_: Bart (*proposal*)
