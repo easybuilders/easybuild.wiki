@@ -4,26 +4,22 @@
 
 ## Planning
 
-* Sept'19
-  * Sept 23-27:
-    * _easyconfigs_: Mikael (*OK*)
-    * _everything else_: Damian (*OK*)
 * Oct'19
   * Sept 30 - Oct 4:
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Ward (*proposal*)
   * Oct 7-11:
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * Oct 14-18:
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Oct 21-25:
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Pablo (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * Oct 28 - Nov 1:
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Mikael (*proposal*)
+    * _everything else_: Bart (*proposal*)
 
 ## Goals
 
@@ -69,16 +65,16 @@ Most recently updated issues/PRs:
 ### Total (2019)
 
 * Adam: 5
-* Åke: 8
+* Åke: 8 (+2)
 * Alan: 6
-* Bart: 7
-* Damian: 3 (+1)
+* Bart: 7 +2)
+* Damian: 4
 * Davide: 8
-* Miguel: 6
-* Mikael: 0 (+1)
-* Pablo: 2
-* Sam: 6
-* Ward: 4
+* Miguel: 6 (+2)
+* Mikael: 1 (+1)
+* Pablo: 2 (+1)
+* Sam: 6 (+1)
+* Ward: 4 (+1)
 
 ### Details (2019)
 
@@ -147,37 +143,40 @@ Most recently updated issues/PRs:
     * _easyconfigs_: Davide (*done*)
     * _everything else_: Ward (*done*)
   * July 8-12:
-    * _easyconfigs_: Miguel (*confirmed*)
-    * _everything else_: Bart (*confirmed*)
+    * _easyconfigs_: Miguel (*done*)
+    * _everything else_: Bart (*done*)
   * July 15-19:
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Alan (*confirmed*)
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Alan (*done*)
   * July 22-26:
-    * _easyconfigs_: Davide (*confirmed*)
-    * _everything else_: Miguel (*confirmed*)
+    * _easyconfigs_: Davide (*done*)
+    * _everything else_: Miguel (*done*)
   * July 29-Aug 2:
-    * _easyconfigs_: Adam (*confirmed*)
-    * _everything else_: Damian (*confirmed*)
+    * _easyconfigs_: Adam (*done*)
+    * _everything else_: Damian (*done*)
 * Aug'19
   * Aug 5-9:
-    * _easyconfigs_: Pablo (*confirmed*)
+    * _easyconfigs_: Pablo (*done*)
     * _everything else_: (Kenneth) (Davide?)
   * Aug 12-16:
-    * _easyconfigs_: Pablo (*confirmed*)
+    * _easyconfigs_: Pablo (*done*)
     * _everything else_: (Kenneth) (Davide?)
   * Aug 19-23:
-    * _easyconfigs_: Sam (*confirmed*)
+    * _easyconfigs_: Sam (*done*)
     * _everything else_: (Kenneth) (Davide?)
   * Aug 26-30:
-    * _easyconfigs_: Åke (*confirmed*)
+    * _easyconfigs_: Åke (*done*)
     * _everything else_: Bart (*confirmed*)
 * Sept'19
   * Sept 2-6:
     * _easyconfigs_: *(none)*
     * _everything else_: *(none)*
   * Sept 9-13:
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Åke (*OK*)
+    * _easyconfigs_: Miguel (*done*)
+    * _everything else_: Åke (*done*)
   * Sept 16-20:
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Bart (*OK*)
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Bart (*done*)
+  * Sept 23-27:
+    * _easyconfigs_: Mikael (*done*)
+    * _everything else_: Damian (*done*)
