@@ -13,13 +13,13 @@
     * _everything else_: Åke (*OK*)
   * Oct 14-18:
     * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Oct 21-25:
     * _easyconfigs_: Pablo (*OK*)
     * _everything else_: Åke (*OK*)
   * Oct 28 - Nov 1:
-    * _easyconfigs_: Mikael (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Mikael (*OK*)
+    * _everything else_: Bart (*OK*)
 
 ## Goals
 
