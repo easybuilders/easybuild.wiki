@@ -27,7 +27,9 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Oct 2nd 2019, 5pm CEST
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * (TBD)
+    * update on next release (EasyBuild v4.0.1)
+    * switch to GitHub Actions for CI?
+    * initial testing on CentOS 8
     * Q&A
 
 #### Future EasyBuild conference calls
