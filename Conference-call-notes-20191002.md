@@ -1,17 +1,16 @@
 (back to [[Conference calls]])
 
-Notes on the **133th** EasyBuild conference call, Wednesday Oct 2nd 2019 (17:00 - 18:00 CEST)
+Notes on the **133th** EasyBuild conference call, Wednesday Oct 2nd 2019 (17:00 - 17:30 CEST)
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (4):
 
-* Markus Geimer (Jülich Supercomputing Centre)
+* Damian Alvarez (Jülich Supercomputing Centre)
 * Kenneth Hoste (HPC-UGent)
-* Adam Huffman (Big Data Institute, Oxford)
-* Hugo Meilan (Microsoft HPC)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Davide Vanzo (Vanderbilt University, USA)
+* Fotis Georgatos (SDSC, Switzerland)
+* Bart Oldeman (ComputeCanada)
+
 
 #### Agenda
 
@@ -22,14 +21,18 @@ Alphabetical list of attendees (XXX):
 
 ### Update on next release (EasyBuild v4.0.1)
 
+* ETA: 
+
 * framework: https://github.com/easybuilders/easybuild-framework/milestone/72
   * handful of small bugs fixed (see https://github.com/easybuilders/easybuild-framework/milestone/72?closed=1)
   * ghost install dirs after reinstall with `--force`/`--rebuild` should definitely get fixed for v4.0.1
    * see https://github.com/easybuilders/easybuild-framework/issues/3026 should definitely
+
 * easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/61
   * small bug fixes & updates (incl. TensorFlow 1.14.0 w/ CUDA+MPI support)
+
 * easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/64
-  * already 100+ closed PRs...
+  * already 100+ merged PRs...
 
 ### Switch to GitHub Actions for CI?
 
@@ -55,7 +58,7 @@ Alphabetical list of attendees (XXX):
     * fixed in https://github.com/easybuilders/easybuild-easyblocks/pull/1818
   * fixed `UnicodeDecodeError` in `ConfigureMake`
     * see https://github.com/easybuilders/easybuild-easyblocks/pull/1817 + https://github.com/easybuilders/easybuild-easyblocks/pull/1821
-    * was actually caused by using `C` locale in combination with Python 3 (noting to do with CentOS 8 specifically)
+    * was actually caused by using `C` locale in combination with Python 3 (nothing to do with CentOS 8 specifically)
 
 
 ### Q&A
