@@ -52,6 +52,8 @@ Alphabetical list of attendees (4):
 * tested in a Singularity container using CentOS 8.0.1905
 * `eb` was run on top of `python3` (Python 3.6.8)
 * no `python` command available
+   * is optional in CentOS 8 (opt-in, pick `python2` or `python3` as default `python`)
+   * was deliberately not done in testing environment, to assess impact...
 * testing building `foss/2019b` + `Python/2.7.16-GCCcore-8.3.0` + `Python/3.7.4-GCCcore-8.3.0` from scratch
 * small issues that popped up were fixed:
   * installing `libxml2` expected `python` command to be available (via `PythonPackage` easyblock)
