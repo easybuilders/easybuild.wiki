@@ -50,7 +50,7 @@ Alphabetical list of attendees (4):
 ### Initial testing on CentOS 8
 
 * tested in a Singularity container using CentOS 8.0.1905
-* `eb was run on top of `python3` (Python 3.6.8)
+* `eb` was run on top of `python3` (Python 3.6.8)
 * no `python` command available
 * testing building `foss/2019b` + `Python/2.7.16-GCCcore-8.3.0` + `Python/3.7.4-GCCcore-8.3.0` from scratch
 * small issues that popped up were fixed:
