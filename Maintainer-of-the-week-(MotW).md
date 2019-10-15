@@ -5,12 +5,6 @@
 ## Planning
 
 * Oct'19
-  * Sept 30 - Oct 4:
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Ward (*OK*)
-  * Oct 7-11:
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Åke (*OK*)
   * Oct 14-18:
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Bart (*OK*)
@@ -20,6 +14,19 @@
   * Oct 28 - Nov 1:
     * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Bart (*OK*)
+* Nov'19
+  * Nov 4-8: 
+    * _easyconfigs_: ??
+    * _everything else_: ??
+  * Nov 11-15: 
+    * _easyconfigs_: ??
+    * _everything else_: ??
+  * Nov 18-22: 
+    * _easyconfigs_: ??
+    * _everything else_: ??
+  * Nov 25-29: 
+    * _easyconfigs_: ??
+    * _everything else_: ??
 
 ## Goals
 
@@ -65,16 +72,16 @@ Most recently updated issues/PRs:
 ### Total (2019)
 
 * Adam: 5
-* Åke: 8 (+2)
+* Åke: 9 (+1)
 * Alan: 6
 * Bart: 7 +2)
 * Damian: 4
 * Davide: 8
-* Miguel: 6 (+2)
+* Miguel: 7 (+1)
 * Mikael: 1 (+1)
 * Pablo: 2 (+1)
-* Sam: 6 (+1)
-* Ward: 4 (+1)
+* Sam: 7
+* Ward: 5
 
 ### Details (2019)
 
@@ -180,3 +187,10 @@ Most recently updated issues/PRs:
   * Sept 23-27:
     * _easyconfigs_: Mikael (*done*)
     * _everything else_: Damian (*done*)
+* Oct'19
+  * Sept 30 - Oct 4:
+    * _easyconfigs_: Miguel (*done*)
+    * _everything else_: Ward (*done*)
+  * Oct 7-11:
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Åke (*done*)
