@@ -33,4 +33,4 @@ Alphabetical list of attendees (3):
 ### Q&A
 
 * When is Kenneth back?
-  * Hopefully tomorrow.
+  * Hopefully tomorrow, but only in a very limited fashion.
