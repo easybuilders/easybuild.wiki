@@ -1,16 +1,14 @@
 (back to [[Conference calls]])
 
-Notes on the **133th** EasyBuild conference call, Wednesday Oct 2nd 2019 (17:00 - 17:30 CEST)
+Notes on the **134th** EasyBuild conference call, Wednesday Oct 16th 2019 (17:00 - 17:30 CEST)
 
 #### Attendees
 
-Alphabetical list of attendees (4):
+Alphabetical list of attendees (3):
 
-* Damian Alvarez (Jülich Supercomputing Centre)
-* Kenneth Hoste (HPC-UGent)
 * Fotis Georgatos (SDSC, Switzerland)
-* Bart Oldeman (ComputeCanada)
-
+* Bart Oldeman (McGill University, Compute Canada)
+* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
@@ -27,10 +25,12 @@ Alphabetical list of attendees (4):
   * ghost install dirs after reinstall with `--force`/`--rebuild` fixed for v4.0.1
 
 * easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/61
-  * small bug fixes & updates (incl. TensorFlow 1.14.0 w/ CUDA+MPI support)
+  * small bug fixes & updates (incl. TensorFlow 1.14.0 w/ CUDA+MPI support and TensorFlow 2.0)
 
 * easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/64
   * 189 merged PRs, one to go.
 
 ### Q&A
 
+* When is Kenneth back?
+  * Hopefully tomorrow.
