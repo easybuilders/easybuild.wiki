@@ -27,7 +27,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Oct 16th 2019, 5pm CEST
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * (TBD)
+    * EasyBuild v4.0.1
+    * Updates on recently merged PRs
     * Q&A
 
 #### Future EasyBuild conference calls
