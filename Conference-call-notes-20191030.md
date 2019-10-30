@@ -6,8 +6,12 @@ Notes on the **135th** EasyBuild conference call, Wednesday Oct 30th 2019 (17:00
 
 Alphabetical list of attendees (3):
 
-* Fotis Georgatos (SDSC, Switzerland)
+* Markus Geimer (JSC)
+* Mikael Öhman (Chalmers, Sweden)
 * Bart Oldeman (McGill University, Compute Canada)
+
+
+* Fotis Georgatos (SDSC, Switzerland)
 * Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
@@ -18,16 +22,18 @@ Alphabetical list of attendees (3):
 
 ### Update on last release (EasyBuild v4.0.1)
 
-* Released last week
+* Released two weeks ago on Oct 17.
 
-* framework: https://github.com/easybuilders/easybuild-framework/milestone/72
-  * handful of small bugs fixed (see https://github.com/easybuilders/easybuild-framework/milestone/72?closed=1)
-  * ghost install dirs after reinstall with `--force`/`--rebuild` fixed for v4.0.1
+### PRs for next release (EasyBuild v4.0.2?)
 
-* easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/61
-  * small bug fixes & updates (incl. TensorFlow 1.14.0 w/ CUDA+MPI support and TensorFlow 2.0)
-
-* easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/64
-  * 189 merged PRs, one to go.
+* framework: https://github.com/easybuilders/easybuild-framework/milestone/73
+* easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/62
+* easyconfigs https://github.com/easybuilders/easybuild-easyconfigs/milestone/65
+  * Unlimited R expansion: https://github.com/easybuilders/easybuild-easyconfigs/pull/9184
+  * CUDA toolchains with HMNS
+    * avoiding duplicates
+    * allowing GCCcore + CUDA for certain things (UCX, gcc+openacc, cudnn) -- alternative: Markus: use CUDA as dependency instead and CUDA as suffix to OpenMPI?
 
 ### Q&A
+
+Markus: v4 of easybuild, no longer setuptools. https://github.com/easybuilders/easybuild-framework/pull/3028
