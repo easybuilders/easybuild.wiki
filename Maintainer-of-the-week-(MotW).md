@@ -14,7 +14,7 @@
     * _everything else_: Miguel (*OK*)
   * Nov 11-15: 
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Ward (*proposal*)
+    * _everything else_: Ward (*OK*)
   * Nov 18-22: 
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Åke (*proposal*)
