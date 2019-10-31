@@ -14,10 +14,10 @@
     * _everything else_: Miguel (*proposal*)
   * Nov 11-15: 
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Ward (*proposal*)
   * Nov 18-22: 
     * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Ward (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * Nov 25-29: 
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Bart (*proposal*)
