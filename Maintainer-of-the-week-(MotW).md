@@ -11,12 +11,12 @@
 * Nov'19
   * Nov 4-8: 
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
   * Nov 11-15: 
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Ward (*proposal*)
   * Nov 18-22: 
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Åke (*proposal*)
   * Nov 25-29: 
     * _easyconfigs_: Adam (*proposal*)
