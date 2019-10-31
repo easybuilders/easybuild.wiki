@@ -24,10 +24,10 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Oct 16th 2019, 5pm CEST
+* Wed Nov 13th 2019, 5pm CEST
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * EasyBuild v4.0.1
+    * EasyBuild v4.0.2
     * Updates on recently merged PRs
     * Q&A
 
@@ -35,8 +35,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 **(note: subject to change)**
 
-* Oct 30th 2019
-* Nov 13th 2019
+* Nov 27th 2019
+* Dec 11th 2019
 
 ### Notes
 
