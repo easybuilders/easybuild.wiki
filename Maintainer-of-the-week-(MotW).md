@@ -10,7 +10,7 @@
     * _everything else_: Bart (*OK*)
 * Nov'19
   * Nov 4-8: 
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Miguel (*OK*)
   * Nov 11-15: 
     * _easyconfigs_: Sam (*proposal*)
@@ -19,7 +19,7 @@
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Åke (*proposal*)
   * Nov 25-29: 
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Bart (*proposal*)
 
 ## Goals
