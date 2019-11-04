@@ -13,7 +13,7 @@
     * _everything else_: Ward (*OK*)
   * Nov 18-22: 
     * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * Nov 25-29: 
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Bart (*OK*)
