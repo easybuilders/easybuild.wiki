@@ -15,6 +15,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Practical information
 
+* **5th EasyBuild User Meeting**
+  * organized in collaboration with [HPCNow!](https://hpcnow.com/)
 * **date**: Wed Jan 29th - Fri Jan 31st 2020
   * (week *before* FOSDEM'20 (https://fosdem.org/2020)
 * **venue**: Parc Tecnològic - Barcelona, Spain
