@@ -20,7 +20,11 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * **date**: Wed Jan 29th - Fri Jan 31st 2020
   * (week *before* FOSDEM'20 (https://fosdem.org/2020)
 * **venue**: Parc Tecnològic - Barcelona, Spain
-  * hotel recommendations: coming soon
+* **hotel recommendations**:
+  * IBIS Meridiana Hotel (10-minute walk to venue)
+    * https://www.accorhotels.com/gb/hotel-3310-ibis-barcelona-meridiana/index.shtml
+  * Alimara Hotel (30-minute walk to venue, 20 by public transport, 10 by taxi)
+    * https://alimarahotel.com/
 * attendance is *free of charge*, but **registration is required** for practical purposes
     * *registration form coming soon*
     * **registration will be closed Wed Jan 15th 2020**
