@@ -27,7 +27,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
     * https://alimarahotel.com/
 * attendance is *free of charge*, but **registration is required** for practical purposes
     * **register via https://webappsx.ugent.be/eventManager/events/eum**
-    * **registration will be closed Wed Jan 15th 2020**
+    * **registration closes Wed Jan 15th 2020**
 * questions? contact eum@lists.ugent.be
 
 ### Agenda
