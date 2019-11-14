@@ -74,6 +74,7 @@ Alphabetical list of attendees (7):
   * pros
     * 20 test runs in parallel, so results come in a lot faster
     * native in GitHub
+    * easily allows contributors to get test suite to pass first in their own fork before opening a PR
   * cons
     * (still in beta, but going stable mid Nov'19)
     * minor problem: closing/re-opening triggers a new batch of tests, old batch of (broken) tests in GitHub CI stays in place
