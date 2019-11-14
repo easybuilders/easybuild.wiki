@@ -47,8 +47,3 @@ The hands-on sessions are intended for becoming more familiar with the practical
 #### Fri Jan 31st
 
 * [9am-1pm] *(to be determined)*
-
-
-### Attendees
-
-(coming soon)
