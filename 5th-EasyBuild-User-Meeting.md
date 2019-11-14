@@ -20,6 +20,7 @@ The hands-on sessions are intended for becoming more familiar with the practical
 * **date**: Wed Jan 29th - Fri Jan 31st 2020
   * (week *before* FOSDEM'20 (https://fosdem.org/2020)
 * **venue**: Parc Tecnològic - Barcelona, Spain
+* **organization**: [HPC-UGent](https://www.ugent.be/hpc/en) and [HPCNow!](https://hpcnow.com/)
 * **hotel recommendations**:
   * IBIS Meridiana Hotel (10-minute walk to venue)
     * https://www.accorhotels.com/gb/hotel-3310-ibis-barcelona-meridiana/index.shtml
