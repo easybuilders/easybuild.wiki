@@ -32,7 +32,21 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Agenda
 
-(coming soon)
+#### Wed Jan 29th
+
+* [9am-10am] registration + welcome
+* [10am-12pm] EasyBuild state of the union (Kenneth Hoste, HPC-UGent)
+* [1pm-5pm] *(to be determined)*
+
+#### Thu Jan 30th
+
+* [9am-12] *(to be determined)*
+* [1pm-5pm] *(to be determined)*
+
+#### Fri Jan 31st
+
+* [9am-1pm] *(to be determined)*
+
 
 ### Attendees
 
