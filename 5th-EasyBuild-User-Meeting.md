@@ -21,15 +21,40 @@ The hands-on sessions are intended for becoming more familiar with the practical
   * (week *before* FOSDEM'20 (https://fosdem.org/2020)
 * **venue**: Parc Tecnològic - Barcelona, Spain
 * **organization**: [HPC-UGent](https://www.ugent.be/hpc/en) and [HPCNow!](https://hpcnow.com/)
-* **hotel recommendations**:
-  * IBIS Meridiana Hotel (10-minute walk to venue)
-    * https://www.accorhotels.com/gb/hotel-3310-ibis-barcelona-meridiana/index.shtml
-  * Alimara Hotel (30-minute walk to venue, 20 by public transport, 10 by taxi)
-    * https://alimarahotel.com/
 * attendance is *free of charge*, but **registration is required** for practical purposes
     * **register via https://webappsx.ugent.be/eventManager/events/eum**
     * **registration closes Wed Jan 15th 2020**
 * questions? contact eum@lists.ugent.be
+
+### Hotels
+
+Several single rooms at the Ibis Meridiana Hotel
+(within walking distance of the venue, 10-15 min.) have been reserved for the
+EasyBuild User Meeting, at 80 euro/night (incl. breakfast).
+
+More information about the hotel is available at
+https://www.accorhotels.com/gb/hotel-3310-ibis-barcelona-meridiana/index.shtml
+.
+
+**To enjoy the special rate, please contact Ana Ruth Reizabal (HPCNow!)
+via [ana.reizabal@hpcnow.com](mailto:ana.reizabal@hpcnow.com?subject=hotel%20room%20for%20EasyBuild%20User%20Meeting%20(EUM20))**,
+providing the following information:
+
+* subject: *hotel room for EasyBuild User Meeting (EUM20)*
+* first + last name
+* e-mail address
+* check-in date
+* check-out date
+
+Ana will contact the hotel to make the booking, and send back an invoice
+which can be paid via bank transfer.
+If needed, the invoice can be directed at someone else (employer, etc.)
+as well. If that's needed, please provide the necessary details.
+
+Alternatives:
+
+* Alimara Hotel: https://alimarahotel.com (30-minute walk to venue, 20
+by public transport, 10 by taxi)
 
 ### Agenda
 
