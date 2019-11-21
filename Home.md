@@ -109,6 +109,7 @@ The pages that are still available here are either not considered to be part of 
  * [[SC14 BoF session]]: "Getting Scientific Software Installed: Tools and Best Practices"
  * [[SC15 BoF session]]: "Getting Scientific Software Installed: Tools and Best Practices"
  * [SC18 BoF session](https://github.com/easybuilders/easybuild/wiki/SC18-BoF-session-Getting-Scientific-Software-Installed): "Getting Scientific Software Installed"
+ * [SC19 BoF session](https://github.com/easybuilders/easybuild/wiki/SC19-BoF-session-Getting-Scientific-Software-Installed): "Getting Scientific Software Installed"
 
 ### Conference calls
 
