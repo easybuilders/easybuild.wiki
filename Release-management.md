@@ -49,6 +49,7 @@
 
 ## Compose release notes
 
+* scan merged PRs since last release for missing/wrong labels and milestones
 * first in `RELEASE_NOTES` in each repository (except `easybuild`)
 * target PRs to release branches `4.1.x`
 * once those PRs are merged, also update `easybuild/docs/Release_notes.rst`
