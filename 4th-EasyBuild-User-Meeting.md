@@ -27,6 +27,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 see https://indico.cism.ucl.ac.be/event/4/timetable/#all.detailed
 
+**recordings of all presentations are available at https://www.youtube.com/playlist?list=PLhnGtSmEGEQhEjG5hD70tRwL3n58aWNHc**
+
 ### Attendees
 
 see https://indico.cism.ucl.ac.be/event/4/registrations/participants
