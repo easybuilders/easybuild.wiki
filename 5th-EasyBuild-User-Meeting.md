@@ -58,6 +58,8 @@ by public transport, 10 by taxi)
 
 ### Agenda
 
+**Contact [eum@lists.ugent.be](mailto:eum@lists.ugent.be) I you have suggestions or ideas for a presentation!***
+
 #### Wed Jan 29th
 
 * [9am-10am] registration + welcome
@@ -72,3 +74,10 @@ by public transport, 10 by taxi)
 #### Fri Jan 31st
 
 * [9am-1pm] *(to be determined)*
+
+### Previous EasyBuild User Meetings
+
+* [1st EasyBuild User Meeting (Ghent, Belgium - Jan 27-29th 2016)](https://github.com/easybuilders/easybuild/wiki/1st-EasyBuild-User-Meeting) - [YouTube playlist](https://www.youtube.com/playlist?list=PLhnGtSmEGEQhSAikdJsv-rG6zh9bwxA5b)
+* [2nd EasyBuild User Meeting (Jülich, Germany - Feb 8-10th 2017)](https://github.com/easybuilders/easybuild/wiki/2nd-EasyBuild-User-Meeting) - [YouTube playlist](https://www.youtube.com/playlist?list=PLVA9BuLC1j-yfxp2w-wraAGDCmhjb3o5Y)
+* [3rd EasyBuild User Meeting (Amsterdam, Netherlands - Jan 30th - Feb 1st 2018)](https://github.com/easybuilders/easybuild/wiki/3rd-EasyBuild-User-Meeting) - [YouTube playlist](https://www.youtube.com/playlist?list=PLcLR_hjhgUcjpOovjMveibrj1xgOz4IoV)
+* [4th EasyBuild User Meeting (Louvain-la-Neuve, Belgium - Jan 30th - Feb 1st 2019)](https://github.com/easybuilders/easybuild/wiki/4th-EasyBuild-User-Meeting) - [YouTube playlist](https://www.youtube.com/playlist?list=PLhnGtSmEGEQhEjG5hD70tRwL3n58aWNHc)
