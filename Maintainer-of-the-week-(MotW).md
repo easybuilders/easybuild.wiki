@@ -8,6 +8,35 @@
   * Nov 25-29: 
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Bart (*OK*)
+* Dec'19
+  * Dec 2-6:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+  * Dec 9-13:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+  * Dec 16-20:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+  * Dec 23-27:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+* Jan'20
+  * Dec 30-Jan 3:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+  * Jan 6-10:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+  * Jan 13-17:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+  * Jan 20-24:
+    * _easyconfigs_: ?
+    * _everything else_: ?
+  * Jan 27-31:
+    * _easyconfigs_: ?
+    * _everything else_: ?
 
 ## Goals
 
