@@ -5,9 +5,6 @@
 ## Planning
 
 * Nov'19
-  * Nov 18-22: 
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Åke (*OK*)
   * Nov 25-29: 
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Bart (*OK*)
@@ -56,12 +53,12 @@ Most recently updated issues/PRs:
 ### Total (2019)
 
 * Adam: 6 (+1)
-* Åke: 10 (+1)
+* Åke: 11
 * Alan: 6
 * Bart: 9 (+1)
 * Damian: 4
 * Davide: 8
-* Miguel: 9 (+1)
+* Miguel: 10
 * Mikael: 2
 * Pablo: 3
 * Sam: 8
@@ -194,3 +191,6 @@ Most recently updated issues/PRs:
   * Nov 11-15: 
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Ward (*OK*)
+  * Nov 18-22: 
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Åke (*OK*)
