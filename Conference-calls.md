@@ -24,18 +24,17 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Nov 13th 2019, 5pm CET
+* Wed Nov 27th 2019, 5pm CET
   * join via https://tiny.cc/eb_conf_call
   * agenda:
     * update on recent developments for next release (EasyBuild v4.1.0)
-    * pros & cons of GitHub Actions vs Travis CI for running test suite
+    * SC19 report by Davide/Adam
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Nov 27th 2019
 * Dec 11th 2019
 
 ### Notes
