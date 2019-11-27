@@ -4,17 +4,12 @@ Notes on the **137th** EasyBuild conference call, Wednesday Nov 27th 2019 (17:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (4):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Davide Vanzo (UT Southwestern)
-
-
-* Adam Huffman (Big Data Institute, Oxford)
-* Eirini Koutsaniti (CSCS, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Victor Holanda Rusu (CSCS, Switzerland)
 * Fotis Georgatos (SDSC, Switzerland)
+* Adam Huffman (Big Data Institute, Oxford)
 
 
 #### Agenda
@@ -27,6 +22,7 @@ Alphabetical list of attendees (XXX):
 
 * EasyBuild v4.1.0 planned to be released by early next week
 * intention is to let Miguel take care of the actual release (with support from @boegel)
+  * see https://github.com/easybuilders/easybuild/wiki/Release-management
 
 * significant changes in framework (https://github.com/easybuilders/easybuild-framework/milestone/73)
 
@@ -66,8 +62,30 @@ Alphabetical list of attendees (XXX):
 
 ### SC19 report by Davide/Adam
 
-* 
+* no EasyBuild booth talks this year by Davide
+  * but Davide's ex-colleague at Vanderbilt did a booth talk on EB
+  * folks from UMich (see Slack channel) attended that
+* GSSI BoF
+  * went very well, ~140 responded during interactive survey
+  * see https://github.com/easybuilders/easybuild/wiki/SC19-BoF-session-Getting-Scientific-Software-Installed
+  * bigger room: better attendance, but did affect discussion (more intimidating)
+  * few questions, mostly after the survey
+  * open suggestions as last question in use case was interesting
+  * interesting suggestion was to organize a hands-on event to get started with EasyBuild/Spack, seeing use cases, ...
+    * hard to get into official SC program?
+    * joint "workshop" with Spack/Lmod?
+    * could be an external event to SC (but more difficult to get good attendance)
+* Davide got in touch with Shelley Johnson (UMich)
+  * currently figuring out a better approach, considering EasyBuild or Spack
+  * several software stacks next to each other, difficult to achieve currently with EB when using HMNS
+    * Markus is doing something like in his home dir on top of centrally installed module hierarchy
+    * document this use case?
+  * positively impressed after Davide's demo
+* Intel licenses for `generoso` shared test infrastructure @ CSCS
+  * Davide is in touch with someone who could get us floating licenses
+  * open program would only get us a single-node license
+* Davide/Adam: most people seem to consider EasyBuild/Spack on the same level in informal discussions
 
 ### Q&A
 
-* 
+* Fotis: becoming an EasyBuild maintainer?
