@@ -20,7 +20,7 @@
   * move other issues/PRs to either `4.x` or new milestone for next-next release
 
 * once `develop` is considered ready for release (except for unexpected bugs to fix), either:
-  * start new release branches from `develop` (if it does not exist yet)
+  * start a new release branche from `develop` (if it does not exist yet)
     ```
     git fetch origin
     git checkout develop
