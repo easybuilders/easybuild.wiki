@@ -18,6 +18,8 @@ Notes on the use of the `generoso` shared test infrastructure (hosted at CSCS) b
 
 ## Known issues
 
+* `/tmp` runs full every now and then, awaiting re-deploy with more storage space in `/tmp`
+* no auto-cleanup yet in `/tmp` on workernodes
 * (some?) software install directories are not writable for others, and thus forced re-installing doesn't work
 
 ## Goals
