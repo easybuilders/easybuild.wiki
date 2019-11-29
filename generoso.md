@@ -1,9 +1,24 @@
 Notes on the use of the `generoso` shared test infrastructure (hosted at CSCS) by EasyBuild maintainers.
 
+## TODO
+
+* make sure all maintainers have an account on `generoso`:
+  * [x] Adam (`adamh`)
+  * [ ] Åke (`ake`)
+  * [ ] Alan
+  * [x] Bart
+  * [ ] Damian
+  * [ ] Davide *(invited)*
+  * [x] Kenneth (`kehoste`)
+  * [x] Miguel (`mdiascosta`)
+  * [ ] Mikael
+  * [ ] Pablo
+  * [ ] Sam
+  * [x] Ward (`wpoelman`)
 
 ## Known issues
 
-* (some?) install directories are not writable for others, and thus forced re-installing doesn't work
+* (some?) software install directories are not writable for others, and thus forced re-installing doesn't work
 
 ## Goals
 
