@@ -16,7 +16,7 @@
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*proposal*)
   * Dec 16-20:
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Bart (*proposal*)
   * Dec 23-27:
     * _easyconfigs_: *(none)*
@@ -26,7 +26,7 @@
     * _easyconfigs_: Miguel (*proposal*)
     * _everything else_: *(none)*
   * Jan 6-10:
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*proposal*)
   * Jan 13-17:
     * _easyconfigs_: Miguel (*proposal*)
