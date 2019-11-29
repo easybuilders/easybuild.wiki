@@ -10,7 +10,7 @@
     * _everything else_: Bart (*OK*)
 * Dec'19
   * Dec 2-6:
-    * _easyconfigs_: Åke (*proposal*)
+    * _easyconfigs_: Åke (*OK*)
     * _everything else_: Bart (*proposal*)
   * Dec 9-13:
     * _easyconfigs_: Adam (*proposal*)
@@ -33,7 +33,7 @@
     * _everything else_: Bart (*proposal*)
   * Jan 20-24:
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * Jan 27-31:
     * _easyconfigs_: Miguel (*proposal*)
     * _everything else_: Bart (*proposal*)
