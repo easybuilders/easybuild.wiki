@@ -10,33 +10,33 @@
     * _everything else_: Bart (*OK*)
 * Dec'19
   * Dec 2-6:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Åke (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Dec 9-13:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Alan (*proposal*)
   * Dec 16-20:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Dec 23-27:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: *(none)*
+    * _everything else_: *(none)*
 * Jan'20
   * Dec 30-Jan 3:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: *(none)*
   * Jan 6-10:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Alan (*proposal*)
   * Jan 13-17:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Jan 20-24:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * Jan 27-31:
-    * _easyconfigs_: ?
-    * _everything else_: ?
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
 
 ## Goals
 
@@ -81,17 +81,31 @@ Most recently updated issues/PRs:
 
 ### Total (2019)
 
-* Adam: 6 (+1)
-* Åke: 11
-* Alan: 6
-* Bart: 9 (+1)
+* Adam: 6 (+2)
+* Åke: 11 (+1)
+* Alan: 6 (+2)
+* Bart: 9 (+2)
 * Damian: 4
 * Davide: 8
-* Miguel: 10
+* Miguel: 10 (+2)
 * Mikael: 2
 * Pablo: 3
-* Sam: 8
+* Sam: 8 (+1)
 * Ward: 6
+
+### Total (2020)
+
+* Adam: 0 (+1)
+* Åke: 0 (+1)
+* Alan: 0 (+1)
+* Bart: 0 (+2)
+* Damian: 0
+* Davide: 0
+* Miguel: 0 (+3)
+* Mikael: 0
+* Pablo: 0
+* Sam: 0 (+1)
+* Ward: 0
 
 ### Details (2019)
 
