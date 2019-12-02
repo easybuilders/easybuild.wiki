@@ -4,10 +4,6 @@
 
 ## Planning
 
-* Nov'19
-  * Nov 25-29: 
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Bart (*OK*)
 * Dec'19
   * Dec 2-6:
     * _easyconfigs_: Åke (*OK*)
@@ -23,19 +19,19 @@
     * _everything else_: *(none)*
 * Jan'20
   * Dec 30-Jan 3:
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: *(none)*
   * Jan 6-10:
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*proposal*)
   * Jan 13-17:
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Bart (*proposal*)
   * Jan 20-24:
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
   * Jan 27-31:
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Bart (*proposal*)
 
 ## Goals
@@ -81,10 +77,10 @@ Most recently updated issues/PRs:
 
 ### Total (2019)
 
-* Adam: 6 (+2)
+* Adam: 7 (+1)
 * Åke: 11 (+1)
 * Alan: 6 (+2)
-* Bart: 9 (+2)
+* Bart: 10 (+1)
 * Damian: 4
 * Davide: 8
 * Miguel: 10 (+2)
@@ -237,3 +233,6 @@ Most recently updated issues/PRs:
   * Nov 18-22: 
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Åke (*OK*)
+  * Nov 25-29: 
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Bart (*OK*)
