@@ -57,7 +57,7 @@
   * also update `easybuild/docs/Release_notes.rst`
     * copy-paste from `RELEASE_NOTES` + fix syntax & formatting
     * preview in readthedocs.io
-  * auto-update docs
+  * auto-update docs (make sure `eb` is using the release branch in all repos)
 
 ## Release process
 
