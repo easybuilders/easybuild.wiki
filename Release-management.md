@@ -51,11 +51,13 @@
 
 * scan merged PRs since last release for missing/wrong labels and milestones
 * first in `RELEASE_NOTES` in each repository (except `easybuild`)
+* bump version in `version.py` in each repository (except `easybuild`)
 * target PRs to release branches `4.1.x`
-* bump version in `version.py`
-* once those PRs are merged, also update `easybuild/docs/Release_notes.rst`
-  * copy-paste from `RELEASE_NOTES` + fix syntax & formatting
-  * preview in readthedocs.io
+* once those PRs are merged, in the `easybuild` repo:
+  * also update `easybuild/docs/Release_notes.rst`
+    * copy-paste from `RELEASE_NOTES` + fix syntax & formatting
+    * preview in readthedocs.io
+  * auto-update docs
 
 ## Release process
 
@@ -64,7 +66,7 @@
 
 * merge PRs to `master` once test suites pass in Travis & GitHub CI
 
-* open PR to `master` to bump versions in `setup.py` in `easybuild` repo, merge when tests pass
+* open PR to `master` to bump versions in `setup.py` (and `docs/conf.py`?) in `easybuild` repo, merge when tests pass
 
 * create release tags & push to GitHub for **all 4** repos; example:
   ```
