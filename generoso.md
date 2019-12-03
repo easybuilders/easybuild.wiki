@@ -4,7 +4,7 @@ Notes on the use of the `generoso` shared test infrastructure (hosted at CSCS) b
 
 * make sure all maintainers have an account on `generoso`:
   * [x] Adam (`adamh`)
-  * [ ] Åke (`ake`)
+  * [x] Åke (`ake`)
   * [ ] Alan
   * [x] Bart
   * [ ] Damian
