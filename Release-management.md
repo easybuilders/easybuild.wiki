@@ -52,6 +52,7 @@
 * scan merged PRs since last release for missing/wrong labels and milestones
 * first in `RELEASE_NOTES` in each repository (except `easybuild`)
 * target PRs to release branches `4.1.x`
+* bump version in `version.py`
 * once those PRs are merged, also update `easybuild/docs/Release_notes.rst`
   * copy-paste from `RELEASE_NOTES` + fix syntax & formatting
   * preview in readthedocs.io
