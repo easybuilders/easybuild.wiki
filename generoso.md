@@ -2,7 +2,9 @@ Notes on the use of the `generoso` shared test infrastructure (hosted at CSCS) b
 
 Based info:
 
-  ssh 148.187.96.101
+ * only for EasyBuild maintainers
+ * contact Victor @ CSCS (`@victorusu`) if you don't have an account yet
+ * `ssh 148.187.96.101`
 
 ## TODO
 
