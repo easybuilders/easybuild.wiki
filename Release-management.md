@@ -62,7 +62,7 @@
 ## Release process
 
 * open PRs to merge release branches (e.g. `4.1.x`) into `master` in each repo
-  * take into account that easyblocks repo may require PR in framework repo to be merged first (similar for easyblocks/easyconfigs)
+  * take into account that easyblocks repo may require PR in framework repo to be merged first (similar for easyblocks/easyconfigs), so it's better to open the easyblocks (easyconfigs) PR only after the framework (easyblocks) PR is merged
 
 * merge PRs to `master` once test suites pass in Travis & GitHub CI
 
