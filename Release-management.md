@@ -68,6 +68,8 @@
 
 * open PR to `master` to bump versions in `setup.py` (and `docs/conf.py`?) in `easybuild` repo, merge when tests pass
 
+  *  merge develop into master, bump version in setup.py, do release, open PR to master, merge, open PR to sync up develop with master
+
 * create release tags & push to GitHub for **all 4** repos; example:
   ```
   git checkout master
