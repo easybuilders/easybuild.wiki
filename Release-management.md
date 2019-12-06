@@ -61,31 +61,36 @@
 
 ## Release process
 
-* open PRs to merge release branches (e.g. `4.1.x`) into `master` in each repo
-  * take into account that easyblocks repo may require PR in framework repo to be merged first (similar for easyblocks/easyconfigs), so it's better to open the easyblocks (easyconfigs) PR only after the framework (easyblocks) PR is merged
+* for repo in `easybuild-framework` `easybuild-easyblocks` `easybuild-easyconfigs` (**in this order**)
 
-* merge PRs to `master` once test suites pass in Travis & GitHub CI
+  * open PR to merge release branch (e.g. 4.1.x) into master 
 
-* open PR to `master` to bump versions in `setup.py` (and `docs/conf.py`?) in `easybuild` repo, merge when tests pass
+  * merge PRs to `master` once test suites pass in Travis & GitHub CI
 
-  *  merge develop into master, bump version in setup.py, do release, open PR to master, merge, open PR to sync up develop with master
+  * create release tags & push to GitHub; example:
+    ```
+    git checkout master
+    git pull origin master
+    git log -n 2
+    git tag -a easybuild-framework-v4.1.0 -m "easybuild-framework version 4.1.0 (release notes are available at https://easybuild.readthedocs.io/en/latest/Release_notes.html)"
+    git push origin easybuild-framework-v4.1.0
+    ```
 
-* create release tags & push to GitHub for **all 4** repos; example:
-  ```
-  git checkout master
-  git pull origin master
-  git log -n 2
-  git tag -a easybuild-framework-v4.1.0 -m "easybuild-framework version 4.1.0 (release notes are available at https://easybuild.readthedocs.io/en/latest/Release_notes.html)"
-  git push origin easybuild-framework-v4.1.0
-  ```
+  * publish release on PyPI **from master branch in clean checkout of repository**, for example:
+    ```
+    git status | grep "working tree clean"
+    python setup.py sdist
+    twine upload dist/easybuild-framework-4.1.0.tar.gz
+    ```
 
-* publish releases on PyPI **from master branch in clean checkout of repository**, for example:
-  ```
-  git status | grep "working tree clean"
-  python setup.py sdist
-  twine upload dist/easybuild-framework-4.1.0.tar.gz
-  ```
-  * these must be done in order (framework - easyblocks - easyconfigs - easybuild)
+* in `easybuild` repo (**only after previous step was completed for all 3 repos**):
+
+  * merge develop into master
+  * bump version in setup.py
+  * publish release on PyPI repository
+  * open PR to master
+  * merge PR to master 
+  * create release tags & push to GitHub
 
 * open PR for easyconfig file for latest EasyBuild release (required for `eb --install-latest-eb-release`)
   * re-test `eb --install-latest-eb-release` after it gets merged
