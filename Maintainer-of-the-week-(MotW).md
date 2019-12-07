@@ -5,9 +5,6 @@
 ## Planning
 
 * Dec'19
-  * Dec 2-6:
-    * _easyconfigs_: Åke (*OK*)
-    * _everything else_: Bart (*proposal*)
   * Dec 9-13:
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*proposal*)
@@ -236,3 +233,7 @@ Most recently updated issues/PRs:
   * Nov 25-29: 
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Bart (*OK*)
+* Dec'19
+  * Dec 2-6:
+    * _easyconfigs_: Åke (*OK*)
+    * _everything else_: Bart (*proposal*)
