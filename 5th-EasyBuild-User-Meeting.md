@@ -46,7 +46,7 @@ providing the following information:
 * check-in date
 * check-out date
 
-**Note: the room must be *booked* by Dec 25th 2019 to enjoy the special rate!**
+**Note: the room must be *booked & payed* by Dec 25th 2019 to enjoy the special rate!**
 
 Ana will contact the hotel to make the booking, and send back an invoice
 which can be paid via bank transfer.
