@@ -60,7 +60,7 @@ Alphabetical list of attendees (XXX):
 ### Installing CUDA software
 
 * see `CuCLARK` PR: https://github.com/easybuilders/easybuild-easyconfigs/pull/9482
-  * which CUDA compute capabilities should we set?
+  * which CUDA compute capabilities should we set? cfr. https://developer.nvidia.com/cuda-gpus
 * do we need support in framework to deal with this properly?
   * we should add a dedicated configuration to specify the CUDA compute capabilities
   * other relevant easyblocks/easyconfigs that could use this include PyTorch, RELION, VMD, Amber?
