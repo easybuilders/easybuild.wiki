@@ -4,21 +4,16 @@ Notes on the **138th** EasyBuild conference call, Wednesday Dec 11th 2019 (17:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (8):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Mikael
-* Victor
-* Bart
-* Alan
-* Fotis
-* Davide
-* Åke
-
-
-* Davide Vanzo (UT Southwestern)
 * Fotis Georgatos (SDSC, Switzerland)
-* Adam Huffman (Big Data Institute, Oxford)
+* Victor Holanda Rusu (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Alan O'Cais (JSC, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
+* Åke Sandgren (Umeå University, Sweden)
+* Davide Vanzo (UT Southwestern) 
 
 
 #### Agenda
