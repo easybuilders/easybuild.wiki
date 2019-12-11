@@ -24,18 +24,21 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Nov 27th 2019, 5pm CET
+* Wed Dec 11th 2019, 5pm CET
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * update on recent developments for next release (EasyBuild v4.1.0)
-    * SC19 report by Davide/Adam
+    * update on recent developments
+    * installing CUDA software: picking list of CUDA compute capabilities
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Dec 11th 2019
+* *(no conf call on Dec 25th)*
+* Jan 8th 2020
+* Jan 22nd 2020
+* Feb 5th 2020
 
 ### Notes
 
