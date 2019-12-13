@@ -62,6 +62,16 @@ by public transport, 10 by taxi)
 
 **Contact [eum@lists.ugent.be](mailto:eum@lists.ugent.be) I you have suggestions or ideas for a presentation!***
 
+#### Talks to be scheduled:
+
+* easy_update *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
+* ReFrame *(Victor Holanda Rusu, CSCS)*
+* buildtest *(Shahzeb Siddiqui)* [note: not on Friday]
+* tutorial/demo on contributing back to EasyBuild *(Kenneth Hoste, HPC-UGent)*
+* site presentations:
+  * HPCNow!
+  * EasyBuild and Power9 at the University of Birmingham *(Simon Branford)*
+
 #### Wed Jan 29th
 
 * [9am-10am] registration + welcome
