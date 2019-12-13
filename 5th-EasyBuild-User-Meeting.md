@@ -65,7 +65,7 @@ by public transport, 10 by taxi)
 #### Talks to be scheduled:
 
 * easy_update *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
-* ReFrame *(Victor Holanda Rusu, CSCS)*
+* ReFrame *(Vasileios Karakasis, CSCS)*
 * buildtest *(Shahzeb Siddiqui)* [note: not on Friday]
 * tutorial/demo on contributing back to EasyBuild *(Kenneth Hoste, HPC-UGent)*
 * site presentations:
