@@ -81,7 +81,8 @@ by public transport, 10 by taxi)
 #### Thu Jan 30th
 
 * [9am-12] *(to be determined)*
-* [1pm-5pm] *(to be determined)*
+* [1pm-4pm] *(to be determined)*
+* [4pm-5pm] Update on Lmod & XALT *(Robert McLay)* [remote presentation]
 
 #### Fri Jan 31st
 
