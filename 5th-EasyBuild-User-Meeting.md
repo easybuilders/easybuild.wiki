@@ -81,9 +81,10 @@ by public transport, 10 by taxi)
   * [9.30am-10am] **ReFrame: ramework for writing regression tests for HPC systems** *(Vasileios Karakasis, CSCS)*
   * [10am-10.30am] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
   * [10.30am-12] Site presentations
-  * **HPCNow!** 
-  * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
-  * **EasyBuild installations in a clean room** *(Åke Sandgren, Umeå University)* 
+    * **HPCNow!** 
+    * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
+    * **EasyBuild installations in a clean room** *(Åke Sandgren, Umeå University)* 
+    * ...
 * [1pm-2pm] ***Tutorial/demo on contributing back to EasyBuild** *(Kenneth Hoste, HPC-UGent)*
 * [2pm-4pm] *discussions & hands-on*
 * [4pm-5pm] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
