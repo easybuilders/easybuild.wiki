@@ -64,29 +64,34 @@ by public transport, 10 by taxi)
 
 #### Talks to be scheduled:
 
-* easy_update *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
-* ReFrame *(Vasileios Karakasis, CSCS)*
-* buildtest *(Shahzeb Siddiqui)* [note: not on Friday]
-* tutorial/demo on contributing back to EasyBuild *(Kenneth Hoste, HPC-UGent)*
-* site presentations:
-  * HPCNow!
-  * EasyBuild and Power9 at the University of Birmingham *(Simon Branford)*
+* 
 
 #### Wed Jan 29th
 
 * [9am-10am] registration + welcome
-* [10am-12pm] EasyBuild state of the union (Kenneth Hoste, HPC-UGent)
-* [1pm-5pm] *(to be determined)*
+* [10am-12pm] **EasyBuild state of the union** *(Kenneth Hoste, HPC-UGent)*
+* [1pm-1.30pm] **easy_update** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
+* [1.30pm-4pm] *open discussion & hands-on*
+* [4pm-5pm] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
 
 #### Thu Jan 30th
 
-* [9am-12] *(to be determined)*
-* [1pm-4pm] *(to be determined)*
-* [4pm-5pm] Update on Lmod & XALT *(Robert McLay)* [remote presentation]
+* [9am-12] talks & site presentations
+  * [9am-9.30am] **buildtest: HPC Software Stack Testing Framework ** *(Shahzeb Siddiqui)*
+  * [9.30am-10am] **ReFrame: ramework for writing regression tests for HPC systems** *(Vasileios Karakasis, CSCS)*
+  * [10am-10.30am] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
+  * [10.30am-12] Site presentations
+  * **HPCNow!** 
+  * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
+  * **EasyBuild installations in a clean room** *(Åke Sandgren, Umeå University)* 
+* [1pm-2pm] ***Tutorial/demo on contributing back to EasyBuild** *(Kenneth Hoste, HPC-UGent)*
+* [2pm-4pm] *discussions & hands-on*
+* [4pm-5pm] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
 
 #### Fri Jan 31st
 
-* [9am-1pm] *(to be determined)*
+* [9am-9.30am] **10 things you did not know about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
+* [9.30am-1pm] *discussions & hands-on*
 
 ### Previous EasyBuild User Meetings
 
