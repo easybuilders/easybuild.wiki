@@ -78,7 +78,7 @@ by public transport, 10 by taxi)
 
 * [9am-12] talks & site presentations
   * [9am-9.30am] **buildtest: HPC Software Stack Testing Framework** *(Shahzeb Siddiqui)*
-  * [9.30am-10am] **ReFrame: ramework for writing regression tests for HPC systems** *(Vasileios Karakasis, CSCS)*
+  * [9.30am-10am] **ReFrame: a framework for writing regression tests for HPC systems** *(Vasileios Karakasis, CSCS)*
   * [10am-10.30am] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
   * [10.30am-12] Site presentations
     * **HPCNow!** 
