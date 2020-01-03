@@ -72,7 +72,8 @@ by public transport, 10 by taxi)
 * [10am-12pm] **EasyBuild state of the union** *(Kenneth Hoste, HPC-UGent)*
 * [1pm-1.30pm] **easy_update** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
 * [1.30pm-4pm] *open discussion & hands-on*
-* [4pm-5pm] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
+* [4pm-4.45pm] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
+* [4.45pm-5.30pm] **Spack update** *(Todd Gamblin, LLNL)* [remote presentation]
 
 #### Thu Jan 30th
 
