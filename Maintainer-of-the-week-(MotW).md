@@ -4,17 +4,7 @@
 
 ## Planning
 
-* Dec'19
-  * Dec 16-20:
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Bart (*proposal*)
-  * Dec 23-27:
-    * _easyconfigs_: *(none)*
-    * _everything else_: *(none)*
 * Jan'20
-  * Dec 30-Jan 3:
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: *(none)*
   * Jan 6-10:
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*proposal*)
@@ -74,13 +64,13 @@ Most recently updated issues/PRs:
 * Adam: 8
 * Åke: 12
 * Alan: 7
-* Bart: 10 (+1)
+* Bart: 11
 * Damian: 4
 * Davide: 8
 * Miguel: 11
 * Mikael: 2
 * Pablo: 3
-* Sam: 8 (+1)
+* Sam: 9
 * Ward: 6
 
 ### Total (2020)
@@ -91,7 +81,7 @@ Most recently updated issues/PRs:
 * Bart: 0 (+2)
 * Damian: 0
 * Davide: 0
-* Miguel: 0 (+3)
+* Miguel: 1 (+2)
 * Mikael: 0
 * Pablo: 0
 * Sam: 0 (+1)
@@ -222,18 +212,28 @@ Most recently updated issues/PRs:
     * _easyconfigs_: Adam (*done*)
     * _everything else_: Miguel (*done*)
   * Nov 11-15: 
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Ward (*OK*)
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Ward (*done*)
   * Nov 18-22: 
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Åke (*OK*)
+    * _easyconfigs_: Miguel (*done*)
+    * _everything else_: Åke (*done*)
   * Nov 25-29: 
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Bart (*OK*)
+    * _easyconfigs_: Adam (*done*)
+    * _everything else_: Bart (*done*)
 * Dec'19
   * Dec 2-6:
-    * _easyconfigs_: Åke (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Åke (*done*)
+    * _everything else_: Bart (*done*)
   * Dec 9-13:
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Adam (*done*)
+    * _everything else_: Alan (*done*)
+  * Dec 16-20:
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Bart (*done*)
+  * Dec 23-27:
+    * _easyconfigs_: *(none)*
+    * _everything else_: *(none)*
+* Jan'20
+  * Dec 30-Jan 3:
+    * _easyconfigs_: Miguel (*done*)
+    * _everything else_: *(none)*
