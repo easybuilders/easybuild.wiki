@@ -31,12 +31,13 @@ Alphabetical list of attendees (XXX):
     * [only useful entries in `CPATH`, `PATH`, etc.](https://github.com/easybuilders/easybuild-framework/pull/3145) [(+ fix)](https://github.com/easybuilders/easybuild-framework/pull/3152)
     * [support for `eb --show-ec`](https://github.com/easybuilders/easybuild-framework/pull/3132)
     * [support for `eb --copy-ec`](https://github.com/easybuilders/easybuild-framework/pull/3142)
+    * fix permission-related crashes when installing software with multiple different users ([1](https://github.com/easybuilders/easybuild-framework/pull/3125), [2](https://github.com/easybuilders/easybuild-framework/pull/3127))
   * TODO:
     * no more "urgent"/ready-to-merge PRs?
 * easyblocks (https://github.com/easybuilders/easybuild-easyblocks/milestone/63)
   * recent (noteworthy) changes in `develop`:
     * [build recent `Python` versions with `--enable-optimizations` (>= 3.5.4) & `--with-lto` (>= 3.7), don't use non-existing configure options](https://github.com/easybuilders/easybuild-easyblocks/pull/1876)
-    * [use major/minor version of Python command being used if `req_py_majver`/`req_py_minver` are not specified](https://github.com/easybuilders/easybuild-easyblocks/pull/1907)
+    * [use major/minor version of Python command being used if `req_py_majver`/`req_py_minver` are not specified](https://github.com/easybuilders/easybuild-easyblocks/pull/1907) (fixes [installation of EasyBuild when running `eb` on top of `python3`](https://github.com/easybuilders/easybuild-easyconfigs/issues/9151))
     * [derive easyblock for iccifort only from icc easyblock (not ifort)](https://github.com/easybuilders/easybuild-easyblocks/pull/1899)
     * [don't set $CPATH and $LIBRARY_PATH anymore for GCC/GCCcore (not needed)](https://github.com/easybuilders/easybuild-easyblocks/pull/1903)
     * [make sure `$PYTHONNOUSERSITE` it set when performing sanity check for (bundles of) Python package(s)](https://github.com/easybuilders/easybuild-easyblocks/pull/1891)
@@ -45,9 +46,21 @@ Alphabetical list of attendees (XXX):
     * fixes for `Bundle` easyblock ([1](https://github.com/easybuilders/easybuild-easyblocks/pull/1898), [2](https://github.com/easybuilders/easybuild-easyblocks/pull/1897))
     * updates/fixes for `WRF`/`WPS` easyblocks ([1](https://github.com/easybuilders/easybuild-easyblocks/pull/1315), [2](https://github.com/easybuilders/easybuild-easyblocks/pull/1884]), [3](https://github.com/easybuilders/easybuild-easyblocks/pull/1886), [4](https://github.com/easybuilders/easybuild-easyblocks/pull/1895))
     * [updated FSL easyblock for versions => 6.0.2](https://github.com/easybuilders/easybuild-easyblocks/pull/1860) + [RPATH-related fixes for FSL](https://github.com/easybuilders/easybuild-easyblocks/pull/1862)
+  * TODO:
+    * issues/PRs tagged for v4.1.1 need to be reconsidered again (not all will be fixed in time)
 * easyconfigs
   * recent (noteworthy) changes in `develop`:
-    * OpenFOAM v1912, Julia 1.3.1, Clang v9.0.1
+    * Clang 9.0.1, FSL 6.0.3, Julia 1.3.1, OpenMM 7.4.1, OpenFOAM 7, OpenFOAM v1912, Salmon 1.0.0, WRF 4.1.3, WPS 4.1
+    * add easyconfigs for `intel/2020.00` toolchain
+      * `iccifort` 2020.0.166 + `impi` 2019.6.166 + `imkl` 
+    * checksum fixes for [`kallisto`](https://github.com/easybuilders/easybuild-easyconfigs/pull/9611), [`MASS` extension in R 3.6.0 easyconfigs](https://github.com/easybuilders/easybuild-easyconfigs/pull/9621)
+    * [updated Java 1.8 wrapper to Java/1.8.0_231](https://github.com/easybuilders/easybuild-easyconfigs/pull/9585)
+    * fixed source URLS for `xorg-macros ([1](https://github.com/easybuilders/easybuild-easyconfigs/pull/9477), [2](https://github.com/easybuilders/easybuild-easyconfigs/pull/9477)
+    * [require setting `sanity_pip_check` in easyconfigs for Python packages](https://github.com/easybuilders/easybuild-easyconfigs/pull/9516) ([only with `use_pip = True`](https://github.com/easybuilders/easybuild-easyconfigs/pull/9576))
+    * [add missing wcwidth extension to Python 2.7.15 + 2.7.16 easyconfigs & enable 'pip check' in sanity check](https://github.com/easybuilders/easybuild-easyconfigs/pull/9479)
+  * TODO:
+    * [recent TensorFlow easyconfigs do not specify CUDA compute capabilities anymore](https://github.com/easybuilders/easybuild-easyconfigs/issues/9600)
+    * [iccifort update5 does not respect components to install](https://github.com/easybuilders/easybuild-easyconfigs/issues/9478) (important for `2020a` common toolchains?)
 
 ### Component updates for 2020a common toolchains
 
@@ -55,7 +68,7 @@ Alphabetical list of attendees (XXX):
 |-----------|--------------:|-----------------------:|---------------------------:|
 | GCC       |         8.3.0 |           9.2 (Aug'19) |              9.2 (or 9.3?) |
 | binutils  |          2.32 |        2.33.1 (Oc't19) | 2.33.1 (or stick to 2.32?) |
-| OpenMPI   |         3.1.4 |         0.4.2 (Oct'19) |          4.0.2 (or 4.0.3?) |
+| OpenMPI   |         3.1.4 |         4.0.2 (Oct'19) |          4.0.2 (or 4.0.3?) |
 | OpenBLAS  |         0.3.7 |         0.3.7 (Aug'19) | 0.3.7 (or newer)           |
 | ScaLAPACK | 2.0.2         |         2.1.0 (Nov'19) | 2.1.0                      |
 | FFTW      | 3.3.8         |         3.3.8 (May'18) | 3.3.8                      |
@@ -65,7 +78,11 @@ Alphabetical list of attendees (XXX):
 
 * https://easybuild.readthedocs.io/en/latest/Common-toolchains.html
 
-* new GCC 9.x release soon?
+* new GCC 9.x release soon (9.3)?
 * OpenMPI 4.0.3 expected by end of Jan'20 (https://github.com/open-mpi/ompi/milestone/52)
+* latest OpenBLAS is already quite old, ping for an update?
+* stick to latest 2019 versions for `intel/2020a`?
 
 ### Q&A
+
+* 
