@@ -25,19 +25,26 @@ Alphabetical list of attendees (XXX):
 ### Outlook to next release
 
 * EasyBuild v4.1.1, release (hopefully) next week
-* framework
+* framework (https://github.com/easybuilders/easybuild-framework/milestone/74)
   * recent (noteworthy) changes in `develop`:
-    * ensure correct exec/search permissions on subdirectories - https://github.com/easybuilders/easybuild-framework/pull/3147
-    * only useful entries in `CPATH`, `PATH`, etc. - https://github.com/easybuilders/easybuild-framework/pull/3145 + https://github.com/easybuilders/easybuild-framework/pull/3152
-    * support for `eb --show-ec`: https://github.com/easybuilders/easybuild-framework/pull/3132
-    * support for `eb --copy-ec`: https://github.com/easybuilders/easybuild-framework/pull/3142
-* easyblocks
+    * [ensure correct exec/search permissions on subdirectories](https://github.com/easybuilders/easybuild-framework/pull/3147)
+    * [only useful entries in `CPATH`, `PATH`, etc.](https://github.com/easybuilders/easybuild-framework/pull/3145) [(+ fix)](https://github.com/easybuilders/easybuild-framework/pull/3152)
+    * [support for `eb --show-ec`](https://github.com/easybuilders/easybuild-framework/pull/3132)
+    * [support for `eb --copy-ec`](https://github.com/easybuilders/easybuild-framework/pull/3142)
+  * TODO:
+    * no more "urgent"/ready-to-merge PRs?
+* easyblocks (https://github.com/easybuilders/easybuild-easyblocks/milestone/63)
   * recent (noteworthy) changes in `develop`:
-    * [Use major/minor version of Python command being used if req_py_majver/req_py_minver are not specified](https://github.com/easybuilders/easybuild-easyblocks/pull/1907)
+    * [build recent `Python` versions with `--enable-optimizations` (>= 3.5.4) & `--with-lto` (>= 3.7), don't use non-existing configure options](https://github.com/easybuilders/easybuild-easyblocks/pull/1876)
+    * [use major/minor version of Python command being used if `req_py_majver`/`req_py_minver` are not specified](https://github.com/easybuilders/easybuild-easyblocks/pull/1907)
     * [derive easyblock for iccifort only from icc easyblock (not ifort)](https://github.com/easybuilders/easybuild-easyblocks/pull/1899)
-    * [Don't set $CPATH and $LIBRARY_PATH anymore for GCC and GCCcore](https://github.com/easybuilders/easybuild-easyblocks/pull/1903)
-    * [derive easyblock for iccifort only from icc easyblock (not ifort)](https://github.com/easybuilders/easybuild-easyblocks/pull/1899)
-    * [make sure $PYTHONNOUSERSITE it set when performing sanity check for (bundles of) Python package(s)](https://github.com/easybuilders/easybuild-easyblocks/pull/1891)
+    * [don't set $CPATH and $LIBRARY_PATH anymore for GCC/GCCcore (not needed)](https://github.com/easybuilders/easybuild-easyblocks/pull/1903)
+    * [make sure `$PYTHONNOUSERSITE` it set when performing sanity check for (bundles of) Python package(s)](https://github.com/easybuilders/easybuild-easyblocks/pull/1891)
+    * [updated SAMtools easyblock for v1.10](https://github.com/easybuilders/easybuild-easyblocks/pull/1890)
+    * [change Bazel easyblock to prefer using Java dependency rather than included JDK](https://github.com/easybuilders/easybuild-easyblocks/pull/1875)
+    * fixes for `Bundle` easyblock ([1](https://github.com/easybuilders/easybuild-easyblocks/pull/1898), [2](https://github.com/easybuilders/easybuild-easyblocks/pull/1897))
+    * updates/fixes for `WRF`/`WPS` easyblocks ([1](https://github.com/easybuilders/easybuild-easyblocks/pull/1315), [2](https://github.com/easybuilders/easybuild-easyblocks/pull/1884]), [3](https://github.com/easybuilders/easybuild-easyblocks/pull/1886), [4](https://github.com/easybuilders/easybuild-easyblocks/pull/1895))
+    * [updated FSL easyblock for versions => 6.0.2](https://github.com/easybuilders/easybuild-easyblocks/pull/1860) + [RPATH-related fixes for FSL](https://github.com/easybuilders/easybuild-easyblocks/pull/1862)
 * easyconfigs
   * recent (noteworthy) changes in `develop`:
     * OpenFOAM v1912, Julia 1.3.1, Clang v9.0.1
