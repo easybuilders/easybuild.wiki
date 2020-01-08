@@ -27,9 +27,10 @@ Alphabetical list of attendees (XXX):
 * EasyBuild v4.1.1, release (hopefully) next week
 * framework
   * recent (noteworthy) changes in `develop`:
-    * Subdirectory exec permissions - https://github.com/easybuilders/easybuild-framework/pull/3147
-    * Only useful entries in `CPATH`, `PATH`, etc. - https://github.com/easybuilders/easybuild-framework/pull/3145
-    * Copy/show ec - https://github.com/easybuilders/easybuild-framework/pull/3142 , https://github.com/easybuilders/easybuild-framework/pull/3132
+    * ensure correct exec/search permissions on subdirectories - https://github.com/easybuilders/easybuild-framework/pull/3147
+    * only useful entries in `CPATH`, `PATH`, etc. - https://github.com/easybuilders/easybuild-framework/pull/3145 + https://github.com/easybuilders/easybuild-framework/pull/3152
+    * support for `eb --show-ec`: https://github.com/easybuilders/easybuild-framework/pull/3132
+    * support for `eb --copy-ec`: https://github.com/easybuilders/easybuild-framework/pull/3142
 * easyblocks
   * recent (noteworthy) changes in `develop`:
     * [Use major/minor version of Python command being used if req_py_majver/req_py_minver are not specified](https://github.com/easybuilders/easybuild-easyblocks/pull/1907)
