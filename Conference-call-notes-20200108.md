@@ -4,7 +4,7 @@ Notes on the **139th** EasyBuild conference call, Wednesday Jan 8th 2020 (17:00 
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (5):
 
 * Victor Holanda Rusu (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
