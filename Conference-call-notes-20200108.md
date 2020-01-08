@@ -89,5 +89,12 @@ Alphabetical list of attendees (XXX):
 * Victor: organized way of testing performance for software with different toolchains?
   * Kenneth: ReFrame could be a driver for that
   * see https://github.com/eth-cscs/reframe/tree/master/cscs-checks/apps
-    * see for example https://github.com/eth-cscs/reframe/blob/master/cscs-checks/apps/python/numpy_check.py
-* 
+    * see for example https://github.com/eth-cscs/reframe/blob/master/cscs-checks/apps/python/numpy_check.py. 
+  * interesting for:
+    * including performance checks in EasyBuild regression tests
+    * performance test reports for contributions (`eb --from-pr --upload-perf-test-report`)
+    * evaluating new version of common toolchains
+    * performance impact of swapping toolchain components (BLIS instead of OpenBLAS, for example)
+  * open questions:
+    * where to host repository with tests contributed by EasyBuild community?
+      * in `ReFrame` repository or under `easybuilders`?
