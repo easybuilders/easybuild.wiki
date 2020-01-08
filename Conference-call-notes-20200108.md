@@ -39,7 +39,7 @@ Alphabetical list of attendees (XXX):
     * [make sure $PYTHONNOUSERSITE it set when performing sanity check for (bundles of) Python package(s)](https://github.com/easybuilders/easybuild-easyblocks/pull/1891)
 * easyconfigs
   * recent (noteworthy) changes in `develop`:
-  * TODO:
+    * OpenFOAM v1912, Julia 1.3.1, Clang v9.0.1
 
 ### Component updates for 2020a common toolchains
 
