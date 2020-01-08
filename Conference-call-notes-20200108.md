@@ -52,7 +52,7 @@ Alphabetical list of attendees (5):
       * `iccifort` 2020.0.166 + `impi` 2019.6.166 + `imkl` 
     * checksum fixes for [`kallisto`](https://github.com/easybuilders/easybuild-easyconfigs/pull/9611), [`MASS` extension in R 3.6.0 easyconfigs](https://github.com/easybuilders/easybuild-easyconfigs/pull/9621)
     * [updated Java 1.8 wrapper to Java/1.8.0_231](https://github.com/easybuilders/easybuild-easyconfigs/pull/9585)
-    * fixed source URLS for `xorg-macros ([1](https://github.com/easybuilders/easybuild-easyconfigs/pull/9477), [2](https://github.com/easybuilders/easybuild-easyconfigs/pull/9477)
+    * fixed source URLS for `xorg-macros` ([1](https://github.com/easybuilders/easybuild-easyconfigs/pull/9477), [2](https://github.com/easybuilders/easybuild-easyconfigs/pull/9477))
     * [require setting `sanity_pip_check` in easyconfigs for Python packages](https://github.com/easybuilders/easybuild-easyconfigs/pull/9516) ([only with `use_pip = True`](https://github.com/easybuilders/easybuild-easyconfigs/pull/9576))
     * [add missing wcwidth extension to Python 2.7.15 + 2.7.16 easyconfigs & enable 'pip check' in sanity check](https://github.com/easybuilders/easybuild-easyconfigs/pull/9479)
   * TODO:
@@ -77,17 +77,20 @@ Alphabetical list of attendees (5):
 
 * new GCC 9.x release soon (9.3)?
   * could be interesting w.r.t. OpenMP 5, OpenACC 2.5, C++17 stable support, OpenACC offload support (to NVIDIA GPUs), ...
+  * Victor has a contact in CSCS who can figure out timeline for GCC 9.3 release
 * OpenMPI 4.0.3 expected by end of Jan'20 (https://github.com/open-mpi/ompi/milestone/52)
 * latest OpenBLAS is already quite old, ping for an update?
   * 0.3.8 milestone @ https://github.com/xianyi/OpenBLAS/milestone/27
-* stick to latest 2019 versions for `intel/2020a`?
+* (still) stick to latest 2019 versions for `intel/2020a`?
+  * Bart: iccifort/imkl 2020 initial release is not really a new major version, more like a minor update of 2019 update 5
+  * problem with ignored components spec in iccifort 2019.5.281 doesn't occur anymore in 2020.0.166 version
 * does latest Intel versions actually support GCC 9.x => reach out to Intel support?
-* re-consider OpenMPI (MPICH2?) & OpenBLAS (BLIS?) => to be discussed at EUM
+* re-consider OpenMPI (MPICH2?) & OpenBLAS (BLIS?) for future common toolchains => to be discussed at EUM
 
 ### Q&A
 
 * Victor: organized way of testing performance for software with different toolchains?
-  * Kenneth: ReFrame could be a driver for that
+  * ReFrame could be a driver for that
   * see https://github.com/eth-cscs/reframe/tree/master/cscs-checks/apps
     * see for example https://github.com/eth-cscs/reframe/blob/master/cscs-checks/apps/python/numpy_check.py. 
   * interesting for:
@@ -95,6 +98,9 @@ Alphabetical list of attendees (5):
     * performance test reports for contributions (`eb --from-pr --upload-perf-test-report`)
     * evaluating new version of common toolchains
     * performance impact of swapping toolchain components (BLIS instead of OpenBLAS, for example)
+    * post-maintenance testing of systems
   * open questions:
     * where to host repository with tests contributed by EasyBuild community?
-      * in `ReFrame` repository or under `easybuilders`?
+      * in `easybuild-checks` subdirectory of `ReFrame` repository?
+        * Kenneth: not sure if this is ideal w.r.t. keeping control & not relying on ReFrame developers too much (w.r.t. review/merging of PRs)
+      * new repository under `easybuilders` organisation?
