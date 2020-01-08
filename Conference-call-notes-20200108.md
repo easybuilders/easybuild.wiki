@@ -9,14 +9,8 @@ Alphabetical list of attendees (XXX):
 * Victor Holanda Rusu (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Alan O'Cais (JSC, Germany)
-* Bart Oldeman (ComputeCanada)
-
-
-
-* Åke Sandgren (Umeå University, Sweden)
-* Davide Vanzo (UT Southwestern) 
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Fotis Georgatos (SDSC, Switzerland)
+* Bart Oldeman (ComputeCanada)
 
 
 #### Agenda
@@ -67,25 +61,33 @@ Alphabetical list of attendees (XXX):
 
 ### Component updates for 2020a common toolchains
 
-|           |         2019a | current latest version |                      2020a |
-|-----------|--------------:|-----------------------:|---------------------------:|
-| GCC       |         8.3.0 |           9.2 (Aug'19) |              9.2 (or 9.3?) |
-| binutils  |          2.32 |        2.33.1 (Oc't19) | 2.33.1 (or stick to 2.32?) |
-| OpenMPI   |         3.1.4 |         4.0.2 (Oct'19) |          4.0.2 (or 4.0.3?) |
-| OpenBLAS  |         0.3.7 |         0.3.7 (Aug'19) | 0.3.7 (or newer)           |
-| ScaLAPACK | 2.0.2         |         2.1.0 (Nov'19) | 2.1.0                      |
-| FFTW      | 3.3.8         |         3.3.8 (May'18) | 3.3.8                      |
-| iccifort  | 2019 update 5 | 2020 initial (Dec'19)  | 2019 update 5?             |
-| impi      | 2018.5.288    | 2019 update 6 (Dec'19) | 2019 update 6?             |
-| imkl      | 2019.5.281    | 2020 initial (Dec'19)  | 2019 update 5?             |
+|           |         2019b | current latest version |                      2020a     |
+|-----------|--------------:|-----------------------:|-------------------------------:|
+| GCC       |         8.3.0 |           9.2 (Aug'19) |              9.2 (or 9.3?)     |
+| binutils  |          2.32 |        2.33.1 (Oc't19) | 2.33.1 (or stick to 2.32?)     |
+| OpenMPI   |         3.1.4 |         4.0.2 (Oct'19) |          4.0.2 (or 4.0.3?)     |
+| OpenBLAS  |         0.3.7 |         0.3.7 (Aug'19) | 0.3.7 (or newer)               |
+| ScaLAPACK | 2.0.2         |         2.1.0 (Nov'19) | 2.1.0                          |
+| FFTW      | 3.3.8         |         3.3.8 (May'18) | 3.3.8                          |
+| iccifort  | 2019 update 5 | 2020 initial (Dec'19)  | 2019 update 5 or 2020 initial? |
+| impi      | 2018.5.288    | 2019 update 6 (Dec'19) | 2019 update 6?                 |
+| imkl      | 2019.5.281    | 2020 initial (Dec'19)  | 2019 update 5 or 2020 initial? |
 
 * https://easybuild.readthedocs.io/en/latest/Common-toolchains.html
 
 * new GCC 9.x release soon (9.3)?
+  * could be interesting w.r.t. OpenMP 5, OpenACC 2.5, C++17 stable support, OpenACC offload support (to NVIDIA GPUs), ...
 * OpenMPI 4.0.3 expected by end of Jan'20 (https://github.com/open-mpi/ompi/milestone/52)
 * latest OpenBLAS is already quite old, ping for an update?
+  * 0.3.8 milestone @ https://github.com/xianyi/OpenBLAS/milestone/27
 * stick to latest 2019 versions for `intel/2020a`?
+* does latest Intel versions actually support GCC 9.x => reach out to Intel support?
+* re-consider OpenMPI (MPICH2?) & OpenBLAS (BLIS?) => to be discussed at EUM
 
 ### Q&A
 
+* Victor: organized way of testing performance for software with different toolchains?
+  * Kenneth: ReFrame could be a driver for that
+  * see https://github.com/eth-cscs/reframe/tree/master/cscs-checks/apps
+    * see for example https://github.com/eth-cscs/reframe/blob/master/cscs-checks/apps/python/numpy_check.py
 * 
