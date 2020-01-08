@@ -6,14 +6,17 @@ Notes on the **139th** EasyBuild conference call, Wednesday Jan 8th 2020 (17:00 
 
 Alphabetical list of attendees (XXX):
 
-* Fotis Georgatos (SDSC, Switzerland)
 * Victor Holanda Rusu (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Alan O'Cais (JSC, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (ComputeCanada)
+
+
+
 * Åke Sandgren (Umeå University, Sweden)
 * Davide Vanzo (UT Southwestern) 
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Fotis Georgatos (SDSC, Switzerland)
 
 
 #### Agenda
