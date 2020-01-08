@@ -32,7 +32,11 @@ Alphabetical list of attendees (XXX):
     * Copy/show ec - https://github.com/easybuilders/easybuild-framework/pull/3142 , https://github.com/easybuilders/easybuild-framework/pull/3132
 * easyblocks
   * recent (noteworthy) changes in `develop`:
-  * TODO:
+    * [Use major/minor version of Python command being used if req_py_majver/req_py_minver are not specified](https://github.com/easybuilders/easybuild-easyblocks/pull/1907)
+    * [derive easyblock for iccifort only from icc easyblock (not ifort)](https://github.com/easybuilders/easybuild-easyblocks/pull/1899)
+    * [Don't set $CPATH and $LIBRARY_PATH anymore for GCC and GCCcore](https://github.com/easybuilders/easybuild-easyblocks/pull/1903)
+    * [derive easyblock for iccifort only from icc easyblock (not ifort)](https://github.com/easybuilders/easybuild-easyblocks/pull/1899)
+    * [make sure $PYTHONNOUSERSITE it set when performing sanity check for (bundles of) Python package(s)](https://github.com/easybuilders/easybuild-easyblocks/pull/1891)
 * easyconfigs
   * recent (noteworthy) changes in `develop`:
   * TODO:
