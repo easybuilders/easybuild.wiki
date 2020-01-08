@@ -27,7 +27,9 @@ Alphabetical list of attendees (XXX):
 * EasyBuild v4.1.1, release (hopefully) next week
 * framework
   * recent (noteworthy) changes in `develop`:
-  * TODO:
+    * Subdirectory exec permissions - https://github.com/easybuilders/easybuild-framework/pull/3147
+    * Only useful entries in `CPATH`, `PATH`, etc. - https://github.com/easybuilders/easybuild-framework/pull/3145
+    * Copy/show ec - https://github.com/easybuilders/easybuild-framework/pull/3142 , https://github.com/easybuilders/easybuild-framework/pull/3132
 * easyblocks
   * recent (noteworthy) changes in `develop`:
   * TODO:
