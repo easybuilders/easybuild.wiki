@@ -93,7 +93,8 @@ by public transport, 10 by taxi)
 #### Fri Jan 31st
 
 * [9am-9.30am] **10 things you did not know yet about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
-* [9.30am-1pm] *discussions & hands-on*
+* [9.30am-10am] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
+* [10am-1pm] *discussions & hands-on*
 
 ### Previous EasyBuild User Meetings
 
