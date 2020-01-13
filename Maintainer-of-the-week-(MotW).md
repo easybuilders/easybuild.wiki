@@ -5,9 +5,6 @@
 ## Planning
 
 * Jan'20
-  * Jan 6-10:
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Alan (*proposal*)
   * Jan 13-17:
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Bart (*proposal*)
@@ -237,3 +234,6 @@ Most recently updated issues/PRs:
   * Dec 30-Jan 3:
     * _easyconfigs_: Miguel (*done*)
     * _everything else_: *(none)*
+  * Jan 6-10:
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alan (*proposal*)
