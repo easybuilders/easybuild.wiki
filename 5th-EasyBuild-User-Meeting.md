@@ -86,6 +86,7 @@ by public transport, 10 by taxi)
     * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
     * **EasyBuild installations in a clean room** *(Åke Sandgren, Umeå University)* 
     * **EasyBuild @ CSCS** *(Luca Marsella, CSCS)*
+    * **EasyBuild @ SURFsara** *(Caspar Van Leeuwen, SURFsara)*
     * ...
 * [1pm-2pm] **Tutorial/demo on contributing back to EasyBuild** *(Kenneth Hoste, HPC-UGent)*
 * [2pm-4pm] *discussions & hands-on*
