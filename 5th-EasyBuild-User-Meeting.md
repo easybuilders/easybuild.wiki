@@ -92,7 +92,7 @@ by public transport, 10 by taxi)
     * **EasyBuild @ SURFsara** *(Caspar Van Leeuwen, SURFsara)*
     * *(open slot)*
 * [13:00-14:00] *(lunch)*
-* [14:00-15:00] **Tutorial/demo on contributing back to EasyBuild** *(Kenneth Hoste, HPC-UGent)*
+* [14:00-15:00] **Tutorial/demo on contributing back to EasyBuild** *(Samuel Moors, Free University of Brussels)*
 * [15:00-16:00] *discussions & hands-on*
 * [16:00-17:00] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
 * [19:00] *(official group dinner at Can Cortada, sponsored by HPC-UGent)*
