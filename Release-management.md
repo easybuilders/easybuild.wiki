@@ -67,7 +67,7 @@
 
   * merge PRs to `master` once test suites pass in Travis & GitHub CI
 
-  * create release tags & push to GitHub; example:
+  * create tags & push to GitHub; example:
     ```
     git fetch
     git checkout master
@@ -77,6 +77,12 @@
     git tag -a easybuild-framework-v4.1.0 -m "easybuild-framework version 4.1.0 (release notes are available at https://easybuild.readthedocs.io/en/latest/Release_notes.html)"
     git push origin easybuild-framework-v4.1.0
     ```
+
+  * create GitHub releases from tag
+
+    - for `easybuild` repo: copy overview of significant changed (see example https://github.com/easybuilders/easybuild/releases/tag/easybuild-v4.1.1)
+
+    - for the other repos, refer to release notes (see https://github.com/easybuilders/easybuild-framework/releases/tag/easybuild-framework-v4.1.1)
 
   * publish release on PyPI **from master branch in clean checkout of repository**, for example:
     ```
