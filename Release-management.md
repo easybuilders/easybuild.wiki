@@ -69,8 +69,10 @@
 
   * create release tags & push to GitHub; example:
     ```
+    git fetch
     git checkout master
     git pull origin master
+    git status
     git log -n 2
     git tag -a easybuild-framework-v4.1.0 -m "easybuild-framework version 4.1.0 (release notes are available at https://easybuild.readthedocs.io/en/latest/Release_notes.html)"
     git push origin easybuild-framework-v4.1.0
