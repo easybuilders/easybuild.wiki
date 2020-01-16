@@ -75,6 +75,7 @@ by public transport, 10 by taxi)
 * [16:00-16:30] *(coffee break)*
 * [16:30-17:15] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
 * [17:15-18:00] **Spack update** *(Massimiliano Culpo, Sylabs, Inc.)*
+* [19:00] *(informal group dinner at La Esquinica)*
 
 #### Thu Jan 30th 2020
 
@@ -94,9 +95,11 @@ by public transport, 10 by taxi)
 * [14:00-15:00] **Tutorial/demo on contributing back to EasyBuild** *(Kenneth Hoste, HPC-UGent)*
 * [15:00-16:00] *discussions & hands-on*
 * [16:00-17:00] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
+* [19:00] *(official group dinner at Can Cortada, sponsored by HPC-UGent)*
 
 #### Fri Jan 31st 2020
 
+* [7.45am-10am] *(visit MareNostrum at Barcelona Supercomputing Center)*
 * [10:00-10:30] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
 * [10:30-11:00] Site presentations (part 3)
   * **EasyBuild at University of Melbourne** *(Jin Zhang, University of Melbourne)*
