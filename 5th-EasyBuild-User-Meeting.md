@@ -66,37 +66,47 @@ by public transport, 10 by taxi)
 
 * 
 
-#### Wed Jan 29th
+#### Wed Jan 29th 2020
 
-* [9am-10am] registration + welcome
-* [10am-12pm] **EasyBuild state of the union** *(Kenneth Hoste, HPC-UGent)*
-* [1pm-1.30pm] **easy_update** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
-* [1.30pm-4pm] *open discussion & hands-on*
-* [4pm-4.45pm] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
-* [4.45pm-5.30pm] **Spack update** *(Todd Gamblin, LLNL)* [remote presentation]
+* [09:00-10:00] registration + welcome
+* [10:00-11:00] **EasyBuild state of the union** *(Kenneth Hoste, HPC-UGent)*
+* [11:00-11:30] *(coffee break)*
+* [11:30-12:30] **EasyBuild state of the union** *(Kenneth Hoste, HPC-UGent)* (continued)
+* [12.30-13:00] **easy_update** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
+* [13:00-14:00] *(lunch)*
+* [14:00-16:00] *open discussion & hands-on*
+* [16:00-16:30] *(coffee break)*
+* [16:30-17:15] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
+* [17:15-18:00] **Spack update** *(Massimiliano Culpo, Sylabs, Inc.)*
 
-#### Thu Jan 30th
+#### Thu Jan 30th 2020
 
-* [9am-12] talks & site presentations
-  * [9am-9.30am] **buildtest: HPC Software Stack Testing Framework** *(Shahzeb Siddiqui)*
-  * [9.30am-10am] **ReFrame: a framework for writing regression tests for HPC systems** *(Vasileios Karakasis, CSCS)*
-  * [10am-10.30am] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
-  * [10.30am-12] Site presentations
+* [09:00-09:30] **buildtest: HPC Software Stack Testing Framework** *(Shahzeb Siddiqui)*
+* [09:30-10:00] **ReFrame: a framework for writing regression tests for HPC systems** *(Vasileios Karakasis, CSCS)*
+* [10:00-11:00] Site presentations (part 1)
     * **EasyBuild @ HPCNow!** *(Oriol Mula, HPCNow!)*
     * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
     * **EasyBuild installations in a clean room** *(Åke Sandgren, Umeå University)* 
+* [11:00-11:30] *(coffee break)*
+* [11:30-12:00] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
+* [12:00-13:00] Site presentations (part 2)
     * **EasyBuild @ CSCS** *(Luca Marsella, CSCS)*
     * **EasyBuild @ SURFsara** *(Caspar Van Leeuwen, SURFsara)*
-    * ...
-* [1pm-2pm] **Tutorial/demo on contributing back to EasyBuild** *(Kenneth Hoste, HPC-UGent)*
-* [2pm-4pm] *discussions & hands-on*
-* [4pm-5pm] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
+    * *(open slot)*
+* [13:00-14:00] *(lunch)*
+* [14:00-15:00] **Tutorial/demo on contributing back to EasyBuild** *(Kenneth Hoste, HPC-UGent)*
+* [15:00-16:00] *discussions & hands-on*
+* [16:00-17:00] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
 
-#### Fri Jan 31st
+#### Fri Jan 31st 2020
 
-* [9am-9.30am] **10 things you did not know yet about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
-* [9.30am-10am] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
-* [10am-1pm] *discussions & hands-on*
+* [10:00-10:30] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
+* [10:30-11:00] Site presentations (part 3)
+  * **EasyBuild at University of Melbourne** *(Jin Zhang, University of Melbourne)*
+  * *(open slot)*
+  * *(open slot)*
+* [11:00-11:30] **10 things you did not know yet about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
+* [11:30-13:00] *discussions & hands-on*
 
 ### Previous EasyBuild User Meetings
 
