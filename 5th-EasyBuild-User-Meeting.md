@@ -60,7 +60,7 @@ by public transport, 10 by taxi)
 
 ### Agenda
 
-**Contact [eum@lists.ugent.be](mailto:eum@lists.ugent.be) I you have suggestions or ideas for a presentation!***
+**Contact [eum@lists.ugent.be](mailto:eum@lists.ugent.be) I you have suggestions or ideas for a presentation!**
 
 
 #### Wed Jan 29th 2020
