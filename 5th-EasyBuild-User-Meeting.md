@@ -94,7 +94,8 @@ by public transport, 10 by taxi)
 * [13:00-14:00] *(lunch)*
 * [14:00-15:00] **Tutorial/demo on contributing back to EasyBuild** *(Samuel Moors, Free University of Brussels)*
 * [15:00-16:00] *discussions & hands-on*
-* [16:00-17:00] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
+* [16:00-16:30] *(coffee break)*
+* [16:30-17:30] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
 * [19:00] *(official group dinner at Can Cortada, sponsored by HPC-UGent)*
 
 #### Fri Jan 31st 2020
