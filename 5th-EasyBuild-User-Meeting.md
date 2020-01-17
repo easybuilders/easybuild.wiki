@@ -100,13 +100,14 @@ by public transport, 10 by taxi)
 #### Fri Jan 31st 2020
 
 * [7.45am-10am] *(visit MareNostrum at Barcelona Supercomputing Center)*
-* [10:00-10:30] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
-* [10:30-11:00] Site presentations (part 3)
+* [10:00-10:30] *(coffee break)*
+* [10:30-11:00] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
+* [11:00-11:30] Site presentations (part 3)
   * **EasyBuild at University of Melbourne** *(Jin Zhang, University of Melbourne)*
   * *(open slot)*
   * *(open slot)*
-* [11:00-11:30] **10 things you did not know yet about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
-* [11:30-13:00] *discussions & hands-on*
+* [11:30-12:00] **10 things you did not know yet about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
+* [12:00-13:00] *discussions & hands-on*
 
 ### Previous EasyBuild User Meetings
 
