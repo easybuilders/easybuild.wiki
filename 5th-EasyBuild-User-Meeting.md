@@ -75,7 +75,7 @@ by public transport, 10 by taxi)
 * [16:00-16:30] *(coffee break)*
 * [16:30-17:15] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
 * [17:15-18:00] **Spack update** *(Massimiliano Culpo, Sylabs, Inc.)*
-* [19:00] *(informal group dinner at La Esquinica)*
+* [20:00] *(informal group dinner at La Esquinica)*
 
 #### Thu Jan 30th 2020
 
@@ -96,11 +96,14 @@ by public transport, 10 by taxi)
 * [15:00-16:00] *discussions & hands-on*
 * [16:00-16:30] *(coffee break)*
 * [16:30-17:30] **Update on Lmod & XALT** *(Robert McLay)* [remote presentation]
-* [19:00] *(official group dinner at Can Cortada, sponsored by HPC-UGent)*
+* [20:30] *(official group dinner at Can Cortada, sponsored by HPC-UGent)*
 
 #### Fri Jan 31st 2020
 
-* [07:45-10:00] *(visit MareNostrum at Barcelona Supercomputing Center)*
+* [07:30-10:00] *(visit MareNostrum at Barcelona Supercomputing Center)*
+  * 07:30: bus *leaves* at hotel Ibis Meridiana
+  * 07:45: bus *leaves* at Parc Tecnològic (meeting venue)
+  * 08:30: visit starts (until ~09:15)
 * [10:00-10:30] *(coffee break)*
 * [10:30-11:00] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
 * [11:00-11:30] Site presentations (part 3)
