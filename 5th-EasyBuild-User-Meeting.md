@@ -99,7 +99,7 @@ by public transport, 10 by taxi)
 
 #### Fri Jan 31st 2020
 
-* [7.45am-10am] *(visit MareNostrum at Barcelona Supercomputing Center)*
+* [07:45-10:00] *(visit MareNostrum at Barcelona Supercomputing Center)*
 * [10:00-10:30] *(coffee break)*
 * [10:30-11:00] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
 * [11:00-11:30] Site presentations (part 3)
