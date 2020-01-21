@@ -232,8 +232,8 @@ Most recently updated issues/PRs:
     * _easyconfigs_: Miguel (*done*)
     * _everything else_: *(none)*
   * Jan 6-10:
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Sam (*done*)
+    * _everything else_: Alan (*done*)
   * Jan 13-17:
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Miguel (*done*)
+    * _everything else_: Bart (*done*)
