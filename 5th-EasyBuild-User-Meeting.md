@@ -62,6 +62,7 @@ by public transport, 10 by taxi)
 
 **Contact [eum@lists.ugent.be](mailto:eum@lists.ugent.be) I you have suggestions or ideas for a presentation!**
 
+**Live streaming & recordings via https://www.youtube.com/c/easybuilders**.
 
 #### Wed Jan 29th 2020
 
