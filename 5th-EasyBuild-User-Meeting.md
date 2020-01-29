@@ -76,8 +76,8 @@ by public transport, 10 by taxi)
 * [14:30-16:00] *open discussion & hands-on*
 * [16:00-16:30] *(coffee break)*
 * [16:30-17:15] **[Providing a Unified User Environment for Canada's National Advanced Computing Centers](https://users.ugent.be/~kehoste/eum20/eum20_03_maxime_computecanada.pdf)** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
-* [17:15-18:00] **Spack update** *(Massimiliano Culpo, Sylabs, Inc.)*
-* [20:00] *(informal group dinner at La Esquinica)*
+* [17:15-18:00] **[Spack update](https://alalazo.github.io/spack-ebum2020/)** *(Massimiliano Culpo, Sylabs, Inc.)*
+* [19:00] *(informal group dinner at La Esquinica)*
 
 #### Thu Jan 30th 2020
 
