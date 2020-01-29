@@ -67,9 +67,9 @@ by public transport, 10 by taxi)
 #### Wed Jan 29th 2020
 
 * [09:00-10:00] registration + welcome
-* [10:00-11:00] **EasyBuild state of the union** *(Kenneth Hoste, HPC-UGent)*
+* [10:00-11:00] **[EasyBuild State of the Union](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf)** *(Kenneth Hoste, HPC-UGent)*
 * [11:00-11:30] *(coffee break)*
-* [11:30-12:30] **EasyBuild state of the union** *(Kenneth Hoste, HPC-UGent)* (continued)
+* [11:30-12:30] **[EasyBuild State of the Union](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf)** *(Kenneth Hoste, HPC-UGent)* (continued)
 * [12.30-13:00] **easy_update** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
 * [13:00-14:00] *(lunch)*
 * [14:00-14:30] **Building an Easybuild Container Library in Sylabs Cloud** *(Shahzeb Siddiqui)*
