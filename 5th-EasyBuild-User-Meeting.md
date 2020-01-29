@@ -70,12 +70,12 @@ by public transport, 10 by taxi)
 * [10:00-11:00] **[EasyBuild State of the Union](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf)** *(Kenneth Hoste, HPC-UGent)*
 * [11:00-11:30] *(coffee break)*
 * [11:30-12:30] **[EasyBuild State of the Union](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf)** *(Kenneth Hoste, HPC-UGent)* (continued)
-* [12.30-13:00] **easy_update** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
+* [12.30-13:00] **[EasyBuild @ Fred Hutch + easy_update](https://users.ugent.be/~kehoste/eum20/eum20_01_John_FredHutch.pdf)** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
 * [13:00-14:00] *(lunch)*
-* [14:00-14:30] **Building an Easybuild Container Library in Sylabs Cloud** *(Shahzeb Siddiqui)*
+* [14:00-14:30] **[Building an Easybuild Container Library in Sylabs Cloud](https://users.ugent.be/~kehoste/eum20/eum20_02_shahzeb_easybuild_container_library.pdf)** *(Shahzeb Siddiqui)*
 * [14:30-16:00] *open discussion & hands-on*
 * [16:00-16:30] *(coffee break)*
-* [16:30-17:15] **[Providing a Unified User Environment for Canada's National Advanced Computing Centers](https://docs.google.com/presentation/d/1k2l50xpr8xdqxCe78tp7hoRGY2iCfvGwbpm2oxmVr4o)** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
+* [16:30-17:15] **[Providing a Unified User Environment for Canada's National Advanced Computing Centers](https://users.ugent.be/~kehoste/eum20/eum20_03_maxime_computecanada.pdf)** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
 * [17:15-18:00] **Spack update** *(Massimiliano Culpo, Sylabs, Inc.)*
 * [20:00] *(informal group dinner at La Esquinica)*
 
