@@ -75,7 +75,7 @@ by public transport, 10 by taxi)
 * [14:00-14:30] **Building an Easybuild Container Library in Sylabs Cloud** *(Shahzeb Siddiqui)*
 * [14:30-16:00] *open discussion & hands-on*
 * [16:00-16:30] *(coffee break)*
-* [16:30-17:15] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
+* [16:30-17:15] **[Providing a Unified User Environment for Canada's National Advanced Computing Centers](https://docs.google.com/presentation/d/1k2l50xpr8xdqxCe78tp7hoRGY2iCfvGwbpm2oxmVr4o)** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
 * [17:15-18:00] **Spack update** *(Massimiliano Culpo, Sylabs, Inc.)*
 * [20:00] *(informal group dinner at La Esquinica)*
 
