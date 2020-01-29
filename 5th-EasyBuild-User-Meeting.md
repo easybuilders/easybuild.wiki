@@ -1,5 +1,5 @@
-![Group picture at 4th EasyBuild User Meeting @ UC Louvain](http://users.ugent.be/~kehoste/EUM19_group_pic.jpg)
-*(group picture at 4th EasyBuild User Meeting, Jan'19)*
+![Group picture at 4th EasyBuild User Meeting @ UC Louvain](https://users.ugent.be/~kehoste/eum20/eum20_group_pic.png)
+*(group picture at 5th EasyBuild User Meeting, Jan'20)*
 
 ### Concept
 
