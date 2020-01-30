@@ -91,7 +91,7 @@ by public transport, 10 by taxi)
 * [12:00-13:00] Site presentations (part 2)
     * **[EasyBuild installations in a clean room](https://users.ugent.be/~kehoste/eum20/eum20_09_ake_easybuild_clean_room.pdf)** *(Åke Sandgren, Umeå University)* 
     * **[EasyBuild @ CSCS](https://users.ugent.be/~kehoste/eum20/eum20_10_luca_cscs.pdf)** *(Luca Marsella, CSCS)*
-    * **EasyBuild @ SURFsara** *(Caspar Van Leeuwen, SURFsara)*
+    * **[EasyBuild @ SURFsara](https://users.ugent.be/~kehoste/eum20/eum20_11_caspar_SURFSara.pdf)** *(Caspar Van Leeuwen, SURFsara)*
 * [13:00-14:00] *(lunch)*
 * [14:00-15:00] **[Tutorial/demo on contributing back to EasyBuild](https://users.ugent.be/~kehoste/eum20/eum20_12_Sam_tutorial_contributing_back.pdf)** *(Samuel Moors, Free University of Brussels)*
 * [15:00-16:00] *discussions & hands-on*
