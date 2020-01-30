@@ -102,8 +102,8 @@ by public transport, 10 by taxi)
 #### Fri Jan 31st 2020
 
 * [07:30-10:00] *(visit MareNostrum at Barcelona Supercomputing Center)*
-  * 07:30: bus *leaves* at hotel Ibis Meridiana
-  * 07:45: bus *leaves* at Parc Tecnològic (meeting venue)
+  * 07:30: bus *leaves* at hotel Ibis Meridiana, the bus does NOT go past Parc Tecnoògic.
+           and it leaves the hotel at 07:30 sharp.
   * 08:30: visit starts (until ~09:15)
 * [10:00-10:30] *(coffee break)*
 * [10:30-11:00] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
