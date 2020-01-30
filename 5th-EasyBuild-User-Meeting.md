@@ -82,7 +82,7 @@ by public transport, 10 by taxi)
 #### Thu Jan 30th 2020
 
 * [09:00-09:30] **[buildtest: HPC Software Stack Testing Framework](https://users.ugent.be/~kehoste/eum20/eum20_05_shahzeb_buildtest.pdf)** *(Shahzeb Siddiqui)*
-* [09:30-10:00] **ReFrame: a framework for writing regression tests for HPC systems** *(Vasileios Karakasis, CSCS)*
+* [09:30-10:00] **[ReFrame: a framework for writing regression tests for HPC systems](https://users.ugent.be/~kehoste/eum20/eum20_06_vasileios_reframe.pdf)** *(Vasileios Karakasis, CSCS)*
 * [10:00-11:00] Site presentations (part 1)
     * **EasyBuild @ HPCNow!** *(Oriol Mula, HPCNow!)*
     * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
