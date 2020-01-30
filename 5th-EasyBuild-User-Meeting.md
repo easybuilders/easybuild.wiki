@@ -84,8 +84,8 @@ by public transport, 10 by taxi)
 * [09:00-09:30] **[buildtest: HPC Software Stack Testing Framework](https://users.ugent.be/~kehoste/eum20/eum20_05_shahzeb_buildtest.pdf)** *(Shahzeb Siddiqui)*
 * [09:30-10:00] **[ReFrame: a framework for writing regression tests for HPC systems](https://users.ugent.be/~kehoste/eum20/eum20_06_vasileios_reframe.pdf)** *(Vasileios Karakasis, CSCS)*
 * [10:00-11:00] Site presentations (part 1)
-    * **EasyBuild @ HPCNow!** *(Oriol Mula, HPCNow!)*
-    * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
+    * **[EasyBuild @ HPCNow!](https://users.ugent.be/~kehoste/eum20/eum20_07_oriol_HPCNow.pdf)** *(Oriol Mula, HPCNow!)*
+    * **[EasyBuild and POWER9](https://users.ugent.be/~kehoste/eum20/eum20_08_simon_BEAR_POWER9.pdf)** *(Simon Branford, University of Birmingham)*
 * [11:00-11:30] *(coffee break)*
 * [11:30-12:00] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
 * [12:00-13:00] Site presentations (part 2)
