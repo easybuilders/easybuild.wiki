@@ -86,13 +86,12 @@ by public transport, 10 by taxi)
 * [10:00-11:00] Site presentations (part 1)
     * **EasyBuild @ HPCNow!** *(Oriol Mula, HPCNow!)*
     * **EasyBuild and Power9** *(Simon Branford, University of Birmingham)*
-    * **[EasyBuild installations in a clean room](https://users.ugent.be/~kehoste/eum20/eum20_09_ake_easybuild_clean_room.pdf)** *(Åke Sandgren, Umeå University)* 
 * [11:00-11:30] *(coffee break)*
 * [11:30-12:00] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
 * [12:00-13:00] Site presentations (part 2)
     * **EasyBuild @ CSCS** *(Luca Marsella, CSCS)*
     * **EasyBuild @ SURFsara** *(Caspar Van Leeuwen, SURFsara)*
-    * *(open slot)*
+    * **[EasyBuild installations in a clean room](https://users.ugent.be/~kehoste/eum20/eum20_09_ake_easybuild_clean_room.pdf)** *(Åke Sandgren, Umeå University)* 
 * [13:00-14:00] *(lunch)*
 * [14:00-15:00] **Tutorial/demo on contributing back to EasyBuild** *(Samuel Moors, Free University of Brussels)*
 * [15:00-16:00] *discussions & hands-on*
