@@ -87,16 +87,16 @@ by public transport, 10 by taxi)
     * **[EasyBuild @ HPCNow!](https://users.ugent.be/~kehoste/eum20/eum20_07_oriol_HPCNow.pdf)** *(Oriol Mula, HPCNow!)*
     * **[EasyBuild and POWER9](https://users.ugent.be/~kehoste/eum20/eum20_08_simon_BEAR_POWER9.pdf)** *(Simon Branford, University of Birmingham)*
 * [11:00-11:30] *(coffee break)*
-* [11:30-12:00] **HPC on OpenStack - the good, the bad and the ugly** *(Ümit Seren, Vienna BioCenter)*
+* [11:30-12:00] **[HPC on OpenStack - the good, the bad and the ugly](https://users.ugent.be/~kehoste/eum20/eum20_09_umit_openstack.pdf)** *(Ümit Seren, Vienna BioCenter)*
 * [12:00-13:00] Site presentations (part 2)
     * **[EasyBuild installations in a clean room](https://users.ugent.be/~kehoste/eum20/eum20_09_ake_easybuild_clean_room.pdf)** *(Åke Sandgren, Umeå University)* 
-    * **[EasyBuild @ CSCS](https://users.ugent.be/~kehoste/eum20/eum20_10_luca_cscs.pdf)** *(Luca Marsella, CSCS)*
-    * **[EasyBuild @ SURFsara](https://users.ugent.be/~kehoste/eum20/eum20_11_caspar_SURFSara.pdf)** *(Caspar Van Leeuwen, SURFsara)*
+    * **[EasyBuild @ CSCS](https://users.ugent.be/~kehoste/eum20/eum20_11_luca_cscs.pdf)** *(Luca Marsella, CSCS)*
+    * **[EasyBuild @ SURFsara](https://users.ugent.be/~kehoste/eum20/eum20_12_caspar_SURFSara.pdf)** *(Caspar Van Leeuwen, SURFsara)*
 * [13:00-14:00] *(lunch)*
-* [14:00-15:00] **[Tutorial/demo on contributing back to EasyBuild](https://users.ugent.be/~kehoste/eum20/eum20_12_Sam_tutorial_contributing_back.pdf)** *(Samuel Moors, Free University of Brussels)*
+* [14:00-15:00] **[Tutorial/demo on contributing back to EasyBuild](https://users.ugent.be/~kehoste/eum20/eum20_13_Sam_tutorial_contributing_back.pdf)** *(Samuel Moors, Free University of Brussels)*
 * [15:00-16:00] *discussions & hands-on*
 * [16:00-16:30] *(coffee break)*
-* [16:30-17:30] **Update on [Lmod](https://users.ugent.be/~kehoste/eum20/eum20_13_Robert_Lmod.pdf) & [XALT](https://users.ugent.be/~kehoste/eum20/eum20_14_Robert_XALT.pdf)** *(Robert McLay)* [remote presentation]
+* [16:30-17:30] **Update on [Lmod](https://users.ugent.be/~kehoste/eum20/eum20_14_Robert_Lmod.pdf) & [XALT](https://users.ugent.be/~kehoste/eum20/eum20_15_Robert_XALT.pdf)** *(Robert McLay)* [remote presentation]
 * [20:30] *(official group dinner at Can Cortada, sponsored by HPC-UGent)*
 
 #### Fri Jan 31st 2020
