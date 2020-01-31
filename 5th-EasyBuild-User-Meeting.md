@@ -89,7 +89,7 @@ by public transport, 10 by taxi)
 * [11:00-11:30] *(coffee break)*
 * [11:30-12:00] **[HPC on OpenStack - the good, the bad and the ugly](https://users.ugent.be/~kehoste/eum20/eum20_09_umit_openstack.pdf)** *(Ümit Seren, Vienna BioCenter)*
 * [12:00-13:00] Site presentations (part 2)
-    * **[EasyBuild installations in a clean room](https://users.ugent.be/~kehoste/eum20/eum20_09_ake_easybuild_clean_room.pdf)** *(Åke Sandgren, Umeå University)* 
+    * **[EasyBuild installations in a clean room](https://users.ugent.be/~kehoste/eum20/eum20_10_ake_easybuild_clean_room.pdf)** *(Åke Sandgren, Umeå University)* 
     * **[EasyBuild @ CSCS](https://users.ugent.be/~kehoste/eum20/eum20_11_luca_cscs.pdf)** *(Luca Marsella, CSCS)*
     * **[EasyBuild @ SURFsara](https://users.ugent.be/~kehoste/eum20/eum20_12_caspar_SURFSara.pdf)** *(Caspar Van Leeuwen, SURFsara)*
 * [13:00-14:00] *(lunch)*
@@ -106,9 +106,9 @@ by public transport, 10 by taxi)
            and it leaves the hotel at 07:30 sharp.
   * 08:30: visit starts (until ~09:15)
 * [10:00-10:30] *(coffee break)*
-* [10:30-11:00] **Sarus: Highly Scalable Docker Containers for HPC Systems** *(Luca Marsella, CSCS)*
+* [10:30-11:00] **[Sarus: Highly Scalable Docker Containers for HPC Systems](https://users.ugent.be/~kehoste/eum20/eum20_16_Luca_Sarus.pdf)** *(Luca Marsella, CSCS)*
 * [11:00-11:30] Site presentations (part 3)
-  * **EasyBuild at University of Melbourne** *(Jin Zhang, University of Melbourne)*
+  * **[EasyBuild at University of Melbourne](https://users.ugent.be/~kehoste/eum20/eum20_17_lin_melbourne.pdf)** *(Jin Zhang, University of Melbourne)*
   * **EasyBuild at ZIH - TU Dresden** *(Alexander Grund, TU Dresden)*
   * *(open slot)*
 * [11:30-12:00] **10 things you did not know yet about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
