@@ -109,7 +109,7 @@ by public transport, 10 by taxi)
 * [10:30-11:00] **[Sarus: Highly Scalable Docker Containers for HPC Systems](https://users.ugent.be/~kehoste/eum20/eum20_16_Luca_Sarus.pdf)** *(Luca Marsella, CSCS)*
 * [11:00-11:30] Site presentations (part 3)
   * **[EasyBuild at University of Melbourne](https://users.ugent.be/~kehoste/eum20/eum20_17_lin_melbourne.pdf)** *(Jin Zhang, University of Melbourne)*
-  * **EasyBuild at ZIH - TU Dresden** *(Alexander Grund, TU Dresden)*
+  * **[EasyBuild at ZIH - TU Dresden](https://users.ugent.be/~kehoste/eum20/eum20_18_Alexander_Dresden.pdf)** *(Alexander Grund, TU Dresden)*
   * *(open slot)*
 * [11:30-12:00] **10 things you did not know yet about EasyBuild** *(Kenneth Hoste, HPC-UGent)*
 * [12:00-13:00] *discussions & hands-on*
