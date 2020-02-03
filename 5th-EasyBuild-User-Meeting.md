@@ -111,7 +111,7 @@ by public transport, 10 by taxi)
   * **[EasyBuild at University of Melbourne](https://users.ugent.be/~kehoste/eum20/eum20_17_jin_melbourne.pdf)** *(Jin Zhang, University of Melbourne)*
   * **[EasyBuild at ZIH - TU Dresden](https://users.ugent.be/~kehoste/eum20/eum20_18_Alexander_Dresden.pdf)** *(Alexander Grund, TU Dresden)*
   * *(open slot)*
-* [11:30-12:00] **[10 things you did not know yet about EasyBuild]()** *(Kenneth Hoste, HPC-UGent)*
+* [11:30-12:00] **[10 things you did not know yet about EasyBuild](https://users.ugent.be/~kehoste/eum20/eum20_19_Kenneth_ten_things.pdf)** *(Kenneth Hoste, HPC-UGent)*
 * [12:00-13:00] *discussions & hands-on*
 
 ### Previous EasyBuild User Meetings
