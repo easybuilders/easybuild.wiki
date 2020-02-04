@@ -28,32 +28,8 @@ The hands-on sessions are intended for becoming more familiar with the practical
 
 ### Hotels
 
-Several single rooms at the Ibis Meridiana Hotel
-(within walking distance of the venue, 10-15 min.) have been reserved for the
-EasyBuild User Meeting, at 80 euro/night (incl. breakfast).
-
-More information about the hotel is available at
-https://www.accorhotels.com/gb/hotel-3310-ibis-barcelona-meridiana/index.shtml
-.
-
-**To enjoy the special rate, please contact Ana Ruth Reizabal (HPCNow!)
-via [ana.reizabal@hpcnow.com](mailto:ana.reizabal@hpcnow.com?subject=hotel%20room%20for%20EasyBuild%20User%20Meeting%20(EUM20))**,
-providing the following information:
-
-* subject: *hotel room for EasyBuild User Meeting (EUM20)*
-* first + last name
-* e-mail address
-* check-in date
-* check-out date
-
-**Note: the room must be *booked & payed* by Dec 25th 2019 to enjoy the special rate!**
-
-Ana will contact the hotel to make the booking, and send back an invoice
-which can be paid via bank transfer.
-If needed, the invoice can be directed at someone else (employer, etc.)
-as well. If that's needed, please provide the necessary details.
-
-Alternatives:
+* Ibis Meridiana Hotel
+(within walking distance of the venue, 10-15 min.), https://www.accorhotels.com/gb/hotel-3310-ibis-barcelona-meridiana/index.shtml
 
 * Alimara Hotel: https://alimarahotel.com (30-minute walk to venue, 20
 by public transport, 10 by taxi)
@@ -62,21 +38,21 @@ by public transport, 10 by taxi)
 
 **Contact [eum@lists.ugent.be](mailto:eum@lists.ugent.be) I you have suggestions or ideas for a presentation!**
 
-**Live streaming & recordings via https://www.youtube.com/c/easybuilders**.
+**[Recordings are available via YouTube](https://www.youtube.com/playlist?list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0)**
 
 #### Wed Jan 29th 2020
 
 * [09:00-10:00] registration + welcome
-* [10:00-11:00] **[EasyBuild State of the Union](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf)** *(Kenneth Hoste, HPC-UGent)*
+* [10:00-11:00] **EasyBuild State of the Union** *(Kenneth Hoste, HPC-UGent)* ([slides](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf), [video](https://www.youtube.com/watch?v=ppKVsnwba7g&list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0))
 * [11:00-11:30] *(coffee break)*
-* [11:30-12:30] **[EasyBuild State of the Union](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf)** *(Kenneth Hoste, HPC-UGent)* (continued)
-* [12.30-13:00] **[EasyBuild @ Fred Hutch + easy_update](https://users.ugent.be/~kehoste/eum20/eum20_01_John_FredHutch.pdf)** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)*
+* [11:30-12:30] **EasyBuild State of the Union** *(Kenneth Hoste, HPC-UGent)* (continued) ([slides](https://users.ugent.be/~kehoste/eum20/eum20_00_state_of_the_union.pdf), [video](https://www.youtube.com/watch?v=ppKVsnwba7g&list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0))
+* [12.30-13:00] **EasyBuild @ Fred Hutch + easy_update** *(John Dey, Fred Hutchinson Cancer Research Center - Seattle)* ([slides](https://users.ugent.be/~kehoste/eum20/eum20_01_John_FredHutch.pdf), [video](https://www.youtube.com/watch?v=seNx6N6vd-4&list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0))
 * [13:00-14:00] *(lunch)*
-* [14:00-14:30] **[Building an Easybuild Container Library in Sylabs Cloud](https://users.ugent.be/~kehoste/eum20/eum20_02_shahzeb_easybuild_container_library.pdf)** *(Shahzeb Siddiqui)*
-* [14:30-16:00] *open discussion & hands-on*
+* [14:00-14:30] **Building an Easybuild Container Library in Sylabs Cloud** *(Shahzeb Siddiqui)* ([slides](https://users.ugent.be/~kehoste/eum20/eum20_02_shahzeb_easybuild_container_library.pdf), [video](https://www.youtube.com/watch?v=QzoUhQHPFTU&list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0))
+* [14:30-16:00] *open discussion & hands-on* ([recording](https://www.youtube.com/watch?v=dJbLqF-BC1Q&list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0))
 * [16:00-16:30] *(coffee break)*
-* [16:30-17:15] **[Providing a Unified User Environment for Canada's National Advanced Computing Centers](https://users.ugent.be/~kehoste/eum20/eum20_03_maxime_computecanada.pdf)** *(Maxime Boissonneault, ComputeCanada)* [remote presentation]
-* [17:15-18:00] **[Spack update](https://alalazo.github.io/spack-ebum2020/)** *(Massimiliano Culpo, Sylabs, Inc.)*
+* [16:30-17:15] **Providing a Unified User Environment for Canada's National Advanced Computing Centers** *(Maxime Boissonneault, ComputeCanada)* ([slides](https://users.ugent.be/~kehoste/eum20/eum20_03_maxime_computecanada.pdf), [video](https://www.youtube.com/watch?v=_0j5Shuf2uE&list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0))
+* [17:15-18:00] **Spack update** *(Massimiliano Culpo, Sylabs, Inc.)* ([slides](https://alalazo.github.io/spack-ebum2020/), [video](https://www.youtube.com/watch?v=WDXNEFpGu-w&list=PLhnGtSmEGEQidEM8MZKkOaVutgt9WmqI0))
 * [19:00] *(informal group dinner at La Esquinica)*
 
 #### Thu Jan 30th 2020
