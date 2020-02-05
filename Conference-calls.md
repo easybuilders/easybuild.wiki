@@ -27,7 +27,11 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 * Wed Feb 5th 2020, 5pm CET
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * (TBD)
+    * look back at EUM'20
+    * setting up an easyconfigs sprint for common dependencies in 2020a toolchains
+    * better documentation for easyblocks
+    * how can we tighten the feedback loop between contributors & maintainers/MotW?
+    * conf calls at different times (for different timezones)?
     * Q&A
 
 #### Future EasyBuild conference calls
