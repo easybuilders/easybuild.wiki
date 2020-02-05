@@ -24,27 +24,23 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Feb 5th 2020, 5pm CET
+* Wed Feb 19th 2020
   * join via https://tiny.cc/eb_conf_call
   * agenda:
-    * look back at EUM'20
-    * setting up an easyconfigs sprint for common dependencies in 2020a toolchains
-    * better documentation for easyblocks
-    * how can we tighten the feedback loop between contributors & maintainers/MotW?
-    * conf calls at different times (for different timezones)?
+    * (TBD)
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Feb 19th 2020
 * Mar 4th 2020
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20200205]]
  * [[Conference call notes 20200120]]
  * [[Conference call notes 20200108]]
  * [[Conference call notes 20191211]]
