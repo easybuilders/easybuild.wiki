@@ -29,7 +29,7 @@ Alphabetical list of attendees (10):
 
 ### Tweaked dependency versions
 
-* based on presentation prepared by Caspar
+* [based on presentation prepared by Caspar](https://users.ugent.be/~kehoste/eb_conf_calls/20200205/2020-02-03-EasyBuild-tweakdeps.pdf)
   * --try-software-version & --try-toolchain-version sort of work (but can't be combined)
   * no way yet to tweak dependency version though...
 * see also Alan's old PR (https://github.com/easybuilders/easybuild-framework/pull/2599)
@@ -51,7 +51,7 @@ Alphabetical list of attendees (10):
 
 ### Better documentation for easyblocks
 
-* based on presentation by Caspar
+* [based on presentation by Caspar](https://users.ugent.be/~kehoste/eb_conf_calls/20200205/2020-02-03-EasyBlock-documentation-mock-up.pdf)
 * suggestion by Alexander (@Flamefire) to document easyblock behavior better in docstrings per step
 * "eb --easyblock-help" => Caspar will work on this
 
