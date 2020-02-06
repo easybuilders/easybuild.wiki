@@ -16,7 +16,7 @@
     * _everything else_: Sam (*proposal*)
   * Feb 24-28:
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Ward (*proposal*)
+    * _everything else_: Ward (*OK*)
 
 
 ## Goals
