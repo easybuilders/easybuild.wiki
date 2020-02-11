@@ -5,7 +5,6 @@
 ### Attention points
 
 * always be welcoming & friendly, *especially* to newcomers
-* https://octobox.io/
 * never merge your own PRs
   * you usually can't anyway, due to branch restrictions set up in GitHub
 * take into account the [requirements for pull requests](https://easybuild.readthedocs.io/en/latest/Contributing.html#requirements-for-pull-requests)
@@ -33,3 +32,4 @@
 * make sure labels and milestones are set correctly
 * consider if easyconfigs can be moved to lower subtoolchains
 * consider using the shared testing environment provided by CSCS
+* use https://octobox.io to manage GitHub notifications
