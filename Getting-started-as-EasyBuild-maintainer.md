@@ -26,3 +26,9 @@
   * when you process incoming contributions
   * whether/when you join to [Maintainer-of-the-Week (MotW)](https://github.com/easybuilders/easybuild/wiki/Maintainer-of-the-week-(MotW)) rotating role
   * which PRs you focus on
+
+### Other
+
+* make sure labels and milestones are set correctly
+* consider if easyconfigs can be moved to lower subtoolchains
+* consider using the shared testing environment provided by CSCS
