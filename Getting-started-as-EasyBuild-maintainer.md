@@ -5,6 +5,7 @@
 ### Attention points
 
 * always be welcoming & friendly, *especially* to newcomers
+* https://octobox.io/
 * never merge your own PRs
   * you usually can't anyway, due to branch restrictions set up in GitHub
 * take into account the [requirements for pull requests](https://easybuild.readthedocs.io/en/latest/Contributing.html#requirements-for-pull-requests)
