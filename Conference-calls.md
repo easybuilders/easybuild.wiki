@@ -24,17 +24,19 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed Feb 19th 2020
-  * join via https://tiny.cc/eb_conf_call
+* Wed Feb 19th 2020 **(9am UTC, 10am CET)**
+  * join via <link coming soon>
   * agenda:
-    * (TBD)
+    * overview of recent changes, outlook to next release
+    * update on 2020a update for common toolchains
     * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Mar 4th 2020
+* Mar 4th 2020 (4pm UTC/5pm CET, https://tiny.cc/eb_conf_call)
+* Mar 18th 2020 (9am UTC/10am CET)
 
 ### Notes
 
