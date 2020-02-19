@@ -4,13 +4,14 @@ Notes on the **142nd** EasyBuild conference call, Wednesday Feb 19th 2020 (10:00
 
 #### Attendees
 
-Alphabetical list of attendees (6):
+Alphabetical list of attendees (7):
 
+* Miguel Dias Costa (Univ. of Singapore)
+* Victor Holanda Rusu (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Thekla Loizou (Cyprus Institute)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Alexander Strube (JSC, Germany)
-* Miguel Dias Costa (Univ. of Singapore)
-* Mikael Öhman (Chalmers University of Technology, Sweden))
 * Caspar Van Leeuwen (SURFsara, Netherlands)
 
 
