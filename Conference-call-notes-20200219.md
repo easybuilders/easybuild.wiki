@@ -72,6 +72,8 @@ Alphabetical list of attendees (7):
   * [x] iccifort 2020.0.166 (a.k.a. 2020 initial, v19.1)
   * [x] impi 2019.6.199
   * [x] imkl 2020.0.166
+* merge sprint to kickstart 2020a generation of easyconfigs using temporary version of `foss/2020a` and `intel/2020a` (using release candidate for OpenMPI 4.0.3?)
+  * to be planned (doodle), maybe 1st week of March?
 
 ### Q&A
 
@@ -83,3 +85,4 @@ Alphabetical list of attendees (7):
   * Mikael: issues with getting tests to pass, avoiding incorrect results
 * Miguel: PR for making `--new-pr` support easyblocks/framework mostly works
   * https://github.com/easybuilders/easybuild-framework/pull/3189
+* Thekla: working on NAMD, some feedback later
