@@ -7,6 +7,9 @@ Notes on the **142nd** EasyBuild conference call, Wednesday Feb 19th 2020 (10:00
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Thekla
+* Alexander Strube (JSC, Germany)
+* Miguel
 
 
 * Victor Holanda Rusu (CSCS, Switzerland)
@@ -14,7 +17,7 @@ Alphabetical list of attendees (XXX):
 * Lars Viklund (Umeå University, Sweden)
 * Oriol Mula (HPCNow!)
 * Alan O'Cais (JSC, Germany)
-* Alexander Strube (JSC, Germany)
+
 * Adam Huffman (Big Data Institute, UK)
 * Bart Oldeman (ComputeCanada)
 * Caspar Van Leeuwen (SURFsara, Netherlands)
