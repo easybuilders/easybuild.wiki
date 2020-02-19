@@ -4,22 +4,13 @@ Notes on the **142nd** EasyBuild conference call, Wednesday Feb 19th 2020 (10:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (6):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Thekla
+* Thekla Loizou (Cyprus Institute)
 * Alexander Strube (JSC, Germany)
-* Miguel
-
-
-* Victor Holanda Rusu (CSCS, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Lars Viklund (Umeå University, Sweden)
-* Oriol Mula (HPCNow!)
-* Alan O'Cais (JSC, Germany)
-
-* Adam Huffman (Big Data Institute, UK)
-* Bart Oldeman (ComputeCanada)
+* Miguel Dias Costa (Univ. of Singapore)
+* Mikael Öhman (Chalmers University of Technology, Sweden))
 * Caspar Van Leeuwen (SURFsara, Netherlands)
 
 
@@ -50,6 +41,7 @@ Alphabetical list of attendees (XXX):
   * easyconfigs (https://github.com/easybuilders/easybuild-easyconfigs/milestone/67?closed=1)
     * don't overwrite configopts in BLAST+ easyconfigs, append to it ([#9875](https://github.com/easybuilders/easybuild-easyconfigs/pull/9875))
     * fixed checksums for various R packages ([#9789](https://github.com/easybuilders/easybuild-easyconfigs/pull/9789)) (and again for LaplacesDemon ([#9879](https://github.com/easybuilders/easybuild-easyconfigs/pull/9879)))
+      * downgrade error to warning?
     * OpenBLAS 0.3.8 easyconfig ([#9852](https://github.com/easybuilders/easybuild-easyconfigs/pull/9852)) + patch to fix issue on Skylake ([#9867](https://github.com/easybuilders/easybuild-easyconfigs/pull/9867))
     * GROMACS 2020 with [foss/2019b](https://github.com/easybuilders/easybuild-easyconfigs/pull/9670) and [fosscuda/2019b](https://github.com/easybuilders/easybuild-easyconfigs/pull/9677)
     * new software: [units](https://github.com/easybuilders/easybuild-easyconfigs/pull/9682), [dtcwt](https://github.com/easybuilders/easybuild-easyconfigs/pull/9695), [JupyterLab](https://github.com/easybuilders/easybuild-easyconfigs/pull/9746), [SECAPR](https://github.com/easybuilders/easybuild-easyconfigs/pull/9721), [MedPy](https://github.com/easybuilders/easybuild-easyconfigs/pull/9748), [autopep8](https://github.com/easybuilders/easybuild-easyconfigs/pull/9626), [pycodestyle](https://github.com/easybuilders/easybuild-easyconfigs/pull/9626), [stpipeline](https://github.com/easybuilders/easybuild-easyconfigs/pull/9736), [python-weka-wrapper3](https://github.com/easybuilders/easybuild-easyconfigs/pull/9704), [inferCNV](https://github.com/easybuilders/easybuild-easyconfigs/pull/9686), [spatialreg](https://github.com/easybuilders/easybuild-easyconfigs/pull/9767), [scikit-build](https://github.com/easybuilders/easybuild-easyconfigs/pull/9762), [medaka](https://github.com/easybuilders/easybuild-easyconfigs/pull/9705), [GenomeTools](https://github.com/easybuilders/easybuild-easyconfigs/pull/9797), [gsport](https://github.com/easybuilders/easybuild-easyconfigs/pull/9821), [BUStools](https://github.com/easybuilders/easybuild-easyconfigs/pull/9838), [SLATEC](https://github.com/easybuilders/easybuild-easyconfigs/pull/7529), [ntEdit](https://github.com/easybuilders/easybuild-easyconfigs/pull/9836), [ntHits](https://github.com/easybuilders/easybuild-easyconfigs/pull/9833), [Groovy](https://github.com/easybuilders/easybuild-easyconfigs/pull/9809), [Monocle](https://github.com/easybuilders/easybuild-easyconfigs/pull/9825), [rclone](https://github.com/easybuilders/easybuild-easyconfigs/pull/7934), [aNCI](https://github.com/easybuilders/easybuild-easyconfigs/pull/9885), [Red](https://github.com/easybuilders/easybuild-easyconfigs/pull/9856), [scVelo](https://github.com/easybuilders/easybuild-easyconfigs/pull/9805)
@@ -82,4 +74,11 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Caspar: working on PR for CLI option to print easyblock documentation
+  * simple mode: configure/build/install
+  * detailed mode, also step mode
+* Mikael: planning to make CP2K easyblock aware of `--cuda-compute-capabilities` configuration option
+  * Caspar: CP2K v7.0 seems to be migrating to a newer build procedure
+  * Mikael: issues with getting tests to pass, avoiding incorrect results
+* Miguel: PR for making `--new-pr` support easyblocks/framework mostly works
+  * https://github.com/easybuilders/easybuild-framework/pull/3189
