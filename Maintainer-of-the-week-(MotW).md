@@ -11,6 +11,22 @@
   * Feb 24-28:
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Ward (*OK*)
+* March'20
+  * Mar 2-6
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Mar 9-13
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Mar 16-20
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Mar 23-27
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Mar 30 - Apr 3
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 
 ## Goals
