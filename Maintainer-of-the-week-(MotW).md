@@ -10,8 +10,8 @@
     * _everything else_: Ward (*OK*)
 * March'20
   * Mar 2-6
-    * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Åke (*OK*)
   * Mar 9-13
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Bart (*proposal*)
@@ -19,7 +19,7 @@
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Alan (*proposal*)
   * Mar 23-27
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Sam (*proposal*)
   * Mar 30 - Apr 3
     * _easyconfigs_: Adam (*proposal*)
