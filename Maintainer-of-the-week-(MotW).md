@@ -20,10 +20,10 @@
     * _everything else_: Alan (*proposal*)
   * Mar 23-27
     * _easyconfigs_: Mikael (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
   * Mar 30 - Apr 3
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
 
 
 ## Goals
