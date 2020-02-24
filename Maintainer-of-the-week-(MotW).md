@@ -19,7 +19,7 @@
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Alan (*proposal*)
   * Mar 23-27
-    * _easyconfigs_: Mikael (*proposal*)
+    * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Miguel (*OK*)
   * Mar 30 - Apr 3
     * _easyconfigs_: Adam (*proposal*)
