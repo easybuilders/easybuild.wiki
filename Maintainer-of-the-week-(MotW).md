@@ -4,25 +4,21 @@
 
 ## Planning
 
-* Feb'20
-  * Feb 24-28:
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Ward (*OK*)
 * March'20
   * Mar 2-6
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Åke (*OK*)
   * Mar 9-13
     * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Mar 16-20
-    * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Alan (*OK*)
   * Mar 23-27
     * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Miguel (*OK*)
   * Mar 30 - Apr 3
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
 
 
@@ -266,3 +262,6 @@ Most recently updated issues/PRs:
   * Feb 17-21:
     * _easyconfigs_: Pablo (*done*)
     * _everything else_: Sam (*done*)
+  * Feb 24-28:
+    * _easyconfigs_: Adam (*done*)
+    * _everything else_: Ward (*done*)
