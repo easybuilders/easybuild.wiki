@@ -10,9 +10,10 @@ Alphabetical list of attendees (7):
 * Alex Domingo (ULB, Belgium)
 * Fotis Georgatos (SDSC/EPFL, Switzerland)
 * Caspar van Leeuwen (SURFsara, Netherlands)
-* Bart Oldeman (Compute Canada)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Alan O'Cais (JSC, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Compute Canada)
+
 
 #### Agenda
 
