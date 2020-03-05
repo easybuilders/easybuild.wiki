@@ -51,6 +51,7 @@ by Alan O'Cais stands out as a big change which is a good reason to call it 4.2.
   * [x] imkl 2020.0.166
 * merge sprint to kickstart 2020a generation of easyconfigs using temporary version of `foss/2020a` and `intel/2020a` (using release candidate for OpenMPI 4.0.3?)
   * to be planned (doodle), maybe 2nd week of March? Caspar says he will take of that.
+* Bart: CUDA 10.2 easyconfig may be incompatible
 
 ### Q&A
 
