@@ -6,12 +6,13 @@ Notes on the **143rd** EasyBuild conference call, Wednesday Mar 4th 2020 (16:00 
 
 Alphabetical list of attendees (7):
 
+* Patrick Calhoun (University of Oklahoma, USA)
+* Alex Domingo (ULB, Belgium)
+* Fotis Georgatos (SDSC/EPFL, Switzerland)
+* Caspar van Leeuwen (SURFsara, Netherlands)
+* Bart Oldeman (Compute Canada)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Caspar Van Leeuwen (SURFsara, Netherlands)
-* Fotis
-* Patrick Calhoun
-* Alex Domingo
-* Alan O'Cais
+* Alan O'Cais (JSC, Germany)
 
 #### Agenda
 
@@ -22,17 +23,23 @@ Alphabetical list of attendees (7):
 ### Overview of recent changes
 
 * next release ETA: sometime during the week of Mar 9-13
-* probably v4.2.0 because of changes in framework
-* https://github.com/easybuilders/easybuild-framework/pull/2599
-* https://github.com/easybuilders/easybuild-easyblocks/pull/1933 
+  * probably v4.2.0 because of changes in framework
+* Framework: https://github.com/easybuilders/easybuild-framework/milestone/75
+  * https://github.com/easybuilders/easybuild-framework/pull/2599
+by Alan O'Cais stands out as a big change which is a good reason to call it 4.2.0.
+* Easyblocks: https://github.com/easybuilders/easybuild-easyblocks/milestone/64
+  * https://github.com/easybuilders/easybuild-easyblocks/pull/1933 is another good reason
+* Easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/67
+  * Lots of small updates as usual.
 
 ### 2020a common toolchains
 
-* see project dashboard: https://github.com/orgs/easybuilders/projects/2
-  see 2020a branch/project/milestone
+* see project dashboard: https://github.com/orgs/easybuilders/projects/2,
+  and see also the 2020a branch and milestone: https://github.com/easybuilders/easybuild-easyconfigs/milestone/68
 * `foss/2020a`
-  * [x] GCC 9.2.0 + binutils 2.32 *(maybe bump to GCC 9.3 if it's available soon?)*
+  * [x] GCC 9.2.0 + binutils 2.32 *(maybe bump to GCC 9.3 if it's available soon?)* *March 12 perhaps*
   * [ ] OpenMPI 4.0.3 (soon, see https://github.com/open-mpi/ompi/milestone/52) now rc4 is out since Feb 27
+        (*NOTE: 4.0.3 was released a few hours after the conf call*)
   * [x] OpenBLAS 0.3.8
   * [x] ScaLAPACK 2.1.0
   * [x] FFTW 3.3.8
@@ -46,4 +53,4 @@ Alphabetical list of attendees (7):
 
 ### Q&A
 
-* Alex: Are we going to wait for OpenMPI 4.0.3? Bart: I would say yes for the final toolchain, not for the initial generation of easyconfigs.
+* Alex: Are we going to wait for OpenMPI 4.0.3? Bart: I would say yes for the final toolchain, not for the initial generation of easyconfigs. *NOTE: released very soon after*
