@@ -4,7 +4,7 @@ Starting to use a brand new toolchain is always a challenge, since the limited n
 
 ## When?
 
-The sprint will take place on **Tuesday 17th** and **Thursday 19th** of March, **9:00-13:00h CET**. During this time, a large number of maintainers will be available for reviewing and accepting PRs.
+The sprint will take place on **Tuesday 17th** and **Thursday 19th** of March 2020, **9:00-13:00h CET**. During this time, a large number of maintainers will be available for reviewing and accepting PRs.
 
 The idea of having two separate mornings is that straightforward EasyConfigs can go through the full review cycle on the 17th. For more difficult ones, you can get some feedback on the 17th, work on it in the meantime, and try to finalize the PR on the 19th.
 
