@@ -74,5 +74,13 @@ eb --version  ## This should ensure you have a reasonable instance of EasyBuild
 ### Configuring the EasyBuild installation
 The above steps have created an installation of a development version of EasyBuild that you will use throughout the sprint. You may however want to mimic (part of) the configuration of your production installation of EasyBuild. One option is to manually modify the installed `$INSTALL_PREFIX/modules/EasyBuild-develop` modulefile to export desired `EASYBUILD_*` environment variables.
 
+### Configuring the GitHub integration
+
+To set up the GitHub integration, please follow the official [EasyBuild documentation](https://easybuild.readthedocs.io/en/latest/Integration_with_GitHub.html) on that. You can check it has been set up correctly by trying
+```
+eb --check-github
+```
+(if you haven't configured a default github user for your EasyBuild installation, don't forget to add `--github-user=<username>`)
+
 ### Install the 2020a-based toolchains
 
