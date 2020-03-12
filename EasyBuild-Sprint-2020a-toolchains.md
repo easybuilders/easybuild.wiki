@@ -29,10 +29,9 @@ It is advisable to set up an environment beforehand that
 
 In order to do create this setup, please take the following steps:
 
-### Fork the repositories
+### If you do not have a fork yet
 
 - Make sure you have a GitHub account
-**If you do not have a fork yet:**
 - Fork each of the four repositories (https://github.com/easybuilders/easybuild, https://github.com/easybuilders/easybuild-framework, https://github.com/easybuilders/easybuild-easyblocks, https://github.com/easybuilders/easybuild-easyconfigs)
 - Use a (slightly modified) `install-EasyBuild-develop.sh` script to install the repositories
 ```
@@ -49,8 +48,33 @@ module use $INSTALL_PREFIX/modules
 module load EasyBuild-develop
 eb --version  ## This should ensure you have a reasonable instance of EasyBuild
 ```
-**If you already have a fork**
-- Bring your fork up to date
+
+### If you already have a fork
+- Use the (unmodified) `install-EasyBuild-develop.sh` script to install the repositories
+```
+# pick an installation prefix (adjust as you like)
+INSTALL_PREFIX=$(mktemp -d $HOME/EasyBuild-XXXXXX)
+# download script
+curl -O https://raw.githubusercontent.com/easybuilders/easybuild-framework/master/easybuild/scripts/install-EasyBuild-develop.sh
+# Change it so it targets the 2020a branch for the EasyConfigs repository:
+sed 's/github_clone_branch "easybuild-easyconfigs" "develop"/github_clone_branch "easybuild-easyconfigs" "2020a"/g' install-EasyBuild-develop.sh > install-EasyBuild-sprint.sh
+# run downloaded script, specifying *your* GitHub username and the installation prefix
+bash install-EasyBuild-develop.sh GITHUB_USERNAME $INSTALL_PREFIX
+# update $MODULEPATH via 'module use', and load the module
+module use $INSTALL_PREFIX/modules
+module load EasyBuild-develop
+eb --version  ## This should ensure you have a reasonable instance of EasyBuild
+```
+- Chance directory to the `easybuild-easyconfigs` folder
+```
+cd $INSTALL_PREFIX/easybuild-easyconfigs
+```
+- Checkout the `2020a` branch
+```
+git checkout 2020a
+```
+### Configuring the EasyBuild installation
+The above steps have created an installation of a development version of EasyBuild that you will use throughout the sprint. You may however want to mimic (part of) the configuration of your production installation of EasyBuild. One option is to manually modify the installed `$INSTALL_PREFIX/modules/EasyBuild-develop` modulefile to export desired `EASYBUILD_*` environment variables.
 
 ### Install the 2020a-based toolchains
 
