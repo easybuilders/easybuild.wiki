@@ -11,7 +11,7 @@ The idea of having two separate mornings is that straightforward EasyConfigs can
 
 ## How to participate?
 
-- **Before the sprint**, make sure to prepare your environment so you can participate (see the 'How to prepare?' section)
+- **Before the sprint**: make sure to prepare your environment so you can participate (see the 'How to prepare?' section)
 - Check out the '[wishlist](https://github.com/easybuilders/easybuild-easyconfigs/issues/10000)' and choose an EasyConfig you want to work on. If you want to work on something that is not on the wishlist but that is relevant for your site, just ask one of the maintainers to add it to the wishlist.
 - Ask one of the maintainers to add your name to the EasyConfig you will work on. This avoids having two people working on the same EasyConfig at the same time.
 - Develop your EasyConfig
