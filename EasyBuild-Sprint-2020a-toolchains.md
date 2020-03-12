@@ -39,8 +39,10 @@ In order to do create this setup, please take the following steps:
 INSTALL_PREFIX=$(mktemp -d $HOME/EasyBuild-XXXXXX)
 # download script
 curl -O https://raw.githubusercontent.com/easybuilders/easybuild-framework/master/easybuild/scripts/install-EasyBuild-develop.sh
+# Remove vsc-based lines, that repo is no longer needed for EasyBuild 4.x
+sed -i '/^.*vsc-.*$/d' install-EasyBuild-develop.sh
 # Change it so it targets the 2020a branch for the EasyConfigs repository:
-sed 's/github_clone_branch "easybuild-easyconfigs" "develop"/github_clone_branch "easybuild-easyconfigs" "2020a"/g' install-EasyBuild-develop.sh > install-EasyBuild-sprint.sh
+sed -i 's/github_clone_branch "easybuild-easyconfigs" "develop"/github_clone_branch "easybuild-easyconfigs" "2020a"/g' install-EasyBuild-develop.sh
 # run downloaded script, specifying *your* GitHub username and the installation prefix
 bash install-EasyBuild-develop.sh GITHUB_USERNAME $INSTALL_PREFIX
 # update $MODULEPATH via 'module use', and load the module
@@ -61,6 +63,8 @@ cd $INSTALL_PREFIX/easybuild-easyconfigs
 INSTALL_PREFIX=$(mktemp -d $HOME/EasyBuild-XXXXXX)
 # download script
 curl -O https://raw.githubusercontent.com/easybuilders/easybuild-framework/master/easybuild/scripts/install-EasyBuild-develop.sh
+# Remove vsc-based lines, that repo is no longer needed for EasyBuild 4.x
+sed -i '/^.*vsc-.*$/d' install-EasyBuild-develop.sh
 # run downloaded script, specifying *your* GitHub username and the installation prefix
 bash install-EasyBuild-develop.sh GITHUB_USERNAME $INSTALL_PREFIX
 # update $MODULEPATH via 'module use', and load the module
