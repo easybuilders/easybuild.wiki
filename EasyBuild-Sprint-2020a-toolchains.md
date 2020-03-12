@@ -15,7 +15,7 @@ The idea of having two separate mornings is that straightforward EasyConfigs can
 - Check out the '[wishlist](https://github.com/easybuilders/easybuild-easyconfigs/issues/10000)' and choose an EasyConfig you want to work on. If you want to work on something that is not on the wishlist but that is relevant for your site, just ask one of the maintainers to add it to the wishlist.
 - Ask one of the maintainers to add your name to the EasyConfig you will work on. This avoids having two people working on the same EasyConfig at the same time.
 - Develop your EasyConfig
-- Use `
+- Use `--new-pr` to submit a pull request. In addition, make sure it targets the `2020a` branch by adding `--pr-target-branch=2020a`
 
 ## How to prepare?
 
