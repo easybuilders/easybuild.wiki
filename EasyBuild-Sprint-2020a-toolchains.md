@@ -1,4 +1,3 @@
-[WORK IN PROGRESS]
 ## What?
 
 Starting to use a brand new toolchain is always a challenge, since the limited number of EasyConfigs mean you need to develop a lot yourself. This sprint synchronizes that effort amongst the community, so that together we can kickstart the development of `GCCcore-9.x`, `foss-2020a`, `intel-2020a` based EasyConfigs. Hopefully, this will result in a large number of EasyConfigs being available quickly after the release of the `2020a` toolchains.
