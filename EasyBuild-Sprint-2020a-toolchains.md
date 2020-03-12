@@ -17,7 +17,7 @@ The idea of having two separate mornings is that straightforward EasyConfigs can
 - Develop your EasyConfig
 - Use `--new-pr` to submit a pull request. In addition, make sure it targets the `2020a` branch by adding `--pr-target-branch=2020a`
 
-## How to prepare?
+## What to prepare before the sprint?
 
 It is advisable to set up an environment beforehand that
 - Runs the development branch of the EasyBuild docs & metapackage repository (https://github.com/easybuilders/easybuild)
