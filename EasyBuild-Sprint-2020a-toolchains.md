@@ -74,6 +74,11 @@ eb --version  ## This should ensure you have a reasonable instance of EasyBuild
 ### Configuring the EasyBuild installation
 The above steps have created an installation of a development version of EasyBuild that you will use throughout the sprint. You may however want to mimic (part of) the configuration of your production installation of EasyBuild. One option is to manually modify the installed `$INSTALL_PREFIX/modules/EasyBuild-develop` modulefile to export desired `EASYBUILD_*` environment variables.
 
+You can check your configuration using
+```
+eb --show-config
+```
+
 ### Configuring the GitHub integration
 
 To set up the GitHub integration, please follow the official [EasyBuild documentation](https://easybuild.readthedocs.io/en/latest/Integration_with_GitHub.html) on that. You can check it has been set up correctly by trying
@@ -84,3 +89,6 @@ eb --check-github
 
 ### Install the 2020a-based toolchains
 
+Depending on what you want to participate in, you may want to install the `foss-2020a` or `intel-2020a` toolchains. Currently (12 March), the newest toolchain definitions are `foss-2020a-rc3` and `intel-2020a-rc1`. There may still be slight changes in the toolchain before release (e.g. `GCCcore-9.2.0` may be bumped to `GCCcore-9.3.0`), but these are generally not expected to change the functionality of the EasyConfigs.
+
+Since there is no `CUDA` version that currently supports `GCCcore-9.x`, you do not need to install a newer `fosscuda` - development for `fosscuda` will likely not happen within this sprint.
