@@ -15,6 +15,7 @@ The idea of having two separate mornings is that straightforward EasyConfigs can
 - Ask one of the maintainers to add your name to the software package that you will work on. This avoids having two people working on the same EasyConfig at the same time.
 - Develop your EasyConfig
 - Use `--new-pr` to submit a pull request. In addition, make sure it targets the `2020a` branch by adding `--pr-target-branch=2020a`
+- Regularly update your local repository. Do this by changing directory to your local `easybuild-easyconfigs` checkout and running `git pull github_easybuilders 2020a`
 
 ## What to prepare before the sprint?
 
