@@ -1,6 +1,6 @@
 ## What?
 
-Starting to use a brand new toolchain is always a challenge, since the limited number of EasyConfigs mean you need to develop a lot yourself. This sprint synchronizes that effort amongst the community, so that together we can kickstart the development of `GCCcore-9.x`, `foss-2020a`, `intel-2020a` based EasyConfigs. Hopefully, this will result in a large number of EasyConfigs being available quickly after the release of the `2020a` toolchains.
+Starting to use a brand new toolchain is always a challenge, since the limited number of EasyConfigs mean you need to develop a lot yourself. This sprint synchronizes that effort amongst the community, so that together we can kickstart the development of `GCCcore-9.3`, `foss-2020a`, `intel-2020a` based EasyConfigs. Hopefully, this will result in a large number of EasyConfigs being available quickly after the release of the `2020a` toolchains.
 
 ## When?
 
@@ -93,6 +93,6 @@ eb --check-github
 
 ### Install the 2020a-based toolchains
 
-Depending on what you want to participate in, you may want to install the `foss-2020a` or `intel-2020a` toolchains. Currently (12 March), the newest toolchain definitions are `foss-2020a-rc3` and `intel-2020a-rc1`. There may still be slight changes in the toolchain before release (e.g. `GCCcore-9.2.0` may be bumped to `GCCcore-9.3.0`), but these are generally not expected to change the functionality of the EasyConfigs.
+Depending on what you want to participate in, you may want to install the `foss-2020a` or `intel-2020a` toolchains. Currently (12 March), the newest toolchain definitions are `foss-2020a-rc3` and `intel-2020a-rc1`. There may still be slight changes in the toolchain before release, but these are generally not expected to change the functionality of the EasyConfigs.
 
 Since there is no `CUDA` version that currently supports `GCCcore-9.x`, you do not need to install a newer `fosscuda` - development for `fosscuda` will likely not happen within this sprint.
