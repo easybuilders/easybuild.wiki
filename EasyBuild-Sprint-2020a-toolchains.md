@@ -12,8 +12,17 @@ The idea of having two separate mornings is that straightforward EasyConfigs can
 
 - **Before the sprint:** make sure to prepare your environment so you can participate (see the 'What to prepare before the sprint?' section)
 - Check out the [wishlist](https://github.com/easybuilders/easybuild-easyconfigs/issues/10000) and choose an a software package you want to work on (i.e. make an EasyConfig for). If you want to work on something that is not on the wishlist but that is relevant for your site, just ask one of the maintainers to add it to the wishlist.
-- Ask one of the maintainers to add your name to the software package that you will work on. This avoids having two people working on the same EasyConfig at the same time.
-- Develop your EasyConfig
+- Ask one of the maintainers to add your name to the software package that you will work on. If your software package has dependencies, please also ask the maintainers to add your name to these. This avoids having two people working on the same EasyConfig at the same time.
+- Don't start with the highest level packages until EasyConfigs for a lot of low level dependencies are available. E.g. looking at an older version of `Qt5`, I see it has many (indirect) dependencies:
+```
+$ eb -D Qt5-5.13.1-GCCcore-8.3.0.eb | wc -l
+75
+```
+In such a case, it is probably better to start with one of `Qt5`'s dependencies, such as
+$ eb -D JasPer-2.0.14-GCCcore-8.3.0.eb | wc -l
+25
+The first 20 deps here are part of binutils - which already exists for `2020a` - meaning you would have to write ~5 easyconfigs. Typically, PRs with 
+- Develop your EasyConfig(s)
 - Use `--new-pr` to submit a pull request. In addition, make sure it targets the `2020a` branch by adding `--pr-target-branch=2020a`
 - Regularly update your local repository. Do this by changing directory to your local `easybuild-easyconfigs` checkout and running `git pull github_easybuilders 2020a`
 
