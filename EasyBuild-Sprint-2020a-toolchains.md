@@ -50,8 +50,8 @@ In each of the three repositories in your `$INSTALL_PREFIX`, you can check that 
 ```
 github_easybuilders     git@github.com:easybuilders/easybuild-easyconfigs.git (fetch)
 github_easybuilders     git@github.com:easybuilders/easybuild-easyconfigs.git (push)
-origin  git@github.com:sara-nl/easybuild-easyconfigs.git (fetch)
-origin  git@github.com:sara-nl/easybuild-easyconfigs.git (push)
+origin  git@github.com:${GITHUB_NAME}/easybuild-easyconfigs.git (fetch)
+origin  git@github.com:${GITHUB_NAME}/easybuild-easyconfigs.git (push)
 ```
 - For each of the three repositories, do a `git pull github_easybuilders` to make sure all are up to date. You will probably want to do so repeatedly during the sprint (especially in the easybuild-easyconfigs repository, in order to pull in EasyConfigs contributed by others during the sprint)
 
