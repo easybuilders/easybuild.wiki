@@ -17,6 +17,10 @@ The idea of having two separate mornings is that straightforward EasyConfigs can
 - Use `--new-pr` to submit a pull request. In addition, make sure it targets the `2020a` branch by adding `--pr-target-branch=2020a`
 - Regularly update your local repository. Do this by changing directory to your local `easybuild-easyconfigs` checkout and running `git pull github_easybuilders 2020a`
 
+## How to keep in touch
+- Join the #merge-sprint channel on the [EasyBuild Slack](https://easybuild-slack.herokuapp.com/)
+- In addition, we may set up an open Zoom-call. If so, we'll paste a link here.
+
 ## What to prepare before the sprint?
 
 It is advisable to set up an environment beforehand that
