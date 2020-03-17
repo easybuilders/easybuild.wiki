@@ -40,33 +40,11 @@ It is advisable to set up an environment beforehand that
 - Already has the 2020a toolchains installed
 - Has [GitHub integration](https://easybuild.readthedocs.io/en/latest/Integration_with_GitHub.html) correctly set up
 
-In order to do create this setup, please take the following steps:
+A particularly easy way to obtain such an EasyBuild installation is by using the easyconfig file in attachment (also available via https://users.ugent.be/~kehoste/EasyBuild-2020a.eb).
 
-- Make sure you have a GitHub account
-- Fork each of the three repositories (https://github.com/easybuilders/easybuild-framework, https://github.com/easybuilders/easybuild-easyblocks, https://github.com/easybuilders/easybuild-easyconfigs)
-- Use a the `install-EasyBuild-sprint.sh` script to install the repositories
-```
-# pick an installation prefix (adjust as you like)
-INSTALL_PREFIX=$(mktemp -d $HOME/EasyBuild-XXXXXX)
-# download script
-curl -O https://raw.githubusercontent.com/easybuilders/easybuild-framework/develop/easybuild/scripts/install-EasyBuild-sprint.sh
-# run downloaded script, specifying *your* GitHub username, the installation prefix and the target easyconfigs-surfsara branch
-bash install-EasyBuild-sprint.sh GITHUB_USERNAME $INSTALL_PREFIX 2020a
-# update $MODULEPATH via 'module use', and load the module
-module use $INSTALL_PREFIX/modules
-module load EasyBuild-develop
-eb --version  ## This should ensure you have a reasonable instance of EasyBuild
-```
-In each of the three repositories in your `$INSTALL_PREFIX`, you can check that they are set up correctly:
-- `git branch` should return `* 2020a` (if not: run `git checkout 2020a`)
-- `git remote -v` should return something like
-```
-github_easybuilders     git@github.com:easybuilders/easybuild-easyconfigs.git (fetch)
-github_easybuilders     git@github.com:easybuilders/easybuild-easyconfigs.git (push)
-origin  git@github.com:${GITHUB_NAME}/easybuild-easyconfigs.git (fetch)
-origin  git@github.com:${GITHUB_NAME}/easybuild-easyconfigs.git (push)
-```
-- For each of the three repositories, do a `git pull github_easybuilders` to make sure all are up to date. You will probably want to do so repeatedly during the sprint (especially in the easybuild-easyconfigs repository, in order to pull in EasyConfigs contributed by others during the sprint)
+As the sprint progresses you'll need to reinstall this easyconfig file a couple of times, using the following command:
+
+    eb EasyBuild-2020a.eb --force --force-download --ignore-checksums
 
 ### Configuring the EasyBuild installation
 The above steps have created an installation of a development version of EasyBuild that you will use throughout the sprint. You may however want to mimic (part of) the configuration of your production installation of EasyBuild. One option is to manually modify the installed `$INSTALL_PREFIX/modules/EasyBuild-develop` modulefile to export desired `EASYBUILD_*` environment variables.
@@ -89,3 +67,33 @@ eb --check-github
 Depending on what you want to participate in, you may want to install the `foss-2020a` or `intel-2020a` toolchains. Currently (12 March), the newest toolchain definitions are `foss-2020a-rc3` and `intel-2020a-rc1`, but we will probably release the (hopefully final) `foss-2020a.eb` and `intel-2020a.eb` soon in the `2020a` branch. Keep an eye out for those, and install these once you can.
 
 Since there is no `CUDA` version that currently supports `GCCcore-9.x`, you do not need to install a newer `fosscuda` - development for `fosscuda` will likely not happen within this sprint.
+
+# Appendix
+
+If you prefer to use the develop and 2020a branches directly from git repos instead of installing the EasyBuild-2020a.eb easyconfig mentioned above, please take the following steps:
+
+- Make sure you have a GitHub account
+- Fork each of the three repositories (https://github.com/easybuilders/easybuild-framework, https://github.com/easybuilders/easybuild-easyblocks, https://github.com/easybuilders/easybuild-easyconfigs)
+- Use the `install-EasyBuild-sprint.sh` script to install the repositories
+```
+# pick an installation prefix (adjust as you like)
+INSTALL_PREFIX=$(mktemp -d $HOME/EasyBuild-XXXXXX)
+# download script
+curl -O https://raw.githubusercontent.com/easybuilders/easybuild-framework/develop/easybuild/scripts/install-EasyBuild-sprint.sh
+# run downloaded script, specifying *your* GitHub username, the installation prefix and the target easyconfigs-surfsara branch
+bash install-EasyBuild-sprint.sh GITHUB_USERNAME $INSTALL_PREFIX 2020a
+# update $MODULEPATH via 'module use', and load the module
+module use $INSTALL_PREFIX/modules
+module load EasyBuild-develop
+eb --version  ## This should ensure you have a reasonable instance of EasyBuild
+```
+In each of the three repositories in your `$INSTALL_PREFIX`, you can check that they are set up correctly:
+- `git branch` should return `* 2020a` (if not: run `git checkout 2020a`)
+- `git remote -v` should return something like
+```
+github_easybuilders     git@github.com:easybuilders/easybuild-easyconfigs.git (fetch)
+github_easybuilders     git@github.com:easybuilders/easybuild-easyconfigs.git (push)
+origin  git@github.com:${GITHUB_NAME}/easybuild-easyconfigs.git (fetch)
+origin  git@github.com:${GITHUB_NAME}/easybuild-easyconfigs.git (push)
+```
+- For each of the three repositories, do a `git pull github_easybuilders` to make sure all are up to date. You will probably want to do so repeatedly during the sprint (especially in the easybuild-easyconfigs repository, in order to pull in EasyConfigs contributed by others during the sprint)
