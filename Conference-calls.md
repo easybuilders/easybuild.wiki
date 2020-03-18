@@ -26,15 +26,14 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 * Wed Mar 18th 2020 **(9am UTC, 10am CET)**
   * join via https://tiny.cc/eb_conf_call
-  * agenda:
-    * (TBD)
-    * Q&A
+  * CANCELLED
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
 * Wed Apr 1st 2020 (4pm UTC/5pm CET)
+* Wed Apr 15th 2020 (9am UTC/10am CET)
 
 ### Notes
 
