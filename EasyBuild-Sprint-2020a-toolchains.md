@@ -64,7 +64,7 @@ eb --check-github
 
 ### Install the 2020a-based toolchains
 
-Depending on what you want to participate in, you may want to install the `foss-2020a` or `intel-2020a` toolchains. Currently (12 March), the newest toolchain definitions are `foss-2020a-rc3` and `intel-2020a-rc1`, but we will probably release the (hopefully final) `foss-2020a.eb` and `intel-2020a.eb` soon in the `2020a` branch. Keep an eye out for those, and install these once you can.
+Depending on what you want to participate in, you may want to install the `foss-2020a` or `intel-2020a` toolchains. As of March 17th, the final toolchain definitions have been merged in the `2020a` branch  (https://github.com/easybuilders/easybuild-easyconfigs/pull/10072).
 
 Since there is no `CUDA` version that currently supports `GCCcore-9.x`, you do not need to install a newer `fosscuda` - development for `fosscuda` will likely not happen within this sprint.
 
