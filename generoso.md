@@ -6,6 +6,16 @@ Based info:
  * contact Victor @ CSCS (`@victorusu`) if you don't have an account yet
  * `ssh 148.187.96.101`
 
+## Github integration
+
+To setup the github token in a encrypted keyring:
+```
+python3
+import keyring
+from keyrings.alt.file import EncryptedKeyring
+keyring.set_password('github_token', github_user, token)
+```
+
 ## TODO
 
 * make sure all maintainers have an account on `generoso`:
