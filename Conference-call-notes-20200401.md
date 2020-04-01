@@ -52,7 +52,7 @@ Alphabetical list of attendees (10):
 * `foss/2020a`
   * GCC **9.3.0** + binutils 2.34
   * OpenMPI 4.0.3
-  * OpenBLAS 0.3.9 (updated recently, see )
+  * OpenBLAS 0.3.9 (updated recently, see https://github.com/easybuilders/easybuild-easyconfigs/pull/10292)
   * ScaLAPACK 2.1.0
   * FFTW 3.3.8
 * `intel/2020a`
