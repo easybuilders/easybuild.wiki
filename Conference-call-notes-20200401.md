@@ -8,7 +8,7 @@ Alphabetical list of attendees (10):
 
 * Kenneth Hoste (HPC-UGent)
 * John Dey (Fred Hutch, Seattle, US)
-* Alex Domingo (ULB, Belgium)
+* Alex Domingo (VUB, Belgium)
 * Victor Rusu (CSCS, Switzerland)
 * Alexandre Strube (JSC, Germany)
 * Maxime Boissonneault (ComputeCanada)
