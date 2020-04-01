@@ -12,7 +12,7 @@ Alphabetical list of attendees (10):
 * Victor Rusu (CSCS, Switzerland)
 * Alexandre Strube (JSC, Germany)
 * Maxime Boissonneault (ComputeCanada)
-* Valentin (University of Luxembourg)
+* Valentin Plugaru (University of Luxembourg)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (Compute Canada)
