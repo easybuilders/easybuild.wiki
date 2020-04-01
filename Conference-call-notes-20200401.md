@@ -41,6 +41,7 @@ Alphabetical list of attendees (10):
   * [cleanup for `CMakeMake`-based easyblocks (PR #1929)](https://github.com/easybuilders/easybuild-easyblocks)
   * TODO:
     * [enable out-of-tree build by default in `CMakeMake` (PR #1933)](https://github.com/easybuilders/easybuild-easyblocks/pull/1933)
+    * [fix for `Mesa` easyblock (PR #2006)](https://github.com/easybuilders/easybuild-easyblocks/pull/2006)
     * [update `config.guess` for R packages (PR #1949)](https://github.com/easybuilders/easybuild-easyblocks/pull/1949)
 * easyconfigs: https://github.com/easybuilders/easybuild-easyconfigs/milestone/67
   * ...
