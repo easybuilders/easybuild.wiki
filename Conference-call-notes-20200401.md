@@ -7,6 +7,14 @@ Notes on the **144th** EasyBuild conference call, Wednesday Apr 1st 2020 (16:00 
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent)
+* John
+* Alex
+* Victor
+* surak
+* Maxime
+* Valentin
+* Adam
+* Mikael
 
 * Patrick Calhoun (University of Oklahoma, USA)
 * Alex Domingo (ULB, Belgium)
