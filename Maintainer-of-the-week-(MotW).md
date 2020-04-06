@@ -6,17 +6,17 @@
 
 * April'20
   * Apr 6-10
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Alan (*proposal*)
+    * _everything else_: Lars (*proposal*)
   * Apr 13-17
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Sam (*proposal*)
   * Apr 20-24
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Ward (*proposal*)
   * Apr 27 - May 1
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Mikael (*proposal*)
+    * _everything else_: Åke (*proposal*)
 
 
 
