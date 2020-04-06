@@ -4,10 +4,6 @@
 
 ## Planning
 
-* March'20
-  * Mar 30 - Apr 3
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Åke (*OK*)
 * April'20
   * Apr 6-10
     * _easyconfigs_: ?? (*proposal*)
@@ -280,3 +276,6 @@ Most recently updated issues/PRs:
   * Mar 23-27
     * _easyconfigs_: Mikael (*done*)
     * _everything else_: Miguel (*done*)
+  * Mar 30 - Apr 3
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Åke (*OK*)
