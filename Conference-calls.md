@@ -25,7 +25,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 * Wed Apr 15th 2020 **(8am UTC/10am CEST)**
-  * (TBD)
+  * overview of recent changes included in EasyBuild v4.2.0
+  * update on 2020a update of common toolchains
   * Q&A
 
 #### Future EasyBuild conference calls
