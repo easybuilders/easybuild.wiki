@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **145th** EasyBuild conference call, Wednesday Apr 15th 2020 (8:00 UTC - 9:00 UTC)
+Notes on the **145th** EasyBuild conference call, Wednesday Apr 15th 2020 (8:00 UTC - 10:00 CEST)
 
 #### Attendees
 
