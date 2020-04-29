@@ -16,6 +16,9 @@ Alphabetical list of attendees (XXX):
 * Adam
 * Fotis
 * Lars
+* Terje
+* Bart
+* Alexandre
 
 * Miguel Dias Costa (Univ. of Singapore)
 * Pablo Escobar (sciCORE, University of Basel)
