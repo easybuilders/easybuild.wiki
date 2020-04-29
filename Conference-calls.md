@@ -24,7 +24,7 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 
 #### Next EasyBuild conference call
 
-* Wed May 13rd 2020 **(8am UTC/10am CEST)**
+* Wed May 13th 2020 **(8am UTC/10am CEST)**
   * (TBD)
   * Q&A
 
