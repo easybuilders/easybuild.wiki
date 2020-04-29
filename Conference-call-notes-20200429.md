@@ -93,4 +93,17 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Mikael: Maxime's question on bundling PyQt5 with Qt5?
+  * PyQt5 are not really the official bindings...
+  * main motivation is that user doesn't need to load additional modules to get Python bindings or Qt5
+* Terje: PyTorch issue where rdma-core OS dep is missing
+  * see https://github.com/easybuilders/easybuild-easyconfigs/issues/10402
+  * should we add a constant that can be used in `osdependencies` for this (& OpenSSL)
+* Terje: still working on making OpenBLAS opt-arch aware: https://github.com/easybuilders/easybuild-easyblocks/pull/1946
+  * archspec could be useful here: https://github.com/archspec/archspec
+  * still need to map to OpenBLAS names
+* Åke: do we really need WebKit (part of GTK+)
+  * has security issues, see https://webkitgtk.org/security.html
+  * optional dep for wxWidgets, wxPython
+  * we should try to stay away from it when we can...
+  * should we add support for making EasyBuild spit out message at installation time?
