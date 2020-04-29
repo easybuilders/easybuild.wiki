@@ -59,11 +59,13 @@ Alphabetical list of attendees (XXX):
     * use updated `config.guess` for installing R packages [(PR #1949)](https://github.com/easybuilders/easybuild-easyblocks/pull/1949)
     * fix for ROOT easyblock [(PR #2047)](https://github.com/easybuilders/easybuild-easyblocks/pull/2047)
     * enhanced sanity check for impi [(PR #2045)](https://github.com/easybuilders/easybuild-easyblocks/pull/2045)
+       * shouldn't hardcode mpirun, use mpi_cmd_for function
     * cleanup in Blender & ROOT easyblocks w.r.t. `find_glob_pattern` [(PR #2037)](https://github.com/easybuilders/easybuild-easyblocks/pull/2037)
     * fix for CMakeMake easyblock w.r.t. switch to building outside source tree [(PR#2032)](https://github.com/easybuilders/easybuild-easyblocks/pull/2032)
     * enhancement for FLUENT easyblock [(PR #2021)](https://github.com/easybuilders/easybuild-easyblocks/pull/2021)
     * new easyblock to install XALT [(PR #1942)](https://github.com/easybuilders/easybuild-easyblocks/pull/1942)
     * fix problem with forced reinstallation of ROOT [(issue #2023)](https://github.com/easybuilders/easybuild-easyblocks/issues/2023)
+    * MotionCor PR Åke
 
 ##### easyconfigs [merged PRs in 4.2.1 milestone](https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+milestone%3A%22next+release+%284.2.1%3F%29%22+)
 
