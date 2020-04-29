@@ -6,7 +6,16 @@ Notes on the **146th** EasyBuild conference call, Wednesday Apr 29th 2020 (15:00
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)x
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Mikael
+* Alex
+* Victor
+* Åke
+* Shahzeb
+* Jorg
+* Adam
+* Fotis
+* Lars
 
 * Miguel Dias Costa (Univ. of Singapore)
 * Pablo Escobar (sciCORE, University of Basel)
