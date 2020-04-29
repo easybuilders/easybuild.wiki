@@ -4,28 +4,21 @@ Notes on the **146th** EasyBuild conference call, Wednesday Apr 29th 2020 (15:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (13):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Mikael
-* Alex
-* Victor
-* Åke
-* Shahzeb
-* Jorg
-* Adam
-* Fotis
-* Lars
-* Terje
-* Bart
-* Alexandre
-
-* Miguel Dias Costa (Univ. of Singapore)
-* Pablo Escobar (sciCORE, University of Basel)
-* Victor Rusu (CSCS, Switzerland)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Fotis Georgatos (SDSC, Switzerland)
 * Adam Huffman (Big Data Institute, Oxford, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Terje Kvernes (University of Oslo, Norway)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
+* Victor Rusu (CSCS, Switzerland)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Åke Sandgren (Umeå University, Sweden)
+* Shahzeb Siddiqui (DassaultSystemes)
 * Alexandre Strube (JSC, Germany)
+* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
@@ -65,7 +58,7 @@ Alphabetical list of attendees (XXX):
     * enhancement for FLUENT easyblock [(PR #2021)](https://github.com/easybuilders/easybuild-easyblocks/pull/2021)
     * new easyblock to install XALT [(PR #1942)](https://github.com/easybuilders/easybuild-easyblocks/pull/1942)
     * fix problem with forced reinstallation of ROOT [(issue #2023)](https://github.com/easybuilders/easybuild-easyblocks/issues/2023)
-    * MotionCor PR Åke
+    * Åke's PR for `MotionCor2` easyblock [(PR #2046)](https://github.com/easybuilders/easybuild-easyblocks/pull/2046)
 
 ##### easyconfigs [merged PRs in 4.2.1 milestone](https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+milestone%3A%22next+release+%284.2.1%3F%29%22+)
 
