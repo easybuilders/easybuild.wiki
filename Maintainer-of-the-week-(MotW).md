@@ -19,8 +19,8 @@
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Åke (*OK*)
   * May 25-29
-    * _easyconfigs_: Lars (*OK*)
-    * _everything else_: Alan (*OK*)
+    * _easyconfigs_: Mikael (*proposal*)
+    * _everything else_: Bart (*proposal*)
 
 
 
