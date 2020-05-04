@@ -13,14 +13,14 @@
     * _easyconfigs_: Alan (*OK*)
     * _everything else_: Lars (*OK*)
   * May 11-15
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Miguel (*proposal*)
   * May 18-22
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Åke (*OK*)
   * May 25-29
-    * _easyconfigs_: Lars (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Lars (*OK*)
+    * _everything else_: Alan (*OK*)
 
 
 
