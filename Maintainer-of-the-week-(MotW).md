@@ -10,17 +10,17 @@
     * _everything else_: Åke (*OK*)
 * May'20
   * May 4-8
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Alan (*OK*)
+    * _everything else_: Lars (*OK*)
   * May 11-15
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Miguel (*proposal*)
   * May 18-22
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * May 25-29
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Lars (*proposal*)
+    * _everything else_: Alan (*proposal*)
 
 
 
