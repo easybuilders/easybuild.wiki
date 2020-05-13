@@ -105,7 +105,7 @@ Alphabetical list of attendees (XXX):
 * TODO:
   * LAMMPS (blocked by`MPI_Init` issues with `h5py`) ([PR #10191](https://github.com/easybuilders/easybuild-easyconfigs/pull/10191), [PR #10537](https://github.com/easybuilders/easybuild-easyconfigs/pull/10537))
   * GROMACS ([PR #10026](https://github.com/easybuilders/easybuild-easyconfigs/pull/10026))
-  * ...
+  * clean up `h5py` with `foss/2020a` (no patch) + remove `h5py` with `intel/2020a` to avoid blocking release
 * CUDA compatible with GCC 9.3.0 (for `fosscuda/2020a`) is coming soon?
 
 ### Q&A
