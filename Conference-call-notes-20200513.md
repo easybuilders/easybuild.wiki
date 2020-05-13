@@ -9,22 +9,12 @@ Alphabetical list of attendees (9):
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Åke Sandgren (Umeå University, Sweden)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Henrik Nagel
+* Henrik Nagel (NTNU, Norway)
 * Alexandre Strube (JSC, Germany)
 * Alan O'Cais (JSC, Germany)
 * Lars Viklund (Umeå University, Sweden)
-* Thekla
+* Thekla Loizou (Cyprus Institute)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-
-
-
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Fotis Georgatos (SDSC, Switzerland)
-* Terje Kvernes (University of Oslo, Norway)
-* Bart Oldeman (ComputeCanada)
-* Victor Rusu (CSCS, Switzerland)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Shahzeb Siddiqui (DassaultSystemes)
 
 #### Agenda
 
