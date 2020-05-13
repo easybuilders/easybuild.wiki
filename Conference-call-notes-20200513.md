@@ -110,4 +110,12 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Henrik: `Java/11` wrapper doesn't seem to work for us in HMNS context
+  * could be an issue with old Lmod version not picking up `.modulerc.lua`?
+    * Lmod 7.8
+  * fix could be to install `Java/11` wrapper with Tcl module syntax (because older Lmod versions don't pick up on `.modulerc.lua`, only `.modulerc`)
+* Alexandre: issues with updating PyTorch to 1.5.0 with `fosscuda` toolchain, CMake build dep is not being found?
+  * easier to discuss in Slack, CMake using GCCcore easyconfig should be picked up when using `fosscuda`
+* Alexandre: starting point for implementing `--new-draft-pr`?
+  * see `easybuild/tools/github.py`
+  * add option to `new_pr_from_branch` function, act in it after figuring out magic incantation via GitHub PR, expose it via new `--new-draft-pr` CLI option
