@@ -4,29 +4,27 @@ Notes on the **147th** EasyBuild conference call, Wednesday May 13th 2020 (8:00 
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (9):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Ake
-* Mikael
+* Åke Sandgren (Umeå University, Sweden)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Henrik Nagel
-* Alexandre
-* Alan
+* Alexandre Strube (JSC, Germany)
+* Alan O'Cais (JSC, Germany)
+* Lars Viklund (Umeå University, Sweden)
+* Thekla
+* Adam Huffman (Big Data Institute, Oxford, UK)
 
 
 
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Fotis Georgatos (SDSC, Switzerland)
-* Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (ComputeCanada)
 * Victor Rusu (CSCS, Switzerland)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Åke Sandgren (Umeå University, Sweden)
 * Shahzeb Siddiqui (DassaultSystemes)
-* Alexandre Strube (JSC, Germany)
-* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
@@ -56,6 +54,7 @@ Alphabetical list of attendees (XXX):
       * this fixed `--list-installed-software` crash when using HMNS
     * add constants for common OS dependencies ([PR #3309](https://github.com/easybuilders/easybuild-framework/pull/3309), [PR #3334](https://github.com/easybuilders/easybuild-framework/pull/3334))
       * `OS_PKG_IBVERBS_DEV`, `OS_PKG_OPENSSL_DEV`, `OS_PKG_PAM_DEV`, ...
+      * **Åke: `OS_PKG_IBVERBS_DEV` should be renamed?**
     * bug fixes for `--try-update-deps` experimental feature ([PR #3325](https://github.com/easybuilders/easybuild-framework/pull/3325)), ([PR #3326](https://github.com/easybuilders/easybuild-framework/pull/3326)), ([PR #3330](https://github.com/easybuilders/easybuild-framework/pull/3330)), 
     * cleaned up output for `--list-toolchains --output-format=rst` ([PR #3246](https://github.com/easybuilders/easybuild-framework/pull/3246))
       * see [result in docs (develop only for now)](https://easybuild.readthedocs.io/en/develop/version-specific/toolchains.html)
@@ -89,13 +88,16 @@ Alphabetical list of attendees (XXX):
 ##### easyconfigs [merged PRs in 4.2.1 milestone](https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+milestone%3A%22next+release+%284.2.1%3F%29%22+)
 
 * recently merged PRs:
-  * patch for h5py to avoid workaround for MPI_Init at `import h5py` ([PR #10626](https://github.com/easybuilders/easybuild-easyconfigs/pull/10626), original workaround in [PR #10246](https://github.com/easybuilders/easybuild-easyconfigs/pull/10246))
+  * patch for h5py with `2020a` toolchain to avoid workaround for MPI_Init at `import h5py` ([PR #10626](https://github.com/easybuilders/easybuild-easyconfigs/pull/10626), original workaround in [PR #10246](https://github.com/easybuilders/easybuild-easyconfigs/pull/10246))
     * **will need more work, current approach of disabling auto-init by `mpi4py` isn't working out well**
     * see also https://github.com/h5py/h5py/pull/1544
+    * Alan: god way forward could be to roll back patch for `h5py` with `foss/2020a` and pull out `h5py` with `intel/2020a` from `develop`, to avoid blocking 4.2.1 release over this
   * fix for R 3.6.2 + R 3.6.3 on POWER ([PR #9830](https://github.com/easybuilders/easybuild-easyconfigs/pull/9830), [PR #10531](https://github.com/easybuilders/easybuild-easyconfigs/pull/10531))
 * open issues/PRs:
   * fix Mako easyconfigs using a 2016 & 2017 toolchain ([PR #10627](https://github.com/easybuilders/easybuild-easyconfigs/pull/10627))
   * TensorFlow 2.2.0 w/ fosscuda/2019b ([PR #10600](https://github.com/easybuilders/easybuild-easyconfigs/pull/10600))
+    * Mikael: discussion with Jack Perdue in this PR w.r.t. handling of CUDA compute capabilities
+    * silly typo to fix in TensorFlow easyblock: "`may not optional`" -> "`may not be optimal`"
   * updated/more extensions for R 4.0.0 & Bioconductor 3.11 ([PR #10614](https://github.com/easybuilders/easybuild-easyconfigs/pull/10614), [PR #10621](https://github.com/easybuilders/easybuild-easyconfigs/pull/10621))
   * bugfix for Arlequin ([PR #10620](https://github.com/easybuilders/easybuild-easyconfigs/pull/10620))
 
