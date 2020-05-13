@@ -7,6 +7,11 @@ Notes on the **147th** EasyBuild conference call, Wednesday May 13th 2020 (8:00 
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Ake
+* Mikael
+* Henrik Nagel
+* Alexandre
+* Alan
 
 
 
