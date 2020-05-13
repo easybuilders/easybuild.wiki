@@ -26,6 +26,10 @@ Alphabetical list of attendees (9):
 
 * [project in GitHub with overview of things to be done for EasyBuild v4.2.1](https://github.com/orgs/easybuilders/projects/5)
   * **maintainers: if any issues/PRs pop up that really must be included in next release, assign them to the `4.2.1` project!**
+* ETA for EasyBuild v4.2.1:
+  * get everything ready by the end of this week
+  * regression test over the weekend
+  * release early next week (Mon?)
 
 ##### framework: [merged PRs in 4.2.1 milestone](https://github.com/easybuilders/easybuild-framework/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+milestone%3A%22next+release+%284.2.1%3F%29%22+)
 
