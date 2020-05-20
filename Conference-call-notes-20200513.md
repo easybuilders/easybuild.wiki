@@ -53,7 +53,7 @@ Alphabetical list of attendees (9):
     * cleaned up output for `--list-toolchains --output-format=rst` ([PR #3246](https://github.com/easybuilders/easybuild-framework/pull/3246))
       * see [result in docs (develop only for now)](https://easybuild.readthedocs.io/en/develop/version-specific/toolchains.html)
     * add `--disable-job` in '`eb`' command used in jobs, to prevent infinite job cycle ([PR #3328](https://github.com/easybuilders/easybuild-framework/pull/3328))
-    * avoid empty entries in $LD_LIBRARY_PATH and other path-like environment variables ([PR #](https://github.com/easybuilders/easybuild-framework/pull/3333))
+    * avoid empty entries in $LD_LIBRARY_PATH and other path-like environment variables ([PR #3333](https://github.com/easybuilders/easybuild-framework/pull/3333))
   * open PRs/issues that should be merged/fixed for EasyBuild 4.2.1 release:
     * bugs to fix:
       * ``Java/11`` module wrapper is not seen as installed when using HierarchicalMNS ([issue #3335](https://github.com/easybuilders/easybuild-framework/issues/3335), introduced by [PR #3216](https://github.com/easybuilders/easybuild-framework/pull/3216))
