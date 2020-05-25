@@ -4,24 +4,26 @@
 
 ## Planning
 
-* April'20
-  * Apr 27 - May 1
-    * _easyconfigs_: Mikael (*proposal*)
-    * _everything else_: Åke (*OK*)
 * May'20
-  * May 4-8
-    * _easyconfigs_: Alan (*OK*)
-    * _everything else_: Lars (*OK*)
-  * May 11-15
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Miguel (*proposal*)
-  * May 18-22
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Åke (*OK*)
   * May 25-29
     * _easyconfigs_: Mikael (*proposal*)
     * _everything else_: Bart (*proposal*)
-
+* June'20
+  * June 1-5
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 8-12
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 15-19
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 22-26
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 29 - July 3
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 
 ## Goals
@@ -293,3 +295,16 @@ Most recently updated issues/PRs:
   * Apr 20-24
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Ward (*proposal*)
+  * Apr 27 - May 1
+    * _easyconfigs_: Mikael (*proposal*)
+    * _everything else_: Åke (*OK*)
+* May'20
+  * May 4-8
+    * _easyconfigs_: Alan (*OK*)
+    * _everything else_: Lars (*OK*)
+  * May 11-15
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Miguel (*proposal*)
+  * May 18-22
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Åke (*OK*)
