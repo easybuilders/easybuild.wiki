@@ -23,8 +23,10 @@ EasyBuild conference calls are planned **every other Wednesday**.
 #### Next EasyBuild conference call
 
 * Wed May 27th 2020 **(3pm UTC/5pm CEST)**
-  * Policy on Conda (package) contributions
-    - E.g. https://github.com/easybuilders/easybuild-easyconfigs/pull/9778
+  * recent developments
+  * EasyBuild tutorial
+  * policy on Conda (package) contributions (Mikael)
+    - e.g. https://github.com/easybuilders/easybuild-easyconfigs/pull/9778
   * Q&A
 
 #### Future EasyBuild conference calls
