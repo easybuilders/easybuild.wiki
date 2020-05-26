@@ -27,6 +27,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
   * EasyBuild tutorial
   * policy on Conda (package) contributions (Mikael)
     - e.g. https://github.com/easybuilders/easybuild-easyconfigs/pull/9778
+  * OpenMPI/UCX/PMIx presentation on Wed June 24th (5pm CEST)
   * Q&A
 
 #### Future EasyBuild conference calls
