@@ -25,7 +25,8 @@ Google+ Hangout URIs will be provided shortly before the conference calls, both 
 #### Next EasyBuild conference call
 
 * Wed May 27th 2020 **(3pm UTC/5pm CEST)**
-  * (TBD)
+  * Policy on Conda (package) contributions
+    - E.g. https://github.com/easybuilders/easybuild-easyconfigs/pull/9778
   * Q&A
 
 #### Future EasyBuild conference calls
