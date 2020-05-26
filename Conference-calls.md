@@ -20,8 +20,6 @@ The conference calls are done by means of a **zoom.us conference call**.
 
 EasyBuild conference calls are planned **every other Wednesday**.
 
-Google+ Hangout URIs will be provided shortly before the conference calls, both via the EasyBuild community on Google+ and via the EasyBuild mailing list.
-
 #### Next EasyBuild conference call
 
 * Wed May 27th 2020 **(3pm UTC/5pm CEST)**
