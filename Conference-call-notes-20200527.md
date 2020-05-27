@@ -93,7 +93,7 @@ Alphabetical list of attendees (13):
 * remote presentation (via WebEx), recorded (will be uploaded to YouTube)
 * presenters: Jeff Squyres (Cisco, Open MPI) & Ralph Castain (PMIx)
 * topics: Open MPI (MCA, MTL, ...) & related libraries (UCX, PMI, PMIx, PSM, PSM2, verbs, libfabric/OFI), integration with Slurm, CUDA, etc.
-  * suggestions for specific topics welcome!
+  * **suggestions for specific topics welcome via https://github.com/easybuilders/easybuild/issues/630**
 
 ### Q&A
 
