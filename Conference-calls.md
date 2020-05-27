@@ -22,25 +22,21 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed May 27th 2020 **(3pm UTC/5pm CEST)**
-  * recent developments
-  * EasyBuild tutorial
-  * policy on Conda (package) contributions (Mikael)
-    - e.g. https://github.com/easybuilders/easybuild-easyconfigs/pull/9778
-  * OpenMPI/UCX/PMIx presentation on Wed June 24th (5pm CEST)
+* Wed June 10th 2020 **(8am UTC/10am CEST)**
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed June 10th 2020 (8am UTC/10am CEST)
 * Wed June 24th 2020 (3pm UTC/5pm CEST)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20200527]]
  * [[Conference call notes 20200513]]
  * [[Conference call notes 20200429]]
  * [[Conference call notes 20200415]]
