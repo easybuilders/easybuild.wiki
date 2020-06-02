@@ -10,7 +10,7 @@
     * _everything else_: Åke (*proposal*)
   * June 8-12
     * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Sam (*proposal*)
+    * _everything else_: Ward (*proposal*)
   * June 15-19
     * _easyconfigs_: Mikael (*proposal*)
     * _everything else_: Miguel (*proposal*)
