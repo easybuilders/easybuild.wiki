@@ -6,10 +6,10 @@
 
 * June'20
   * June 1-5
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Åke (*proposal*)
   * June 8-12
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Miguel (*proposal*)
     * _everything else_: Sam (*proposal*)
   * June 15-19
     * _easyconfigs_: Mikael (*proposal*)
