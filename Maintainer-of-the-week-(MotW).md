@@ -19,7 +19,7 @@
     * _everything else_: Alan (*OK*)
   * June 29 - July 3
     * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
 
 
 ## Goals
