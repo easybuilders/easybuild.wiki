@@ -5,9 +5,6 @@
 ## Planning
 
 * June'20
-  * June 1-5
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Åke (*OK*)
   * June 8-12
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Ward (*proposal*)
@@ -307,3 +304,7 @@ Most recently updated issues/PRs:
   * May 25-29
     * _easyconfigs_: Mikael (*proposal*)
     * _everything else_: Bart (*proposal*)
+* June'20
+  * June 1-5
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Åke (*OK*)
