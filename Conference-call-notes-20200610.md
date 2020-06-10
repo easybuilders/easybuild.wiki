@@ -84,7 +84,10 @@ Alphabetical list of attendees (XXX):
   * using Docker: `docker run -ti --rm easybuilders/tutorial:isc20-haswell`
   * using Singularity: `singularity run --cleanenv --home /tmp/$USER/isc20 docker://easybuilders/tutorial:isc20-haswell`
 * **registration via https://webappsx.ugent.be/eventManager/events/ebtutorial**
-
+* which platform?
+  * Zoom in webinar?
+  * Zoom supports streaming to YouTube (20sec delay)
+    * Alan could get delay down to ~3s by streaming via OBS
 
 ### OpenMPI/UCX/PMIx presentation
 
