@@ -41,6 +41,10 @@ Alphabetical list of attendees (XXX):
       * support for using `self.cfg.update` for dict-valued easyconfig parameters ([#3356](https://github.com/easybuilders/easybuild-framework/pull/3356))
     * easyblocks
       * custom easyblock for installing XALT ([PR #1942](https://github.com/easybuilders/easybuild-easyblocks/pull/1942))
+        * Victor: impossible to upgrade XALT in place with this approach (`--with-siteControlledPrefix=yes`)
+        * which you really want to do to ensure binaries that hardcode location to XALT get bug fixes + enhancements
+        * see also https://github.com/eth-cscs/production/blob/master/easybuild/easyblocks/xalt.py
+        * please open an issue for this, tag Scott + Robert in it
       * bug fix + enhancement for Trilinos easyblock ([PR #2071](https://github.com/easybuilders/easybuild-easyblocks/pull/2071))
       * fix for `PythonBundle` when using system Python ([PR #2075](https://github.com/easybuilders/easybuild-easyblocks/pull/2075))
     * easyconfigs
