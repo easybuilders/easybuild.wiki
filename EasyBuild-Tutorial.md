@@ -1,3 +1,6 @@
+<p align="center">
+  <img width="40%" src="https://easybuild.readthedocs.io/en/latest/_static/easybuild_logo_alpha.png">
+</p>
 
 | Date & Time  | Tuesday June 23rd 2020, 1pm-6pm CEST (11am-4pm UTC)  |
 |---|---|
@@ -31,3 +34,11 @@ Attending the online tutorial is free, but registration is required for practica
 Additional information on how to actively participate to the tutorial will be provided to registered attendees.
 
 If you have any questions, please contact kenneth.hoste@ugent.be
+
+<p align="center">
+  <img width="10%" src="https://www.ugent.be/++theme++ugent/static/images/logo_ugent_nl.svg">
+  &nbsp;<img width="13%" src="https://www.e-cam2020.eu/wp-content/uploads/2016/05/ecam-big.png">
+  &nbsp;<img width="10%" src="https://www.computecanada.ca/wp-content/uploads/2015/04/BILINGUAL-CC-WEB-LOGO.png">
+  &nbsp;<img width="10%" src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg">
+  &nbsp;<img width="8%" src="https://upload.wikimedia.org/wikipedia/en/a/ae/Ume%C3%A5_University_Logo.svg">
+</p>
