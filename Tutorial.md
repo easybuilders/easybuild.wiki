@@ -26,7 +26,7 @@ Topics include:
 * high-level comparison with other tools
 * how to get help
 
-We plan to record the full session and make it available through the EasyBuild YouTube channel (https://www.youtube.com/c/easybuilders).
+We plan to record the full session and make it available through the [EasyBuild YouTube channel](https://www.youtube.com/c/easybuilders).
 
 Attending the online tutorial is free, but registration is required for practical purposes.
 
