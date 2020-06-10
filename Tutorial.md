@@ -1,1 +1,1 @@
-tutorial info goes here
+* **registration is required: https://webappsx.ugent.be/eventManager/events/ebtutorial**
