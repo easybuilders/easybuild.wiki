@@ -85,4 +85,4 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Terje: Are the Intel compiler licenses becoming very expensive for people?
