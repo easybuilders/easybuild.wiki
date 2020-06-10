@@ -1,0 +1,1 @@
+* [Open MPI](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-I:-Open-MPI) *(June 24th 2020)*
