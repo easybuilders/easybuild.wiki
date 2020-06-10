@@ -60,6 +60,8 @@ The pages that are still available here are either not considered to be part of 
 * June 2013 @ [ISC'13](http://www.isc-events.com/isc13/): BoF session: _Best Practices in Building & Installing Scientific Software_ ([slides (PDF)](http://easybuilders.github.io/easybuild/files/easybuild_BoF_ISC13_20130619.pdf), EasyBuild v1.5.0)
 * October 2013 @ [[4th EasyBuild hackathon]]: _Introduction to EasyBuild_, by Kenneth Hoste ([slides (PDF)](http://easybuilders.github.io/easybuild/files/EasyBuild_introduction_hackathon-Cyprus-Oct13.pdf), EasyBuild v1.8.2)
 * November 2013 @ [[SC13 BoF session]]: _EasyBuild lightning talk_, by Andy Georges ([slides (PDF)](http://easybuilders.github.io/easybuild/files/SC13_BoF_EasyBuild.pdf), EasyBuild v1.9.0)
+* [EasyBuild Tech Talks](https://github.com/easybuilders/easybuild/wiki/EasyBuild-Tech-Talks)
+
 
 ## Videos
 
