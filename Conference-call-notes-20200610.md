@@ -4,25 +4,13 @@ Notes on the **149th** EasyBuild conference call, Wednesday June 10 2020 (08:00 
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (5):
 
 * Simon Branford (University of Birmingham, UK)
 * Victor Holanda Rusu (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-
-
-* Fotis Georgatos (SDSC, Switzerland)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Terje Kvernes (University of Oslo, Norway)
 * Alan O'Cais (JSC, Germany)
-
-* Bart Oldeman (ComputeCanada)
-
-* Åke Sandgren (Umeå University, Sweden)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Alexandre Strube (JSC, Germany)
-* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
@@ -91,9 +79,19 @@ Alphabetical list of attendees (XXX):
 
 ### OpenMPI/UCX/PMIx presentation
 
-* Wed June 24th 2020 at 5pm CEST (replaces next EasyBuild conf call)
+* Wed June 24th 2020 at 5pm CEST
 * see [EasyBuild Tech Talks I: Open MPI](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-I:-Open-MPI) for more information
+* re-schedule next conf call at 3pm CEST June 24th?
 
 ### Q&A
 
 * Terje: Are the Intel compiler licenses becoming very expensive for people?
+  * Mikael: paying similar price as before currently for 3y?
+  * Simon: want to check, but info is in the office :-/
+  * mostly paying for Intel Fortran + Intel MPI (worth it?)
+  * Fortran compiler will be included in next Clang
+  * we need to re-evaluate the Intel oneAPI beta releases?
+* would be interesting to leverage ReFrame for performance tests
+  * and make it part of of uploaded test reports in easyconfig PRs
+  * Victor: CSCS is working on regression suite using ReFrame + EasyBuild
+  * major improvement in ReFrame 3.0 is making it easier to use other people's tests
