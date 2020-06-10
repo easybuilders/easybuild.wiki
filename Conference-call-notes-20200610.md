@@ -64,6 +64,7 @@ Alphabetical list of attendees (XXX):
   * easyconfigs
     * avoid excessive parallelism during PyTorch installation ([PR #10772](https://github.com/easybuilders/easybuild-easyconfigs/pull/10772))
     * FEniCS with `foss/2019b` ([PR #10719](https://github.com/easybuilders/easybuild-easyconfigs/pull/10719))
+    * CP2K 7.1 ([PR #10714](https://github.com/easybuilders/easybuild-easyconfigs/pull/10714))
 * we should also clean up the `2020a` branch, and get it completely collapsed into `develop`
   * something for MotW to look into?
   * see also [issue #10753](https://github.com/easybuilders/easybuild-easyconfigs/issues/10753)
