@@ -6,16 +6,19 @@ Notes on the **149th** EasyBuild conference call, Wednesday June 10 2020 (08:00 
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
 * Simon Branford (University of Birmingham, UK)
+* Victor Holanda Rusu (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+
+
 * Fotis Georgatos (SDSC, Switzerland)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
 * Alan O'Cais (JSC, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
+
 * Bart Oldeman (ComputeCanada)
-* Victor Holanda Rusu (CSCS, Switzerland)
+
 * Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Alexandre Strube (JSC, Germany)
