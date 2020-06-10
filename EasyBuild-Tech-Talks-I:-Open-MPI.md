@@ -6,7 +6,7 @@
 * *topics*:
   * building Open MPI
   * run-time and MPI components
-    * incl. integration with libraries like UCX, PMIx, libfabric, CUDA, ...
+    * incl. integration with libraries like UCX, PMIx, PRRTE, libfabric, CUDA + Slurm
   * configuration and debugging tips
   * outlook to Open MPI v5.0
 * notes:
