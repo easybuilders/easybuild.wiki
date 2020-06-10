@@ -6,7 +6,7 @@
 * general topics to be covered:
   * building Open MPI
   * decoding the run-time environment and MPI layer components and dependencies
-    * including integration with libraries such as Libfabric, UCX, PMIx, PRRTE, CUDA and run-time environments such as SLURM and PBS
+    * including integration with libraries such as Libfabric, UCX, PMIx, CUDA and run-time environments such as PRRTE, SLURM, and PBS
   * configuration and debugging tips
   * outlook to Open MPI v5.0
 * notes:
