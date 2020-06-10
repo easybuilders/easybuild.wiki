@@ -1,5 +1,3 @@
-# EasyBuild tech talks I: Open MPI
-
 * *talk title*: **The ABCs of Open MPI**
 * *speakers*: Jeff Squyres (Cisco, Open MPI) and Ralph Castain (Intel, Open MPI, PMIx)
 * *date & time*: Wed June 24th 2020 at 5pm CEST (3pm UTC)
