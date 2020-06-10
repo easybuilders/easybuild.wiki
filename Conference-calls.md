@@ -24,6 +24,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 * Wed June 24th 2020 (**1pm UTC/3pm CEST**?)
   * evaluate EasyBuild tutorial
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
