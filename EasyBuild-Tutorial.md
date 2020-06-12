@@ -14,18 +14,64 @@ We did not want to let this opportunity go to waste however...
 
 If you are interested in learning more about the basics of EasyBuild, and if you are not afraid to make your hands dirty by following with the hands-on exercises, please join us!
 
-Topics include:
+### Agenda
 
-* installing and configuring EasyBuild
-* basic usage of the `eb` command & troubleshooting
-* hierarchical module naming schemes
-* adding support for additional software by writing easyconfig files
-* how EasyBuild is leveraged at the Jülich Supercomputing Centre and at Compute Canada
-* contributing to EasyBuild
-* high-level comparison with other tools
-* how to get help
+*(tentative, subject to changes)*
+
+* `[13:00 - 13:10]` Welcome & practical info
+* `[13:10 - 13:30]` General introduction to EasyBuild
+* `[13:30 - 13:50]` Installation and configuration of EasyBuild **(hands-on)**
+* `[13:50 - 14:30]` Basic usage of EasyBuild + installing software **(hands-on)**
+* `[14:30 - 14:50]` Troubleshooting **(hands-on)**
+* `[14:50 - 15:10]` Hierarchical module naming schemes
+* `[15:10 - 16:00]` Adding support for additional software **(hands-on)**
+* `[16:00 - 16:15]` EasyBuild at the Jülich Supercomputing Centre
+* `[16:15 - 16:30]` EasyBuild at Compute Canada
+* `[16:30 - 16:45]` Contributing back to EasyBuild
+* `[16:45 - 17:00]` Comparison with other tools
+* `[17:00 - 17:15]` Getting help
+* `[17:15 - 18:00]` Q&A
+
+### Prerequisites
+
+It is sufficient to be familiar with working in a Linux shell environment (shell commands, environment variables, ...).
+
+**No prior knowledge about EasyBuild is required.**
+
+
+### Practical information
+
+We strongly recommend that you join the `#tutorial` channel in the [EasyBuild Slack](https://easybuild.slack.com), which will be used as a platform to ask questions before, during, and after the tutorial.
+
+To request an invitation to the EasyBuild Slack, please visit https://easybuild-slack.herokuapp.com .
+
+#### Hands-on
+
+Attendees are encouraged to follow along hands-on with the examples that will be covered throughout the tutorial.
+
+A **prepared container image** will be provided for the hands-on parts of the tutorial (Docker & Singularity supported).
+
+Access to a **prepared environment in AWS** will be provided for registered attendees.
+
+If you prefer to run the container image outside of AWS, it is sufficient to have a system with a processor that supports AVX2 instructions (any Intel processor newer than Intel Haswell should be fine).
+
+*Can I use my own system for the hands-on?*
+
+You can, provided that you make the necessary preparations:
+
+* a recent Linux distribution is required (CentOS 7 or RHEL 7 is recommended);
+* make sure the Lmod modules tool is already installed (check with "`module --version`");
+* make sure Python 2.7 or Python 3.5+ is installed
+* make sure the latest version of EasyBuild is installed (see [here](https://easybuild.readthedocs.io/en/latest/Installation.html) for more information)
+* make sure the `SciPy-bundle-2020.03-foss-2020a-Python-3.8.2.eb` and `HDF5-1.10.6-gompi-2020a.eb` easyconfig files and all the required dependencies are installed (exact installation prefix is irrelevant)
+
+
+
+### Recordings
 
 We plan to record the full session and make it available through the [EasyBuild YouTube channel](https://www.youtube.com/c/easybuilders).
+
+### Registration
 
 Attending the online tutorial is free, but registration is required for practical purposes.
 
@@ -33,7 +79,11 @@ Attending the online tutorial is free, but registration is required for practica
 
 Additional information on how to actively participate to the tutorial will be provided to registered attendees.
 
-If you have any questions, please contact kenneth.hoste@ugent.be
+### Questions
+
+In case of questions, please contact [kenneth.hoste@ugent.be](mailto:kenneth.hoste@ugent.be) (please use "EasyBuild tutorial" as subject).
+
+---
 
 <p align="center">
   <img width="10%" src="https://www.ugent.be/++theme++ugent/static/images/logo_ugent_nl.svg">
