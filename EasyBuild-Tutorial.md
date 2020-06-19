@@ -2,7 +2,7 @@
   <img width="40%" src="https://easybuild.readthedocs.io/en/latest/_static/easybuild_logo_alpha.png">
 </p>
 
-| Date & Time  | Tuesday June 23rd 2020, 1pm-6pm CEST (11am-4pm UTC)  |
+| Date & Time  | Tuesday June 23rd 2020, 11am-4pm UTC (1pm-6pm CEST)  |
 |---|---|
 |  Venue | Online  |
 | Cost | Attendance is free, but registering before Mon June 22nd at 2pm CEST is required for practical purposes. |
