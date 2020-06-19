@@ -8,7 +8,7 @@
 | Cost | Attendance is free, but registering before Mon June 22nd at 2pm CEST is required for practical purposes. |
 | Registration  | **Please register via https://webappsx.ugent.be/eventManager/events/ebtutorial** |
 | Intended audience | Anyone who is interested in learning more about the basics of EasyBuild. |
-| Organisers  | <ul><li> Kenneth Hoste ([HPC-UGent](https://www.ugent.be/hpc/en)) </li><li> Alan O'Cais ([Jülich Supercomputing Centre](https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html)) </li><li> Maxime Boissonneault ([Compute Canada](https://www.computecanada.ca)) </li><li> Christian Kniep ([AWS](https://aws.amazon.com)) </li><li> Åke Sandgren ([Umeå University](http://www.umu.se/english)) </li></ul>|
+| Organisers  | <ul><li> Kenneth Hoste ([HPC-UGent](https://www.ugent.be/hpc/en)) </li><li> Alan O'Cais ([Jülich Supercomputing Centre](https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html)) </li><li> Maxime Boissonneault ([Compute Canada](https://www.computecanada.ca)) </li><li> Christian Kniep ([AWS](https://aws.amazon.com)) </li><li> Åke Sandgren ([Umeå University](http://www.umu.se/english)) </li><li> Markus Geimer ([Jülich Supercomputing Centre](https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html)) </li></ul>|
 
 The tutorial will cover what we outlined in the tutorial proposal we made for [ISC'20](https://www.isc-hpc.com).
 Our proposal got accepted but since ISC'20 has been transformed into an online conference without tutorials, the tutorial has been postponed until ISC'21.
