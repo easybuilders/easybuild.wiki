@@ -21,16 +21,18 @@ If you are interested in learning more about the basics of EasyBuild, and if you
 *(tentative, subject to changes)*
 
 * `[13:00 - 13:10]` Welcome & practical info
-* `[13:10 - 13:30]` General introduction to EasyBuild
-* `[13:30 - 13:50]` Installation and configuration of EasyBuild **(hands-on)**
+* `[13:10 - 13:25]` General introduction to EasyBuild
+* `[13:25 - 13:50]` Installation and configuration of EasyBuild **(hands-on)**
 * `[13:50 - 14:30]` Basic usage of EasyBuild + installing software **(hands-on)**
-* `[14:30 - 14:50]` Troubleshooting **(hands-on)**
-* `[14:50 - 15:10]` Hierarchical module naming schemes
-* `[15:10 - 16:00]` Adding support for additional software **(hands-on)**
-* `[16:00 - 16:15]` EasyBuild at the Jülich Supercomputing Centre
-* `[16:15 - 16:30]` EasyBuild at Compute Canada
-* `[16:30 - 16:45]` Contributing back to EasyBuild
-* `[16:45 - 17:00]` Comparison with other tools
+* `[14:30 - 14:40]` *(break)*
+* `[14:40 - 15:00]` Troubleshooting **(hands-on)**
+* `[15:00 - 15:20]` Hierarchical module naming schemes
+* `[15:20 - 16:00]` Adding support for additional software **(hands-on)**
+* `[16:00 - 16:10]` *(break)*
+* `[16:10 - 16:25]` EasyBuild at the Jülich Supercomputing Centre
+* `[16:25 - 16:40]` EasyBuild at Compute Canada
+* `[16:40 - 16:50]` Contributing back to EasyBuild
+* `[16:50 - 17:00]` Comparison with other tools
 * `[17:00 - 17:15]` Getting help
 * `[17:15 - 18:00]` Q&A
 
