@@ -12,6 +12,7 @@
 | Presentation | *(link coming soon)* |
 | Tutorial | *(link coming soon)* |
 | YouTube live stream | *(link coming soon)* |
+| **Questions?** | Post them in the `#tutorial` channel in the [EasyBuild Slack](https://easybuild.slack.com). <br/>Join via [https://easybuild-slack.herokuapp.com](https://easybuild-slack.herokuapp.com/). |
 
 The tutorial will cover what we outlined in the tutorial proposal we made for [ISC'20](https://www.isc-hpc.com).
 Our proposal got accepted but since ISC'20 has been transformed into an online conference without tutorials, the tutorial has been postponed until ISC'21.
