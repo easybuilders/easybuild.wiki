@@ -9,9 +9,9 @@
 | Registration  | **Please register via https://webappsx.ugent.be/eventManager/events/ebtutorial** |
 | Intended audience | Anyone who is interested in learning more about the basics of EasyBuild. |
 | Organisers  | <ul><li> Kenneth Hoste ([HPC-UGent](https://www.ugent.be/hpc/en)) </li><li> Alan O'Cais ([Jülich Supercomputing Centre](https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html)) </li><li> Maxime Boissonneault ([Compute Canada](https://www.computecanada.ca)) </li><li> Christian Kniep ([AWS](https://aws.amazon.com)) </li><li> Åke Sandgren ([Umeå University](http://www.umu.se/english)) </li><li> Markus Geimer ([Jülich Supercomputing Centre](https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html)) </li></ul>|
-| Presentation | *(link coming soon)* |
-| Tutorial | *(link coming soon)* |
-| YouTube live stream | *(link coming soon)* |
+| Tutorial site | https://easybuilders.github.io/easybuild-tutorial |
+| YouTube live stream | https://youtu.be/X69ACO1fLIg |
+| Presentation | https://github.com/easybuilders/easybuild-tutorial/raw/master/docs/files/easybuild_tutorial_slides_isc20.pdf |
 | **Questions?** | Post them in the `#tutorial` channel in the [EasyBuild Slack](https://easybuild.slack.com). <br/>Join via [https://easybuild-slack.herokuapp.com](https://easybuild-slack.herokuapp.com/). |
 
 The tutorial will cover what we outlined in the tutorial proposal we made for [ISC'20](https://www.isc-hpc.com).
