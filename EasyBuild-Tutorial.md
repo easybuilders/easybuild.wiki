@@ -2,7 +2,7 @@
   <img width="40%" src="https://easybuild.readthedocs.io/en/latest/_static/easybuild_logo_alpha.png">
 </p>
 
-| Date & Time  | Tuesday June 23rd 2020, 11am-4pm UTC (1pm-6pm CEST)  |
+| Date & Time  | [Tuesday June 23rd 2020, 11am-4pm UTC (1pm-6pm CEST)](https://www.worldtimebuddy.com/?qm=1&lid=100,12,5,20&h=12&date=2020-6-23&sln=13-18)  |
 |---|---|
 |  Venue | Online  |
 | Cost | Attendance is free, but registering before Mon June 22nd at 2pm CEST is required for practical purposes. |
@@ -24,7 +24,7 @@ If you are interested in learning more about the basics of EasyBuild, and if you
 
 *(tentative, subject to changes)*
 
-**(times are in UTC)**
+**[(times are in UTC)](https://www.worldtimebuddy.com/?qm=1&lid=100,12,5,20&h=12&date=2020-6-23&sln=13-18)**
 
 * `[11:00 - 11:10]` Welcome & practical info
 * `[11:10 - 11:25]` General introduction to EasyBuild
