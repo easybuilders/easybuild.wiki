@@ -12,7 +12,7 @@
 | Tutorial site | https://easybuilders.github.io/easybuild-tutorial |
 | YouTube live stream | https://youtu.be/X69ACO1fLIg |
 | Presentation | https://github.com/easybuilders/easybuild-tutorial/raw/master/docs/files/easybuild_tutorial_slides_isc20.pdf |
-| **Questions?** | Post them in the `#tutorial` channel in the [EasyBuild Slack](https://easybuild.slack.com). <br/>Join via [https://easybuild-slack.herokuapp.com](https://easybuild-slack.herokuapp.com/). |
+| **Questions?** | Post them in the [`#tutorial` channel in the EasyBuild Slack](https://easybuild.slack.com/archives/C014UFG2R43). <br/>Join via [https://easybuild-slack.herokuapp.com](https://easybuild-slack.herokuapp.com/). |
 
 The tutorial will cover what we outlined in the tutorial proposal we made for [ISC'20](https://www.isc-hpc.com).
 Our proposal got accepted but since ISC'20 has been transformed into an online conference without tutorials, the tutorial has been postponed until ISC'21.
