@@ -38,7 +38,7 @@ If you are interested in learning more about the basics of EasyBuild, and if you
 * `[14:10 - 14:25]` EasyBuild at the Jülich Supercomputing Centre
 * `[14:25 - 14:40]` EasyBuild at Compute Canada
 * `[14:40 - 14:55]` Contributing back to EasyBuild
-* `[15:55 - 15:10]` Comparison with other tools
+* `[14:55 - 15:10]` Comparison with other tools
 * `[15:10 - 15:15]` Getting help
 * `[16:15 - 16:00]` Q&A
 
