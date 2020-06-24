@@ -3,7 +3,7 @@
 * *date & time*:
   * **Due to the amount of content to be covered, this talk has been split across two sessions.**
   * *part I*: [Wed June 24th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-6-24&sln=17-18)
-    * **slides (available soon!)** - **recording (available soon!)**
+    * **[slides](https://easybuilders.github.io/easybuild/files/easybuild-tech-talks/easybuild_tech_talks_01_OpenMPI_part1_20200623.pdf)** - **recording (available soon!)**
   * *part II*: [Wed July 8th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-7-08&sln=17-18)
     * online via [WebEx](https://www.webex.com/): https://cisco.webex.com/cisco/onstage/g.php?MTID=edfb7a10cb74b00619686f2583e7fb4cf
 * general topics to be covered:
