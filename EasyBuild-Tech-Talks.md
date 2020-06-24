@@ -1,1 +1,1 @@
-* [Open MPI](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-I:-Open-MPI) *(June 24th 2020)*
+* [Open MPI](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-I:-Open-MPI) *(Wed June 24th 2020 + Wed July 8th 2020)*
