@@ -22,16 +22,15 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed June 24th 2020 (**1pm UTC/3pm CEST**)
+* * Wed July 8th 2020 (**8am UTC/10am CEST**)
   * recent developments (merged PRs)
-  * quick evaluation of yesterday's online EasyBuild tutorial
+  * *(TBD)*
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed July 8th 2020 (8am UTC/10am CEST)
 * Wed July 22nd 2020 (3pm UTC/5pm CEST)
 * Wed Aug 5th 2020 (8am UTC/10am CEST)
 * Wed Aug 19th 2020 (3pm UTC/5pm CEST)
@@ -40,6 +39,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20200624]]
  * [[Conference call notes 20200610]]
  * [[Conference call notes 20200527]]
  * [[Conference call notes 20200513]]
