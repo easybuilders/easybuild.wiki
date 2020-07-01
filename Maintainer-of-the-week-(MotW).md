@@ -23,7 +23,7 @@
     * _everything else_: Alan (*proposal*)
 * August'20
   * Aug 3-7
-    * _easyconfigs_: ??? (*proposal*)
+    * _easyconfigs_: Caspar (*proposal*)
     * _everything else_: Alex (*proposal*)
   * Aug 10-14
     * _easyconfigs_: Sam (*proposal*)
