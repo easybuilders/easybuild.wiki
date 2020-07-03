@@ -2,10 +2,12 @@
 * *speakers*: Jeff Squyres (Cisco, Open MPI) and Ralph Castain (Intel, Open MPI, PMIx)
 * *date & time*:
   * **Due to the amount of content to be covered, this talk has been split across two sessions.**
-  * *part I*: [Wed June 24th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-6-24&sln=17-18)
+  * *part 1*: [Wed June 24th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-6-24&sln=17-18.5)
     * **[slides](https://easybuilders.github.io/easybuild/files/easybuild-tech-talks/easybuild_tech_talks_01_OpenMPI_part1_20200623.pdf)** - **[recording](https://www.youtube.com/watch?v=WpVbcYnFJmQ)**
-  * *part II*: [Wed July 8th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-7-08&sln=17-18)
+  * *part 2*: [Wed July 8th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-7-08&sln=17-18.5)
     * online via [WebEx](https://www.webex.com/): https://cisco.webex.com/cisco/onstage/g.php?MTID=edfb7a10cb74b00619686f2583e7fb4cf
+  * *part 3*: [Wed Aug 8th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-8-05&sln=17-18.5)
+    * online via [WebEx](https://www.webex.com/): https://cisco.webex.com/cisco/onstage/g.php?MTID=ee738a7a09c05a37d2c0041fcec4bf587
 * general topics to be covered:
   * building Open MPI
   * decoding the run-time environment and MPI layer components and dependencies
