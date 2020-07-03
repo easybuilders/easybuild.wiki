@@ -14,13 +14,13 @@
     * _everything else_: Ward (*OK*)
   * July 13-17
     * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * July 20-24
     * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Mikael (*proposal*)
+    * _everything else_: Mikael (*OK*)
   * July 27-31
     * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*OK*)
 * August'20
   * Aug 3-7
     * _easyconfigs_: Caspar (*OK*)
@@ -30,13 +30,13 @@
     * _everything else_: Miguel (*OK*)
   * Aug 17-21
     * _easyconfigs_: Lars (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Aug 24-28
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Åke (*OK*)
   * Aug 31 - Sept 4
     * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*OK*)
 
 
 ## Goals
