@@ -4,10 +4,6 @@
 
 ## Planning
 
-* June'20
-  * June 29 - July 3
-    * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Bart (*OK*)
 * July'20
   * July 6-10
     * _easyconfigs_: Adam (*OK*)
@@ -338,3 +334,6 @@ Most recently updated issues/PRs:
   * June 22-26
     * _easyconfigs_: Sam (*done*)
     * _everything else_: Alan (*done*)
+  * June 29 - July 3
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Bart (*OK*)
