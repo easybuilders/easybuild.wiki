@@ -101,7 +101,7 @@
   * merge develop into master
   * bump version in setup.py
   * publish release on PyPI repository
-  * open PR to master
+  * open PR to master (check that the version bump commit is there)
   * merge PR to master 
   * create release tags & push to GitHub
 
