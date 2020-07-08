@@ -23,7 +23,6 @@ Alphabetical list of attendees (XXX):
 
 * update on EasyBuild v4.2.2 release
 * 2020b update of common toolchains
-* 
 * Q&A
 
 ### Update on EasyBuild v4.2.2 release
@@ -41,10 +40,12 @@ Alphabetical list of attendees (XXX):
     * easyblocks
       * see https://github.com/easybuilders/easybuild-easyblocks/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed+milestone%3A4.2.2
     * easyconfigs
+      * stop relying on Mercurial repositories in Bitbucket (see [issue #10868](https://github.com/easybuilders/easybuild-easyconfigs/issues/10868))
+      * cleanup of `2020a` branch: not finished yet, but made some progress
+        * see [issue #10753](https://github.com/easybuilders/easybuild-easyconfigs/issues/10753)
       * see https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed+milestone%3A4.2.2
 
-* cleanup of `2020a` branch: not finished yet, but made some progress
-  * see [issue #10753](https://github.com/easybuilders/easybuild-easyconfigs/issues/10753)
+
 
 ### 2020b update of common toolchains
 
