@@ -4,26 +4,15 @@ Notes on the **151st** EasyBuild conference call, Wednesday July 8th 2020 (08:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
+Alphabetical list of attendees (7):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Jörg
-* Simon
-* Alexandre
-* Adam
-* Leo Rojas
-* Mikael
-
-* Terry Arter (Kings College London, UK)
+* Jörg Saßmannshausen (King's College London, UK)
 * Simon Branford (Univ. of Birmingham, UK)
-* Miguel Dias Costa (Univ. of Singapore)
-* Alex Domingo (VUB, Belgium)
-* Fotis Georgatos (SDSC, Switzerland)
+* Alexandre Strube (JSC, Germany)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Åke Sandgren (Umeå University, Sweden)
-* Lars Viklund (Umeå University, Sweden)
+* Leo Rojas (University of Sussex, UK)
 
 #### Agenda
 
