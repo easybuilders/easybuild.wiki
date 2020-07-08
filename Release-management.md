@@ -92,6 +92,10 @@
     twine upload dist/easybuild-framework-4.1.0.tar.gz
     ```
 
+* open PR for easyconfig file for latest EasyBuild release (required for `eb --install-latest-eb-release`)
+  * re-test `eb --install-latest-eb-release` after it gets merged
+  * this can be done before publishing release for `easybuild` repo
+
 * in `easybuild` repo (**only after previous step was completed for all 3 repos**):
 
   * merge develop into master
@@ -100,10 +104,6 @@
   * open PR to master
   * merge PR to master 
   * create release tags & push to GitHub
-
-* open PR for easyconfig file for latest EasyBuild release (required for `eb --install-latest-eb-release`)
-  * re-test `eb --install-latest-eb-release` after it gets merged
-  * this can be done before publishing release for `easybuild` repo
 
 * re-test bootstrap script
   ```
