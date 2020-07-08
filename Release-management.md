@@ -59,6 +59,8 @@
     * preview in readthedocs.io
   * auto-update docs (make sure `eb` is using the release branch in all repos)
 
+(to minimize time waiting for tests, once the release notes PR for each repo is merged, the PR to master for that repo in the next step can be opened)
+
 ## Release process
 
 * for repo in `easybuild-framework` `easybuild-easyblocks` `easybuild-easyconfigs` (**in this order**)
