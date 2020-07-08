@@ -88,8 +88,7 @@
 
   * publish release on PyPI **from master branch in clean checkout of repository**, for example:
     ```
-    git status | grep "working tree clean"
-    python setup.py sdist
+    ./easybuild/scripts/create_source_tarball.sh easybuild-framework 4.1.0
     twine upload dist/easybuild-framework-4.1.0.tar.gz
     ```
 
