@@ -8,6 +8,12 @@ Alphabetical list of attendees (XXX):
 
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Jörg
+* Simon
+* Alexandre
+* Adam
+* Leo Rojas
+* Mikael
 
 * Terry Arter (Kings College London, UK)
 * Simon Branford (Univ. of Birmingham, UK)
@@ -45,12 +51,32 @@ Alphabetical list of attendees (XXX):
         * see [issue #10753](https://github.com/easybuilders/easybuild-easyconfigs/issues/10753)
       * see https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+sort%3Aupdated-desc+is%3Aclosed+milestone%3A4.2.2
 
-
-
 ### 2020b update of common toolchains
 
 * we should start looking into this...
+* GCC 10.1 (wait for 10.2)
+* OpenMPI 4.1.0 (RC)
+* no updates for Intel yet?
 
 ### Q&A
 
-* 
+* Jörg: ICE with GCC 9.3.0 when compiling Salmon (see https://github.com/easybuilders/easybuild-easyconfigs/pull/10631)
+  * also hitting this with manual `make` build
+  * doesn't seem to be a memory issue
+  * check if others can reproduce it
+  * issue seems to be with LTO, try to disable that?
+    * requires patching
+  * could also try lower optimization level (`-O1`)
+* Adam: we should discuss creating a `CUDAcore` + `CUDA` (similar to `GCCcore` + `GCC`)
+  * see https://github.com/easybuilders/easybuild-easyconfigs/pull/10935
+  * main motivation is avoiding multiple installations of CUDA like we have now
+* Mikael: "dropping" last version part of CUDA version, good idea?
+  * see https://github.com/easybuilders/easybuild-easyconfigs/pull/10935 (starting point for `fosscuda/2020a`)
+  * do we really want to do in-place updates of CUDA?
+  * CUDAcore 11.0 wrapper should be at Core level
+     * may get us in trouble later (fosscuda/2020b)
+  * do we trust NVIDIA to follow semantic versioning so in-place updates are safe?
+  * Jörg: providing this flexibility clashes with reproducibility...
+   * could still swap back to previous CUDA 11.0.x versions if needed
+* Alexandre: similar discussion for NCCL version in TensorFlow
+  * see https://github.com/easybuilders/easybuild-easyblocks/pull/2085
