@@ -7,7 +7,7 @@ Notes on the **151st** EasyBuild conference call, Wednesday July 8th 2020 (08:00
 Alphabetical list of attendees (7):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Jörg Saßmannshausen (King's College London, UK)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Simon Branford (Univ. of Birmingham, UK)
 * Alexandre Strube (JSC, Germany)
 * Adam Huffman (Big Data Institute, Oxford, UK)
