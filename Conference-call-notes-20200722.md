@@ -35,7 +35,8 @@ Alphabetical list of attendees (7):
 * Use external LLVM for Clang? Maybe.
 * Put it under GCCcore? Probably yes. 
 * Include Flang or rely on GCCcore's gfortran for any potential fortran codes.
-* Default to libstdc++ or libc++?
+* Default to libstdc++ or libc++? Maybe needs to stick to libstdc++ for compatibility
+* Conclusion: Open a PR and go from there.
 
 ### Q&A
 
