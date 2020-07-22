@@ -7,32 +7,24 @@ Notes on the **152nd** EasyBuild conference call, Wednesday July 22nd 2020 (15:0
 Alphabetical list of attendees (x):
 
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-
-TODO
-* Kenneth Hoste (HPC-UGent, Belgium)
+* Davide Vanzo (Microsoft)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Simon Branford (Univ. of Birmingham, UK)
-* Alexandre Strube (JSC, Germany)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Leo Rojas (University of Sussex, UK)
+* Markus Geimer (JSC)
+* Bart Oldeman (Compute Canada)
+* Maxime Boissonneault (Compute Canada)
+* Adam Huffman (Big Data Institute, University of Oxford)
 
 #### Agenda
 
-* 2020b update of common toolchains
 * CUDA 11
-* ParaView VTK rendering configuration
 * Clang toolchain
 * Q&A
 
-### 2020b update of common toolchains
-
-* we should start looking into this...
-* GCC 10.1 (wait for 10.2)
-* OpenMPI 4.1.0 (RC)
-* no updates for Intel yet?
-
 ### CUDA 11
 
+* The problem:
+  gcccuda would depend gcc and gcccorecuda which means that there is a UCX at GCCcore, and a CUDA-enabled UCX at gcccorecuda
+  Will it work with --minimal-toolchains?
 * Using CUDAcore + dummy CUDA to share installations
   - https://github.com/easybuilders/easybuild-easyconfigs/pull/10935
 * Introduction of gcccorecuda https://github.com/easybuilders/easybuild-framework/pull/3385
@@ -40,10 +32,13 @@ TODO
 ### Clang toolchain
 
 * Markus Geimer @geimer has started to work on this.
-* Use external LLVM for Clang?
-* Put it under GCCcore?
-* Include Flang or rely on GCCcore's gfortran for any potential 
+* Use external LLVM for Clang? Maybe.
+* Put it under GCCcore? Probably yes. 
+* Include Flang or rely on GCCcore's gfortran for any potential fortran codes.
+* Default to libstdc++ or libc++?
 
 ### Q&A
 
-* 
+* Has anyone looked into GCC with GPU offloading
+  - Maxime: Yes we have it at Compute Canada https://github.com/ComputeCanada/easybuild-easyconfigs/blob/computecanada-master/easybuild/easyconfigs/g/GCC/GCC-9.1.0-CUDAcore-10.1.243-offload.eb
+  - Any reason why we don't include this in GCCCuda? Probably because noone asked for it yet, but it seems tempting.
