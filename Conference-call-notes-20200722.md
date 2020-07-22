@@ -4,15 +4,15 @@ Notes on the **152nd** EasyBuild conference call, Wednesday July 22nd 2020 (15:0
 
 #### Attendees
 
-Alphabetical list of attendees (x):
+Alphabetical list of attendees (7):
 
-* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Adam Huffman (Big Data Institute, University of Oxford)
+* Bart Oldeman (Compute Canada)
 * Davide Vanzo (Microsoft)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Markus Geimer (JSC)
-* Bart Oldeman (Compute Canada)
 * Maxime Boissonneault (Compute Canada)
-* Adam Huffman (Big Data Institute, University of Oxford)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 
 #### Agenda
 
@@ -39,6 +39,6 @@ Alphabetical list of attendees (x):
 
 ### Q&A
 
-* Has anyone looked into GCC with GPU offloading
+* Markus Geimer: Has anyone looked into GCC with GPU offloading?
   - Maxime: Yes we have it at Compute Canada https://github.com/ComputeCanada/easybuild-easyconfigs/blob/computecanada-master/easybuild/easyconfigs/g/GCC/GCC-9.1.0-CUDAcore-10.1.243-offload.eb
   - Any reason why we don't include this in GCCCuda? Probably because noone asked for it yet, but it seems tempting.
