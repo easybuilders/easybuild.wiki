@@ -22,24 +22,20 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed July 22nd 2020 (3pm UTC/5pm CEST)
-  * ParaView
-  * CUDA 11 and CUDAcore
-  * Clang toolchain
-  * Q&A
+* Wed Aug 5th 2020 (8am UTC/10am CEST)
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Aug 5th 2020 (8am UTC/10am CEST)
 * Wed Aug 19th 2020 (3pm UTC/5pm CEST)
+* Wed Sep 2nd 2020 (8am UTC/10am CEST)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
- * [[Conference call notes 20200722]] (prel.)
+ * [[Conference call notes 20200722]]
  * [[Conference call notes 20200708]]
  * [[Conference call notes 20200624]]
  * [[Conference call notes 20200610]]
