@@ -31,7 +31,8 @@ Alphabetical list of attendees (7):
 
 ### Clang toolchain
 
-* Markus Geimer @geimer has started to work on this.
+* Markus Geimer @geimer has started to work on this:
+  https://github.com/easybuilders/easybuild/issues/640
 * Use external LLVM for Clang? Maybe.
 * Put it under GCCcore? Probably yes. 
 * Include Flang or rely on GCCcore's gfortran for any potential fortran codes.
