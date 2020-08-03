@@ -4,16 +4,6 @@
 
 ## Planning
 
-* July'20
-  * July 13-17
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Bart (*OK*)
-  * July 20-24
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Mikael (*OK*)
-  * July 27-31
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alan (*OK*)
 * August'20
   * Aug 3-7
     * _easyconfigs_: Caspar (*OK*)
@@ -338,3 +328,12 @@ Most recently updated issues/PRs:
   * July 6-10
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Ward (*OK*)
+  * July 13-17
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Bart (*OK*)
+  * July 20-24
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Mikael (*OK*)
+  * July 27-31
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Alan (*OK*)
