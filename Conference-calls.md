@@ -23,6 +23,11 @@ EasyBuild conference calls are planned **every other Wednesday**.
 #### Next EasyBuild conference call
 
 * Wed Aug 5th 2020 (8am UTC/10am CEST)
+* topics:
+  * recent developments for next EasyBuild release
+  * 2020b update for common toolchains
+  * compiler toolchain for AMD Rome systems
+  * Q&A
 
 #### Future EasyBuild conference calls
 
@@ -30,6 +35,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 * Wed Aug 19th 2020 (3pm UTC/5pm CEST)
 * Wed Sep 2nd 2020 (8am UTC/10am CEST)
+* Wed Sep 16th 2020 (3pm UTC/5pm CEST)
+* Wed Sep 30th 2020 (8am UTC/10am CEST)
 
 ### Notes
 
