@@ -95,7 +95,7 @@ Alphabetical list of attendees (6):
 * Jörg: how about support for ARM?
   * comes down to picking a good toolchain?
   * EB framework already has basic support for ARM
-  * see also "Building FOSS Software On ARM64 and ppc64le" talk from Open Source Summit (INSERT LINK HERE)
+  * see also "Building FOSS Software On ARM64 and ppc64le" talk from Open Source Summit (see https://ossna2020.sched.com/event/c3X9/building-foss-software-on-arm64-and-ppc64le-lance-albertson-osu-open-source-lab-peter-pouliot-ampere-computing)
   * software stack for ARM is challenging
     * Simon: depends a lot on how much software you need to support
   * link provided by Alan: https://gitlab.com/arm-hpc/packages/-/wikis/home#most-recently-modified-packages
