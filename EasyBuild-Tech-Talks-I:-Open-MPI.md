@@ -7,7 +7,7 @@
   * *part 2*: [Wed July 8th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-7-08&sln=17-18.5)
     * **[slides](https://easybuilders.github.io/easybuild/files/easybuild-tech-talks/easybuild_tech_talks_01_OpenMPI_part2_20200708.pdf)** - **[recording](https://www.youtube.com/watch?v=C4XfxUoSYQs)**
   * *part 3*: [Wed Aug 5th 2020 at 5pm CEST (3pm UTC)](https://www.worldtimebuddy.com/?qm=1&lid=12,2643743,5128581,5392171&h=12&date=2020-8-05&sln=17-18.5)
-    * **[slides]()** - *(recording coming soon)*
+    * **[slides](https://easybuilders.github.io/easybuild/files/easybuild-tech-talks/easybuild_tech_talks_01_OpenMPI_part3_20200805.pdf)** - **[recording](https://www.youtube.com/watch?v=U_xC6L1f3B8)**
 * general topics to be covered:
   * building Open MPI
   * decoding the run-time environment and MPI layer components and dependencies
