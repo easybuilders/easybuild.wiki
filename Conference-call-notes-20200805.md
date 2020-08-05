@@ -53,6 +53,8 @@ Alphabetical list of attendees (XXX):
       * escape backslashes in `quote_py_str()` ([PR #3386](https://github.com/easybuilders/easybuild-framework/pull/3386))
       * use one argument 'module swap' statements in Tcl modulefiles (required by Modules 4.2.3+) ([PR #3397](https://github.com/easybuilders/easybuild-framework/pull/3397))
       * `gcccudacore` toolchain ([PR #3385](https://github.com/easybuilders/easybuild-framework/pull/3385))
+        * Alan: discussion around this is not settled yet, warrants larger discussion around handling of accelerators
+          * maybe needs a separate call with maintainers to settle this
     * easyblocks
       * updates/fixes to Tinker easyblock ([PR #2102](https://github.com/easybuilders/easybuild-easyblocks/pull/2102))
       * add missing 'lib' symlink in tbb installation ([PR #2103](https://github.com/easybuilders/easybuild-easyblocks/pull/2103))
@@ -86,7 +88,24 @@ Alphabetical list of attendees (XXX):
   * Miguel: `export MKL_CBWR=COMPATIBLE` is also required with MKL >= 2019 to avoid failing tests with some software
   * defining `$MKL_DEBUG_CPU_TYPE` no longer works in `intel/2020a` (MKL uses only AVX, no AVX2)
 * Miguel has looked into AMD forks of BLIS and FFTW, little gain over standard OpenBLAS and FFTW in `foss`
+* Alan suggested using Clang-based compiler toolchains for AMD Rome
+  * big JSC system coming up with AMD Rome CPUs (JURECA update), already have JUSEPH which is AMD Rome based
 
 ### Q&A
 
-* 
+* Alan: PR for Mesa/OpenGL which dynamically determines which hardware to use
+  * internal for now, could check whether the discussion can be opened up to community
+  * maybe as a tech talk?
+* Jörg: how about support for ARM?
+  * comes down to picking a good toolchain?
+  * EB framework already has basic support for ARM
+  * see also "Building FOSS Software On ARM64 and ppc64le" talk from Open Source Summit (INSERT LINK HERE)
+  * software stack for ARM is challenging
+    * Simon: depends a lot on how much software you need to support
+  * link provided by Alan: https://gitlab.com/arm-hpc/packages/-/wikis/home#most-recently-modified-packages
+* Adam: updates on EESSI stack
+  * Kenneth: making progress towards pilot stack (OpenFOAM, TensorFlow, GROMACS), not there yet
+* Alan: problem with numpy with JSC toolchain with GCC+OpenBLAS
+  * clever stuff in numpy w.r.t. OpenMP runtime that's being picked by numpy (GCC vs Intel OpenMP runtime)
+  * can be fixed by setting an environment variable
+  * will open issue on this to have it on record in case it pops up in the future
