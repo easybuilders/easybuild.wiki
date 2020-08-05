@@ -85,6 +85,7 @@ Alphabetical list of attendees (6):
 * Miguel has looked into AMD forks of BLIS and FFTW, little gain over standard OpenBLAS and FFTW in `foss`
 * Alan suggested using Clang-based compiler toolchains for AMD Rome
   * big JSC system coming up with AMD Rome CPUs (JURECA update), already have JUSEPH which is AMD Rome based
+* link shared in EasyBuild Slack: https://developer.amd.com/wordpress/media/2020/04/Compiler%20Options%20Quick%20Ref%20Guide%20for%20AMD%20EPYC%207xx2%20Series%20Processors.pdf
 
 ### Q&A
 
