@@ -6,12 +6,15 @@ Notes on the **153rd** EasyBuild conference call, Wednesday August 5th 2020 (08:
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Simon Branford (Univ. of Birmingham, UK)
-* Alexandre Strube (JSC, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
+* Lev Lafayette
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+
+
+* Alexandre Strube (JSC, Germany)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Leo Rojas (University of Sussex, UK)
 
