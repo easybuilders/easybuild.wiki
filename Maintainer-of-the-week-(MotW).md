@@ -5,9 +5,6 @@
 ## Planning
 
 * August'20
-  * Aug 3-7
-    * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Alex (*OK*)
   * Aug 10-14
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Miguel (*OK*)
@@ -337,3 +334,8 @@ Most recently updated issues/PRs:
   * July 27-31
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*OK*)
+
+* August'20
+  * Aug 3-7
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Alex (*OK*)
