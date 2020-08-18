@@ -24,7 +24,12 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 * Wed Aug 19th 2020 (3pm UTC/5pm CEST)
 * topics:
-  * (TBD)
+  * recent developments + outlook to next release
+  * 2020b common toolchains
+  * `fosscuda/2020a` & `CUDAcore` discussion
+    * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/10935
+  * moving Boost/HDF5/netCDF to compiler-only toolchains, to avoid indirect dep on MPI for many software packages
+    * for example, `MariaDB` is installed with `gompi` toolchain just because it depends on `Boost`
   * Q&A
 
 #### Future EasyBuild conference calls
