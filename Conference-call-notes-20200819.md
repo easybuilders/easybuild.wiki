@@ -145,4 +145,4 @@ Alphabetical list of attendees (11):
 
 ### Q&A
 
-* 
+* *(none)*
