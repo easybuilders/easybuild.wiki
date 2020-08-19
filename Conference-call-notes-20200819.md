@@ -55,7 +55,12 @@ Alphabetical list of attendees (XXX):
       * handle `/opt` special case in CMakeMake easyblock... ([PR #2105](https://github.com/easybuilders/easybuild-easyblocks/pull/2105), [PR #2124](https://github.com/easybuilders/easybuild-easyblocks/pull/2124))
       * automatically add required -G Ninja when using CMakeNinja easyblock + add 'generator' custom easyconfig parameter for CMakeMake ([PR #2120](https://github.com/easybuilders/easybuild-easyblocks/pull/2120))
     * easyconfigs
+      * add missing Python extensions that make `pip check` fail (fallout from fixing bug in `PythonPackage`)
+        * [OpenPIV (PR #11096)](https://github.com/easybuilders/easybuild-easyconfigs/pull/11096), [scikit-learn(PR #11089)](https://github.com/easybuilders/easybuild-easyconfigs/pull/11089), [Seaborn (PR #11095)](https://github.com/easybuilders/easybuild-easyconfigs/pull/11095), [TEtranscripts (PR #11097)](https://github.com/easybuilders/easybuild-easyconfigs/pull/11097)
       * CP2K 7.1 ([PR #10714](https://github.com/easybuilders/easybuild-easyconfigs/pull/10714))
+      * Clang ([PR #10947](https://github.com/easybuilders/easybuild-easyconfigs/pull/10947))
+      * Libint 2.6.0 ([PR #11099](https://github.com/easybuilders/easybuild-easyconfigs/pull/11099))
+      * WRF 4.1.3 ([PR #11078](https://github.com/easybuilders/easybuild-easyconfigs/pull/11078))
 * to merge soon:
     * framework
       * nothing pressing?
