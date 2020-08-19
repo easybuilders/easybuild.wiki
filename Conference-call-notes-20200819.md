@@ -7,6 +7,14 @@ Notes on the **154th** EasyBuild conference call, Wednesday August 19th 2020 (15
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Davide
+* Adam
+* Joachim
+* Mikael
+* Maxime
+* Victor
+* Fotis
+* Simon
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Adam Huffman (Big Data Institute, Oxford, UK)
@@ -38,7 +46,8 @@ Alphabetical list of attendees (XXX):
         * caused some problems after disabling Travis CI checks for easyconfigs PRs (status was always "`pending`" according to `--merge-pr`)
       * create symlink from lib64 to lib subdir in installation directories to avoid that GCC prefers /lib64 system directories [(PR #3401)](https://github.com/easybuilders/easybuild-framework/pull/3401)
          * required to avoid that libraries from `/lib64` are picked up instead of those provided through proper EasyBuild dependencies
-      * set up a minimal build environment when using system compiler ([PR #3399])(https://github.com/easybuilders/easybuild-framework/pull/3399)
+         * do we need to provide a script to fix existing installations?
+      * set up a minimal build environment when using system compiler ([PR #3399](https://github.com/easybuilders/easybuild-framework/pull/3399)
         * default is to set `CC=gcc` and `CXX=g++`, but this can be configured differently via `--minimal-build-env`
         * important in some environments to avoid that `configure` prefers `x86_64-pc-linux-gnu-gcc` command over `gcc`, which causes headaches when using `--rpath` because we only wrap the `gcc` command (cfr. [issue #3398](https://github.com/easybuilders/easybuild-framework/issues/3398))
       * stop installing `ccache` wrapper for Fortran compiler ([PR #3409](https://github.com/easybuilders/easybuild-framework/pull/3409))
@@ -63,7 +72,7 @@ Alphabetical list of attendees (XXX):
       * WRF 4.1.3 ([PR #11078](https://github.com/easybuilders/easybuild-easyconfigs/pull/11078))
 * to merge soon:
     * framework
-      * nothing pressing?
+      * gcccudacore toolchain definition (+ fix for HMNS?)
     * easyblocks
       * easyblock for PyTorch ([PR #2104](https://github.com/easybuilders/easybuild-easyblocks/pull/2104))
       * enhanced easyblock for TensorFlow to use dependencies provided through EasyBuild ([PR #2117](https://github.com/easybuilders/easybuild-easyblocks/pull/2117))
@@ -75,9 +84,10 @@ Alphabetical list of attendees (XXX):
       * NAMD 2.14 w/ `foss/2020a` and `intel/2020a` ([PR #11114](https://github.com/easybuilders/easybuild-easyconfigs/pull/11114))
       * QuantumESPRESSO 6.6 ([PR #11085](https://github.com/easybuilders/easybuild-easyconfigs/pull/11085))
       * disable qtwayland in Qt5 ([PR #11107](https://github.com/easybuilders/easybuild-easyconfigs/pull/11107))
-      * avoid `MPI_Init` on `import h5py` for h5py 2.8.0 ([PR #11119](https://github.com/easybuilders/easybuild-easyconfigs/pull/11119)) and h5py 2.9.0 ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/11118))
+      * avoid `MPI_Init` on `import h5py` for h5py 2.8.0 ([PR #11119](https://github.com/easybuilders/easybuild-easyconfigs/pull/11119)) and h5py 2.9.0 ([PR #11118](https://github.com/easybuilders/easybuild-easyconfigs/pull/11118))
       * add missing Kent_tools dependency to FLAIR ([PR #11057](https://github.com/easybuilders/easybuild-easyconfigs/pull/11057))
       * CUDA 11.0.2 & related easyconfigs ([PR #10935](https://github.com/easybuilders/easybuild-easyconfigs/pull/10935))
+      * patch for Score-P (see https://github.com/easybuilders/easybuild-easyconfigs/pull/11123)
 
 ### 2020b update of common toolchains
 
@@ -94,16 +104,48 @@ Alphabetical list of attendees (XXX):
     * strictly according to release notes: no => "`gcc 4.8.5 to gcc 9.0.1`" and "`binutils 2.27 to binutils 2.31.1`", but that seems *very* conservative
     * Kenneth has contacted Intel support, no reply yet
   * we can start experimenting with this to see if we hit any problems (especially with `impi`)
+* Mikael: also add other toolchains (`iomkl`, `gimkl`, `gomkl`, & friends)?
+  * adding toolchains itself is not the issue
+  * testing installations with these toolchains is the time-consuming part...
+  * Mikael is mainly interested in `gomkl`
 
 ### `fosscuda/2020a`
 
 * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/10935
+* CUDA 11.0.2 compatible with GCC 9.3
+* UCX with CUDA support is key
+  * we should have a way to force people to use the right CUDA
+  * can be fixed by hardcoding `UCX` deps for `gcccorecuda`
+* Bart: if we could break one-to-one mapping of easyconfigs to modules, there may be a better approach
+  * can we add support in framework to generate additional module files?
+* also needs fixes in HierarchicalMNS
+  * need to get correct $MODULEPATH extensions for CUDA+GCC
+  * can't be done by CUDA in `Core` level (since it needs to know about the compiler version)
+  * can't be done in `gcccuda` toolchain (because toolchains are hidden)
+  * is making the module file more dynamic to check for a GCC version and extend `$MODULEPATH` based on that?
+  * Bart: leverage `versionsuffix` as a workaround?
 
 ### Moving software to compiler-only toolchains
 
 * to avoid indirect dep on MPI for many software packages
-* relevant for Boost, HDF5, netCDF, ...
+* relevant for Boost, HDF5, netCDF, FFTW, PETSc (indirectly), ...
 * for example, MariaDB is installed with gompi toolchain just because it depends on Boost (see [PR #11061](https://github.com/easybuilders/easybuild-easyconfigs/pull/11061))
+* Maxime: `Boost` is the non-MPI version at Compute Canada (same for HDF5, netCDF)
+  * Boost with MPI support is installed as `Boost.MPI` via `modaltsoftname`
+  * `Boost.MPI` is basically a superset of `Boost`
+  * a `family` directive is added in the module files to avoid having both `Boost` and `Boost.MPI` loaded
+* very few software actually uses the MPI capabilities of these software packages (even FFTW, VASP doesn't use it)
+* is there a way we can make a change like this in the `2020a` generation of easyconfigs without being very disruptive?
+  * one way would be renaming `Boost` to `Boost.serial` (but meh...)
+  * or we could *add* easyconfigs like `Boost.mt` so stuff can start depending on it (Maxime's contributions)
+  * going forward (2020b) we could make it explicit (`Boost.serial` or `Boost.mt` + `Boost.MPI`)
+    * like Cray does
+    * step-wise approach (from `Boost` -> `Boost`+`Boost.mt` -> `Boost.MPI`+`Boost.mt`)
+* example:
+  * now: `Boost/1.72.0-gompi-2020a` => `Boost/1.72.0-GCC-9.3.0`
+  * having both these modules available *will* cause some headaches
+    * Mikael: also with recursive unloading...
+* only doing it going forward (`2020b` onwards)
 
 ### Q&A
 
