@@ -4,14 +4,22 @@
 
 ## Planning
 
-* August'20
-  * Aug 24-28
-    * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Åke (*OK*)
+* Sept'20
   * Aug 31 - Sept 4
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*OK*)
-
+  * Sept 7-11
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
+  * Sept 14-18
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
+  * Sept 21-24
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
+  * Sept 28 - Oct 2nd
+    * _easyconfigs_: ?? (*proposal*)
+    * _everything else_: ?? (*proposal*)
 
 ## Goals
 
@@ -339,3 +347,6 @@ Most recently updated issues/PRs:
   * Aug 17-21
     * _easyconfigs_: Lars (*OK*)
     * _everything else_: Bart (*OK*)
+  * Aug 24-28
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Åke (*OK*)
