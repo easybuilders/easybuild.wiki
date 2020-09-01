@@ -24,7 +24,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 * Wed Sep 2nd 2020 (8am UTC/10am CEST)
 * topics:
-  * (TBD)
+  * outlook to next EasyBuild release (v4.3.0)
+  * 2020b update of common toolchains
   * Q&A
 
 #### Future EasyBuild conference calls
