@@ -4,27 +4,16 @@ Notes on the **155th** EasyBuild conference call, Wednesday September 2nd 2020 (
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (8):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Simon
-* Alex
-* Terje
-* Alan
-* Jörg
-* Lars
-* Åke
-
-* Maxime Boissonneault (ComputeCanada)
 * Simon Branford (Univ. of Birmingham, UK)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Joachim Hein (Lunarc, Lund University, Sweden)
-* Victor Holanda Rusu (CSCS, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Fotis Georgatos (SDSC, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Alex Domingo (VUB, Belgium)
+* Terje Kvernes (University of Oslo, Norway)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Bart Oldeman (ComputeCanada)
-* Davide Vanzo (Microsoft)
+* Åke Sandgren (Umeå University, Sweden)
+* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
