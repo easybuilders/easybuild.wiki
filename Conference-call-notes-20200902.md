@@ -7,6 +7,13 @@ Notes on the **155th** EasyBuild conference call, Wednesday September 2nd 2020 (
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Simon
+* Alex
+* Terje
+* Alan
+* Jörg
+* Lars
+* Åke
 
 * Maxime Boissonneault (ComputeCanada)
 * Simon Branford (Univ. of Birmingham, UK)
@@ -87,8 +94,13 @@ Alphabetical list of attendees (XXX):
     * framework
       * https://github.com/easybuilders/easybuild-framework/milestone/79
       * gcccudacore toolchain definition (+ fix for HMNS?) ([PR #3385](https://github.com/easybuilders/easybuild-framework/pull/3385))
+        * Alan: alternative could be to leverage Lmod families concept to extend $MODULEPATH (see message to Lmod mailing list)
+          * ADD LINK TO LMOD MAILING LIST HERE
+          * could maybe be an entirely different naming scheme (2nd gen HMNS)?
+          * would only work with recent Lmod versions
     * easyblocks
       * fix start_dir for RPackage extension ([PR #2125](https://github.com/easybuilders/easybuild-easyblocks/pull/2125))
+        * should retested `R` with this, can use Terje's aarch64 R PR
       * easyblock for PyTorch ([PR #2104](https://github.com/easybuilders/easybuild-easyblocks/pull/2104))
       * enhanced easyblock for TensorFlow to use dependencies provided through EasyBuild ([PR #2117](https://github.com/easybuilders/easybuild-easyblocks/pull/2117))
       * update for QuantumESPRESSO easyblock ([PR #2112](https://github.com/easybuilders/easybuild-easyblocks/pull/2112))
@@ -101,9 +113,10 @@ Alphabetical list of attendees (XXX):
 
 ### 2020b update of common toolchains
 
-* base: GCC 10.2 + binutils 2.35 (see [PR #10935](https://github.com/easybuilders/easybuild-easyconfigs/pull/10935)
+* base: GCC 10.2 + binutils 2.35 (see [PR #11056](https://github.com/easybuilders/easybuild-easyconfigs/pull/11056)
 * `foss`:
   * OpenMPI 4.1.0 (RC is available, final release soon)
+    * still no final 4.1.0 release yet
   * OpenBLAS 0.3.10 (updated from 0.3.9 in 2020a)
   * FFTW 3.3.8 (no updates)
 * `intel`:
@@ -112,13 +125,16 @@ Alphabetical list of attendees (XXX):
   * MKL: 2020 update 2
   * is GCC 10.x supported officially as base compiler?
     * strictly according to release notes: no => "`gcc 4.8.5 to gcc 9.0.1`" and "`binutils 2.27 to binutils 2.31.1`", but that seems *very* conservative
-    * Kenneth has contacted Intel support, no reply yet
-  * we can start experimenting with this to see if we hit any problems (especially with `impi`)
-* Mikael: also add other toolchains (`iomkl`, `gimkl`, `gomkl`, & friends)?
-  * adding toolchains itself is not the issue
-  * testing installations with these toolchains is the time-consuming part...
-  * Mikael is mainly interested in `gomkl`
+    * Kenneth has contacted Intel guy, no reply yet...
+  * PR with updated `Perl` easyconfig with `GCCcore/10.2.0` coming soon
 
 ### Q&A
 
-* *(none)*
+* Terje: segfault with yasm on aarch64: https://github.com/easybuilders/easybuild-easyconfigs/issues/11190
+* discussion: bringing down Boost, HDF5, netCDF to compiler-only level
+  * we need a separate discussion on this, and involve Maxime
+  * splitting things up will be confusing for users
+    * hide serial versions by default (only used as deps)
+    * "regular" named installations for users
+  * `Boost` could a bundle of `Boost.serial` and `Boost.MPI`
+  * we should work on this in a different branch
