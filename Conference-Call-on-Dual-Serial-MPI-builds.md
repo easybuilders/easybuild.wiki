@@ -11,10 +11,10 @@ Several packages sit in high-level toolchains with MPI but cannot use any of the
 * Agreement on project goals
 * Packages that can potentially be moved to lower toolchains by using _serial_ dependencies
 * Packages that should have a _serial_ build
-* Implementation of the dual packages with _serial_ and _MPI_ builds
-** Naming scheme: packages with suffixes, packages with default name
-** Bundle modules: package with default name that bundles the _serial and _MPI_ builds
-** Visibility of modules: _serial_ packages used only as dependencies could be hidden by default
+* Implementation of the dual packages with _serial_ and _MPI_ builds:
+  * Naming scheme: packages with suffixes, packages with default name
+  * Bundle modules: package with default name that bundles the _serial and _MPI_ builds
+  * Visibility of modules: _serial_ packages used only as dependencies could be hidden by default
 
 ### Practical
 
