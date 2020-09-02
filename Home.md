@@ -116,4 +116,5 @@ The pages that are still available here are either not considered to be part of 
 ### Conference calls
 
  * [[20121126 HashDist|Notes-on-EasyBuild-HashDist-conf-call-(20121126)]]: Google hangout conf call with Dag Sverre Seljebotn on HashDist and EasyBuild
+ * [Conference Call on Dual Serial/MPI builds](https://github.com/easybuilders/easybuild/wiki/Conference-Call-on-Dual-Serial-MPI-builds)
  * [bi-weekly EasyBuild conf calls](Conference-calls)
