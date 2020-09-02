@@ -32,6 +32,7 @@ Alphabetical list of attendees (XXX):
   * tracking progress/TODOs via https://github.com/orgs/easybuilders/projects/7
 * recent changes
     * framework
+      * bug fix for combination of `--include-easyblocks` and `--include-easyblocks-from-pr` ([PR #3311](https://github.com/easybuilders/easybuild-framework/pull/3311))
       * add templates for CUDA compute capabilities ([PR #3382](https://github.com/easybuilders/easybuild-framework/pull/3382))
         * `%(cuda_compute_capabilities)s`, `%(cuda_sm_comma_sep)s`, `%(cuda_sm_space_sep)s`
         * value is determined by `--cuda-compute-capabilities` EasyBuild configuration option or `cuda_compute_capabilities` easyconfig parameter value (in that order)
@@ -70,11 +71,21 @@ Alphabetical list of attendees (XXX):
         * Qt(5) ([PR #2151](https://github.com/easybuilders/easybuild-easyblocks/pull/2151))
         * tbb ([PR #2103](https://github.com/easybuilders/easybuild-easyblocks/pull/2103) + [PR #2155](https://github.com/easybuilders/easybuild-easyblocks/pull/2155))
     * easyconfigs
-      * 
+      * add patch in h5py v2.8.0 + v2.9.0 easyconfigs to avoid `MPI_Init` on `import h5py` ([PR #11118](https://github.com/easybuilders/easybuild-easyconfigs/pull/11118), [PR #11119](https://github.com/easybuilders/easybuild-easyconfigs/pull/11119))
+      * `Kent_tools` built from source ([PR #11121](https://github.com/easybuilders/easybuild-easyconfigs/pull/11121))
+      * use `pip` to install protobuf-python in 2019b toolchain ([PR #11143](https://github.com/easybuilders/easybuild-easyconfigs/pull/11143))
+        * requires re-downloading source tarball!
+      * rename sdsl-lite to SDSL (to use one single name) ([PR #11084](https://github.com/easybuilders/easybuild-easyconfigs/pull/11084))
+      * enhance Java/11 wrapper to also support for aarch64/Arm ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/11192))
+      * RPATH related fixes:
+        * update Meson build dep to 0.55.1 for GLib, X11, Mesa & co to fix aggressive RPATH stripping ([PR #11178](https://github.com/easybuilders/easybuild-easyconfigs/pull/11178))
+        * add fontconfig and bzip2 as direct dependencies for Qt5 to fix installation with --rpath ([PR #11183](https://github.com/easybuilders/easybuild-easyconfigs/pull/11183))
+        * fix failing 'make check' for MPFR 4.x when installing with 'eb --rpath' ([PR #11187](https://github.com/easybuilders/easybuild-easyconfigs/pull/11187))
+      * significant software updates
+        * Spark 3.0.0 ([PR #11171](https://github.com/easybuilders/easybuild-easyconfigs/pull/11171))
 * to merge soon:
     * framework
       * https://github.com/easybuilders/easybuild-framework/milestone/79
-      * bug fix for combination of `--include-easyblocks` and `--include-easyblocks-from-pr` ([PR #3311](https://github.com/easybuilders/easybuild-framework/pull/3311))
       * gcccudacore toolchain definition (+ fix for HMNS?) ([PR #3385](https://github.com/easybuilders/easybuild-framework/pull/3385))
     * easyblocks
       * fix start_dir for RPackage extension ([PR #2125](https://github.com/easybuilders/easybuild-easyblocks/pull/2125))
