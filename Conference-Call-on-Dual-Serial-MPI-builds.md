@@ -29,3 +29,10 @@ To join the conference calls, use this link: https://tiny.cc/eb_conf_call (which
 ### Schedule
 
 To be determined. Please contact @lexming in our Slack channel for proposals.
+
+### Participants
+
+* Kenneth Hoste (@boegel) 
+* Maxime Boissonneault (@mboisson)
+* Bart Oldeman
+* Alex Domingo (@lexming)
