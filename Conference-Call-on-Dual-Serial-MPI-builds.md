@@ -2,15 +2,18 @@ Following the proposal to introduce new packages that are serial builds of exist
 
 ### Project Goal
 
-Several packages sit in high-level toolchains with MPI but cannot use any of the MPI features. That is caused by a few dependencies that currently are build with their full array of features (including MPI). The goal is to make new packages for such dependencies in lower toolchains without MPI (serial builds) in a way that
-1. serial builds can be used as dependencies and hence, lower the toolchain of packages that cannot use MPI
-2. serial builds should be loadable along side their _regular_ counterparts in higher toolchains
+Several packages sit in high-level toolchains with MPI but cannot use any of the MPI features. That is caused by a few dependencies that currently are built with their full array of features (including MPI). The goal is to make new packages for such dependencies in lower toolchains without MPI (serial builds) in a way that
+1. serial builds can be used as dependencies and hence, lower the toolchain of those packages that cannot use MPI
+2. serial builds should be loadable alongside their _regular_ counterparts in higher toolchains
 
 ### Talking Points
 
 * Agreement on project goals
-* Packages that can potentially be moved to lower toolchains by using _serial_ dependencies
 * Packages that should have a _serial_ build
+  * `Boost` ([PR #11145](https://github.com/easybuilders/easybuild-easyconfigs/pull/11145))
+  * `HDF5` ([PR #11155](https://github.com/easybuilders/easybuild-easyconfigs/pull/11155))
+* Packages that can potentially be moved to lower toolchains by using _serial_ dependencies
+  * Candidates: `BLAST+`, `BLASR`, `Libint`, `MariaDB`, `netCDF`, `ncbi-vdb`, `OpenBabel`, `PCMSolver`, `Salmon`, `SRA-Toolkit` ([PR #11161](https://github.com/easybuilders/easybuild-easyconfigs/pull/11161)), ...
 * Implementation of the dual packages with _serial_ and _MPI_ builds:
   * Naming scheme: packages with suffixes, packages with default name
   * Bundle modules: package with default name that bundles the _serial and _MPI_ builds
