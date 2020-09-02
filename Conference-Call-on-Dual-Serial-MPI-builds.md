@@ -12,11 +12,12 @@ Several packages sit in high-level toolchains with MPI but cannot use any of the
 * Packages that should have a _serial_ build
   * `Boost` ([PR #11145](https://github.com/easybuilders/easybuild-easyconfigs/pull/11145))
   * `HDF5` ([PR #11155](https://github.com/easybuilders/easybuild-easyconfigs/pull/11155))
+  * Others used by ComputeCanada: `fftw`, `netcdf-c++4`, `netcdf-c++`, `netcdf-fortran`, `netcdf`, `iq-tree`, `vtk`, `libgridxc`, `etsf_io`
 * Packages that can potentially be moved to lower toolchains by using _serial_ dependencies
   * Candidates: `BLAST+`, `BLASR`, `Libint`, `MariaDB`, `netCDF`, `ncbi-vdb`, `OpenBabel`, `PCMSolver`, `Salmon`, `SRA-Toolkit` ([PR #11161](https://github.com/easybuilders/easybuild-easyconfigs/pull/11161)), ...
 * Implementation of the dual packages with _serial_ and _MPI_ builds:
   * Naming scheme: packages with suffixes, packages with default name
-  * Bundle modules: package with default name that bundles the _serial and _MPI_ builds
+  * Bundle modules: package with default name that bundles the _serial_ and _MPI_ builds
   * Visibility of modules: _serial_ packages used only as dependencies could be hidden by default
 
 ### Practical
