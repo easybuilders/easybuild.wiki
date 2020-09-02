@@ -1,4 +1,4 @@
-Following the proposal to introduce new packages that are serial builds of existing packages, we have received several comments about its implementation in EasyBuild. Therefore, it will be convenient that all interested parties discuss all open options in a conference call.
+Following the proposal ([Issue #11112](https://github.com/easybuilders/easybuild-easyconfigs/issues/11112)) to introduce new packages that are serial builds of existing packages, we have received several comments about its implementation in EasyBuild. Therefore, it will be convenient that all interested parties discuss all open options in a conference call.
 
 ### Project Goal
 
