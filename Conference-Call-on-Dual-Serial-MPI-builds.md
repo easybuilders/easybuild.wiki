@@ -32,7 +32,10 @@ To be determined. Please contact @lexming in our Slack channel for proposals.
 
 ### Participants
 
+Anybody interested in this project is welcomed to join the meeting.
+
+Confirmed participants:
 * Kenneth Hoste (@boegel) 
 * Maxime Boissonneault (@mboisson)
-* Bart Oldeman
+* Bart Oldeman (@bartoldeman)
 * Alex Domingo (@lexming)
