@@ -28,7 +28,7 @@ To join the conference calls, use this link: https://tiny.cc/eb_conf_call (which
 
 ### Schedule
 
-To be determined. Please contact @lexming in our Slack channel for proposals.
+To be determined. Please fill in the following Doodle: https://doodle.com/poll/4rtdaz7p96u2tvf6#table
 
 ### Participants
 
