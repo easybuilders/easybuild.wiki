@@ -9,10 +9,9 @@
 
 ### Topics
 
-* Arm for HPC
 * Arm architectures & ISAs
-* Arm CPU implementations
-* Vector instructions supported by Arm CPUs
+* Arm CPU implementations for HPC
+* Vector instructions and SVE supported by Arm CPUs
 * Compilers & libraries for Arm systems
 * Systems with Arm CPUs
 * Software that supports Arm systems
