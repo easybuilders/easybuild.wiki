@@ -13,10 +13,10 @@
 * Arm CPU implementations for HPC
 * Vector instructions and SVE supported by Arm CPUs
 * Compilers & libraries for Arm systems
-* Systems with Arm CPUs
-* Software that supports Arm systems
-* CI for Arm
+* Systems with `aarch64` CPUs
+* Software that supports `aarch64` systems
+* CI for `aarch64`
 
 ### Speaker bio
 
-**Chris Edsall** is a research software engineer based at the University of Bristol in the U.K. and associated with the Isambard/Isambard2 project - the worlds first production scale Arm based supercomputer. Previous to this he worked in several earth science based research institutions (NIWA in New Zealand and the National Oceanography Center in the U.K.) looking after the provision of HPC resources for researchers. His first supercomputer was the Alpha based Cray T3E followed by an IBM POWER system, along the way he has seen the occasional Intel based cluster. He is looking forward to using the new Arm A64fx processors.
+**Chris Edsall** is a research software engineer based at the University of Bristol in the U.K. and associated with the Isambard/Isambard2 project - the world's first production scale Arm based supercomputer. Previous to this he worked in several earth science based research institutions (NIWA in New Zealand and the National Oceanography Center in the U.K.) looking after the provision of HPC resources for researchers. His first supercomputer was the Alpha based Cray T3E followed by an IBM POWER system, along the way he has seen the occasional Intel based cluster. He is looking forward to using the new Arm A64fx processors.
