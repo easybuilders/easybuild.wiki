@@ -19,6 +19,7 @@ Several packages sit in high-level toolchains with MPI but cannot use any of the
   * Naming scheme: packages with suffixes, packages with default name
   * Bundle modules: package with default name that bundles the _serial_ and _MPI_ builds
   * Visibility of modules: _serial_ packages used only as dependencies could be hidden by default
+  * Toolchain for _serial_ packages: `GCC`/`iccifort` or `GCCcore`?
 
 ### Practical
 
