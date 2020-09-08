@@ -13,10 +13,10 @@
     * _everything else_: Mikael (*proposal*)
   * Sept 21-24
     * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * Sept 28 - Oct 2nd
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alan (*OK*)
 
 ## Goals
 
