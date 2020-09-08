@@ -6,8 +6,8 @@
 
 * Sept'20
   * Sept 7-11
-    * _easyconfigs_: ?? (*proposal*)
-    * _everything else_: ?? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Miguel (*proposal*)
   * Sept 14-18
     * _easyconfigs_: ?? (*proposal*)
     * _everything else_: ?? (*proposal*)
