@@ -29,7 +29,12 @@ To join the conference calls, use this link: https://tiny.cc/eb_conf_call (which
 
 ### Schedule
 
-To be determined. Please fill in the following Doodle: https://doodle.com/poll/4rtdaz7p96u2tvf6#table
+* Date: Monday, September 14th 2020
+* Time:
+  * 18:00 CEST (UTC +2)
+  * 12:00  EDT (UTC -4)  
+  * 09:00  PDT (UTC -7)  
+
 
 ### Participants
 
