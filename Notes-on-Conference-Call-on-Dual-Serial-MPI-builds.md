@@ -11,7 +11,7 @@ September 14th, 2020
 * Sam Moors
 * Bennet Fauber
 * Maxime Boissonneault
-* Kenneth Host
+* Kenneth Hoste
 * Bart Oldeman
 * Jorg Sabmannshausen
 * Alex Domingo
