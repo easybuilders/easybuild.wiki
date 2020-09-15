@@ -45,3 +45,7 @@ Confirmed participants:
 * Maxime Boissonneault (@mboisson)
 * Bart Oldeman (@bartoldeman)
 * Alex Domingo (@lexming)
+
+### Notes
+
+Conference call on [September 14th, 2020](https://github.com/easybuilders/easybuild/wiki/Notes-on-Conference-Call-on-Dual-Serial-MPI-builds) 
