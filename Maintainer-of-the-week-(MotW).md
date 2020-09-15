@@ -12,7 +12,7 @@
     * _easyconfigs_: Lars (*OK*)
     * _everything else_: Mikael (*OK*)
   * Sept 21-24
-    * _easyconfigs_: Alex (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
     * _everything else_: Åke (*OK*)
   * Sept 28 - Oct 2nd
     * _easyconfigs_: Sam (*OK*)
