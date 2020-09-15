@@ -1,3 +1,7 @@
+## Date
+
+September 14th, 2020
+
 ## Participants
 
 (in no particular order)
