@@ -7,6 +7,20 @@ Notes on the **156th** EasyBuild conference call, Wednesday September 16th 2020 
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Ben Carr (AstraZeneca)
+* Mikael
+* Davide
+* Adam
+* Åke
+* Simon
+* Maxime
+* Bryan
+* Terje
+* Jörg
+* Alan
+* Alex
+* Lars
+* Bart
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (VUB, Belgium)
@@ -46,6 +60,7 @@ Alphabetical list of attendees (XXX):
       * provide more dependencies for TensorFlow via EasyBuild ([PR #11109](https://github.com/easybuilders/easybuild-easyconfigs/pull/11109), [PR #11233](https://github.com/easybuilders/easybuild-easyconfigs/pull/11233))
       * update PyTorch 1.4 easyconfigs to use custom easyblock ([PR #11219](https://github.com/easybuilders/easybuild-easyconfigs/pull/11219))
 * to merge soon:
+    * framework
       * `gcccorecuda` toolchain ([PR #3385](https://github.com/easybuilders/easybuild-framework/pull/3385))
       * make `apply_regex_substitutions` produce warnings when no changes were made ([PR #3440](https://github.com/easybuilders/easybuild-framework/pull/3440))
     * easyblocks
@@ -61,6 +76,16 @@ Alphabetical list of attendees (XXX):
 * blocked by `gcccorecuda` toolchain ([framework PR #3385](https://github.com/easybuilders/easybuild-framework/pull/3385))?
 * current status, what's left to do (and who tackles it)?
   * see https://github.com/easybuilders/easybuild-framework/pull/3385#issuecomment-676620435
+  * we need a place to park UCX that is CUDA-aware
+  * need to figure out which module extends `$MODULEPATH` with that location
+  * only relevant for UCX & libfabric?
+  * Bart: should we resort to using versionsuffix to make quicker progress?
+* should support be added to configure EasyBuild to use CUDA as a (build) dep for UCX/OpenMPI dynamically?
+  * this could allow us to get rid of `foss` vs `fosscuda`...
+  * but that may be a more long term way forward?
+  * Terje: would also be relevant for Arm, were we want to exclude some deps when building on Arm/aarch64 systems
+    * see yasm (dep for x265) (https://github.com/easybuilders/easybuild-framework/pull/3429)
+    * see libunwind (https://github.com/easybuilders/easybuild-easyblocks/pull/2153)
 
 ### 2020b update of common toolchains
 
@@ -69,6 +94,7 @@ Alphabetical list of attendees (XXX):
   * OpenMPI 4.1.0 (RC is available, final release soon) + UCX 1.9.0 (rc6 is out now)
     * *still* no final 4.1.0 release yet
     * see https://github.com/open-mpi/ompi/milestone/59 for progress
+    * should we stick to v4.0.5 instead? using a X.Y.0 is often not a good idea
   * OpenBLAS 0.3.10 (updated from 0.3.9 in 2020a)
     * maybe 0.3.11? see https://github.com/xianyi/OpenBLAS/milestone/30
   * FFTW 3.3.8 (no updates)
@@ -81,6 +107,8 @@ Alphabetical list of attendees (XXX):
     * Kenneth has contacted Intel guy, no reply yet...
 * recent progress:
   * Perl 5.32.0 with `GCCcore/10.2.0` ([PR #11201](https://github.com/easybuilders/easybuild-easyconfigs/pull/11201))
+* Python
+  * no more `versionsuffix` when using Python 3 as a dep?
 
 ### Backlog in easyconfig PRs
 
@@ -90,7 +118,11 @@ Alphabetical list of attendees (XXX):
 * time for another merge sprint
   * focused on oldest PRs: close or get them merged
   * we should not forget to ensure a fresh CI run is done first!
+* Kenneth will set a date for this (Wed in non-conf-call week)
 
 ### Q&A
 
-* 
+* Jörg: any way of detecting similar PRs to what you're working on?
+  * maybe we need to add support for `--new-draft-pr`?
+* Ben: first PR -> https://github.com/easybuilders/easybuild-easyconfigs/pull/11291
+  * should look into GitHub integration: https://easybuild.readthedocs.io/en/latest/Integration_with_GitHub.html
