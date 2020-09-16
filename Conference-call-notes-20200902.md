@@ -83,8 +83,8 @@ Alphabetical list of attendees (8):
     * framework
       * https://github.com/easybuilders/easybuild-framework/milestone/79
       * gcccudacore toolchain definition (+ fix for HMNS?) ([PR #3385](https://github.com/easybuilders/easybuild-framework/pull/3385))
-        * Alan: alternative could be to leverage Lmod families concept to extend $MODULEPATH (see message to Lmod mailing list)
-          * ADD LINK TO LMOD MAILING LIST HERE
+        * Alan: alternative could be to leverage Lmod families concept to extend $MODULEPATH
+          * see message to Lmod mailing list: https://sourceforge.net/p/lmod/mailman/message/37094171/
           * could maybe be an entirely different naming scheme (2nd gen HMNS)?
           * would only work with recent Lmod versions
     * easyblocks
