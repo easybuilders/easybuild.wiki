@@ -4,31 +4,22 @@ Notes on the **156th** EasyBuild conference call, Wednesday September 16th 2020 
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (14):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Ben Carr (AstraZeneca)
-* Mikael
-* Davide
-* Adam
-* Åke
-* Simon
-* Maxime
-* Bryan
-* Terje
-* Jörg
-* Alan
-* Alex
-* Lars
-* Bart
-
+* Maxime Boissonneault (ComputeCanada)
 * Simon Branford (Univ. of Birmingham, UK)
+* Kevin Bryan (Univ. of Rhode Island)
+* Ben Carr (AstraZeneca)
 * Alex Domingo (VUB, Belgium)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Lars Viklund (Umeå University, Sweden)
+* Davide Vanzo (Microsoft HPC)
+* Lars Viklund (Umeå University, Sweden) 
 
 #### Agenda
 
