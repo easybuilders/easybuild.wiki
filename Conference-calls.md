@@ -22,19 +22,21 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Sep 16th 2020 (3pm UTC/5pm CEST)
+* Wed Sep 30th 2020 (8am UTC/10am CEST)
 * topics:
   * recent developments
   * updates on fosscuda/2020a
   * updates on 2020b common toolchains
-  * backlog in easyconfig PRs
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Sep 30th 2020 (8am UTC/10am CEST)
+* Wed Oct 14th 2020 (15:00 UTC)
+* Wed Oct 28th 2020 (08:00 UTC)
+* Wed Nov 11th 2020 (15:00 UTC)
+* Wed Nov 25th 2020 (08:00 UTC)
 
 ### Notes
 
