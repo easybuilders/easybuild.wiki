@@ -3,7 +3,8 @@
 * *talk title*: **Yes! You Can Run Your Software on Arm.**
 * *speakers*: Chris Edsall (University of Bristol, UK)
 * *date & time*: Wed September 30th 2020 at 5pm CEST (3pm UTC)
-* practical info: online talk *(more info coming soon)*
+* practical info: online talk
+  * **streamed via YouTube: https://www.youtube.com/watch?v=4iHCqwH7rmE**
 * slides: *(coming soon)*
 * notes:
   * we plan to record this session and make it available via the [EasyBuild YouTube channel](https://www.youtube.com/c/easybuilders) shortly afterwards
