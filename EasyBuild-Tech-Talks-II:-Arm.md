@@ -5,6 +5,7 @@
 * *date & time*: Wed September 30th 2020 at 5pm CEST (3pm UTC)
 * practical info: online talk
   * **streamed via YouTube: https://www.youtube.com/watch?v=4iHCqwH7rmE**
+  * Q&A via [EasyBuild Slack](https://easybuild.readthedocs.io/en/latest/#getting-help) (`#tech-talks` channel)
 * slides: *(coming soon)*
 * notes:
   * we plan to record this session and make it available via the [EasyBuild YouTube channel](https://www.youtube.com/c/easybuilders) shortly afterwards
