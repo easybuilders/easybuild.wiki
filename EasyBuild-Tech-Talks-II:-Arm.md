@@ -8,6 +8,7 @@
   * Q&A via [EasyBuild Slack](https://easybuild.readthedocs.io/en/latest/#getting-help) (`#tech-talks` channel)
 * slides: *(coming soon)*
 * notes:
+  * **preview video now available at https://www.youtube.com/watch?v=9agi2kcg2V8**
   * we plan to record this session and make it available via the [EasyBuild YouTube channel](https://www.youtube.com/c/easybuilders) shortly afterwards
   * for questions, please contact [kenneth.hoste@ugent.be](mailto:kenneth.hoste@ugent.be)
 
