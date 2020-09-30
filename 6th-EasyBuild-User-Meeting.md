@@ -1,0 +1,34 @@
+Collecting ideas for next EasyBuild User Meeting, to be held online some time early 2021.
+
+## Practical info
+
+* online meeting (Zoom + YouTube)
+* dates not fixed yet (likely late Jan'21, early Feb'21)
+
+## Talks
+
+### Confirmed
+
+* **EasyBuild: State of the Union** (Kenneth Hoste, HPC-UGent)
+
+### Ideas
+
+*(if you add an idea for a talk topic, mention name as "source"; suggestions for speakers are welcome!)*
+
+* [EESSI](https://eessi.github.io/docs) *[Kenneth]*
+  * speaker (to invite): Bob Droge (Groningen Univ.)
+* [OpenHPC 2.0](https://openhpc.community/) *[Kenneth]*
+  * speaker (to invite): [Karl Schultz](https://github.com/koomie)
+* [ReFrame 3.x](https://reframe-hpc.readthedocs.io) *[Kenneth]*
+  * speaker (to invite): Vasileios Karakasis (CSCS)
+
+
+## Discussion topics
+
+* EasyBuild on AMD
+  * speaker(s): ???
+  * toolchain & libraries, experiences, ...
+* EasyBuild on `aarch64`/Arm64
+  * speaker(s): ???
+    * maybe Terje?
+  * current status of support in EasyBuild, what (doesn't) work, etc.
