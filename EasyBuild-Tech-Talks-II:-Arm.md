@@ -4,7 +4,7 @@
 * *speakers*: Chris Edsall (University of Bristol, UK)
 * *date & time*: Wed September 30th 2020 at 5pm CEST (3pm UTC)
 * practical info: online talk
-  * **streamed via YouTube: https://www.youtube.com/watch?v=4iHCqwH7rmE**
+  * **streamed via YouTube, recording available at https://www.youtube.com/watch?v=GKiNwupjrWA**
   * Q&A via [EasyBuild Slack](https://easybuild.readthedocs.io/en/latest/#getting-help) (`#tech-talks` channel)
 * [slides (PDF)](https://easybuilders.github.io/easybuild/files/easybuild-tech-talks/easybuild_tech_talks_01_Arm_20200930.pdf)
 * notes:
