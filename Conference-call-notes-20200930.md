@@ -12,6 +12,9 @@ Alphabetical list of attendees (XXX):
 * Alan
 * Jörg
 * Terje
+* Lars
+* Victor
+* Adam
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (VUB, Belgium)
@@ -93,6 +96,8 @@ Alphabetical list of attendees (XXX):
 
 * alternate approach in ([PR #11295](https://github.com/easybuilders/easybuild-easyconfigs/pull/11295))
   * via `-CUDA-*` `versionsuffix` for UCX
+  * some more changes needed to add `GDRCopy` support to UCX without requiring specific kernel modules to be installed on build host
+    * see https://github.com/ComputeCanada/easybuild-easyconfigs/pull/15
 
 ### 2020b update of common toolchains
 
@@ -108,7 +113,8 @@ Alphabetical list of attendees (XXX):
   * FFTW 3.3.8 (no updates)
 * `intel`:
   * see [PR #11337](https://github.com/easybuilders/easybuild-easyconfigs/pull/11337)
-    * WIP, problems with `impi` + `UCX`...
+    * WIP, problems with `impi` + `UCX` (only on CentOS8?)
+    * Alex has tested this extensively, works very well, resolves all earlier issues with `impi`
   * compilers: 2020 **update 3** (Aug 21st 2020)
   * MPI: 2019 update 8 (Jul 15th 2020)
   * MKL: 2020 **update 3** (Sept 1st 2020)
@@ -118,10 +124,30 @@ Alphabetical list of attendees (XXX):
 * recent progress:
   * Perl 5.32.0 with `GCCcore/10.2.0` ([PR #11201](https://github.com/easybuilders/easybuild-easyconfigs/pull/11201))
 * Python
-  * no more `versionsuffix` when using Python 3 as a dep?
+  * no more `versionsuffix` when using Python 3 as a dep
 
-### Ideas for next EasyBuild User Meeting   
+### Ideas for next EasyBuild User Meeting
+
+* only online in 2021
+  * no dates set yet, probably end of Jan/early Feb 2021
+* mix of talks and interactive sessions (+ tutorial?)
+* "workshops" with specific topics
+  * to help people plan which sessions they want to join
+  * focused sessions on use of EasyBuild on AMD, Arm64, ...
+  * talks on related projects (ReFrame 3.x, OpenHPC 2.0, EESSI, ...)
+* live talks with streaming to YouTube
+  * but with registration for people who join the Zoom sessions
+  * to avoid Zoom bombing, have an idea of how many people will attend, etc.
+  * recorded talks will be available on EasyBuild YouTube channel shortly after
+* pre-recording of talks?
+  * Kenneth: I would like to avoid that...
+  * but people could opt-in if they prefer to
+* can use breakout rooms in Zoom
+  * can we record these too?
+* Terje could possibly provide webinar licenses
+  * gives better control of who gets voice/sharing/camera rights
+  * webinar license with 500 seats will be relatively cheap soon
 
 ### Q&A
 
-* 
+* *(none)*
