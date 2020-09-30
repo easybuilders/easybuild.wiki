@@ -7,6 +7,11 @@ Notes on the **157th** EasyBuild conference call, Wednesday September 30th 2020 
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Alex
+* Simon
+* Alan
+* Jörg
+* Terje
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (VUB, Belgium)
@@ -32,6 +37,7 @@ Alphabetical list of attendees (XXX):
 * recent changes
     * **framework**
       * fixes for GCC toolchain for `aarch64`/Arm64 ([PR #3433](https://github.com/easybuilders/easybuild-framework/pull/3433))
+        * Terje: more changes like this will be needed, related to specific toolchain options
     * **easyblocks**
       * set `$EB_INSTALLPYTHON` in module generated for EasyBuild rather than setting $EB_PYTHON, to allow overriding Python command to be used for running EasyBuild with `$EB_PYTHON` ([PR #2109](https://github.com/easybuilders/easybuild-easyblocks/pull/2109))
       * update TensorFlow easyblock to put Bazel build files in build directory + avoid unnecessary runtime patching ([PR #2166](https://github.com/easybuilders/easybuild-easyblocks/pull/2166))
@@ -69,6 +75,7 @@ Alphabetical list of attendees (XXX):
       *  add support for NVHPC compiler + toolchain (based on PGI) ([PR #3454](https://github.com/easybuilders/easybuild-framework/pull/3454))
     * **easyblocks**
       * make OpenBLAS easyblock `optarch`-aware ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
+        * Alex: `archspec` functionality like this should be hoisted into framework so it can be leveraged from other easyblocks easily
       * improve config checks for `Boost.MPI` and `Boost.Python` and fix sanity checks of MT libs ([PR #2167](https://github.com/easybuilders/easybuild-easyblocks/pull/2167))
       * custom easyblock for RAxML ([PR #2180](https://github.com/easybuilders/easybuild-easyblocks/pull/2180))
       * custom easyblock for NVHPC ([PR #2190](https://github.com/easybuilders/easybuild-easyblocks/pull/2190))
