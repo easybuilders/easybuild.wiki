@@ -6,7 +6,7 @@
 * practical info: online talk
   * **streamed via YouTube: https://www.youtube.com/watch?v=4iHCqwH7rmE**
   * Q&A via [EasyBuild Slack](https://easybuild.readthedocs.io/en/latest/#getting-help) (`#tech-talks` channel)
-* slides: *(coming soon)*
+* [slides (PDF)](https://easybuilders.github.io/easybuild/files/easybuild-tech-talks/easybuild_tech_talks_01_Arm_20200930.pdf)
 * notes:
   * **preview video now available at https://www.youtube.com/watch?v=9agi2kcg2V8**
   * we plan to record this session and make it available via the [EasyBuild YouTube channel](https://www.youtube.com/c/easybuilders) shortly afterwards
