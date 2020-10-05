@@ -4,10 +4,6 @@
 
 ## Planning
 
-* Sept'20
-  * Sept 28 - Oct 2nd
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Alan (*OK*)
 * Oct'20
   * Oct 5-9
     * _easyconfigs_: Adam (*OK*)
@@ -366,3 +362,6 @@ Most recently updated issues/PRs:
   * Sept 21-24
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Åke (*OK*)
+  * Sept 28 - Oct 2nd
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alan (*OK*)
