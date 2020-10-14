@@ -119,6 +119,7 @@ Alphabetical list of attendees (13):
   * open PRs with `GCCcore/10.2.0`:
     * Python 2.7.18 + 3.8.4 ([PR #11490](https://github.com/easybuilders/easybuild-easyconfigs/pull/11490))
       * should we also add some more Python packages into the Python easyconfigs for 2020b & later (like `poetry` + everything it requires)
+      * see https://github.com/easybuilders/easybuild-easyconfigs/issues/11460
 * notes:
   * planning to drop `versionsuffix` when using Python 3 as a dep (retain with Python 2)
 * TODO:
