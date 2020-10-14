@@ -126,7 +126,8 @@ Alphabetical list of attendees (13):
 
 ### Support for "spec" file to specify software stacks to install with EasyBuild
 
-* https://github.com/easybuilders/easybuild-framework/issues/3468
+* see https://github.com/easybuilders/easybuild-framework/issues/3468
+* see also notes of EESSI meeting on this topic @ https://github.com/EESSI/software-layer/wiki/Brainstorm-meeting-(Oct-9th-2020)
 * feedback
   * Maxime: use easyconfig filenames rather than nested structure?
   * other use case next to defining software stacks: communicating software to re-install after updating EasyBuild
