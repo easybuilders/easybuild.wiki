@@ -4,18 +4,22 @@ Notes on the **158th** EasyBuild conference call, Wednesday October 14th 2020 (1
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (13):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Alex Domingo (VUB, Belgium)
 * Simon Branford (Univ. of Birmingham, UK)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Terje Kvernes (University of Oslo, Norway)
-* Lars Viklund (Umeå University, Sweden) 
-* Victor Holanda Rusu (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden) 
+* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Joachim Hein (Lunarc, Lund University, Sweden) 
+* Maxime Boissonneault (Compute Canada)
+* Caspar van Leeuwen (SURF.nl)
+* Davide Vanzo (Microsoft HPC)
+* Lars Viklund (Umeå University, Sweden)
+
 
 #### Agenda
 
@@ -37,7 +41,7 @@ Alphabetical list of attendees (XXX):
       * take into account --include-easyblocks-from-pr when uploading test reports ([PR #3446](https://github.com/easybuilders/easybuild-framework/pull/3446))
     * **easyblocks**
       * add sanity check commands to Clang easyblock and print warning for missing ncurses ([PR #2193](https://github.com/easybuilders/easybuild-easyblocks/pull/2193))
-make OpenBLAS respect the parallelism set by EasyBuild ([PR #2196](https://github.com/easybuilders/easybuild-easyblocks/pull/2191))
+      * make OpenBLAS respect the parallelism set by EasyBuild ([PR #2196](https://github.com/easybuilders/easybuild-easyblocks/pull/2191))
       * enhance OpenFOAM easyblock to add symlinks for libraries to ensure 'mpi' versions have preference over 'dummy' versions  ([PR #2196](https://github.com/easybuilders/easybuild-easyblocks/pull/2196))
         * fixes partially broken OpenFOAM installations when using `eb --rpath`
       * leverage installed OpenSSL/BoringSSL when cURL is used as a dependency for TensorFlow ([PR #2197](https://github.com/easybuilders/easybuild-easyblocks/pull/2197))
@@ -78,7 +82,7 @@ make OpenBLAS respect the parallelism set by EasyBuild ([PR #2196](https://githu
 * base: [GCC 10.2 + binutils 2.35](https://github.com/easybuilders/easybuild-easyconfigs/pull/11056)
 * `foss`:
   * [OpenMPI 4.0.5](https://github.com/easybuilders/easybuild-easyconfigs/pull/11333) + [UCX 1.9.0](https://github.com/easybuilders/easybuild-easyconfigs/pull/11320)
-    * not waiting for OpenMPI v4.1.0, still WIP (see https://github.com/open-mpi/ompi/milestone/59) (RC is available, final release soon) + UCX 1.9.0 (rc6 is out now)
+    * not waiting for OpenMPI v4.1.0, still WIP (see https://github.com/open-mpi/ompi/milestone/59)
   * OpenBLAS 0.3.10 (updated from 0.3.9 in 2020a)
     * maybe 0.3.11? see https://github.com/xianyi/OpenBLAS/milestone/30
   * FFTW 3.3.8 (no updates)
@@ -114,6 +118,7 @@ make OpenBLAS respect the parallelism set by EasyBuild ([PR #2196](https://githu
     * bzip2, fontconfig, freetype, GMP, gperf, intltool, libffi, libpng, SQLite, Tcl, util-linux
   * open PRs with `GCCcore/10.2.0`:
     * Python 2.7.18 + 3.8.4 ([PR #11490](https://github.com/easybuilders/easybuild-easyconfigs/pull/11490))
+      * should we also add some more Python packages into the Python easyconfigs for 2020b & later (like `poetry` + everything it requires)
 * notes:
   * planning to drop `versionsuffix` when using Python 3 as a dep (retain with Python 2)
 * TODO:
@@ -122,6 +127,16 @@ make OpenBLAS respect the parallelism set by EasyBuild ([PR #2196](https://githu
 ### Support for "spec" file to specify software stacks to install with EasyBuild
 
 * https://github.com/easybuilders/easybuild-framework/issues/3468
+* feedback
+  * Maxime: use easyconfig filenames rather than nested structure?
+  * other use case next to defining software stacks: communicating software to re-install after updating EasyBuild
+    * Åke: would be nice if EB is smart enough to combine multiple of those spec.yml files
+    * Terje: discriminate between "hard" and "soft" fixes in spec.yml that comes with EB release
+    * Kenneth: support for specifying command to check whether rebuild is needed
+    * Mikael: would never use this blindly, want to be able to filter through and decide myself what to redo
+    * Adam: could also be done in separate section in release notes in short term in the mean time?
+    * could print overview of what to reinstall after installing a particular EasyBuild release
+    * Caspar: this is just one use case...
 
 ### Easyconfigs merge sprint
 
@@ -132,7 +147,9 @@ make OpenBLAS respect the parallelism set by EasyBuild ([PR #2196](https://githu
 ### Ideas for next EasyBuild User Meeting
 
 * see https://github.com/easybuilders/easybuild/wiki/6th-EasyBuild-User-Meeting
+* ideas:
+  * Jörg: workshop on building Singularity container images with EasyBuild
 
 ### Q&A
 
-* *(none)*
+* Mikael: `--install-latest-eb-release` should spit out link to release notes?
