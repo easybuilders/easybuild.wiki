@@ -31,14 +31,21 @@ Alphabetical list of attendees (XXX):
   * project: https://github.com/orgs/easybuilders/projects/9
 * recent changes
     * **framework**
-      * 
+      * ([PR #](https://github.com/easybuilders/easybuild-framework/pull/3454))
     * **easyblocks**
-      * 
+      * ([PR #]())
+      * ([PR #]())
+      * ([PR #]())
+      * ([PR #]())
     * **easyconfigs**
-      * 
+      * ([PR #]())
+      * ([PR #]())
+      * ([PR #]())
+      * ([PR #]())
 * to merge soon:
-    * **framework**
-      * 
+    * **framework** (https://github.com/easybuilders/easybuild-framework/milestone/80)
+      * enhance `apply_regex_substitutions` to allow specifying action to take in case there are no matches ([PR #3440](https://github.com/easybuilders/easybuild-framework/pull/3440))
+      * Check for `_VERSION` and `_PREFIX` Cray variables with software and module name ([PR #3460](https://github.com/easybuilders/easybuild-framework/pull/3460))
     * **easyblocks**
       * 
     * **easyconfigs**
