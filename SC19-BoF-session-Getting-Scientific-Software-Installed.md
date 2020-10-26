@@ -11,7 +11,7 @@
 * materials & survey results
   * [slides for "The HPC Software Builder's Toolbox"](http://easybuilders.github.io/easybuild/files/SC19_GSSI_BoF/SC19_BoF_GSSI_tools_overview.pdf)
   * [slides ComputeCanada talk](http://easybuilders.github.io/easybuild/files/SC19_GSSI_BoF/SC19_GSSI_BoF_ComputeCanada_lightning_talk.pdf)
-  * [SC19 survey results (raw)](http://easybuilders.github.io/easybuild/files/SC19_GSSI_BoF/GSSI_SC19_Survey_results.pdf)
+  * **[SC19 survey results (raw)](http://easybuilders.github.io/easybuild/files/SC19_GSSI_BoF/GSSI_SC19_Survey_results.pdf)**
 
 
 ### Historical perspective (SC18, will be updated soon for SC19)
