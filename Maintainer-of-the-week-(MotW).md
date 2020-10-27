@@ -11,6 +11,19 @@
   * Oct 26-30
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Åke (*OK*)
+* Nov'20
+  * Nov 2-6
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Nov 9-13
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Nov 16-20
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Nov 23-27
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 
 ## Goals
