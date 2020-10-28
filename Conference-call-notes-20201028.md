@@ -11,6 +11,7 @@ Alphabetical list of attendees (XXX):
 * Jörg
 * Alan
 * Mikael
+* Adam
 
 
 * Simon Branford (Univ. of Birmingham, UK)
@@ -168,4 +169,11 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Mikael: collapse `foss` and `fosscuda`?
+  * getting rid of unnecessary duplicates (but there are not a lot of them)
+  * compiler + BLAS/LAPACK subtoolchains could also help (also beyond `foss` & `fosscuda`)
+    * effectively moves subtoolchains to diamond DAG
+    * could help a lot with moving SciPy-bundle to a non-MPI subtoolchain
+  * probably too late for `2020b`, start discussion with `2021a` in mind?
+  * open issue with overview of what could be cleaned up if we make this effort
+  * good topic to discuss in EasyBuild User Meeting?
