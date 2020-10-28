@@ -38,3 +38,9 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
   * speaker(s): ???
     * maybe Terje?
   * current status of support in EasyBuild, what (doesn't) work, etc.
+* restructuring common toolchains in diamond DAG
+  * compiler-only subtoolchain
+  * compiler + MPI subtoolchain
+  * compiler + BLAS/LAPACK subtoolchain
+  * full toolchain
+  * see also https://github.com/easybuilders/easybuild/wiki/Conference-call-notes-20201028#qa
