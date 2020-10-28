@@ -7,6 +7,10 @@ Notes on the **159th** EasyBuild conference call, Wednesday October 28th 2020 (0
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Simon
+* Jörg
+* Alan
+* Mikael
 
 
 * Simon Branford (Univ. of Birmingham, UK)
@@ -84,6 +88,17 @@ Alphabetical list of attendees (XXX):
     * **easyconfigs** ([v4.3.2 milestone](https://github.com/easybuilders/easybuild-easyconfigs/milestone/74))
       * *bug fixes*
         * added missing space in `configopts` in ParaView 5.8.0 easyconfigs using 2020a toolchain ([PR #10989](https://github.com/easybuilders/easybuild-easyconfigs/pull/10989))
+          * missing space breaks OSMESA functionality (so it's basically GLX)
+          * Mikael: we need to build 3 different versions of ParaView (3 different backends)
+            * OSMESA (no GPU + off-screen rendering) => not compatible with other stuff
+            * EGL (off-screen GPU rendering, in theory supports everything)
+              * this is the glorious future when X11 is dead and everybody uses Wayland
+              * depends on libglvnd
+            * GLX (interactive use via VNC, works with VirtuaGL)
+            * which one do we use as a dependency for OpenFOAM?!
+              * ComputeCanada uses GLX build as dep for OpenFOAM
+            * also see [issue #10977](https://github.com/easybuilders/easybuild-easyconfigs/issue/10977)
+            * need to figure out proper `versionsuffix`
         * use bfd linker for glibc ([PR #11331](https://github.com/easybuilders/easybuild-easyconfigs/pull/11331))
         * fix LAMMPS 3Mar2020 easyconfigs using `intel` toolchain on AMD CPUs by patching out hardcoded `-xHost` ([PR #11577](https://github.com/easybuilders/easybuild-easyconfigs/pull/11577))
       * *enhancements*
@@ -107,6 +122,7 @@ Alphabetical list of attendees (XXX):
     * not waiting for OpenMPI v4.1.0, still WIP (see https://github.com/open-mpi/ompi/milestone/59)
   * OpenBLAS 0.3.12 (updated from 0.3.9 in 2020a)
     * [OpenBLAS 0.3.11 was a buggy release](https://github.com/xianyi/OpenBLAS/releases/tag/v0.3.11) (failing test suite on Skylake X)
+    * should we reach out to help with providing test systems to avoid bugs like this?
   * FFTW 3.3.8 (no updates)
   * compilation failures with ScaLAPACK 2.1.0 fixed with patch + switching to CMake-based installation (see [easyblocks PR #2205](https://github.com/easybuilders/easybuild-easyblocks/pull/2205))
 * `intel/2020b` ([PR #11337](https://github.com/easybuilders/easybuild-easyconfigs/pull/11337)):
