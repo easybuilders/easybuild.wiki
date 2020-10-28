@@ -24,6 +24,7 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
   * **hands-on tutorial?**
 * [Cluster in the cloud](https://cluster-in-the-cloud.readthedocs.io) *[Kenneth]*
   * speaker (to invite): [Matt Williams (Univ. of Bristol)](https://github.com/milliams)?
+* workshop on building Singularity container images with EasyBuild [Jörg]
 
 
 ## Discussion topics
