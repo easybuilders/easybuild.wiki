@@ -22,25 +22,20 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Oct 14th 2020 (15:00 UTC/17:00 CEST)
+* Wed Nov 11th 2020 (16:00 UTC, 17:00 CET)
 * topics:
   * recent developments
-    * incl. fosscuda/2020a (https://github.com/easybuilders/easybuild-easyconfigs/pull/11424)
-  * updates on 2020b version of common toolchains (foss, intel)
-    * see:
-      - https://github.com/easybuilders/easybuild-easyconfigs/pull/11337 (intel/2020b candidate)
-      - https://github.com/easybuilders/easybuild-easyconfigs/pull/11489 (foss/2020b WIP)
-  * support for "spec" file to specify software stacks to install with EasyBuild
-    * see https://github.com/easybuilders/easybuild-framework/issues/3468
+  * update on `2020b` common toolchains
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Oct 28th 2020 (08:00 UTC)
-* Wed Nov 11th 2020 (15:00 UTC)
-* Wed Nov 25th 2020 (08:00 UTC)
+* Wed Nov 25th 2020 (09:00 UTC, 10:00 CET)
+* Wed Dec 9th 2020 (16:00 UTC, 17:00 CET)
+* Wed Dec 23rd 2020 (09:00 UTC, 10:00 CET)
 
 ### Notes
 
