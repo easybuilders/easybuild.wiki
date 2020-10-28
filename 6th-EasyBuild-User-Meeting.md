@@ -3,7 +3,7 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
 ## Practical info
 
 * online meeting (Zoom + YouTube)
-* dates not fixed yet (likely late Jan'21, early Feb'21)
+* dates: week of Jan 25-29 2021 (multiple sessions spread over the week)
 
 ## Talks
 
@@ -21,6 +21,9 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
   * speaker (to invite): [Karl Schultz](https://github.com/koomie)
 * [ReFrame 3.x](https://reframe-hpc.readthedocs.io) *[Kenneth]*
   * speaker (to invite): Vasileios Karakasis (CSCS)
+  * **hands-on tutorial?**
+* [Cluster in the cloud](https://cluster-in-the-cloud.readthedocs.io) *[Kenneth]*
+  * speaker (to invite): [Matt Williams (Univ. of Bristol)](https://github.com/milliams)?
 
 
 ## Discussion topics
