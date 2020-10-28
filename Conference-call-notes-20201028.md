@@ -4,26 +4,14 @@ Notes on the **159th** EasyBuild conference call, Wednesday October 28th 2020 (0
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Simon
-* Jörg
-* Alan
-* Mikael
-* Adam
-
+Alphabetical list of attendees (6):
 
 * Simon Branford (Univ. of Birmingham, UK)
-* Terje Kvernes (University of Oslo, Norway)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden) 
-* Åke Sandgren (Umeå University, Sweden)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Joachim Hein (Lunarc, Lund University, Sweden) 
-* Caspar van Leeuwen (SURF.nl)
-* Lars Viklund (Umeå University, Sweden)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 
 
 #### Agenda
