@@ -57,6 +57,7 @@
   * also update `easybuild/docs/Release_notes.rst`
     * copy-paste from `RELEASE_NOTES` + fix syntax & formatting
     * preview in readthedocs.io
+    * update Changelog.rst and bump docs/conf.py
   * auto-update docs (make sure `eb` is using the release branch in all repos)
 
 (to minimize time waiting for tests, once the release notes PR for each repo is merged, the PR to master for that repo in the next step can be opened)
@@ -101,7 +102,7 @@
   * merge develop into master
   * bump version in setup.py
   * publish release on PyPI repository
-  * open PR to master (check that the version bump commit is there)
+  * open PR to master (check that the version bumps and release notes commits are there)
   * merge PR to master 
   * create release tags & push to GitHub
 
