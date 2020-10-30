@@ -11,16 +11,16 @@
 * Nov'20
   * Nov 2-6
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Alan (*OK*)
   * Nov 9-13
     * _easyconfigs_: Mikael (*proposal*)
     * _everything else_: Bart (*proposal*)
   * Nov 16-20
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Miguel (*proposal*)
   * Nov 23-27
-    * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Åke (*OK*)
 
 
 ## Goals
