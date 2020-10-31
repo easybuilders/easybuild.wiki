@@ -24,8 +24,10 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
   * **hands-on tutorial?**
 * [Cluster in the cloud](https://cluster-in-the-cloud.readthedocs.io) *[Kenneth]*
   * speaker (to invite): [Matt Williams (Univ. of Bristol)](https://github.com/milliams)?
-* also Magic Castle (Maxime), AWS (Christian), Azure (Davide)?
-* workshop on building Singularity container images with EasyBuild [Jörg]
+  * also Magic Castle (Maxime), AWS (Christian), Azure (Davide)?
+* [XALT 3](https://github.com/xalt/xalt) *[Kenneth]*
+  * speaker (to invite): Robert McLay (TACC)
+* workshop on building Singularity container images with EasyBuild *[Jörg]*
   * doodle poll to assess interest (Jörg)
 
 
