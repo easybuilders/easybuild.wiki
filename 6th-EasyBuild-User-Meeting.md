@@ -46,3 +46,4 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
   * compiler + BLAS/LAPACK subtoolchain
   * full toolchain
   * see also https://github.com/easybuilders/easybuild/wiki/Conference-call-notes-20201028#qa
+* better error reporting in EasyBuild
