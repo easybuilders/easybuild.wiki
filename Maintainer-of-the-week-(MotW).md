@@ -13,7 +13,7 @@
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*OK*)
   * Nov 9-13
-    * _easyconfigs_: Mikael (*proposal*)
+    * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Bart (*OK*)
   * Nov 16-20
     * _easyconfigs_: Sam (*OK*)
