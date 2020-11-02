@@ -10,7 +10,7 @@
     * _everything else_: Åke (*OK*)
 * Nov'20
   * Nov 2-6
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*OK*)
   * Nov 9-13
     * _easyconfigs_: Mikael (*proposal*)
