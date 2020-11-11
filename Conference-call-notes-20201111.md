@@ -1,0 +1,159 @@
+(back to [[Conference calls]])
+
+Notes on the **160th** EasyBuild conference call, Wednesday November 11th 2020 (16:00 UTC - 17:00 CET)
+
+#### Attendees
+
+Alphabetical list of attendees (XXX):
+
+* Kenneth Hoste (HPC-UGent, Belgium)
+
+
+#### Agenda
+
+* recent developments
+* updates on 2020b version of common toolchains (`foss`, `intel`)
+* Q&A
+
+### Recent developments
+
+* EasyBuild v4.3.1 was released on Oct 29th 2020 \o/
+* recent changes
+    * **framework**
+      * *bug fixes*
+        * also inject -rpath options for all entries in $LIBRARY_PATH in RPATH wrappers ([PR #3495](https://github.com/easybuilders/easybuild-framework/pull/3495))
+        * significantly speed up parsing of easyconfig files by only extracting comments from an easyconfig file when they're actually needed ([PR #3498](https://github.com/easybuilders/easybuild-framework/pull/3498))
+        * avoid TypeError being raised by `--list-toolchains` ([PR #3499](https://github.com/easybuilders/easybuild-framework/pull/3499))
+      * *enhancements*
+        * add support for toolchain options like 'extra_cxxflags' to specify extra compiler options ([PR #2193](https://github.com/easybuilders/easybuild-framework/pull/2193))
+        * add support for %(module_name)s template value ([PR #3497](https://github.com/easybuilders/easybuild-framework/pull/3497))
+      * *changes*
+        * cache result of fetch_files_from_pr function ([PR #3484](https://github.com/easybuilders/easybuild-framework/pull/3484))
+          * really only relevant for speedup of test suite
+        * exclude test configuration with Lmod 7 and Python 3, except for Python 3.6 ([PR #3496](https://github.com/easybuilders/easybuild-framework/pull/3496))
+    * **easyblocks**
+      * *bug fixes*
+        * 
+      * *enhancements*
+        * 
+    * **easyconfigs**
+      * *bug fixes*
+        * 
+      * *enhancements*
+        * 
+      * *new software*
+        * NVHPC ([PR #11391](https://github.com/easybuilders/easybuild-easyconfigs/pull/11391))
+      * *software updates*
+        * 
+      * *changes*
+        * 
+* to merge soon
+    * **framework** ([v4.3.2 milestone](https://github.com/easybuilders/easybuild-framework/milestone/82))
+      * *bug fixes*
+        * fix combination of `--copy-eb` and `--from-pr` (PRs [#3473](https://github.com/easybuilders/easybuild-framework/pull/3473) + [#3482](https://github.com/easybuilders/easybuild-framework/pull/3482))
+          * blocked by PRs [#3483](https://github.com/easybuilders/easybuild-framework/pull/3483) and [#3485](https://github.com/easybuilders/easybuild-framework/pull/3485)
+        * don't pass username in `github_api_get_request` when no GitHub token is available ([PR #3494](https://github.com/easybuilders/easybuild-framework/pull/3494))
+      * *enhancements*
+        * enhance `apply_regex_substitutions` to allow specifying action to take in case there are no matches ([PR #3440](https://github.com/easybuilders/easybuild-framework/pull/3440))
+        * add support for using customized HTTP headers in `download_file` ([PR #3472](https://github.com/easybuilders/easybuild-framework/pull/3472))
+        * support for specifying easyconfig files via "easystack" file ([PR #3479](https://github.com/easybuilders/easybuild-framework/pull/3479))
+    * **easyblocks** ([v4.3.2 milestone](https://github.com/easybuilders/easybuild-easyblocks/milestone/69))
+      * * bug fixes*
+        * only configure Python with `--enable-optimizations` when compiling Python with (recent) GCC compiler [PR #2228](https://github.com/easybuilders/easybuild-easyblocks/pull/2228)
+      * *enhancements*
+        * enhance OpenBLAS easyblock to make it aware of `optarch` ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
+        * improve config checks for Boost.MPI and Boost.Python and fix sanity checks of MT libs ([PR #2167](https://github.com/easybuilders/easybuild-easyblocks/pull/2167))
+          * didn't get merged for EasBuild v4.3.1 because it broke the installation of some existing `Boost` easyconfigs...
+        * run `motorBike` tutorial case for recent (community) OpenFOAM versions ([PR #2201](https://github.com/easybuilders/easybuild-easyblocks/pull/2201))
+          * needs testing...
+    * **easyconfigs** ([v4.3.2 milestone](https://github.com/easybuilders/easybuild-easyconfigs/milestone/74))
+      * *bug fixes*
+        * added missing space in `configopts` in ParaView 5.8.0 easyconfigs using 2020a toolchain ([PR #10989](https://github.com/easybuilders/easybuild-easyconfigs/pull/10989))
+          * missing space breaks OSMESA functionality (so it's basically GLX)
+          * see also https://github.com/easybuilders/easybuild-easyconfigs/issues/10977 (+ notes for previous conf call)
+          * Mikael: we need to build 3 different versions of ParaView (3 different backends)
+        * use bfd linker for glibc ([PR #11331](https://github.com/easybuilders/easybuild-easyconfigs/pull/11331))
+        * fix LAMMPS 3Mar2020 easyconfigs using `intel` toolchain on AMD CPUs by patching out hardcoded `-xHost` ([PR #11577](https://github.com/easybuilders/easybuild-easyconfigs/pull/11577))
+      * *enhancements*
+      * *new software*
+        * 
+      * *software updates*
+        * Julia 1.5.2 ([PR #11522](https://github.com/easybuilders/easybuild-easyconfigs/pull/11522))
+        * *see PRs for `2020b` generation of easyconfigs (more below)*
+
+### 2020b update of common toolchains
+
+* **status**:
+  * toolchain definitions for `foss/2020b` ([PR #11489](https://github.com/easybuilders/easybuild-easyconfigs/pull/11489)) and `intel/2020b` ([PR #11337](https://github.com/easybuilders/easybuild-easyconfigs/pull/11337)) are merged \o/
+    * to be included with next EasyBuild release (v4.3.2)
+    * `foss/2020b`
+      * GCC 10.2 + binutils 2.35
+      * OpenMPI 4.0.5 (+ UCX 1.9.0, PMIx 3.1.5, libfabric 1.11.0)
+      * OpenBLAS 0.3.12
+      * FFTW 3.3.8
+      * ScaLAPACK 2.1.0
+    * `intel/2020b`
+      * (GCC 10.2 + binutils 2.35 as base)
+      * Intel compilers 2020 update 4 *(latest)*
+      * Intel MPI 2019 update 9 *(latest)*
+      * Intel MKL 2020 update 4 *(latest)*
+* testing
+  * CP2K 7.1 with `foss/2020b` + `intel/2020b`
+    * **blocked** by Boost, required for Libint + PLUMED
+    * patch for `GCCcore/10.2.0` required to fix compilation of `Libint` with `foss/2020b` (see [PR #11627](https://github.com/easybuilders/easybuild-easyconfigs/pull/11627))
+      * known regression in GCC 10.2 (broken `__has_include` macro), fixed upstream
+    * considered using libxc 5.0.0 as dep, but CP2K 7.1 is not compatible with it yet (see https://github.com/cp2k/cp2k/issues/909)
+  * OpenFOAM 8 with `foss/2020b` + `intel/2020b`
+    * blocked by Qt5, required for ParaView (see [PR #11555](https://github.com/easybuilders/easybuild-easyconfigs/pull/11555))
+      * strictly requires OpenSSL 1.1...
+  * OSU Microbenchmarks (on ConnectX-6)
+  * R 4.0.3 with `foss/2020b`
+    * works fine once all dependencies are in place
+  * WRF 3.9.1.1
+* also `fosscuda/2020b`?
+   * see [PR #11612](https://github.com/easybuilders/easybuild-easyconfigs/pull/11612)
+* we're dropping the `versionsuffix` when using Python 3 as a dep (retain with Python 2)
+* **TODO**:
+  * [ ] Boost 1.74.0 ([PR #11642](https://github.com/easybuilders/easybuild-easyconfigs/pull/11642))
+    * split up into non-MPI vs MPI?
+  * [ ] CP2K 7.1 (`foss/2020b`: [PR #11669](https://github.com/easybuilders/easybuild-easyconfigs/pull/11669), `intel/2020b`: [PR #]())
+  * [x] HDF5, netCDF, netCDF-Fortran ([PR #11639](https://github.com/easybuilders/easybuild-easyconfigs/pull/11639))
+  * [ ] FFmpeg ([PR #11671](https://github.com/easybuilders/easybuild-easyconfigs/pull/11671))
+  * [ ] FFTW 3.3.8 with `intel/2020b` ([PR #11664](https://github.com/easybuilders/easybuild-easyconfigs/pull/11664))
+  * [ ] Libint 2.6.0 ([PR #11665](https://github.com/easybuilders/easybuild-easyconfigs/pull/11665))
+  * [ ] libxc 4.3.4 ([PR #11666](https://github.com/easybuilders/easybuild-easyconfigs/pull/11666))
+  * [ ] libxsmm 1.16.1 ([PR #11667](https://github.com/easybuilders/easybuild-easyconfigs/pull/11667))
+  * [ ] METIS 5.1.0 ([PR #11672](https://github.com/easybuilders/easybuild-easyconfigs/pull/11672))
+  * [ ] OpenFOAM 8
+  * [ ] OSU-Micro-Benchmarks 5.6.3 ([PR #11674](https://github.com/easybuilders/easybuild-easyconfigs/pull/11674))
+  * [ ] Qt5 5.15.1 ([PR #11555](https://github.com/easybuilders/easybuild-easyconfigs/pull/11555)) + PyQt5 5.15.5 ([PR #11563](https://github.com/easybuilders/easybuild-easyconfigs/pull/11563))
+    * **requires OpenSSL 1.1.x (CentOS 7 has OpenSSL 1.0.x)...**
+  * [ ] ParaView 5.8.1
+  * [ ] PLUMED 2.6.2 ([PR #11668](https://github.com/easybuilders/easybuild-easyconfigs/pull/11668))
+  * [ ] R 4.0.3 ([PR #11663](https://github.com/easybuilders/easybuild-easyconfigs/pull/11663))
+  * [ ] SCOTCH 6.1.0 ([PR #11673](https://github.com/easybuilders/easybuild-easyconfigs/pull/11673))
+  * [ ] `SciPy-bundle` 2020.11 ([PR #11629](https://github.com/easybuilders/easybuild-easyconfigs/pull/11629))
+    * move `hypothesis` to `Python`?
+  * WRF 3.9.1.1 ([PR #11675](https://github.com/easybuilders/easybuild-easyconfigs/pull/11675))
+
+### Easyconfigs merge sprint
+
+* next sprint being planned
+  * see https://doodle.com/poll/dgiwgqx6z57bmzm6
+* continuation of sprint from Oct 16th (see https://hackmd.io/ZPMh4H-3SpuXWsHvNMmyNw0)
+  * focus on processing oldest PRs
+
+### Ideas for next EasyBuild User Meeting
+
+* see https://github.com/easybuilders/easybuild/wiki/6th-EasyBuild-User-Meeting
+* EESSI (half) day?
+  * talks on EESSI, CernVM-FS, Gentoo Prefix, ...?
+* ReFrame tutorial?
+* EasyBuild "bootcamp"?
+  * 1-2h sessions on every day of EUM week?
+* talk or workshop on building Singularity container images with EasyBuild (Jörg)
+  * https://doodle.com/poll/eze2ye4eqbmgg88k
+
+### Q&A
+
+* 
