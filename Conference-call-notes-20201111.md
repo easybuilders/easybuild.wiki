@@ -158,6 +158,7 @@ Alphabetical list of attendees (10):
           * make "wrapper" symlink to actual libraries (to ensure stuff built with RPATH also pick up updates)
             * or reinstall in place (no wrapper)
         * or go with Qt5 5.14 for now, and worry about this later...
+        * => no clear conclusion yet, discussion to be continued in PR + Slack
     * OSU Microbenchmarks
       * very good performance results with both `foss/2020b` and `intel/2020b` on RHEL8 w/ ConnectX-6 (Infiniband HDR-100)
     * R 4.0.3 with `foss/2020b`
