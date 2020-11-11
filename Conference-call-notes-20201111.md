@@ -15,6 +15,7 @@ Alphabetical list of attendees (XXX):
 * Adam
 * Bart
 * Alan
+* Denis
 
 
 #### Agenda
@@ -89,6 +90,7 @@ Alphabetical list of attendees (XXX):
           * didn't get merged for EasBuild v4.3.1 because it broke the installation of some existing `Boost` easyconfigs...
           * can't mix `--with-libraries=x` and `--without-libraries=y` configuration flags, we have to pick which approach we take there
           * Alex: split up easyblock PR to fix sanity check for non-MPI Boost installations
+            * => see https://github.com/easybuilders/easybuild-easyblocks/pull/2231
         * run `motorBike` tutorial case for recent (community) OpenFOAM versions ([PR #2201](https://github.com/easybuilders/easybuild-easyblocks/pull/2201))
           * needs testing...
         * add support for building Clang with OpenMP offload support ([PR #2229](https://github.com/easybuilders/easybuild-easyblocks/pull/2229))
@@ -100,8 +102,9 @@ Alphabetical list of attendees (XXX):
           * missing space breaks OSMESA functionality (so it's basically GLX)
           * see also https://github.com/easybuilders/easybuild-easyconfigs/issues/10977 (+ notes for previous conf call)
           * Mikael: we need to build 3 different versions of ParaView (3 different backends)
-          * Åke: can we avoid building the ParaView server part (which has big security issues)
-            * Mikael: the server part is useless anyway in an on-screen rendering installation of ParaView
+          * Åke: can we avoid building the ParaView server part (which has big security issues)?
+            * no obvious configuration option to disable it
+            * Mikael: the `pvserver` part is useless anyway in an on-screen rendering installation of ParaView
         * use bfd linker for glibc ([PR #11331](https://github.com/easybuilders/easybuild-easyconfigs/pull/11331))
         * fix LAMMPS 3Mar2020 easyconfigs using `intel` toolchain on AMD CPUs by patching out hardcoded `-xHost` ([PR #11577](https://github.com/easybuilders/easybuild-easyconfigs/pull/11577))
       * *enhancements*
@@ -109,6 +112,7 @@ Alphabetical list of attendees (XXX):
         * Metagenome-Atlas ([PR #11620](https://github.com/easybuilders/easybuild-easyconfigs/pull/11620))
       * *software updates*
         * Julia 1.5.2 ([PR #11522](https://github.com/easybuilders/easybuild-easyconfigs/pull/11522))
+          * CSCS has done some work on `JuliaPackage` easyblock
         * PyTorch 1.7 (WIP) ([PR #11636](https://github.com/easybuilders/easybuild-easyconfigs/pull/11636))
         * TensorFlow 2.4.0 (WIP) ([PR #11637](https://github.com/easybuilders/easybuild-easyconfigs/pull/11637))
         * QIIME2 2020.08 (WIP) ([PR #11661](https://github.com/easybuilders/easybuild-easyconfigs/pull/11661))
@@ -139,7 +143,21 @@ Alphabetical list of attendees (XXX):
       * considered using libxc 5.0.0 as dep, but CP2K 7.1 is not compatible with it yet (see https://github.com/cp2k/cp2k/issues/909)
     * OpenFOAM 8 with `foss/2020b` + `intel/2020b`
       * blocked by Qt5, required for ParaView (see [PR #11555](https://github.com/easybuilders/easybuild-easyconfigs/pull/11555))
+        * PyQt5 seems to require Qt5 built with OpenSSL (there's an explicit check for it)
+          * see https://github.com/easybuilders/easybuild-easyconfigs/pull/11563
+          * can we avoid that PyQt5 requires the qt-network component?
+          * leaving a crippled Qt5 without qt-network could still be an issue...
         * strictly requires OpenSSL 1.1...
+        * `openssl11-devel` RPMs are available for CentOS 7
+          * no such option for Ubuntu 16.04 (no devel packages for OpenSSL 1.1)
+        * other option is to provide OpenSSL as a proper dependency in EB
+          * but via a wrapper (similar to Java)
+          * and it should only installed when the OS OpenSSL is not recent enough
+          * does this cause trouble with stuff that links to Qt5 (which links to our OpenSSL 1.1) + other stuff (which links to OS OpenSSL)
+          * build OpenSSL without static libraries
+          * make "wrapper" symlink to actual libraries (to ensure stuff built with RPATH also pick up updates)
+            * or reinstall in place (no wrapper)
+        * or go with Qt5 5.14 for now, and worry about this later...
     * OSU Microbenchmarks
       * very good performance results with both `foss/2020b` and `intel/2020b` on RHEL8 w/ ConnectX-6 (Infiniband HDR-100)
     * R 4.0.3 with `foss/2020b`
@@ -185,6 +203,8 @@ Alphabetical list of attendees (XXX):
   * see https://doodle.com/poll/dgiwgqx6z57bmzm6
 * continuation of sprint from Oct 16th (see https://hackmd.io/ZPMh4H-3SpuXWsHvNMmyNw0)
   * focus on processing oldest PRs
+* Adam: we could also do an issue sprint at some point?
+  * also a task for MotW
 
 ### Ideas for next EasyBuild User Meeting
 
