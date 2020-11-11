@@ -4,18 +4,18 @@ Notes on the **160th** EasyBuild conference call, Wednesday November 11th 2020 (
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (10):
 
+* Alex Domingo (VUB, Belgium)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Terje
-* Åke
-* Mikael
-* Jörg
-* Axel
-* Adam
-* Bart
-* Alan
-* Denis
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Denis Kristak (INUITS)
+* Terje Kvernes (University of Oslo, Norway)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
+* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 
 
 #### Agenda
