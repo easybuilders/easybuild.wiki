@@ -7,6 +7,14 @@ Notes on the **160th** EasyBuild conference call, Wednesday November 11th 2020 (
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Terje
+* Åke
+* Mikael
+* Jörg
+* Axel
+* Adam
+* Bart
+* Alan
 
 
 #### Agenda
@@ -21,7 +29,10 @@ Alphabetical list of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * also inject -rpath options for all entries in $LIBRARY_PATH in RPATH wrappers ([PR #3495](https://github.com/easybuilders/easybuild-framework/pull/3495))
+        * also inject -rpath options for all entries in `$LIBRARY_PATH` in RPATH wrappers ([PR #3495](https://github.com/easybuilders/easybuild-framework/pull/3495))
+          * fixes TensorFlow when using `-rpath`
+          * can we strip down the RPATH section to only include paths that are really needed => open issue for that
+            * that's both relevant for performance & security
         * significantly speed up parsing of easyconfig files by only extracting comments from an easyconfig file when they're actually needed ([PR #3498](https://github.com/easybuilders/easybuild-framework/pull/3498))
           * see also [issue #3449](https://github.com/easybuilders/easybuild-framework/issues/3449)
         * avoid TypeError being raised by `--list-toolchains` ([PR #3499](https://github.com/easybuilders/easybuild-framework/pull/3499))
@@ -76,6 +87,8 @@ Alphabetical list of attendees (XXX):
         * enhance OpenBLAS easyblock to make it aware of `optarch` ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
         * improve config checks for Boost.MPI and Boost.Python and fix sanity checks of MT libs ([PR #2167](https://github.com/easybuilders/easybuild-easyblocks/pull/2167))
           * didn't get merged for EasBuild v4.3.1 because it broke the installation of some existing `Boost` easyconfigs...
+          * can't mix `--with-libraries=x` and `--without-libraries=y` configuration flags, we have to pick which approach we take there
+          * Alex: split up easyblock PR to fix sanity check for non-MPI Boost installations
         * run `motorBike` tutorial case for recent (community) OpenFOAM versions ([PR #2201](https://github.com/easybuilders/easybuild-easyblocks/pull/2201))
           * needs testing...
         * add support for building Clang with OpenMP offload support ([PR #2229](https://github.com/easybuilders/easybuild-easyblocks/pull/2229))
@@ -87,6 +100,8 @@ Alphabetical list of attendees (XXX):
           * missing space breaks OSMESA functionality (so it's basically GLX)
           * see also https://github.com/easybuilders/easybuild-easyconfigs/issues/10977 (+ notes for previous conf call)
           * Mikael: we need to build 3 different versions of ParaView (3 different backends)
+          * Åke: can we avoid building the ParaView server part (which has big security issues)
+            * Mikael: the server part is useless anyway in an on-screen rendering installation of ParaView
         * use bfd linker for glibc ([PR #11331](https://github.com/easybuilders/easybuild-easyconfigs/pull/11331))
         * fix LAMMPS 3Mar2020 easyconfigs using `intel` toolchain on AMD CPUs by patching out hardcoded `-xHost` ([PR #11577](https://github.com/easybuilders/easybuild-easyconfigs/pull/11577))
       * *enhancements*
@@ -184,4 +199,14 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Should we (only) list direct dependencies?
+  * Åke: negative side effect w.r.t. recursive unloading
+* Jörg: how is GROMACS with GPU support built w.r.t. CUDA compute capabilities?
+  * it looks like we're not telling it to build for specific targets, unclear what it does by default
+    * Åke: now it uses this:
+      ```
+     -gencode arch=compute_30,code=sm_30 -gencode arch=compute_35,code=sm_35 -gencode arch=compute_37,code=sm_37 -gencode arch=compute_50,code=sm_50 -gencode arch=compute_52,code=sm_52 -gencode arch=compute_60,code=sm_60 -gencode arch=compute_61,code=sm_61 -gencode arch=compute_70,code=sm_70 -gencode arch=compute_75,code=compute_75
+      ```
+  * we should enhance the GROMACS easyblock to listen to `--cuda-compute-capabilities`?
+  * no performance difference when testing GROMACS on A100 vs RTX6000 with typical waterbox test
+    * see PRACE benchmark suite (ADD LINK)
