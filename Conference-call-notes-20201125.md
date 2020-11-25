@@ -4,25 +4,14 @@ Notes on the **161st** EasyBuild conference call, Wednesday November 25th 2020 (
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (6):
 
-* Simon
-* Alan
-* Jörg
-* Adam
-* Sebatian Achilles (JSC, Germany)
-
-* Alex Domingo (VUB, Belgium)
+* Sebatian Achilles (Jülich Supercomputing Centre, Germany)
+* Simon Branford (University of Birmingham, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Denis Kristak (INUITS)
-* Terje Kvernes (University of Oslo, Norway)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (ComputeCanada)
-* Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-
+* Adam Huffman (Big Data Institute, Oxford, UK)
 
 #### Agenda
 
