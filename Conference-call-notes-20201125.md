@@ -6,6 +6,12 @@ Notes on the **161st** EasyBuild conference call, Wednesday November 25th 2020 (
 
 Alphabetical list of attendees (XXX):
 
+* Simon
+* Alan
+* Jörg
+* Adam
+* Sebatian Achilles (JSC, Germany)
+
 * Alex Domingo (VUB, Belgium)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
@@ -77,6 +83,8 @@ Alphabetical list of attendees (XXX):
           * two options:
             * use toolchain file in `CMakeMake` ([PR #2247](https://github.com/easybuilders/easybuild-easyblocks/pull/2247))
             * patch CMake installation ([PR #2248](https://github.com/easybuilders/easybuild-easyblocks/pull/2248))
+        * scipy test results ([PR #2241](https://github.com/easybuilders/easybuild-easyblocks/pull/2241)
+         * some scipy tests are failing, have to tweak accuracy tolerances?
       * *enhancements*
         * enhance OpenBLAS easyblock to make it aware of `optarch` ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
         * improve config checks for Boost.MPI and Boost.Python and fix sanity checks of MT libs ([PR #2167](https://github.com/easybuilders/easybuild-easyblocks/pull/2167))
@@ -144,7 +152,26 @@ Alphabetical list of attendees (XXX):
 * see https://github.com/easybuilders/easybuild/wiki/6th-EasyBuild-User-Meeting
 * CernVM-FS tutorial
 * ReFrame tutorial
+* Singularity demo or workshop by Jörg
+  * talk to introduce Singularity (Mon)
+  * multiple short workshops
 
 ### Q&A
 
-* 
+* Alan: should `rstudio` be renamed?
+  * only includes server component, shouldn't be lowercase
+  * probably `RStudio-Server`
+* Simon: fairly recent Intel MPI on CentOS 8: segfaults...
+  * at HPC-UGent the `impi` in `intel/2019b` was bumped to the one used in `intel/2020a`
+* Adam: should we start thinking about `2021a` toolchains
+* Adam: should we promote adding of sanity check commands more?
+  * require it in tests?
+* Sebastian: which math libraries do people use on AMD Rome systems?
+  * magic `I_MKL_DEBUG` environment variable, but only works with older `imkl` (2019.x version)
+    * also doesn't give best performance when compared to BLIS
+  * toolchain with BLIS
+    * ~10% faster compared to imkl
+    * pure `dgemm` was ~40% faster
+    * only double precision kernels are well optimized for AMD Rome in recent imkl
+    * in latest imkl version also provides fast-ish single precision kernels (but not as good as BLIS)
+  * we should follow up on this in a dedicated conf call on EasyBuild toolchains in AMD systems
