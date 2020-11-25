@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Nov 25th 2020 (09:00 UTC, 10:00 CET)
+* Wed Dec 9th 2020 (16:00 UTC, 17:00 CET)
 * topics:
   * recent developments
   * (TBD)
@@ -32,13 +32,13 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed Dec 9th 2020 (16:00 UTC, 17:00 CET)
 * Wed Dec 23rd 2020 (09:00 UTC, 10:00 CET)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20201125]]
  * [[Conference call notes 20201111]]
  * [[Conference call notes 20201028]]
  * [[Conference call notes 20201014]]
