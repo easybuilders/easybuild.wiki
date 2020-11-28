@@ -10,6 +10,8 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
 ### Confirmed
 
 * **EasyBuild: State of the Union** (Kenneth Hoste, HPC-UGent)
+* **CernVM-FS tutorial**
+* **ReFrame tutorial**
 
 ### Ideas
 
