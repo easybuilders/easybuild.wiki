@@ -4,13 +4,36 @@
 
 ## Planning
 
-* Nov'20
-  * Nov 16-20
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Miguel (*OK*)
-  * Nov 23-27
-    * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Åke (*OK*)
+* Dec'20
+  * Nov 30 - Dec 4
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+  * Dec 7-11
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+  * Dec 14-18
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+  * Dec 21-25
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+  * Dec 28 - Jan 1
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+* Jan'21
+  * Jan 4-8
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+  * Jan 11-15
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+  * Jan 18-22
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+  * Jan 25-29
+    * _easyconfigs_: ??? (*pending*)
+    * _everything else_: ??? (*pending*)
+
 
 
 ## Goals
@@ -381,3 +404,9 @@ Most recently updated issues/PRs:
   * Nov 9-13
     * _easyconfigs_: Mikael (*OK*)
     * _everything else_: Bart (*OK*)
+  * Nov 16-20
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Miguel (*OK*)
+  * Nov 23-27
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Åke (*OK*)
