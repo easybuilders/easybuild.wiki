@@ -6,8 +6,8 @@
 
 * Dec'20
   * Nov 30 - Dec 4
-    * _easyconfigs_: ??? (*pending*)
-    * _everything else_: ??? (*pending*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Bart (*OK*)
   * Dec 7-11
     * _easyconfigs_: ??? (*pending*)
     * _everything else_: ??? (*pending*)
