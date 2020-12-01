@@ -10,8 +10,8 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
 ### Confirmed
 
 * **EasyBuild: State of the Union** (Kenneth Hoste, HPC-UGent)
-* **CernVM-FS tutorial**
-* **ReFrame tutorial**
+* **CernVM-FS talk + tutorial** (Jakob Blomer (CERN) & co)
+* **ReFrame talk + tutorial** (Vasileios Karakasis, CSCS)
 
 ### Ideas
 
@@ -31,18 +31,22 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
   * speaker (to invite): Robert McLay (TACC)
 * workshop on building Singularity container images with EasyBuild *[Jörg]*
   * doodle poll to assess interest (Jörg)
+* talk on Gentoo Prefix (Fabian Groffen)
+  * status: *invited by Kenneth*
+* talk on PRACE Best Practice Guide by Ole Saastad (UiO)
+  * status: *invited by Kenneth*
 
 
 ## Discussion topics
 
 * EasyBuild on AMD
-  * speaker(s): ???
+  * speaker(s): Sebastian Achilles (JSC)?
   * toolchain & libraries, experiences, ...
 * EasyBuild on `aarch64`/Arm64
   * speaker(s): ???
     * maybe Terje?
   * current status of support in EasyBuild, what (doesn't) work, etc.
-* restructuring common toolchains in diamond DAG
+* restructuring common toolchains in diamond DAG (Mikael)
   * compiler-only subtoolchain
   * compiler + MPI subtoolchain
   * compiler + BLAS/LAPACK subtoolchain
