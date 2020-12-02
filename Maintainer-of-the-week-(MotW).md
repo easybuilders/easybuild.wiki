@@ -32,7 +32,7 @@
     * _everything else_: Bart (*pending*)
   * Jan 25-29
     * _easyconfigs_: Miguel (*pending*)
-    * _everything else_: Åke (*pending*)
+    * _everything else_: Åke (*OK*)
 
 ## Goals
 
