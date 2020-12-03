@@ -25,7 +25,9 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
   * speaker (to invite): Vasileios Karakasis (CSCS)
   * **hands-on tutorial?**
 * [Cluster in the cloud](https://cluster-in-the-cloud.readthedocs.io) *[Kenneth]*
-  * speaker (to invite): [Matt Williams (Univ. of Bristol)](https://github.com/milliams)?
+  * speaker (to invite): [Matt Williams (Univ. of Bristol)](https://github.com/milliams)
+    * OK, 45min (incl demo + Q&A) would be good
+    * pref for afternoon + earlier in the week
   * also Magic Castle (Maxime), AWS (Christian), Azure (Davide)?
 * [XALT 3](https://github.com/xalt/xalt) *[Kenneth]*
   * speaker (to invite): Robert McLay (TACC)
