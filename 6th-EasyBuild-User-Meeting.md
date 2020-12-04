@@ -1,38 +1,39 @@
 Collecting ideas for next EasyBuild User Meeting, to be held online some time early 2021.
 
-## Practical info
+# Practical info
 
 * online meeting (Zoom + YouTube)
 * dates: week of Jan 25-29 2021 (multiple sessions spread over the week)
 
-## Talks
+# Talks
 
-### Confirmed
+## Confirmed
 
 * **EasyBuild: State of the Union** (Kenneth Hoste, HPC-UGent)
 * **CernVM-FS talk + tutorial** (Jakob Blomer (CERN) & co)
 * **ReFrame talk + tutorial** (Vasileios Karakasis, CSCS)
 
-### Agenda
+## Agenda
 
-Note: **all times are UTC!**
+The intention is to have multiple sessions, spread out across the entire week (*not* full days), with sufficient time for Q&A + buffer in between individual talks.
 
+### Monday Jan 25th 2021 *(all times are UTC)*
 
-|                     |            Mon 25 Jan 2021     |            Tue 26 Jan 2021      |            Wed Jan 27 2021      |            Tue Jan 28 2021      |            Fri Jan 29 2021      |
-|:-------------------:|:--------------------------------:|:-------------------------------:|:-------------------------------:|:-------------------------------:|:-------------------------------:|
-|     **9am-10am**    |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **10am-11am**   |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **11am-noon**   |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **noon-1pm**    |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **1pm-2pm**     |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **2pm-3pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **3pm-4pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **4pm-5pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **5pm-6pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **6pm-7pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
-|     **7pm-8pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+* *[16:00-16:30]* **ReFrame**
+  * *by Vasileios Karakasis (CSCS)*
 
-### Ideas
+* *[17:00-17:30]* **CernVM-FS** *(time to be confirmed!)*
+  * *by Jakob Blomer (CERN)*
+
+* *[18:00-19:30]* **EasyBuild: State of the Union**
+  * *by Kenneth Hoste (HPC-UGent)*
+
+### Tuesday Jan 26th 2021
+### Wednesday Jan 27th 2021
+### Thursday Jan 28th 2021
+### Friday Jan 29th 2021
+
+## Ideas
 
 *(if you add an idea for a talk topic, mention name as "source"; suggestions for speakers are welcome!)*
 
@@ -56,6 +57,7 @@ Note: **all times are UTC!**
   * status: *invited by Kenneth*
 * talk on PRACE Best Practice Guide by Ole Saastad (UiO)
   * status: *invited by Kenneth*
+* talks on buildtest + lmodule (Shahzeb Siddiqui)
 
 
 ## Discussion topics
