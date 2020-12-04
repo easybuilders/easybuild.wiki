@@ -13,6 +13,25 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
 * **CernVM-FS talk + tutorial** (Jakob Blomer (CERN) & co)
 * **ReFrame talk + tutorial** (Vasileios Karakasis, CSCS)
 
+### Agenda
+
+Note: **all times are UTC!**
+
+
+|                     |            Mon 25 Jan 2021     |            Tue 26 Jan 2021      |            Wed Jan 27 2021      |            Tue Jan 28 2021      |            Fri Jan 29 2021      |
+|:-------------------:|:--------------------------------:|:-------------------------------:|:-------------------------------:|:-------------------------------:|:-------------------------------:|
+|     **9am-10am**    |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **10am-11am**   |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **11am-noon**   |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **noon-1pm**    |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **1pm-2pm**     |          *(no session)*          |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **2pm-3pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **3pm-4pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **4pm-5pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **5pm-6pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **6pm-7pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+|     **7pm-8pm**     |            (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |           (open slot)           |
+
 ### Ideas
 
 *(if you add an idea for a talk topic, mention name as "source"; suggestions for speakers are welcome!)*
