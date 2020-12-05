@@ -40,9 +40,9 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 ### Wednesday Jan 27th 2021 *(all times are UTC)*
 
 * *[16:00-16:30]* *(open slot)*
-* *[17:00-17:30]* *(open slot)*
-* *[18:00-18:30]* *(open slot)*
-* *[19:00-19:30]* *(open slot)*
+* *[17:00-17:30]* *(open slot, maybe BLIS?)*
+* *[18:00-18:30]* *(open slot, maybe BLIS?)*
+* *[19:00-19:30]* *(open slot, maybe BLIS?)*
 
 ### Thursday Jan 28th 2021 *(all times are UTC)*
 
@@ -83,6 +83,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * talk on PRACE Best Practice Guide by Ole Saastad (UiO)
   * status: *invited by Kenneth*
 * talks on buildtest + lmodule (Shahzeb Siddiqui)
+* talk on BLIS (lead dev, contact via Sebastian Achilles, JSC)
 
 
 ## Discussion topics
