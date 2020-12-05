@@ -19,19 +19,44 @@ The intention is to have multiple sessions, spread out across the entire week (*
 
 ### Monday Jan 25th 2021 *(all times are UTC)*
 
+There will be ample time for Q&A + informal chat + switching to the next speaker in between talks.
+
 * *[16:00-16:30]* **ReFrame** *(confirmed)*
   * *by Vasileios Karakasis (CSCS)*
 
 * *[17:00-17:30]* **CernVM-FS** *(confirmed)*
   * *by Jakob Blomer (CERN)*
 
-* *[18:00-19:30]* **EasyBuild: State of the Union** *(confirmed)*
+* *[18:00-19:30]* **EasyBuild: State of the Union** *(time to be confirmed!)*
   * *by Kenneth Hoste (HPC-UGent)*
 
-### Tuesday Jan 26th 2021
-### Wednesday Jan 27th 2021
-### Thursday Jan 28th 2021
-### Friday Jan 29th 2021
+### Tuesday Jan 26th 2021 *(all times are UTC)*
+
+* *[09:00-09:30]* *(open slot)*
+* *[10:00-10:30]* *(open slot)*
+* *[11:00-11:30]* *(open slot)*
+* *[12:00-12:30]* *(open slot)*
+
+### Wednesday Jan 27th 2021 *(all times are UTC)*
+
+* *[16:00-16:30]* *(open slot)*
+* *[17:00-17:30]* *(open slot)*
+* *[18:00-18:30]* *(open slot)*
+* *[19:00-19:30]* *(open slot)*
+
+### Thursday Jan 28th 2021 *(all times are UTC)*
+
+* *[09:00-09:30]* *(open slot)*
+* *[10:00-10:30]* *(open slot)*
+* *[11:00-11:30]* *(open slot)*
+* *[12:00-12:30]* *(open slot)*
+
+### Friday Jan 29th 2021 *(all times are UTC)*
+
+* *[13:00-13:30]* *(open slot)*
+* *[14:00-14:30]* *(open slot)*
+* *[15:00-15:30]* *(open slot)*
+* *[16:00-16:30]* *(open slot)*
 
 ## Ideas
 
