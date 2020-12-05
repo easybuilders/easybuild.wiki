@@ -19,13 +19,13 @@ The intention is to have multiple sessions, spread out across the entire week (*
 
 ### Monday Jan 25th 2021 *(all times are UTC)*
 
-* *[16:00-16:30]* **ReFrame**
+* *[16:00-16:30]* **ReFrame** *(confirmed)*
   * *by Vasileios Karakasis (CSCS)*
 
-* *[17:00-17:30]* **CernVM-FS** *(time to be confirmed!)*
+* *[17:00-17:30]* **CernVM-FS** *(confirmed)*
   * *by Jakob Blomer (CERN)*
 
-* *[18:00-19:30]* **EasyBuild: State of the Union**
+* *[18:00-19:30]* **EasyBuild: State of the Union** *(confirmed)*
   * *by Kenneth Hoste (HPC-UGent)*
 
 ### Tuesday Jan 26th 2021
