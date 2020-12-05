@@ -7,7 +7,7 @@
 * Dec'20
   * Dec 7-11
     * _easyconfigs_: Lars (*OK*)
-    * _everything else_: Alan (*pending*)
+    * _everything else_: Alan (*OK*)
   * Dec 14-18
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Miguel (*pending*)
@@ -23,7 +23,7 @@
     * _everything else_: Bart (*OK*)
   * Jan 11-15
     * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Alan (*pending*)
+    * _everything else_: Alan (*OK*)
   * Jan 18-22
     * _easyconfigs_: Adam (*pending*)
     * _everything else_: Bart (*OK*)
