@@ -12,24 +12,24 @@
     * _easyconfigs_: Lars (*OK*)
     * _everything else_: Alan (*pending*)
   * Dec 14-18
-    * _easyconfigs_: Sam (*pending*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Miguel (*pending*)
   * Dec 21-25
     * _easyconfigs_: Pablo (*pending*)
-    * _everything else_: Alex (*pending*)
+    * _everything else_: Alex (*OK*)
   * Dec 28 - Jan 1
     * _easyconfigs_: Lars (*OK*)
     * _everything else_: Miguel (*pending*)
 * Jan'21
   * Jan 4-8
     * _easyconfigs_: Adam (*pending*)
-    * _everything else_: Bart (*pending*)
+    * _everything else_: Bart (*OK*)
   * Jan 11-15
-    * _easyconfigs_: Alex (*pending*)
+    * _easyconfigs_: Alex (*OK*)
     * _everything else_: Alan (*pending*)
   * Jan 18-22
     * _easyconfigs_: Adam (*pending*)
-    * _everything else_: Bart (*pending*)
+    * _everything else_: Bart (*OK*)
   * Jan 25-29
     * _easyconfigs_: Miguel (*pending*)
     * _everything else_: Åke (*OK*)
