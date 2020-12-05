@@ -1,4 +1,5 @@
 - talk by Sebastian Achilles (JSC): performance of math libraries on AMD Rome (Zen2)
+  - [slides (PDF)](https://easybuilders.github.io/easybuild/files/20201130_MathLibsOnAMDRome.pdf)
 - significant performance benefits for BLIS compared to Intel MKL (2020.2) and OpenBLAS
   - BLIS: version 2.2 (AMD fork), but same performance as stock BLIS
     - AMD-specific kernels have been backported to upstream
