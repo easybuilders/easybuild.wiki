@@ -39,7 +39,9 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 
 ### Wednesday Jan 27th 2021 *(all times are UTC)*
 
-* *[16:00-16:30]* *(open slot)*
+* *[16:00-16:40]* **(Lmod/XALT update)** *(confirmed)*
+  * *by Robert McLay (TACC)*
+
 * *[17:00-17:30]* *(open slot, maybe BLIS?)*
 * *[18:00-18:30]* *(open slot, maybe BLIS?)*
 * *[19:00-19:30]* *(open slot, maybe BLIS?)*
