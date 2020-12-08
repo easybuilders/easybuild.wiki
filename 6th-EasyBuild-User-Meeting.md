@@ -33,7 +33,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 ### Tuesday Jan 26th 2021 *(all times are UTC)*
 
 * *[09:00-09:45]* **CernVM-FS tutorial (part 1/4)**
-  * by Kenneth Hoste (HPC-UGent) and Bob Drögo (Univ. of Groningen)
+  * by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)
 
 * *[10:15-10:45]* *(open slot)*
 * *[11:00-11:30]* *(open slot)*
@@ -42,7 +42,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 ### Wednesday Jan 27th 2021 *(all times are UTC)*
 
 * *[09:00-10:00]* **CernVM-FS tutorial (part 2/4)**
-  * by Kenneth Hoste (HPC-UGent) and Bob Drögo (Univ. of Groningen)
+  * by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)
 
 * *[16:00-16:40]* **(Lmod/XALT update)** *(confirmed)*
   * *by Robert McLay (TACC)*
@@ -54,7 +54,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 ### Thursday Jan 28th 2021 *(all times are UTC)*
 
 * *[09:00-09:45]* **CernVM-FS tutorial (part 3/4)**
-  * by Kenneth Hoste (HPC-UGent) and Bob Drögo (Univ. of Groningen)
+  * by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)
 
 * *[10:15-10:45]* *(open slot)*
 * *[11:00-11:30]* *(open slot)*
@@ -63,7 +63,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 ### Friday Jan 29th 2021 *(all times are UTC)*
 
 * *[09:00-10:00]* **CernVM-FS tutorial (part 4/4)**
-  * by Kenneth Hoste (HPC-UGent) and Bob Drögo (Univ. of Groningen)
+  * by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)
 
 * *[13:00-13:30]* *(open slot)*
 * *[14:00-14:30]* *(open slot)*
