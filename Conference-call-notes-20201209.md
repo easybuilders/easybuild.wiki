@@ -4,18 +4,18 @@ Notes on the **162nd** EasyBuild conference call, Wednesday December 9th 2020 (1
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (13):
 
-
-* Mikael
 * Sebatian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
+* Alex Domingo (ULB, Belgium)
 * Fotis Georgatos (SDSC, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Robert Mijakovic (LuxProvide)
 * Pavlin Mitev (Uppsala Univ., Sweden)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (ComputeCanada)
 * Victor Rusu (CSCS, Switzerland)
 * Lars Viklund (Umeå University, Sweden)
@@ -160,7 +160,9 @@ Alphabetical list of attendees (XXX):
     * or as alternative: support '`toolchains`' in easyconfigs (list of working toolchains)
       * this has bigger impact w.r.t. robot search, CLI, etc.
 * Victor: minimal set of "key" easyconfigs tied to EasyBuild features?
-  * like FPM
+  * like FPM, etc.
+  * better testing for specific EasyBuild features like this?
+  * all boils down to manpower and focus of people actively contributing to EasyBuild on features *they* use...
 * Mikael: can we ask additional maintainers to get involved?
   * cfr. POWER, testing by Simon at Univ. of Birmingham
   * we should clarify the role of maintainers better (maintainer vs people with merge rights)
