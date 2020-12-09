@@ -45,7 +45,7 @@ Alphabetical list of attendees (13):
         * don't set `$PYTHONNOUSERSITE` in Python extension filter, it breaks some installations ([PR #2267](https://github.com/easybuilders/easybuild-easyblocks/pull/2267))
           * rolls back change made in [PR #2224](https://github.com/easybuilders/easybuild-easyblocks/pull/2224)
           * follow-up for better approach in [issue #2269](https://github.com/easybuilders/easybuild-easyblocks/issues/2269)
-        * fix setting of `$RUNPARALLEL` in h5py easyblock ([PR #2250](https://github.com/easybuilders/easybuild-easyblocks/pull/2250))
+        * fix setting of `$RUNPARALLEL` in HDF5 easyblock ([PR #2250](https://github.com/easybuilders/easybuild-easyblocks/pull/2250))
           * required for running HDF5 tests, see [issue #11825](https://github.com/easybuilders/easybuild-easyconfigs/issues/11825)
         * set `$UCX_TLS` to '`all`' for impi installed on top of UCX ([PR #2253](https://github.com/easybuilders/easybuild-easyblocks/pull/2253))
         * enhance PyTorch easyblock to ensure it finds MKL (via `$MKLROOT`) ([PR #2257](https://github.com/easybuilders/easybuild-easyblocks/pull/2257))
