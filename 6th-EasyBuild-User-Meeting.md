@@ -58,7 +58,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 
 * *[10:15-10:45]* *(open slot)*
 * *[11:00-11:30]* **LearnHPC**
-  * by Alan O'Caisa (JSC)
+  * by Alan O'Cais (JSC)
 * *[12:00-12:30]* *(open slot)*
 
 ### Friday Jan 29th 2021 *(all times are UTC)*
