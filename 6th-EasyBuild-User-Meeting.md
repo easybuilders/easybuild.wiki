@@ -48,7 +48,8 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
   * *by Robert McLay (TACC)*
 * *[17:00-17:30]* **Magic Castle** *(confirmed)*
   * *by Félix-Antoine Fortin (Université Laval, Compute Canada)*
-* *[18:00-18:30]* *(open slot, maybe BLIS?)*
+* *[18:00-18:30]* **BLIS**
+  * *by Field G. Van Zee (University of Texas at Austin)*
 * *[19:00-19:30]* *(open slot, maybe BLIS?)*
 
 ### Thursday Jan 28th 2021 *(all times are UTC)*
