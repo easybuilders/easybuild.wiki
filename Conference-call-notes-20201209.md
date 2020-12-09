@@ -6,13 +6,20 @@ Notes on the **162nd** EasyBuild conference call, Wednesday December 9th 2020 (1
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
 
+* Mikael
 * Sebatian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Fotis Georgatos (SDSC, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
+* Robert Mijakovic (LuxProvide)
+* Pavlin Mitev (Uppsala Univ., Sweden)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Bart Oldeman (ComputeCanada)
+* Victor Rusu (CSCS, Switzerland)
+* Lars Viklund (Umeå University, Sweden)
+
 
 #### Agenda
 
@@ -61,6 +68,7 @@ Alphabetical list of attendees (XXX):
           * see also enhanced sanity check in `OpenFOAM` easyblock at [PR #2256](https://github.com/easybuilders/easybuild-easyblocks/pull/2256)
       * *enhancements*
         * enable NVPTX offload support in GCCcore 10.2.0 easyconfig ([PR #11720](https://github.com/easybuilders/easybuild-easyconfigs/pull/11720))
+          * we'll probably also enable this for older GCCcore versions (up to 7.x)
       * *new software*
         * *(nothing special)*
       * *software updates*
@@ -100,8 +108,9 @@ Alphabetical list of attendees (XXX):
       * *enhancements*
       * *new software*
         * `gobff` toolchains ([PR #11761](https://github.com/easybuilders/easybuild-easyconfigs/pull/11761))
+          * exceptions need to be added to tests
       * *software updates*
-        * Julia 1.5.2 ([PR #11522](https://github.com/easybuilders/easybuild-easyconfigs/pull/11522))
+        * Julia 1.5.2 (WIP) ([PR #11522](https://github.com/easybuilders/easybuild-easyconfigs/pull/11522))
         * PyTorch 1.7 (WIP) ([PR #11636](https://github.com/easybuilders/easybuild-easyconfigs/pull/11636))
         * TensorFlow 2.4.0 (WIP) ([PR #11637](https://github.com/easybuilders/easybuild-easyconfigs/pull/11637))
         * QIIME2 2020.08 (WIP) ([PR #11661](https://github.com/easybuilders/easybuild-easyconfigs/pull/11661))
@@ -111,6 +120,10 @@ Alphabetical list of attendees (XXX):
 * follow-up on discussion with Sebastian Achilles (JSC)
 * see [notes](https://github.com/easybuilders/easybuild/wiki/Math-libraries-on-AMD-Rome-(20201130))
 * [PR #11761 for `gobff` toolchains](https://github.com/easybuilders/easybuild-easyconfigs/pull/11761)
+* some results on Intel Skylake (Sebastian)
+  * BLIS-based toolchains are less performant compared to MKL, but better than OpenBLAS
+  * mainly BLAS-3 function are faster in BLIS compared to MKL (certainly on AMD), but also BLAS-1
+  * some LAPACK functions are not parallelized in libFLAME (but are in MKL)
 
 ### Easyconfigs merge sprint
 
@@ -136,4 +149,24 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Mikael: diamond-DAG for 2021a toolchains?
+  * make a `foss/2021.00` (same GCCcore as in `foss/2020b`)
+  * set up a separate meeting on this?
+* Alex: interest in toolchain based on AMD compiler?
+  * Victor: already AMD-compiler-based toolchain on Cray
+  * nice time to implement framework feature to "map" easyconfigs from toolchain A to toolchain B
+    * `eb R-4.0.0-foss-2020a.eb --map-to-toolchain intel,2020a --robot`
+    * see `--try-toolchain --robot` + `--try-update-deps`?
+    * or as alternative: support '`toolchains`' in easyconfigs (list of working toolchains)
+      * this has bigger impact w.r.t. robot search, CLI, etc.
+* Victor: minimal set of "key" easyconfigs tied to EasyBuild features?
+  * like FPM
+* Mikael: can we ask additional maintainers to get involved?
+  * cfr. POWER, testing by Simon at Univ. of Birmingham
+  * we should clarify the role of maintainers better (maintainer vs people with merge rights)
+* Robert: how can we ([LuxProvide](https://luxprovide.lu/)) help out with support for support for AMD-compiler-based toolchains?
+  * tasks would be:
+    * add support for installing AMD compiler (AOCC)
+    * add toolchain definition to EasyBuild framework (see Clang-based toolchains for example)
+    * add easyconfigs for AOCC-based toolchain (cfr. recent `gobff` PR)
+  * also help out with regression testing for EasyBuild, testing contribution (PRs), performance evaluation, etc.
