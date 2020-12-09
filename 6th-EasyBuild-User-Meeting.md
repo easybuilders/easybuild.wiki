@@ -51,7 +51,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
   * *by Félix-Antoine Fortin (Université Laval, Compute Canada)*
 * *[18:00-18:30]* **BLIS**
   * *by Field G. Van Zee (University of Texas at Austin)*
-* *[19:00-19:30]* *(open slot, maybe BLIS?)*
+* *[19:00-19:30]* *(open slot)*
 
 ### Thursday Jan 28th 2021 *(all times are UTC)*
 
