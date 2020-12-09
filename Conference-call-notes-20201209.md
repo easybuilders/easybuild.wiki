@@ -57,22 +57,25 @@ Alphabetical list of attendees (XXX):
         * don't add include/node to $CPATH in nodejs easyconfigs + tweak V8 easyconfigs accordingly ([PR #11845](https://github.com/easybuilders/easybuild-easyconfigs/pull/11845))
           * this broke the installation of R v4.0.3 (see [PR #11663](https://github.com/easybuilders/easybuild-easyconfigs/pull/11663)) on CentOS 7
           * follow-up in [issue #11846](https://github.com/easybuilders/easybuild-easyconfigs/issues/11846) w.r.t. making `nodejs` use system OpenSSL
-        * add gnuplot dependency for OpenFOAM v1606 to v2006 ([PR #11800](https://github.com/easybuilders/easybuild-easyconfigs/pull/11800))
+        * add mising gnuplot dependency for OpenFOAM ([PR #11770](https://github.com/easybuilders/easybuild-easyconfigs/pull/11770) + [PR #11800](https://github.com/easybuilders/easybuild-easyconfigs/pull/11800))
+          * see also enhanced sanity check in `OpenFOAM` easyblock at [PR #2256](https://github.com/easybuilders/easybuild-easyblocks/pull/2256)
       * *enhancements*
-        * 
+        * enable NVPTX offload support in GCCcore 10.2.0 easyconfig ([PR #11720](https://github.com/easybuilders/easybuild-easyconfigs/pull/11720))
       * *new software*
-        * 
+        * *(nothing special)*
       * *software updates*
-        * 
+        * *(nothing special)*
       * easyconfigs for `2020b` generation
-        * HDF5 ([PR #11828](https://github.com/easybuilders/easybuild-easyconfigs/pull/11828)), h5py ([PR #11829](https://github.com/easybuilders/easybuild-easyconfigs/pull/11829)), matplotlib ([PR #11835](https://github.com/easybuilders/easybuild-easyconfigs/pull/11835)), PyQt5 ([PR #11563](https://github.com/easybuilders/easybuild-easyconfigs/pull/11563)), scikit-learn ([PR #11833](https://github.com/easybuilders/easybuild-easyconfigs/pull/11833)), SciPy-bundle 2020.11 w/ `*cuda/2020b` ([PR #11818](https://github.com/easybuilders/easybuild-easyconfigs/pull/11818))
+        * HDF5 ([PR #11828](https://github.com/easybuilders/easybuild-easyconfigs/pull/11828)), h5py ([PR #11829](https://github.com/easybuilders/easybuild-easyconfigs/pull/11829)), `intelcuda/2020b` ([PR #11730](https://github.com/easybuilders/easybuild-easyconfigs/pull/11730)), matplotlib ([PR #11835](https://github.com/easybuilders/easybuild-easyconfigs/pull/11835)), PyQt5 ([PR #11563](https://github.com/easybuilders/easybuild-easyconfigs/pull/11563)), Qt5 ([PR #11555](https://github.com/easybuilders/easybuild-easyconfigs/pull/11555)), scikit-learn ([PR #11833](https://github.com/easybuilders/easybuild-easyconfigs/pull/11833)), SciPy-bundle 2020.11 ([PR #11629](https://github.com/easybuilders/easybuild-easyconfigs/pull/11629) + [PR #11818](https://github.com/easybuilders/easybuild-easyconfigs/pull/11818))
         * disable broken numpy test in SciPy-bundle 2020.11 easyconfig using intel/2020b ([PR #11792](https://github.com/easybuilders/easybuild-easyconfigs/pull/11792))
       * *changes*
         * renaming (for consistency/correctness)
-          * `Sumo` -> `SUMO` ([PR #11791](https://github.com/easybuilders/easybuild-easyconfigs/pull/11791))
+          * `Ray` to `Ray-assembler` + `Ray-project` ([PR #11727](https://github.com/easybuilders/easybuild-easyconfigs/pull/11727))
+          * `Sumo` to `SUMO` ([PR #11791](https://github.com/easybuilders/easybuild-easyconfigs/pull/11791))
 * to merge soon
     * **framework** ([v4.4.0 milestone](https://github.com/easybuilders/easybuild-framework/milestone/81))
-      * *(nothing special?)*
+      * support additional features in easystack files (see issues [#3468](https://github.com/easybuilders/easybuild-framework/issues/3468), [#3512](https://github.com/easybuilders/easybuild-framework/issues/3512), [#3513](https://github.com/easybuilders/easybuild-framework/issues/3513), [#3516](https://github.com/easybuilders/easybuild-framework/issues/3516))
+      * directories that don't contain any library files shouldn't be added to $LD_LIBRARY_PATH ([issue #3504](https://github.com/easybuilders/easybuild-framework/issues/3504))
     * **easyblocks** ([v4.4.0 milestone](https://github.com/easybuilders/easybuild-easyblocks/milestone/70))
       * *bug fixes*
         * correctly determine path to active binutils in TensorFlow easyblock ([PR #2218](https://github.com/easybuilders/easybuild-easyblocks/pull/2218))
@@ -80,16 +83,16 @@ Alphabetical list of attendees (XXX):
           * two options:
             * use toolchain file in `CMakeMake` ([PR #2247](https://github.com/easybuilders/easybuild-easyblocks/pull/2247))
             * patch CMake installation ([PR #2248](https://github.com/easybuilders/easybuild-easyblocks/pull/2248))
-        * scipy test results ([PR #2241](https://github.com/easybuilders/easybuild-easyblocks/pull/2241)
-         * some scipy tests are failing, have to tweak accuracy tolerances?
+        * check scipy test results ([PR #2241](https://github.com/easybuilders/easybuild-easyblocks/pull/2241))
+          * some scipy tests are failing, have to tweak accuracy tolerances?
       * *enhancements*
         * enhance OpenBLAS easyblock to make it aware of `optarch` ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
-        * improve config checks for Boost.MPI and Boost.Python and fix sanity checks of MT libs ([PR #2167](https://github.com/easybuilders/easybuild-easyblocks/pull/2167))
         * run `motorBike` tutorial case for recent (community) OpenFOAM versions ([PR #2201](https://github.com/easybuilders/easybuild-easyblocks/pull/2201))
           * needs testing...
-        * enhance OpenMPI easyblock to catch any `--with-ucx*` configure options ([PR #2230](https://github.com/easybuilders/easybuild-easyblocks/pull/2230)
+        * add support for statically linking Bazel ([PR #2272](https://github.com/easybuilders/easybuild-easyblocks/pull/2272))
+        * add options to run unit tests to TensorFlow easyblock ([PR #2263](https://github.com/easybuilders/easybuild-easyblocks/pull/2263))
       * *new software*
-        * custom easyblock for `Metagenome-Atlas` ([PR #2219](https://github.com/easybuilders/easybuild-easyblocks/pull/2219))
+        * custom easyblock for `ADIOS` ([PR #2070](https://github.com/easybuilders/easybuild-easyblocks/pull/2070)), `JAX` ([PR #2262](https://github.com/easybuilders/easybuild-easyblocks/pull/2262)),  `RELION` ([PR #2274](https://github.com/easybuilders/easybuild-easyblocks/pull/2274))
     * **easyconfigs** ([v4.4.0 milestone](https://github.com/easybuilders/easybuild-easyconfigs/milestone/75))
       * *bug fixes*
         * added missing space in `configopts` in ParaView 5.8.0 easyconfigs using 2020a toolchain ([PR #10989](https://github.com/easybuilders/easybuild-easyconfigs/pull/10989))
