@@ -22,17 +22,23 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Dec 9th 2020 (16:00 UTC, 17:00 CET)
+* Wed Dec 9th 2020 (16:00 UTC)
 * topics:
-  * recent developments
-  * (TBD)
+  * update on recent developments + upcoming EasyBuild release (v4.3.2)
+  * considering switch to BLIS for `foss` common toolchains
+  * agenda for (virtual) EasyBuild User Meeting (Jan 25-29 2021)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Dec 23rd 2020 (09:00 UTC, 10:00 CET)
+* Wed Dec 23rd 2020 (09:00 UTC)
+* Wed Jan 6th 2021 (16:00 UTC)
+* Wed Jan 20th 2021 (09:00 UTC)
+* Wed Feb 3rd 2021 (16:00 UTC)
+* Wed Feb 17th 2021 (16:00 UTC)
+* Wed Mar 3rd 2021 (16:00 UTC)
 
 ### Notes
 
