@@ -38,6 +38,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[10:15-10:45]* *(open slot)*
 * *[11:00-11:30]* *(open slot)*
 * *[12:00-12:30]* **ReFrame tutorial (part 1/3)**
+  * *by Vasileios Karakasis (CSCS)*
 
 ### Wednesday Jan 27th 2021 *(all times are UTC)*
 
@@ -58,6 +59,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
   * by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)
 
 * *[10:15-10:45]* **ReFrame tutorial (part 2/3)**
+  * *by Vasileios Karakasis (CSCS)*
 * *[11:00-11:15]* **LearnHPC**
   * *by Alan O'Cais (JSC)*
 * *[11:15-11:30]* **Site talk from Juelich Supercomputing Centre**
@@ -71,6 +73,8 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 
 * *[13:00-13:30]* *(open slot)*
 * *[14:00-14:30]* **ReFrame tutorial (part 3/3)**
+  * *by Vasileios Karakasis (CSCS)*
+
 * *[15:00-15:30]* **buildtest: Testing Framework for HPC systems**
   * *by Shahzeb Siddiqui (NERSC)*
   * [Buildtest](https://buildtest.readthedocs.io/en/devel/index.html) is an HPC testing framework to aid HPC facilities to perform acceptance testing for their system. HPC systems are growing in complexity, with a tightly coupled software and system stack that requires a degree of automation and continuous testing. In the past decade, two build frameworks (Spack, EasyBuild) have emerged and widely used in HPC community for automating build & installation process for scientific software. On the contrary, testing frameworks for HPC systems are limited to a few handful (ReFrame, Pavilion2, buildtest) that are in active development. In buildtest, users will write test recipes in YAML called buildspecs  that is the primary interface for writing tests. buildtest utilizes a JSON Schema for validating buildspecs. In this talk we will present an overview of buildtest and how one can write buildspecs. Furthermore, we will discuss Cori Testsuite in buildtest with several real examples on testing various components for Cori system at NERSC. Finally, we will present an overview of the E4S Test Suite, which is an ECP project to help test the Spack E4S software stack, and how buildtest integrates with E4S Testsuite.
