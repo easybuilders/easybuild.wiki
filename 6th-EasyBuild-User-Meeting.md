@@ -89,11 +89,11 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
   * *by Shahzeb Siddiqui (NERSC, US)*
   * [Buildtest](https://buildtest.readthedocs.io/en/devel/index.html) is an HPC testing framework to aid HPC facilities to perform acceptance testing for their system. HPC systems are growing in complexity, with a tightly coupled software and system stack that requires a degree of automation and continuous testing. In the past decade, two build frameworks (Spack, EasyBuild) have emerged and widely used in HPC community for automating build & installation process for scientific software. On the contrary, testing frameworks for HPC systems are limited to a few handful (ReFrame, Pavilion2, buildtest) that are in active development. In buildtest, users will write test recipes in YAML called buildspecs  that is the primary interface for writing tests. buildtest utilizes a JSON Schema for validating buildspecs. In this talk we will present an overview of buildtest and how one can write buildspecs. Furthermore, we will discuss Cori Testsuite in buildtest with several real examples on testing various components for Cori system at NERSC. Finally, we will present an overview of the E4S Test Suite, which is an ECP project to help test the Spack E4S software stack, and how buildtest integrates with E4S Testsuite.
 
-* *[16:00-16:30]* **Automate Module Testing with Lmodule**
+* *[15:40-15:55]* **Automate Module Testing with Lmodule**
   * *by Shahzeb Siddiqui (NERSC, US)*
   * HPC software stacks have become increasingly complex and significantly grown in size with some sites having up to 5,000+ modulefiles. It's imperative that all modules are tested because it is the primary interface for users to interact with the software stack. [Lmodule](https://lmodule.readthedocs.io/en/latest/)  is a Python API for Lmod, with a focus on automating module testing. Lmodule is able to query a software stack via the '`spider`' Lmod tool, and individually test each module using "`module load`". The API consist of three Python classes: `Module`, `Spider`, and `ModuleLoadTest`. Lmodule works with Environment Modules. In this talk we will present an overview of the Lmodule API at Cori (environment-modules) and OLCF (Lmod), to demonstrate how we can automate module testing of software stacks.
 
-* *[17:00-17:30]* **Spack update**
+* *[16:15-17:00]* **Spack update**
   * *by Todd Gamblin (LLNL, US)*
 
 ## Ideas
