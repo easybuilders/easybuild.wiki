@@ -71,7 +71,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[11:00-11:15]* **LearnHPC**
   * *by Alan O'Cais (JSC)*
 
-* *[11:15-11:30]* **Site talk from Juelich Supercomputing Centre**
+* *[11:25-11:40]* **Site talk from Juelich Supercomputing Centre**
   * *by Anke Kreuzer (JSC)*
 
 * *[12:00-12:30]* *(open slot)*
