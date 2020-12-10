@@ -35,7 +35,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[09:00-09:45]* **CernVM-FS tutorial (part 1/4)**
   * by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)
 
-* *[10:15-10:45]* *(open slot)*
+* *[10:15-10:45]* **Easy-Build Singularity Containers: lecture**
 * *[11:00-11:30]* *(open slot)*
 * *[12:00-12:30]* **ReFrame tutorial (part 1/3)**
   * *by Vasileios Karakasis (CSCS)*
@@ -71,7 +71,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[09:00-10:00]* **CernVM-FS tutorial (part 4/4)**
   * by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)
 
-* *[13:00-13:30]* *(open slot)*
+* *[13:00-13:30]* **Easy-Build Singularity Containers: tutorial**
 * *[14:00-14:30]* **ReFrame tutorial (part 3/3)**
   * *by Vasileios Karakasis (CSCS)*
 
