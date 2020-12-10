@@ -38,6 +38,9 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[12:00-12:30]* **ReFrame tutorial (part 1/3)**
   * *by Vasileios Karakasis (CSCS, Switzerland)*
 
+* *[13:00-13:30]* **European Environment for Scientific Software Installations (EESSI)**
+  * *by Bob Dröge (Univ. of Groningen, The Netherlands)*
+
 ### Wednesday Jan 27th 2021 *(all times are UTC)*
 
 * *[09:00-10:00]* **CernVM-FS tutorial (part 2/4)**
