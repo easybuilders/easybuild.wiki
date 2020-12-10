@@ -46,7 +46,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[09:00-10:00]* **CernVM-FS tutorial (part 2/4)**
   * *by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)*
 
-* *[16:00-16:40]* **(Lmod/XALT update)** *(confirmed)*
+* *[16:00-16:40]* **Lmod/XALT update** *(confirmed)*
   * *by Robert McLay (TACC, US)*
 
 * *[17:00-17:30]* **Magic Castle** *(confirmed)*
