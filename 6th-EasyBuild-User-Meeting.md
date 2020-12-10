@@ -52,10 +52,10 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[17:00-17:30]* **Magic Castle** *(confirmed)*
   * *by Félix-Antoine Fortin (Université Laval, Compute Canada)*
 
-* *[18:00-18:30]* **BLIS**
+* *[18:00-18:45]* **BLIS**
   * *by Field G. Van Zee (University of Texas at Austin, US)*
 
-* *[19:00-19:30]* *(open slot)*
+* *[19:15-19:30]* *(open slot)*
 
 ### Thursday Jan 28th 2021 *(all times are UTC)*
 
