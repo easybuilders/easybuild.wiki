@@ -69,7 +69,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
   * *by Anke Kreuzer (JSC, Germany)*
 
 * *[12:00-12:30]* **Cluster-in-the-Cloud**
-  * *by Matt Williams (Univ. of Bristol, UK)
+  * *by Matt Williams (Univ. of Bristol, UK)*
 
 ### Friday Jan 29th 2021 *(all times are UTC)*
 
