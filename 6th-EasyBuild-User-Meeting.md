@@ -15,13 +15,13 @@ The intention is to have multiple sessions, spread out across the entire week (*
 
 There will be ample time for Q&A + informal chat + switching to the next speaker in between talks.
 
-* *[16:00-16:30]* **ReFrame** *(confirmed)*
+* *[16:00-16:30]* **ReFrame**
   * *by Vasileios Karakasis (CSCS, Switzerland)*
 
-* *[17:00-17:30]* **CernVM-FS** *(confirmed)*
+* *[17:00-17:30]* **CernVM-FS**
   * *by Jakob Blomer (CERN, Switzerland)*
 
-* *[18:00-19:30]* **EasyBuild: State of the Union** *(time to be confirmed!)*
+* *[18:00-19:30]* **EasyBuild: State of the Union**
   * *by Kenneth Hoste (HPC-UGent, Belgium)*
 
 ### Tuesday Jan 26th 2021 *(all times are UTC)*
@@ -46,10 +46,14 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[09:00-10:00]* **CernVM-FS tutorial (part 2/4)**
   * *by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)*
 
-* *[16:00-16:40]* **Lmod/XALT update** *(confirmed)*
+* *[16:00-16:40]* **Lmod and XALT: Updates**
   * *by Robert McLay (TACC, US)*
+  * [**Lmod**](https://lmod.readthedocs.io) is the modern Environment Module Tool.  Sysadmins define packages and let users choice which package and which version of that package. This part of the talk will include a brief overview of  Lmod.  This will be followed up with the new features such as extensions for connecting modules to packages.  (e.g. the python module and packages such as numpy and scipy).  This is also include a discussion of the
+changes to Lmod 8+.
+  * [**XALT**](https://xalt.readthedocs.io) is a tool to take the census of what programs and libraries are run on your cluster.  This talk will briefly cover what XALT does and
+how it does it.  It will include some "war" stories of XALT usage. Finally I'll cover XALT move to version 3 namely tracking usage in containers and package tracking from R, Python and MATLAB.
 
-* *[17:00-17:30]* **Magic Castle** *(confirmed)*
+* *[17:00-17:30]* **Magic Castle**
   * *by Félix-Antoine Fortin (Université Laval, Compute Canada)*
 
 * *[18:00-18:45]* **BLIS**
