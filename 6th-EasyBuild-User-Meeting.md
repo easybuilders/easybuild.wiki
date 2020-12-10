@@ -93,6 +93,9 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
   * *by Shahzeb Siddiqui (NERSC, US)*
   * HPC software stacks have become increasingly complex and significantly grown in size with some sites having up to 5,000+ modulefiles. It's imperative that all modules are tested because it is the primary interface for users to interact with the software stack. [Lmodule](https://lmodule.readthedocs.io/en/latest/)  is a Python API for Lmod, with a focus on automating module testing. Lmodule is able to query a software stack via the '`spider`' Lmod tool, and individually test each module using "`module load`". The API consist of three Python classes: `Module`, `Spider`, and `ModuleLoadTest`. Lmodule works with Environment Modules. In this talk we will present an overview of the Lmodule API at Cori (environment-modules) and OLCF (Lmod), to demonstrate how we can automate module testing of software stacks.
 
+* *[17:00-17:30]* **Spack update**
+  * *by Todd Gamblin (LLNL, US)*
+
 ## Ideas
 
 *(if you add an idea for a talk topic, mention name as "source"; suggestions for speakers are welcome!)*
