@@ -38,7 +38,8 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[10:15-10:45]* **Easy-Build Singularity Containers: lecture**
   * *by Jörg Saßmannshausen (Guy's and St Thomas' NHS Foundation Trust and King's College London, UK)*
 
-* *[11:00-11:30]* *(open slot)*
+* *[11:00-11:30]* **Gentoo Prefix**
+  * *by Fabian Groffen (Gentoo)*
 
 * *[12:00-12:30]* **ReFrame tutorial (part 1/3)**
   * *by Vasileios Karakasis (CSCS)*
