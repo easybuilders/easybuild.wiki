@@ -82,7 +82,10 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
   * *by Matt Williams (Univ. of Bristol, UK)*
 
 * *[13:00-13:15]* **Site presentation from [LuxProvide](https://luxprovide.lu)**
-  * by Valentin Plugaru and Robert Mijakovic (LuxProvide, Luxembourg)
+  * *by Valentin Plugaru and Robert Mijakovic (LuxProvide, Luxembourg)*
+
+* *[13:30-13:45]* **Site presentation from [University of Birmingham](https://www.birmingham.ac.uk)**
+  * *by Simon Branford (Univ. of Birmingham, UK)*
 
 ### Friday Jan 29th 2021 *(all times are UTC)*
 
