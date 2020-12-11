@@ -75,11 +75,14 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 * *[11:00-11:15]* **LearnHPC**
   * *by Alan O'Cais (JSC, Germany)*
 
-* *[11:25-11:40]* **Site talk from Juelich Supercomputing Centre**
+* *[11:25-11:40]* **Site presentation from [Jülich Supercomputing Centre](https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html)**
   * *by Anke Kreuzer (JSC, Germany)*
 
 * *[12:00-12:30]* **[Cluster-in-the-Cloud](https://cluster-in-the-cloud.readthedocs.io/)**
   * *by Matt Williams (Univ. of Bristol, UK)*
+
+* *[13:00-13:15]* **Site presentation from [LuxProvide](https://luxprovide.lu)**
+  * by Valentin Plugaru (LuxProvide)
 
 ### Friday Jan 29th 2021 *(all times are UTC)*
 
