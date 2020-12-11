@@ -46,6 +46,9 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[09:00-10:00]* **CernVM-FS tutorial (part 2/4)**
   * *by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)*
 
+* [15:00-15:30]* **PRACE Best Practice Guide** **[TO BE CONFIRMED]**
+  * by *by Ole Saastad (Univ. of Oslo, Norway)*
+
 * *[16:00-16:40]* **Lmod and XALT: Updates**
   * *by Robert McLay (TACC, US)*
   * [**Lmod**](https://lmod.readthedocs.io) is the modern Environment Module Tool.  Sysadmins define packages and let users choice which package and which version of that package. This part of the talk will include a brief overview of  Lmod.  This will be followed up with the new features such as extensions for connecting modules to packages.  (e.g. the python module and packages such as numpy and scipy).  This is also include a discussion of the
