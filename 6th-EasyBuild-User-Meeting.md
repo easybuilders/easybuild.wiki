@@ -15,10 +15,10 @@ The intention is to have multiple sessions, spread out across the entire week (*
 
 There will be ample time for Q&A + informal chat + switching to the next speaker in between talks.
 
-* *[16:00-16:30]* **ReFrame**
+* *[16:00-16:30]* **[ReFrame](https://reframe-hpc.readthedocs.io)**
   * *by Vasileios Karakasis (CSCS, Switzerland)*
 
-* *[17:00-17:30]* **CernVM-FS**
+* *[17:00-17:30]* **[CernVM-FS](https://cernvm.cern.ch/fs/)**
   * *by Jakob Blomer (CERN, Switzerland)*
 
 * *[18:00-19:30]* **EasyBuild: State of the Union**
@@ -32,13 +32,13 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[10:15-10:45]* **Easy-Build Singularity Containers: lecture**
   * *by Jörg Saßmannshausen (Guy's and St Thomas' NHS Foundation Trust and King's College London, UK)*
 
-* *[11:00-11:30]* **Gentoo Prefix**
+* *[11:00-11:30]* **[Gentoo Prefix](https://wiki.gentoo.org/wiki/Project:Prefix)**
   * *by Fabian Groffen (Gentoo)*
 
 * *[12:00-12:30]* **ReFrame tutorial (part 1/3)**
   * *by Vasileios Karakasis (CSCS, Switzerland)*
 
-* *[13:00-13:45]* **European Environment for Scientific Software Installations (EESSI)**
+* *[13:00-13:45]* **[European Environment for Scientific Software Installations (EESSI)](https://eessi.github.io/docs)**
   * *by Bob Dröge (Univ. of Groningen, The Netherlands)*
 
 ### Wednesday Jan 27th 2021 *(all times are UTC)*
@@ -46,7 +46,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[09:00-10:00]* **CernVM-FS tutorial (part 2/4)**
   * *by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)*
 
-* [15:00-15:30]* **PRACE Best Practice Guide** **[TO BE CONFIRMED]**
+* [15:00-15:30]* **[PRACE Best Practice Guide](https://prace-ri.eu/training-support/best-practice-guides/)** **[TO BE CONFIRMED]**
   * by *by Ole Saastad (Univ. of Oslo, Norway)*
 
 * *[16:00-16:40]* **Lmod and XALT: Updates**
@@ -56,10 +56,10 @@ changes to Lmod 8+.
   * [**XALT**](https://xalt.readthedocs.io) is a tool to take the census of what programs and libraries are run on your cluster.  This talk will briefly cover what XALT does and
 how it does it.  It will include some "war" stories of XALT usage. Finally I'll cover XALT move to version 3 namely tracking usage in containers and package tracking from R, Python and MATLAB.
 
-* *[17:00-17:30]* **Magic Castle**
+* *[17:00-17:30]* **[Magic Castle](https://github.com/ComputeCanada/magic_castle)**
   * *by Félix-Antoine Fortin (Université Laval, Compute Canada)*
 
-* *[18:00-18:45]* **BLIS**
+* *[18:00-18:45]* **[BLIS](https://github.com/flame/blis)**
   * *by Field G. Van Zee (University of Texas at Austin, US)*
 
 * *[19:15-19:30]* *(open slot)*
@@ -78,7 +78,7 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 * *[11:25-11:40]* **Site talk from Juelich Supercomputing Centre**
   * *by Anke Kreuzer (JSC, Germany)*
 
-* *[12:00-12:30]* **Cluster-in-the-Cloud**
+* *[12:00-12:30]* **[Cluster-in-the-Cloud](https://cluster-in-the-cloud.readthedocs.io/)**
   * *by Matt Williams (Univ. of Bristol, UK)*
 
 ### Friday Jan 29th 2021 *(all times are UTC)*
@@ -100,7 +100,7 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
   * *by Shahzeb Siddiqui (NERSC, US)*
   * HPC software stacks have become increasingly complex and significantly grown in size with some sites having up to 5,000+ modulefiles. It's imperative that all modules are tested because it is the primary interface for users to interact with the software stack. [Lmodule](https://lmodule.readthedocs.io/en/latest/)  is a Python API for Lmod, with a focus on automating module testing. Lmodule is able to query a software stack via the '`spider`' Lmod tool, and individually test each module using "`module load`". The API consist of three Python classes: `Module`, `Spider`, and `ModuleLoadTest`. Lmodule works with Environment Modules. In this talk we will present an overview of the Lmodule API at Cori (environment-modules) and OLCF (Lmod), to demonstrate how we can automate module testing of software stacks.
 
-* *[16:15-17:00]* **Spack update**
+* *[16:15-17:00]* **[Spack](https://spack.io/) update**
   * *by Todd Gamblin (LLNL, US)*
 
 ## Ideas
