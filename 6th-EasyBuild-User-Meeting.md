@@ -78,13 +78,13 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 * *[11:25-11:40]* **Site presentation from [Jülich Supercomputing Centre](https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html)**
   * *by Anke Kreuzer (JSC, Germany)*
 
-* *[12:00-12:30]* **[Cluster-in-the-Cloud](https://cluster-in-the-cloud.readthedocs.io/)**
+* *[12:00-12:45]* **[Cluster-in-the-Cloud](https://cluster-in-the-cloud.readthedocs.io/)**
   * *by Matt Williams (Univ. of Bristol, UK)*
 
-* *[13:00-13:15]* **Site presentation from [LuxProvide](https://luxprovide.lu)**
+* *[13:15-13:30]* **Site presentation from [LuxProvide](https://luxprovide.lu)**
   * *by Valentin Plugaru and Robert Mijakovic (LuxProvide, Luxembourg)*
 
-* *[13:30-13:45]* **Site presentation from [University of Birmingham](https://www.birmingham.ac.uk)**
+* *[13:45-14:00]* **Site presentation from [University of Birmingham](https://www.birmingham.ac.uk)**
   * *by Simon Branford (Univ. of Birmingham, UK)*
 
 ### Friday Jan 29th 2021 *(all times are UTC)*
@@ -113,29 +113,8 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 
 *(if you add an idea for a talk topic, mention name as "source"; suggestions for speakers are welcome!)*
 
-* [EESSI](https://eessi.github.io/docs) *[Kenneth]*
-  * speaker (to invite): Bob Droge (Groningen Univ.)
 * [OpenHPC 2.0](https://openhpc.community/) *[Kenneth]*
   * speaker (to invite): [Karl Schultz](https://github.com/koomie)
-* [ReFrame 3.x](https://reframe-hpc.readthedocs.io) *[Kenneth]*
-  * speaker (to invite): Vasileios Karakasis (CSCS)
-  * **hands-on tutorial?**
-* [Cluster in the cloud](https://cluster-in-the-cloud.readthedocs.io) *[Kenneth]*
-  * speaker (to invite): [Matt Williams (Univ. of Bristol)](https://github.com/milliams)
-    * OK, 45min (incl demo + Q&A) would be good
-    * pref for afternoon + earlier in the week
-  * also Magic Castle (Maxime), AWS (Christian), Azure (Davide)?
-* [XALT 3](https://github.com/xalt/xalt) *[Kenneth]*
-  * speaker (to invite): Robert McLay (TACC)
-* workshop on building Singularity container images with EasyBuild *[Jörg]*
-  * doodle poll to assess interest (Jörg)
-* talk on Gentoo Prefix (Fabian Groffen)
-  * status: *invited by Kenneth*
-* talk on PRACE Best Practice Guide by Ole Saastad (UiO)
-  * status: *invited by Kenneth*
-* talks on buildtest + lmodule (Shahzeb Siddiqui)
-* talk on BLIS (lead dev, contact via Sebastian Achilles, JSC)
-
 
 ## Discussion topics
 
