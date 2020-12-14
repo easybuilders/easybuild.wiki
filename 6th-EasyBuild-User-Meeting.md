@@ -35,6 +35,7 @@ and future plans.
 
 * *[18:00-19:30]* **EasyBuild: State of the Union**
   * *by Kenneth Hoste (HPC-UGent, Belgium)*
+  * Let's look back at what was changed in EasyBuild in the last year, how we are doing right now, what we are currently working on, which challenges are ahead, and the enhancements and changes in EasyBuild we envision for the future. In addition, the highlights of the last EasyBuild User Survey will be covered in this talk.
 
 ### Tuesday Jan 26th 2021 *(all times are UTC)*
 
