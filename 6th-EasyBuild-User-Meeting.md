@@ -109,13 +109,6 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 * *[16:15-17:00]* **[Spack](https://spack.io/) update**
   * *by Todd Gamblin (LLNL, US)*
 
-## Ideas
-
-*(if you add an idea for a talk topic, mention name as "source"; suggestions for speakers are welcome!)*
-
-* [OpenHPC 2.0](https://openhpc.community/) *[Kenneth]*
-  * speaker (to invite): [Karl Schultz](https://github.com/koomie)
-
 ## Discussion topics
 
 * EasyBuild on AMD
