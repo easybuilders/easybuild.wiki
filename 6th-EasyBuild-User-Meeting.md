@@ -18,8 +18,20 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
 * *[16:00-16:30]* **[ReFrame](https://reframe-hpc.readthedocs.io)**
   * *by Vasileios Karakasis (CSCS, Switzerland)*
 
-* *[17:00-17:30]* **[CernVM-FS](https://cernvm.cern.ch/fs/)**
+* *[17:00-17:30]* **[CernVM-FS]: Overview and Roadmap**
   * *by Jakob Blomer (CERN, Switzerland)*
+  * Delivering complex software across a worldwide distributed
+infrastructure of data centers and supercomputers is a major challenge
+in scientific computing. Copying the entire software stack everywhere
+it’s needed is often impractical and inefficient -- software stacks can
+grow very large, new versions are produced frequently, while any given
+job only needs a small fraction of the total software.
+
+    To address application delivery at scale, [CernVM-FS](https://cernvm.cern.ch/fs/) distributes software to
+hundreds of thousands of machines around the world in the form of a
+global, purpose-built shared software area. This presentation gives a
+technology overview and discusses use cases, experience from operations,
+and future plans.
 
 * *[18:00-19:30]* **EasyBuild: State of the Union**
   * *by Kenneth Hoste (HPC-UGent, Belgium)*
