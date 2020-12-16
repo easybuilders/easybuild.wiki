@@ -9,7 +9,7 @@
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Miguel (*OK*)
   * Dec 21-25
-    * _easyconfigs_: Pablo (*pending*)
+    * _easyconfigs_: Pablo (*OK*)
     * _everything else_: Alex (*OK*)
   * Dec 28 - Jan 1
     * _easyconfigs_: Lars (*OK*)
