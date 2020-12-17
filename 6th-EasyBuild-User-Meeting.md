@@ -75,7 +75,8 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 * *[18:00-18:45]* **[BLIS](https://github.com/flame/blis)**
   * *by Field G. Van Zee (University of Texas at Austin, US)*
 
-* *[19:15-19:30]* *(open slot)*
+* *[19:15-19:45]* **Site presentation by AstraZeneca**
+  * *by Jon Jackson and Ben Carr (AstraZenaca)*
 
 ### Thursday Jan 28th 2021 *(all times are UTC)*
 
