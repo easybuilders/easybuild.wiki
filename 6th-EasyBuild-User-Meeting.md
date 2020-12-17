@@ -73,7 +73,7 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 * *[17:00-17:30]* **[Magic Castle](https://github.com/ComputeCanada/magic_castle)**
   * *by Félix-Antoine Fortin (Université Laval, Compute Canada)*
 
-* *[18:00-18:45]* **[BLIS](https://github.com/flame/blis)**
+* *[18:00-18:45]* **[BLIS](https://github.com/flame/blis): A Framework for Rapidly Instantiating BLAS Functionality**
   * *by Field G. Van Zee (University of Texas at Austin, US)*
   * BLIS is a portable software framework for instantiating high-performance BLAS-like dense linear algebra libraries. The framework was designed to isolate essential kernels of computation that, when optimized, immediately enable optimized implementations of most of its commonly used and computationally-intensive operations. In this talk, I'll take the audience on wide-ranging tour of BLIS, including its history, its design considerations, the APIs it exports, its implementations and how they promote productivity and maintainability, performance on modern hardware, its community organization, its impact on the HPC ecosystem, and our plans for the future. 
 
