@@ -15,8 +15,9 @@ The intention is to have multiple sessions, spread out across the entire week (*
 
 There will be ample time for Q&A + informal chat + switching to the next speaker in between talks.
 
-* *[16:00-16:30]* **[ReFrame](https://reframe-hpc.readthedocs.io)**
+* *[16:00-16:30]* **Writing powerful HPC regression tests with [ReFrame](https://reframe-hpc.readthedocs.io)**
   * *by Vasileios Karakasis (CSCS, Switzerland)*
+  * In this talk series we will present *ReFrame*, a framework for writing regression tests for HPC systems. The goal of the ReFrame is to abstract away the complexity of the interactions with the system, separating the logic of a regression test from the low-level details, which pertain to the system configuration and setup. This allows users to write easily portable regression tests, focusing only on the functionality. We will start with an introductory talk about the framework and its capabilities, which we will gradually explore in more depth in the subsequent series of tutorial talks.
 
 * *[17:00-17:30]* **[CernVM-FS]: Overview and Roadmap**
   * *by Jakob Blomer (CERN, Switzerland)*
