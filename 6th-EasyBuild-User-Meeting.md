@@ -109,11 +109,11 @@ how it does it.  It will include some "war" stories of XALT usage. Finally I'll 
 * *[09:00-10:00 UTC]* **CernVM-FS tutorial (part 4/4)**
   * *by Kenneth Hoste (HPC-UGent, Belgium) and Bob Dröge (Univ. of Groningen, The Netherlands)*
 
-* *[13:00-13:30 UTC]* **Easy-Build Singularity Containers: tutorial**
-  * *by Jörg Saßmannshausen (Guy's and St Thomas' NHS Foundation Trust and King's College London, UK)*
-
-* *[14:00-14:30 UTC]* **ReFrame tutorial (part 3/3)**
+* *[13:00-13:30 UTC]* **ReFrame tutorial (part 3/3)**
   * *by Vasileios Karakasis (CSCS, Switzerland)*
+
+* *[14:00-14:30 UTC]* **Easy-Build Singularity Containers: tutorial**
+  * *by Jörg Saßmannshausen (Guy's and St Thomas' NHS Foundation Trust and King's College London, UK)*
 
 * *[15:00-15:30 UTC]* **buildtest: Testing Framework for HPC systems**
   * *by Shahzeb Siddiqui (NERSC, US)*
