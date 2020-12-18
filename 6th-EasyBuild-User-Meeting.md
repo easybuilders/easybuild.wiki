@@ -58,6 +58,9 @@ and future plans.
 * *[09:00-10:00]* **CernVM-FS tutorial (part 2/4)**
   * *by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)*
 
+* *[14:15-14:30]* **Site presentation by CSCS**
+  * *by Luca Marsella (CSCS)*
+
 * *[15:00-15:30]* **[PRACE Best Practice Guide](https://prace-ri.eu/training-support/best-practice-guides/)**
   * by *by Ole Saastad (Univ. of Oslo, Norway)*
 
