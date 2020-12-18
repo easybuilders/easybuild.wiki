@@ -17,7 +17,7 @@ There will be ample time for Q&A + informal chat + switching to the next speaker
   * *by Vasileios Karakasis (CSCS, Switzerland)*
   * In this talk series we will present *ReFrame*, a framework for writing regression tests for HPC systems. The goal of the ReFrame is to abstract away the complexity of the interactions with the system, separating the logic of a regression test from the low-level details, which pertain to the system configuration and setup. This allows users to write easily portable regression tests, focusing only on the functionality. We will start with an introductory talk about the framework and its capabilities, which we will gradually explore in more depth in the subsequent series of tutorial talks.
 
-* *[17:00-17:30]* **[CernVM-FS]: Overview and Roadmap**
+* *[17:00-17:30]* **[CernVM-FS](https://cernvm.cern.ch/fs/): Overview and Roadmap**
   * *by Jakob Blomer (CERN, Switzerland)*
   * Delivering complex software across a worldwide distributed
 infrastructure of data centers and supercomputers is a major challenge
@@ -26,7 +26,7 @@ it’s needed is often impractical and inefficient -- software stacks can
 grow very large, new versions are produced frequently, while any given
 job only needs a small fraction of the total software.
 
-    To address application delivery at scale, [CernVM-FS](https://cernvm.cern.ch/fs/) distributes software to
+    To address application delivery at scale, CernVM-FS distributes software to
 hundreds of thousands of machines around the world in the form of a
 global, purpose-built shared software area. This presentation gives a
 technology overview and discusses use cases, experience from operations,
