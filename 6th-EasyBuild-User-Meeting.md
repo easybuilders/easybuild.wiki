@@ -5,9 +5,7 @@ Collecting ideas for next EasyBuild User Meeting, to be held online some time ea
 * online meeting (Zoom + YouTube)
 * dates: week of Jan 25-29 2021 (multiple sessions spread over the week)
 
-# Talks
-
-## Agenda
+# Agenda
 
 The intention is to have multiple sessions, spread out across the entire week (*not* full days), with sufficient time for Q&A + buffer in between individual talks.
 
