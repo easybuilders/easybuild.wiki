@@ -58,8 +58,11 @@ and future plans.
 * *[09:00-10:00 UTC]* **CernVM-FS tutorial (part 2/4)**
   * *by Kenneth Hoste (HPC-UGent) and Bob Dröge (Univ. of Groningen)*
 
-* *[14:15-14:30 UTC]* **Site presentation by CSCS**
+* *[14:00-14:15 UTC]* **Site presentation by CSCS**
   * *by Luca Marsella (CSCS)*
+
+* *[14:30-14:45 UTC]* **Site presentation by ITER**
+  * *by Simon Pinches (ITER)*
 
 * *[15:00-15:30 UTC]* **[PRACE Best Practice Guide](https://prace-ri.eu/training-support/best-practice-guides/)**
   * by *by Ole Saastad (Univ. of Oslo, Norway)*
