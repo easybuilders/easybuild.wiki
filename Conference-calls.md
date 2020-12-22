@@ -25,7 +25,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed Dec 23rd 2020 (09:00 UTC)
 * topics:
   * update on recent developments
-  * *(more topics TBD)*
+  * support for installing/using toolchain based on Intel oneAPI
+  * compilers and libraries for AMD toolchain (AOCC & co)
   * Q&A
 
 #### Future EasyBuild conference calls
