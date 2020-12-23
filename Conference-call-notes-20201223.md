@@ -4,33 +4,20 @@ Notes on the **163rd** EasyBuild conference call, Wednesday December 23rd 2020 (
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Sam
-* Terje
-* Mikael
-* Sebastian
-* Lars
-* Simon
-* Damian
-* Jörg
-* Miguel
-* Victor
-* Alex
-
+Alphabetical list of attendees (13):
 
 * Sebatian Achilles (Jülich Supercomputing Centre, Germany)
+* Damian Alvarez (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
-* Alex Domingo (ULB, Belgium)
-* Fotis Georgatos (SDSC, Switzerland)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Robert Mijakovic (LuxProvide)
-* Pavlin Mitev (Uppsala Univ., Sweden)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Miguel Dias Costa (University of Singapore)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Victor Holanda (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Samuel Moors (Vrije Universiteit Brussel, Belgium)
+* Terje Kvernes (University of Oslo, Norway)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (ComputeCanada)
-* Victor Rusu (CSCS, Switzerland)
+* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Lars Viklund (Umeå University, Sweden)
 
 
@@ -175,3 +162,4 @@ Alphabetical list of attendees (XXX):
   * installing compatibility libraries for openssl and co helps
   * Simon: ABAQUS & ANSYS don't support RHEL8 yet
    * UiO is already using ANSYS on CentOS 8 for a while
+* Victor: more automation w.r.t. generating easyconfigs for new toolchains
