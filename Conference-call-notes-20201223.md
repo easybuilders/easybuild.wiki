@@ -41,27 +41,29 @@ Alphabetical list of attendees (XXX):
         * *(none)*
     * **easyblocks**
       * *bug fixes*
-        * 
+        * *(nothing special)*
       * *enhancements*
         * create versioned symlinks (`cmake3`) for CMake commands ([PR #2259](https://github.com/easybuilders/easybuild-easyblocks/pull/2259))
           * to avoid that PyTorch picks up `cmake3` from system...
         * unify handling of `pylibdirs` and don't add duplicated `$PYTHONPATH` in `PythonBundle` ([PR #2281](https://github.com/easybuilders/easybuild-easyblocks/pull/2281))
         * add options to run unit tests to TensorFlow EasyBlock ([PR #2263](https://github.com/easybuilders/easybuild-easyblocks/pull/2263))
       * *new software*
-        * 
+        * *(nothing special)*
     * **easyconfigs**
       * *bug fixes*
-        * 
+        * fix name of source file for GDRCopy v2.1 ([PR #11887](https://github.com/easybuilders/easybuild-easyconfigs/pull/11887))
+        * add patch to fix miscompilation bug on POWER for GCC 8.x and 9.x ([PR #11837](https://github.com/easybuilders/easybuild-easyconfigs/pull/11837))
+        * fix compilation of TensorFlow 2.3.1 with CUDA and glibc 2.26 on POWER ([PR #11859](https://github.com/easybuilders/easybuild-easyconfigs/pull/11859))
       * *enhancements*
-        * 
+        * *(nothing special)*
       * *new software*
-        * *(nothing special)*
+        * SeisSol ([PR #7194](https://github.com/easybuilders/easybuild-easyconfigs/pull/7194))
       * *software updates*
-        * *(nothing special)*
-      * easyconfigs for `2020b` generation
-        * 
+        * LibInt for `2020b` toolchains ([PR #11665](https://github.com/easybuilders/easybuild-easyconfigs/pull/11665))
+        * PLUMED for `2020b` toolchains ([PR #11668](https://github.com/easybuilders/easybuild-easyconfigs/pull/11668))
+        * R v4.0.3 ([PR #11663](https://github.com/easybuilders/easybuild-easyconfigs/pull/11663) + [PR #11922](https://github.com/easybuilders/easybuild-easyconfigs/pull/11922))
       * *changes*
-        * 
+        * replace easyconfigs for bpp-core/bpp-phyl/bpp-seq v2.4.1 with a single easyconfig for BioPP v2.4.1 (using Bundle easyblock) ([PR #11609](https://github.com/easybuilders/easybuild-easyconfigs/pull/11609))
 * to merge/fix/tackle soon
     * **framework** ([v4.4.0 milestone](https://github.com/easybuilders/easybuild-framework/milestone/81))
       * support additional features in easystack files (see issues [#3468](https://github.com/easybuilders/easybuild-framework/issues/3468), [#3512](https://github.com/easybuilders/easybuild-framework/issues/3512), [#3513](https://github.com/easybuilders/easybuild-framework/issues/3513), [#3516](https://github.com/easybuilders/easybuild-framework/issues/3516))
