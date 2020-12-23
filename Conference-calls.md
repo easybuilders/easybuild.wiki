@@ -22,18 +22,16 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Dec 23rd 2020 (09:00 UTC)
+* Wed Jan 6th 2021 (16:00 UTC)
 * topics:
   * update on recent developments
-  * support for installing/using a toolchain based on Intel oneAPI
-  * compilers and libraries for AMD toolchain (AOCC & co)
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Jan 6th 2021 (16:00 UTC)
 * Wed Jan 20th 2021 (09:00 UTC)
 * Wed Feb 3rd 2021 (16:00 UTC)
 * Wed Feb 17th 2021 (16:00 UTC)
@@ -43,6 +41,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20201223]]
  * [[Conference call notes 20201209]]
  * [[Conference call notes 20201125]]
  * [[Conference call notes 20201111]]
