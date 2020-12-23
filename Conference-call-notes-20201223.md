@@ -7,6 +7,17 @@ Notes on the **163rd** EasyBuild conference call, Wednesday December 23rd 2020 (
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Sam
+* Terje
+* Mikael
+* Sebastian
+* Lars
+* Simon
+* Damian
+* Jörg
+* Miguel
+* Victor
+* Alex
 
 
 * Sebatian Achilles (Jülich Supercomputing Centre, Germany)
@@ -45,6 +56,7 @@ Alphabetical list of attendees (XXX):
       * *enhancements*
         * create versioned symlinks (`cmake3`) for CMake commands ([PR #2259](https://github.com/easybuilders/easybuild-easyblocks/pull/2259))
           * to avoid that PyTorch picks up `cmake3` from system...
+          * should we provide a function in framework to create symlinks like this
         * unify handling of `pylibdirs` and don't add duplicated `$PYTHONPATH` in `PythonBundle` ([PR #2281](https://github.com/easybuilders/easybuild-easyblocks/pull/2281))
         * add options to run unit tests to TensorFlow EasyBlock ([PR #2263](https://github.com/easybuilders/easybuild-easyblocks/pull/2263))
       * *new software*
@@ -54,6 +66,13 @@ Alphabetical list of attendees (XXX):
         * fix name of source file for GDRCopy v2.1 ([PR #11887](https://github.com/easybuilders/easybuild-easyconfigs/pull/11887))
         * add patch to fix miscompilation bug on POWER for GCC 8.x and 9.x ([PR #11837](https://github.com/easybuilders/easybuild-easyconfigs/pull/11837))
         * fix compilation of TensorFlow 2.3.1 with CUDA and glibc 2.26 on POWER ([PR #11859](https://github.com/easybuilders/easybuild-easyconfigs/pull/11859))
+          * this a broader issue (see [#11913](https://github.com/easybuilders/easybuild-easyconfigs/issues/11913))
+          * also affects CuPy, magma, PyTorch, etc.
+          * 2019a toolchains or more recent with CUDA 10.x on RHEL8 (fixed in CUDA 11.0)
+          * support for arch-specific patches could come in useful here
+        * there's a workaround for the segfault with impi on CentOS 8
+          * see https://github.com/easybuilders/easybuild-easyconfigs/issues/11762
+          * maybe this issue is fixed in impi 2018 update 8
       * *enhancements*
         * *(nothing special)*
       * *new software*
@@ -107,10 +126,52 @@ Alphabetical list of attendees (XXX):
 
 ### Support for installing/using a toolchain based on Intel oneAPI
 
+* separate components
+* enhance `IntelBase`
+* diff between old & new compiler commands?
+  * new compilers (`icx`, `icpx`, `ifx`) are also based on Clang
+* diff in linking to MKL?
+  * link advisor suggests no
+
 ### Compilers and libraries for AMD toolchain (AOCC & co)
+
+* Sebastian's open PR for AOCC (https://github.com/easybuilders/easybuild-easyconfigs/pull/11868)
+  * what do we do with the EULA?
+    * environment variable to accept EULA?
+    * `export EASYBUILD_ACCEPT_EULA=AOCC,oneAPI` (`eb --accept-eula=AOCC`)
+  * do we need a custom easyblock for AOCC?
+    * for example to specify version of AMDlibm? (currently we use latest)
+  * Miguel: we also need a toolchain option to control which libm is being linked (`-lamdm -lm`)
+    * with GCC you also need to make code changes when you want to link to `libamdm.so`
+  * + framework support for using AOCC compiler
+  * AOCC depends on GCC, so should sit on top of GCCcore
+    * pre-compiled but it looks in system paths by default
+    * which GCC can be controlled via an environment variable
+  * Sebastian: article comparing Clang and AOCC showed little performance benefits
+    * maybe we should use standard Clang + libamdm?
+* What about support for ROCM for AMD GPUs?
+  * see upcoming talk at FOSDEM HPC devroom
+  * this could be quite a bit of work, looks like a complex ecosystem
+  * who has time for this?
 
 ### Pros and cons for merging `foss` and `fosscuda` toolchains
 
+* paint point is OpenMPI+UCX with/without CUDA support
+  * OpenMPI with CUDA support can be used on non-GPU systems
+  * compatibility of CUDA with recent GCC versions is holding things back a bit
+* benefit would be reducing easyconfigs we need, easier to combine software
+* Alex: weird situation now is having both toolchains like `gcccuda` + CUDA included as a dep (and mentioned in `versionsuffix`)
+* for `foss/2021a` we could start without CUDA support
+  * when there's a release of CUDA that's compatible with the GCC in `foss/2021a`, we could start looking into stuff that requires CUDA
+  * that implies being able to swap things like UCX/OpenMPI with a CUDA-capable alternative via `dependencies`
+* `%(cudaver)s` template should be set when having CUDA in toolchain, or when including `CUDAcore` as a dependency
+  * currently only set when `CUDA` is a *direct* dep
+  * Mikael may look into this
+
 ### Q&A
 
-* 
+* Damian: updating from CentOS 7 to 8
+  * haven't seen too many issues
+  * installing compatibility libraries for openssl and co helps
+  * Simon: ABAQUS & ANSYS don't support RHEL8 yet
+   * UiO is already using ANSYS on CentOS 8 for a while
