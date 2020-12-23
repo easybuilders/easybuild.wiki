@@ -135,6 +135,7 @@ Alphabetical list of attendees (13):
     * pre-compiled but it looks in system paths by default
     * which GCC can be controlled via an environment variable
   * Sebastian: article comparing Clang and AOCC showed little performance benefits
+    * see https://www.phoronix.com/scan.php?page=article&item=amd-aocc-22
     * maybe we should use standard Clang + libamdm?
 * What about support for ROCM for AMD GPUs?
   * see upcoming talk at FOSDEM HPC devroom
