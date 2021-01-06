@@ -4,7 +4,7 @@ Notes on the **164th** EasyBuild conference call, Wednesday January 6th 2021 (16
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (11):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
@@ -14,21 +14,9 @@ Alphabetical list of attendees (XXX):
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerpen - LUMI)
+* Robert Mijakovic (LuxProvide)
 * Bart Oldeman (ComputeCanada)
-* Robert
-
-
-
-
-
-
-
-
-* Victor Holanda (CSCS, Switzerland)
-* Samuel Moors (Vrije Universiteit Brussel, Belgium)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Åke Sandgren (Umeå University, Sweden)
-* Lars Viklund (Umeå University, Sweden)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 
 
 #### Agenda
@@ -122,7 +110,7 @@ Alphabetical list of attendees (XXX):
     * but we should consider MPICH too, for performance and compability with vendor MPIs (Cray MPI, Intel MPI, etc.)
   * Robert: ATOS seems to favor OpenMPI
   * Bart: AMD-optimized HPL is built on top of OpenMPI
-  * do we need to reconsider the approach of common toolchains?
+  * do we need to reconsider the approach of common toolchains going forward?
     * increasing variety in CPUs (Intel, AMD, Arm, POWER, ...)
     * probably implies we need more diverse toolchains w.r.t. compiler & libraries
     * another Clang-based common toolchains?
