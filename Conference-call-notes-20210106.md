@@ -91,7 +91,8 @@ Alphabetical list of attendees (XXX):
       * *enhancements*
         * *(nothing special)*
       * *new software*
-        * *(nothing special)*
+        * Intel oneAPI
+          * there will be no further updates to Intel Parallel Studio (apparently)
       * *software updates*
         * PyTorch 1.7.1 ([PR #11636](https://github.com/easybuilders/easybuild-easyconfigs/pull/11636))
         * TensorFlow 2.4.0 ([PR #11637](https://github.com/easybuilders/easybuild-easyconfigs/pull/11637))
