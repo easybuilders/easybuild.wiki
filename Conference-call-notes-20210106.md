@@ -44,7 +44,7 @@ Alphabetical list of attendees (11):
         * update BerkeleyGW ([PR #2297](https://github.com/easybuilders/easybuild-easyblocks/pull/2297)) and QuantumESPRESSO ([PR #2298](https://github.com/easybuilders/easybuild-easyblocks/pull/2298)) easyblocks to fix compilation issues with GCC 10.x
       * *new software*
         * custom easyblock for AOCC ([PR #](https://github.com/easybuilders/easybuild-easyblocks/pull/2295))
-    * **easyblocks**
+    * **easyconfigs**
       * *bug fixes*
         * fix source URL in expat easyconfigs (and consistently add custom `sanity_check_paths`) ([PR #11960](https://github.com/easybuilders/easybuild-easyconfigs/pull/11960))
       * *enhancements*
