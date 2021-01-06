@@ -11,7 +11,6 @@ Alphabetical list of attendees (XXX):
 * Sebatian Achilles (Jülich Supercomputing Centre, Germany)
 * Damian Alvarez (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
-* Miguel Dias Costa (University of Singapore)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Victor Holanda (CSCS, Switzerland)
 * Samuel Moors (Vrije Universiteit Brussel, Belgium)
@@ -29,6 +28,7 @@ Alphabetical list of attendees (XXX):
 
 ### Recent developments
 
+* next release (v4.3.3): before EUM'21?
 * recent changes
     * **framework**
       * *bug fixes*
@@ -46,10 +46,21 @@ Alphabetical list of attendees (XXX):
         * update BerkeleyGW ([PR #2297](https://github.com/easybuilders/easybuild-easyblocks/pull/2297)) and QuantumESPRESSO ([PR #2298](https://github.com/easybuilders/easybuild-easyblocks/pull/2298)) easyblocks to fix compilation issues with GCC 10.x
       * *new software*
         * custom easyblock for AOCC ([PR #](https://github.com/easybuilders/easybuild-easyblocks/pull/2295))
+    * **easyblocks**
+      * *bug fixes*
+        * fix source URL in expat easyconfigs (and consistently add custom `sanity_check_paths`) ([PR #11960](https://github.com/easybuilders/easybuild-easyconfigs/pull/11960))
+      * *enhancements*
       * *new software*
         * `gobff` toolchains ([PR #11761](https://github.com/easybuilders/easybuild-easyconfigs/pull/11761))
+        * `AOCC` ([PR #11868](https://github.com/easybuilders/easybuild-easyconfigs/pull/11868))
+        * `AMD-LibM` ([PR #11929](https://github.com/easybuilders/easybuild-easyconfigs/pull/11929) + [PR #11933](https://github.com/easybuilders/easybuild-easyconfigs/pull/11933))
       * *software updates*
-        * *(nothing special)*
+        * CP2K 7.1 with `foss/2020b` ([PR #11669](https://github.com/easybuilders/easybuild-easyconfigs/pull/11669)) and `intel/2020b` ([PR #11670](https://github.com/easybuilders/easybuild-easyconfigs/pull/11670))
+        * NVHPC 20.9 ([PR #11694](https://github.com/easybuilders/easybuild-easyconfigs/pull/11694))
+        * update `Java/1.8` wrapper to JDK 8u271 ([PR #11928](https://github.com/easybuilders/easybuild-easyconfigs/pull/11928))
+        * OpenMPI 4.1.0 ([PR #11943](https://github.com/easybuilders/easybuild-easyconfigs/pull/11943))
+        * QuantumESPRESSO 6.6 w/ `foss/2020b` ([PR #11946](https://github.com/easybuilders/easybuild-easyconfigs/pull/11946))
+        * PyTorch 1.6.0 w/ `fosscuda/2019b` + `imkl` ([PR #11785](https://github.com/easybuilders/easybuild-easyconfigs/pull/11785))
       * *changes*
         * *(nothing special)*
 * to merge/fix/tackle soon
