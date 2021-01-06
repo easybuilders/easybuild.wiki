@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Jan 6th 2021 (16:00 UTC)
+* Wed Jan 20th 2021 (09:00 UTC)
 * topics:
   * update on recent developments
   * (TBD)
@@ -32,7 +32,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed Jan 20th 2021 (09:00 UTC)
 * Wed Feb 3rd 2021 (16:00 UTC)
 * Wed Feb 17th 2021 (16:00 UTC)
 * Wed Mar 3rd 2021 (16:00 UTC)
