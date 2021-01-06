@@ -6,18 +6,28 @@ Notes on the **164th** EasyBuild conference call, Wednesday January 6th 2021 (16
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Sebatian Achilles (Jülich Supercomputing Centre, Germany)
-* Damian Alvarez (Jülich Supercomputing Centre, Germany)
+* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Fotis Georgatos (SDSC, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Terje Kvernes (University of Oslo, Norway)
+* Kurt Lust (Univ. of Antwerpen - LUMI)
+* Bart Oldeman (ComputeCanada)
+* Robert
+
+
+
+
+
+
+
+
 * Victor Holanda (CSCS, Switzerland)
 * Samuel Moors (Vrije Universiteit Brussel, Belgium)
-* Terje Kvernes (University of Oslo, Norway)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Åke Sandgren (Umeå University, Sweden)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Lars Viklund (Umeå University, Sweden)
 
 
@@ -61,6 +71,7 @@ Alphabetical list of attendees (XXX):
         * OpenMPI 4.1.0 ([PR #11943](https://github.com/easybuilders/easybuild-easyconfigs/pull/11943))
         * QuantumESPRESSO 6.6 w/ `foss/2020b` ([PR #11946](https://github.com/easybuilders/easybuild-easyconfigs/pull/11946))
         * PyTorch 1.6.0 w/ `fosscuda/2019b` + `imkl` ([PR #11785](https://github.com/easybuilders/easybuild-easyconfigs/pull/11785))
+          * `imkl` is required for FFT support in PyTorch
       * *changes*
         * *(nothing special)*
 * to merge/fix/tackle soon
@@ -98,3 +109,23 @@ Alphabetical list of attendees (XXX):
         * TensorFlow 2.4.0 ([PR #11637](https://github.com/easybuilders/easybuild-easyconfigs/pull/11637))
 
 ### Q&A
+
+* Sebastian: AMD toolchains
+  * what should be in it as compiler: AOCC or Clang (+ flang) + AMD LibM
+    * performance differences between AOCC and standard Clang seem small
+    * Clang-based toolchain is more portable (and open source)
+    * AOCC may be used for vendor support reasons
+  * should we consult AMD or George @ LUMI?
+    * cfr. 
+  * Kurt: similar question w.r.t. MPI library
+    * we're currently focused a lot on OpenMPI
+    * but we should consider MPICH too, for performance and compability with vendor MPIs (Cray MPI, Intel MPI, etc.)
+  * Robert: ATOS seems to favor OpenMPI
+  * Bart: AMD-optimized HPL is built on top of OpenMPI
+  * do we need to reconsider the approach of common toolchains?
+    * increasing variety in CPUs (Intel, AMD, Arm, POWER, ...)
+    * probably implies we need more diverse toolchains w.r.t. compiler & libraries
+    * another Clang-based common toolchains?
+      * since NVHPC, AOCC, Intel oneAPI, Cray are all based on Clang/LLVM...
+      * MPI should be MPICH2 due to arguments above
+        * what about MVAPICH2? (ping Xavier)
