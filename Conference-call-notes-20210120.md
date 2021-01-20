@@ -60,7 +60,7 @@ Alphabetical list of attendees (10):
       * *new software*
         * *(nothing major)*
       * *software updates*
-        * PyTorch 1.7.1 with `fosscuda/2019b` ([PR #11636](https://github.com/easybuilders/easybuild-easyconfigs/pull/11636)) and `foss/2020b` ([PR #]())
+        * PyTorch 1.7.1 with `fosscuda/2019b` ([PR #11636](https://github.com/easybuilders/easybuild-easyconfigs/pull/11636)) and `foss/2020b` ([PR #12008](https://github.com/easybuilders/easybuild-easyconfigs/pull/12008))
           * `fosscuda/2020b` is work-in-progress ([PR #12003](https://github.com/easybuilders/easybuild-easyconfigs/pull/12003)), failing tests?
           * issue with NCCL is fixed (multi-GPU test was running & failing on single GPU system)
         * SciPy-bundle v2020.03 with Python 2.7.18 and `{foss,intel}/2020a` ([PR #11957](https://github.com/easybuilders/easybuild-easyconfigs/pull/11957))
