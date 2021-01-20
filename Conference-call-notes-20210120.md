@@ -94,6 +94,7 @@ Alphabetical list of attendees (XXX):
         * add support for skipping steps in Python packages installed as extension ([PR #2290](https://github.com/easybuilders/easybuild-easyblocks/pull/2290))
         * update NEURON easyblock to use CMakeMake for recent versions ([PR #2304](https://github.com/easybuilders/easybuild-easyblocks/pull/2304))
         * add support for running TensorFlow CPU and GPU tests separately and enhance test failure reporting ([PR #2312](https://github.com/easybuilders/easybuild-easyblocks/pull/2312))
+        * update impi easyblock for impi 2021.x (oneAPI) ([PR #2313](https://github.com/easybuilders/easybuild-easyblocks/pull/2313))
       * *changes*
         * create less temporary directories for TensorFlow by (only) using `--output_user_root` ([PR #2293](https://github.com/easybuilders/easybuild-easyblocks/pull/2293))
         * check for accepted EULA in custom easyblock for NVHPC ([PR #2311](https://github.com/easybuilders/easybuild-easyblocks/pull/2311))
@@ -119,6 +120,7 @@ Alphabetical list of attendees (XXX):
           * requires patch?
         * OpenFOAM 8 with `intel/2020b` ([PR #11975](https://github.com/easybuilders/easybuild-easyconfigs/pull/11975))
         * `iomkl/2020b` ([PR #12009](https://github.com/easybuilders/easybuild-easyconfigs/pull/12009))
+        * impi v2021.1 ([PR #12026](https://github.com/easybuilders/easybuild-easyconfigs/pull/12026))
 
 ### Q&A
 
