@@ -26,6 +26,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * topics:
   * update on recent developments
   * review of EasyBuild User Meeting
+  * switching from OpenBLAS to BLIS in foss/2021a
   * (TBD)
   * Q&A
 
