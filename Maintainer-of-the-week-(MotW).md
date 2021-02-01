@@ -6,17 +6,17 @@
 
 * Feb'21
   * Feb 1-5
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alex (*OK*)
   * Feb 8-12
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Lars (*proposal*)
+    * _everything else_: Alan (*proposal*)
   * Feb 15-19
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Simon (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Feb 22-26
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Åke (*proposal*)
 
 ## Goals
 
