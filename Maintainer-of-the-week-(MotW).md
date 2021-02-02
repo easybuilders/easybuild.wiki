@@ -13,7 +13,7 @@
     * _everything else_: Alan (*OK*)
   * Feb 15-19
     * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Feb 22-26
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
