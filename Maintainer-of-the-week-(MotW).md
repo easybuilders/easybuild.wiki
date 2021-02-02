@@ -15,8 +15,8 @@
     * _easyconfigs_: Simon (*proposal*)
     * _everything else_: Bart (*proposal*)
   * Feb 22-26
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Åke (*OK*)
 
 ## Goals
 
