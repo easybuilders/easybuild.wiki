@@ -177,7 +177,7 @@ Alphabetical list of attendees (16):
 
 ### Q&A
 
-* Bart: anyone working on Trilinos (other than Maxime)
+* Bart: anyone working on Trilinos (other than Maxime)?
   * Åke tried "recently" (2019-ish), but gave up eventually
   * dies after hours of compiling, bundles lots of stuff...
   * required dep for FENICS, deal.II (optional, could also be PETSc)
