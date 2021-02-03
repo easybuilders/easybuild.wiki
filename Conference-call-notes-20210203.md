@@ -4,20 +4,24 @@ Notes on the **166th** EasyBuild conference call, Wednesday February 3rd 2021 (1
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (16):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-
+* Sebastian Achilles (JSC, Germany)
 * Simon Branford (University of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Fotis Georgatos (SDSC, Switzerland)
 * Alexander Grund (TU Dresden, Germany)
+* Victor Holando Rusu (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Christian Kniep (AWS)
 * Terje Kvernes (University of Oslo, Norway)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Robert Mijakovic (LuxProvide)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Compute Canada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Robert Schade (Univ. of Paderborn, Germany)
 
 
 
@@ -62,8 +66,13 @@ Alphabetical list of attendees (XXX):
       * *bug fixes*
         * fix for "error: 'runtime_error' is not a member of 'std'" in qtlocation (Qt5) ([PR #12012](https://github.com/easybuilders/easybuild-easyconfigs/pull/12012))
         * fix download URL for UDUNITS 2.2.26 ([PR #12020](https://github.com/easybuilders/easybuild-easyconfigs/pull/12020))
+          * this raises the need again for an EasyBuild source mirror (for disappearing sources)
+          * only for software we're allow to redistribute...
+          * what about export restrictions?
+          * see GNU mirrors?
         * add patch to fix version for bam-readcount 0.8.0 ([PR #12075](https://github.com/easybuilders/easybuild-easyconfigs/pull/12075))
         * fix vector mul and div with broadcasts in -masm=intel mode in GCCcore v9.3.0 ([PR #12065](https://github.com/easybuilders/easybuild-easyconfigs/pull/12065))
+          * broken avx512f instructions, affect PyTorch
       * *enhancements*
         * enable tests for most recent Bazel versions ([PR #11894](https://github.com/easybuilders/easybuild-easyconfigs/pull/11894))
       * *new software*
@@ -141,6 +150,12 @@ Alphabetical list of attendees (XXX):
 ### Review of EasyBuild User Meeting
 
 * (preliminary) EUM'21 evaluation results available at https://users.ugent.be/~kehoste/eum21_survey_20210203.pdf
+* very positive feedback overall!
+* interesting suggestion w.r.t a "hackathon" meeting
+  * proposed issues to work on, then group together
+  * maybe some time in summer (August?)
+  * relatively limited set of topics to work on, to keep effort focused
+  * try to have at least one maintainer per "working group"
 
 ### Switching from OpenBLAS to BLIS in `foss/2021a`
 
@@ -149,9 +164,20 @@ Alphabetical list of attendees (XXX):
   * on old/new Intel CPUs + AMD Rome
   * see https://github.com/flame/blis/tree/master/test/3
 * Also test with real-world applications which heavily rely on BLAS
-  * CP2K, VASP, ...
-  * using `gobff` toolchain
+  * CP2K, VASP, QuantumESPRESSO, ABINIT, Amber (FFTW), GROMACS (FFTW), NWChem, SciPy-bundle, Octave, finite-element codes (OpenFOAM?), ...
+  * using `gobff` toolchain (currently based on `foss/2020a`)
+    * should be updated to be in line with `foss/2020b`
+* "working group" for properly evaluating BLIS
+  * Åke, Jörg (CP2K), Bart, Sebastian, Robert Schade (CP2K, VASP)
+  * Robert Schade already has experience with benchmarking CP2K with BLIS
+  * depends a lot on the calculations whether CP2K uses BLAS (for some stuff it uses libxsmm)
+  * Sebastian ran into some trouble with SciPy-bundle that includes matplotlib
+  * OpenFOAM is mostly memory bandwidth limited, so not a good test case to evaluate BLIS
+  * Kenneth will set up a doodle to plan a focused meeting w.r.t. BLIS evaluation
 
 ### Q&A
 
-* 
+* Bart: anyone working on Trilinos (other than Maxime)
+  * Åke tried "recently" (2019-ish), but gave up eventually
+  * dies after hours of compiling, bundles lots of stuff...
+  * required dep for FENICS, deal.II (optional, could also be PETSc)
