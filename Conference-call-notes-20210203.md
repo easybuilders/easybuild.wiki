@@ -23,7 +23,7 @@ Alphabetical list of attendees (XXX):
 
 #### Agenda
 
-* update on recent developments
+* update on recent developments + outlook to next release
 * review of EasyBuild User Meeting
 * switching from OpenBLAS to BLIS in `foss/2021a`
 * Q&A
