@@ -34,13 +34,15 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed Feb 17th 2021 (16:00 UTC)
+* Wed Feb 17th 2021 (09:00 UTC)
 * Wed Mar 3rd 2021 (16:00 UTC)
+* Wed Mar 17th 2021 (09:00 UTC)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20210203]]
  * [[Conference call notes 20210120]]
  * [[Conference call notes 20210106]]
  * [[Conference call notes 20201223]]
