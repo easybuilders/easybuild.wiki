@@ -1,9 +1,103 @@
 # BLIS evaluation
 
+## Practical
+
+* collect info & scripts in https://github.com/easybuilders/blis-eval
+  * just push to `main` branch, no PRs needed
+
+## In scope
+
+* BLIS + libFLAME (LAPACK)
+* also FFTW?
+
 ## Tasks
+
+* correctness checking
+  * run netlib BLAS/LAPACK tests (Åke)
+  * netlib BLAS tests with BLIS
+  * netlib LAPACK tests with BLIS+LAPACK
+  * netlib LAPACK tests with BLIS+libFLAME
+  * also https://github.com/xianyi/BLAS-Tester (Sam)
+
+* low-level performance testing (Sebastian)
+  * benchmark specific BLAS functions like dgemm
+  * https://github.com/flame/blis/tree/master/test/3
+  * compare to OpenBLAS/MKL
+  * Sebastian has a tool for interactive evaluation of BLAS/LAPACK functions
+    * requires Python 2
+    * see https://github.com/HPAC/ELAPS
+
+* gearshift FFTW benchmark (ask Miguel?)
+  * Kenneth: see also PR for Christian with FFTW app
 
 ## Toolchains
 
+* Sebastian, Kenneth
+* gobff/2020a + 2020b (PR is ready)
+  * foss with OpenBLAS replaced by BLIS+libFLAME+FFTW
+  * compare with foss + gomkl
+  * + custom gobff-amd (patched BLIS+libFLAME+FFTW)
+* iibff
+   * intel with MKL replaced by BLIS+libFLAME+FFTW
+* FFTW 3.3.9 is out
+
 ## Test systems
 
+* TODO: collect exact hardware info per site in blis-eval
+  * CPU model numbers, see `lscpu` output
+  * memory channels (hwloc?, `sudo dmidecode -t memory`)
+  * STREAM benchmark results
+    * see Åke custom version (more exact timings)
+
+* AMD Rome
+  * HPC-UGent (doduo): Rome
+  * EMBL (Jure): Rome + Napels
+  * Compute Canada (Bart): Rome (single-node)
+  * JSC: Rome
+  * Azure (Davide): various Rome SKUs (124-core, 120 usable)
+* Intel
+  * HPC-UGent (Kenneth): Haswell, Skylake, Cascade Lake
+  * VUB (Sam): Ivy Bridge, Haswell, Broadwell, Skylake
+  * EMBL (Jure): Skylake
+  * SURF: Cascade Lake
+  * Compute Canada: same, KNL
+  * Umeå (Åke): Broadwell, Skylake, (KNL)
+  * JSC: Skylake
+  * Azure (Davide): various (incl. special)
+* other
+  * Arm (Kenneth @ AWS)
+  * POWER9 (Kenneth?, via UBirm.)
+
+* Bart: 6248 vs 6248R makes a big difference...
+
 ## Applications
+
+* HPL (Bart)
+* CP2K (Sam, Robert)
+  * Sam has some experience with this
+  * h2o_128 benchmark included in CP2K
+* VASP
+  * too dependent on their shitty code
+  * fair amount in BLAS, most in FFTW
+  * Åke: may not be a good fit for this effort...
+  * Åke has a test suite (correctness) + benchmarks (with some scientific validation)
+    * specific to VASP 5.4.4
+    * based on https://www.nsc.liu.se/~pla/vasptest/ by Peter Larsson (Åke has changes on top)
+* numpy/scipy test suites (Kenneth)
+* QuantumESPRESSO (Robert, Sebastian)
+  * standard benchmarks
+
+## Notes
+
+* previous experiments by Bart
+  ```
+  Some HPL results (could be improved upon)
+  (LAPACK params)  N      NB     P     Q            seconds              GFLOPS    (CPU, BLAS lib)
+  ----------------------------------------------------------------------------------------------------
+  WR11C2R4      128000   384     8     8             678.88              2.059e+03 (7452 MKL2020.1)
+  WR12R2R4      177000   192     8     8            1528.47              2.419e+03 (7452,MKL2020.0,MKL_DEBUG_CPU_TYPE=5)
+  WR12R2R4      168960   232     4     4            1370.64             2.3461e+03 (7452, AMD BLIS)
+  WR12R2R4      177000   232     4     4            1629.23             2.2691e+03 (7452, OpenBLAS)
+  ```
+  * newer MKL versions have custom kernels for AMD Rome
+  * $MKL_DEBUG_CPU_TYPE no longer works with MKL 2020.1 (and is generally unsafe on AMD Rome)
