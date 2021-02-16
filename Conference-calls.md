@@ -25,8 +25,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed Feb 17th 2021 (09:00 UTC)
 * topics:
   * update on recent developments + outlook to next release
-  * review of EasyBuild User Meeting
-  * switching from OpenBLAS to BLIS in foss/2021a
   * (TBD)
   * Q&A
 
