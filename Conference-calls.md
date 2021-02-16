@@ -24,8 +24,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 * Wed Feb 17th 2021 (09:00 UTC)
 * topics:
+  * PyTorch benchmarking results (conda vs EasyBuild) at EMBL
   * update on recent developments + outlook to next release
-  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
