@@ -50,7 +50,7 @@ Alphabetical list of attendees (12):
         * Create the lib64 symlink as a relative symlink ([PR #3566](https://github.com/easybuilders/easybuild-framework/pull/3566))
         * Don't reuse variable name in the loop to fix adding extra compiler flags via toolchainopts ([PR #3571](https://github.com/easybuilders/easybuild-framework/pull/3571))
       * *enhancements*
-        * use https://sources/easybuild.io as fallback source URL ([PR #3572](https://github.com/easybuilders/easybuild-framework/pull/3572), [PR #3576](https://github.com/easybuilders/easybuild-framework/pull/3576))
+        * use https://sources.easybuild.io as fallback source URL ([PR #3572](https://github.com/easybuilders/easybuild-framework/pull/3572), [PR #3576](https://github.com/easybuilders/easybuild-framework/pull/3576))
         * add toolchain definition for `iibff` toolchain ([PR #3574](https://github.com/easybuilders/easybuild-framework/pull/3574))
           * Intel compilers, Intel MPI, BLIS + libFLAME + FFTW
       * *changes*
