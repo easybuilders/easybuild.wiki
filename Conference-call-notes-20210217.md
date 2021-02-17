@@ -7,6 +7,17 @@ Notes on the **167th** EasyBuild conference call, Wednesday February 17th 2021 (
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Kurt
+* Jure
+* Robert
+* Jörg
+* Alexander
+* Adam
+* Simon
+* Miguel
+* Mikael
+* Terje
+* Alan
 
 * Sebastian Achilles (JSC, Germany)
 * Simon Branford (University of Birmingham, UK)
@@ -34,7 +45,11 @@ Alphabetical list of attendees (XXX):
 
 ### PyTorch benchmarking results (conda vs EasyBuild) at EMBL
 
-* 
+* https://github.com/constantinpape/3d-unet-benchmarks#embl-cluster-results
+* is input data available so others can try to reproduce these results?
+* Alexander: has startup overhead been taken into account?
+* Does conda have binaries for the targeted GPUs?
+  * PTX intermediate format would imply large overhead for JiT compilation
 
 ### Recent developments
 
@@ -76,8 +91,8 @@ Alphabetical list of attendees (XXX):
       * *new software*
         * FIRESTARTER ([PR #12160](https://github.com/easybuilders/easybuild-easyconfigs/pull/12160))
       * *software updates*
-        * TensorFlow 1.15.5 with fosscuda/2019b ([PR #12037](https://github.com/easybuilders/easybuild-easyconfigs/pull/12037))
-        * TensorFlow 2.4.1 with fosscuda/2019b ([PR #11637](https://github.com/easybuilders/easybuild-easyconfigs/pull/11637)) and fosscuda/2020b ([PR #12149](https://github.com/easybuilders/easybuild-easyconfigs/pull/12149))
+        * TensorFlow 1.15.5 with `fosscuda/2019b` ([PR #12037](https://github.com/easybuilders/easybuild-easyconfigs/pull/12037))
+        * TensorFlow 2.4.1 with `fosscuda/2019b` ([PR #11637](https://github.com/easybuilders/easybuild-easyconfigs/pull/11637)) and `fosscuda/2020b` ([PR #12149](https://github.com/easybuilders/easybuild-easyconfigs/pull/12149))
         * `gobff/2020b` ([PR #12098](https://github.com/easybuilders/easybuild-easyconfigs/pull/12098))
         * R-bundle-Bioconductor 3.12 ([PR #12151](https://github.com/easybuilders/easybuild-easyconfigs/pull/12151), [PR #12174](https://github.com/easybuilders/easybuild-easyconfigs/pull/12174))
         * CUDAcore 11.2.1 ([PR #12161](https://github.com/easybuilders/easybuild-easyconfigs/pull/12161))
@@ -98,6 +113,7 @@ Alphabetical list of attendees (XXX):
         * **(NICE TO HAVE for v4.3.3)** add support for using customized HTTP headers in `download_file` ([PR #2472](https://github.com/easybuilders/easybuild-framework/pull/3472))
           * important for ITER.org (see EUM'21 talk)
         * support additional features in easystack files
+        * Allow use of alternate envvar(s) to HOME for user modules ([PR #3558](https://github.com/easybuilders/easybuild-framework/pull/3558))
     * **easyblocks** ([v4.3.3 milestone](https://github.com/easybuilders/easybuild-easyblocks/milestone/70))
       * *bug fixes*
         * correctly determine path to active binutils in TensorFlow easyblock ([PR #2218](https://github.com/easybuilders/easybuild-easyblocks/pull/2218)) *[EESSI, RPATH]*
@@ -106,7 +122,7 @@ Alphabetical list of attendees (XXX):
         * make sure the installation of `libiberty.a` in the binutils easyblock goes into a populated directory ([PR #2308](https://github.com/easybuilders/easybuild-easyblocks/pull/2308))
         * Fix for building GCC with `--sysroot` on ppc64le ([PR #2315](https://github.com/easybuilders/easybuild-easyblocks/pull/2315))
         * RPackages: Change to using `R_LIBS_SITE` when installing RPackages ([PR #2326](https://github.com/easybuilders/easybuild-easyblocks/pull/2326))/pull/2325))
-        * added regex to replace /lib/cpp with cpp in OpenFOAM's wmake rules file ([PR #2331](https://github.com/easybuilders/easybuild-easyblocks/pull/2331))
+        * added regex to replace `/lib/cpp` with `cpp` in OpenFOAM's wmake rules file ([PR #2331](https://github.com/easybuilders/easybuild-easyblocks/pull/2331))
       * *enhancements*
         * enhance OpenBLAS easyblock to make it aware of `optarch` ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
           * needs testing...
@@ -115,8 +131,6 @@ Alphabetical list of attendees (XXX):
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318 ))
         * pass `$CXXFLAGS` to PDT's configure script via '-useropt' ([PR #2324](https://github.com/easybuilders/easybuild-easyblocks/pull/2324))
         * Add sanity check commands to GCC (including LTO support) ([PR #2322](https://github.com/easybuilders/easybuild-easyblocks/pull/2322))
-        * Added support for OpenFOAM v2012 layout ([PR #2321](https://github.com/easybuilders/easybuild-easyblocks/pull/2321))
-        * Update optional feature support of TensorFlow ([PR #2314](https://github.com/easybuilders/easybuild-easyblocks/pull/2314))
         * Add support for including PTX code in PyTorch ([PR #2328](https://github.com/easybuilders/easybuild-easyblocks/pull/2328))
       * *changes*
         * *(nothing)*
@@ -142,8 +156,21 @@ Alphabetical list of attendees (XXX):
           * `intel-compilers` v2020.1 ([PR #11982](https://github.com/easybuilders/easybuild-easyconfigs/pull/11982))
       * *software updates*
         * **(NICE TO HAVE FOR v4.3.3)** impi v2021.1 ([PR #12026](https://github.com/easybuilders/easybuild-easyconfigs/pull/12026))
-        * PyTorch 1.7.1 with fosscuda/2020b ([PR #12003](https://github.com/easybuilders/easybuild-easyconfigs/pull/12003))
+        * PyTorch 1.7.1 with `fosscuda/2020b` ([PR #12003](https://github.com/easybuilders/easybuild-easyconfigs/pull/12003))
 
 ### Q&A
 
-* 
+* Mikael: Has somebody played with MLperf
+* Robert: PRs coming in, will start slowly
+* Jörg: looking into installing old software (EPACT), have to use foss/2016b
+  * need to get latest R installed as well
+  * is it worth the effort for contributing this back?
+  * `toolchainopts = {'cstd': 'c++98'}`, maybe also disable `-Werror`?
+* BLIS evaluation follow-up call tomorrow (Thu Feb 18th 2021 at 2.15 CET)
+  * https://github.com/easybuilders/blis-eval
+* Mikael: does BLIS at GCCcore imply we can move more stuff to GCCcore level?
+* Mikael: NCCL is actually open-source?
+  * see https://github.com/NVIDIA/nccl
+  * we should be building it from source instead?
+    * prevents the need for registering to download the pre-built versions
+  * see also tests: https://github.com/nvidia/nccl-tests
