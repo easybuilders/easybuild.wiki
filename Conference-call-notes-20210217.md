@@ -4,38 +4,20 @@ Notes on the **167th** EasyBuild conference call, Wednesday February 17th 2021 (
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (12):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Kurt
-* Jure
-* Robert
-* Jörg
-* Alexander
-* Adam
-* Simon
-* Miguel
-* Mikael
-* Terje
-* Alan
-
-* Sebastian Achilles (JSC, Germany)
 * Simon Branford (University of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Fotis Georgatos (SDSC, Switzerland)
+* Miguel Dias Costa (National University of Singapore)
 * Alexander Grund (TU Dresden, Germany)
-* Victor Holando Rusu (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Robert Mijakovic (LuxProvide)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Compute Canada)
+* Alan O'Cais (JSC, Germany)
+* Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Robert Schade (Univ. of Paderborn, Germany)
-
-
 
 #### Agenda
 
@@ -46,10 +28,15 @@ Alphabetical list of attendees (XXX):
 ### PyTorch benchmarking results (conda vs EasyBuild) at EMBL
 
 * https://github.com/constantinpape/3d-unet-benchmarks#embl-cluster-results
+* improve speedups for PyTorch 1.7.1 installation with EasyBuild vs conda installations
+  * 4x-6x faster!
+  * across a range of GPUs (1080i, V100, A100, ...)
+  * smaller speedup for 1080i (no Tensor cores)
 * is input data available so others can try to reproduce these results?
 * Alexander: has startup overhead been taken into account?
 * Does conda have binaries for the targeted GPUs?
   * PTX intermediate format would imply large overhead for JiT compilation
+* Mikael: workload could be relying heavily on CPU, so conda installing generic binaries could have big impact
 
 ### Recent developments
 
