@@ -17,7 +17,7 @@
   * netlib BLAS tests with BLIS
   * netlib LAPACK tests with BLIS+LAPACK
   * netlib LAPACK tests with BLIS+libFLAME
-  * also https://github.com/xianyi/BLAS-Tester (Sam)
+  * ~also https://github.com/xianyi/BLAS-Tester (Sam)~ does not work with BLIS
 
 * low-level performance testing (Sebastian)
   * benchmark specific BLAS functions like dgemm
