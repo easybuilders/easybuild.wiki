@@ -17,6 +17,15 @@
 * new BLIS-based toolchains: `gobff/2020b`, `iibff/2020b` (+ `gomkl/2020b`)
   * BLIS moved to GCCcore because of https://github.com/flame/blis/pull/372
 
+* BLAS test suite (Åke)
+  * tested with `gobff/2020b`
+  * BLAS tests suggest that BLIS isn't fully IEEE754 compliant?
+  * unclear whether this also happens with OpenBLAS or MKL
+  * Åke needs to refresh things a bit, perhaps reach out to BLIS developers
+  * see https://github.com/easybuilders/blis-eval/tree/main/ake/blas-correctness-test
+
+
+
 ## 
 
 ***
