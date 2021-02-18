@@ -14,8 +14,9 @@
 
 # Notes meeting 20210218
 
-* new BLIS-based toolchains: `gobff/2020b`, `iibff/2020b` (+ `gomkl/2020b`)
-  * BLIS moved to GCCcore because of https://github.com/flame/blis/pull/372
+* new BLIS-based toolchains
+  * BLIS moved to GCCcore because it doesn't like being built with Intel compilers (see https://github.com/flame/blis/pull/372)
+  * `gobff/2020b`, `iibff/2020b` (+ `gomkl/2020b`), to be included with EasyBuild v4.3.3
 
 * BLAS test suite (Åke)
   * tested with `gobff/2020b`
@@ -26,15 +27,12 @@
 
 * Sam tested https://github.com/xianyi/BLAS-Tester
   * ran into linking errors when using BLIS
-```
-gcc -I./include -DAdd_  -DStringSunStyle -DATL_OS_Linux  -DTHREADNUM=4  -DF77_INTEGER=int -fopenmp -m64 -O3 -o ./bin/xsl1blastst sl1blastst.o ATL_sf77rotg.o ATL_sf77rot.o ATL_sf77rotmg.o ATL_sf77rotm.o ATL_sf77swap.o ATL_sf77scal.o
- ATL_sf77copy.o ATL_sf77axpy.o ATL_sf77dot.o ATL_sdsf77dot.o ATL_dsf77dot.o ATL_sf77nrm2.o ATL_sf77asum.o ATL_sf77amax.o ATL_sf77rotgf.o ATL_sf77rotf.o ATL_sf77rotmgf.o ATL_sf77rotmf.o ATL_sf77swapf.o ATL_sf77scalf.o ATL_sf77copyf.
-o ATL_sf77axpyf.o ATL_sf77dotf.o ATL_sdsf77dotf.o       ATL_dsf77dotf.o ATL_sf77nrm2f.o ATL_sf77asumf.o ATL_sf77amaxf.o ATL_sf77aminf.o ATL_flushcache.o ATL_sinfnrm.o ATL_rand.o ATL_svdiff.o ATL_sf77amin.o  ./refblas/librefblas.a /
-apps/brussel/CO7/skylake/software/BLIS/0.8.0-GCCcore-10.2.0/lib/libblis.so  -lm -lgfortran -lpthread
-ATL_sf77amin.o:ATL_f77amin.c:function OPENBLAS_sf77amin: error: undefined reference to 'isamin_'
-collect2: error: ld returned 1 exit status
-make: *** [xsl1blastst] Error 1
-```
+    ```
+    gcc -I./include -DAdd_  -DStringSunStyle -DATL_OS_Linux  -DTHREADNUM=4  -DF77_INTEGER=int -fopenmp -m64 -O3 -o ./bin/xsl1blastst sl1blastst.o ATL_sf77rotg.o ATL_sf77rot.o ATL_sf77rotmg.o ATL_sf77rotm.o ATL_sf77swap.o ATL_sf77scal.o ATL_sf77copy.o ATL_sf77axpy.o ATL_sf77dot.o ATL_sdsf77dot.o ATL_dsf77dot.o ATL_sf77nrm2.o ATL_sf77asum.o ATL_sf77amax.o ATL_sf77rotgf.o ATL_sf77rotf.o ATL_sf77rotmgf.o ATL_sf77rotmf.o ATL_sf77swapf.o ATL_sf77scalf.o ATL_sf77copyf.o ATL_sf77axpyf.o ATL_sf77dotf.o ATL_sdsf77dotf.o       ATL_dsf77dotf.o ATL_sf77nrm2f.o ATL_sf77asumf.o ATL_sf77amaxf.o ATL_sf77aminf.o ATL_flushcache.o ATL_sinfnrm.o ATL_rand.o ATL_svdiff.o ATL_sf77amin.o  ./refblas/librefblas.a /apps/brussel/CO7/skylake/software/BLIS/0.8.0-GCCcore-10.2.0/lib/libblis.so  -lm -lgfortran -lpthread ATL_sf77amin.o:
+    ATL_f77amin.c:function OPENBLAS_sf77amin: error: undefined reference to 'isamin_'
+    collect2: error: ld returned 1 exit status
+    make: *** [xsl1blastst] Error 1
+    ```
   * Åke may be able to help with that...
 
 * Sebastian starting with low-level benchmarks on JUWELS (Skylake partition)
