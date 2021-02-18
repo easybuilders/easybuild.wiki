@@ -10,6 +10,19 @@
 * BLIS + libFLAME (LAPACK)
 * also FFTW?
 
+***
+
+# Notes meeting 20210218
+
+* new BLIS-based toolchains: `gobff/2020b`, `iibff/2020b` (+ `gomkl/2020b`)
+  * BLIS moved to GCCcore because of https://github.com/flame/blis/pull/372
+
+## 
+
+***
+
+# Notes meeting 20210210
+
 ## Tasks
 
 * correctness checking
