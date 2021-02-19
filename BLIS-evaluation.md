@@ -34,6 +34,8 @@
     make: *** [xsl1blastst] Error 1
     ```
   * Åke may be able to help with that...
+    * Use NO_EXTENSION=1
+    * And one can set TEST_BLAS=-lblis to make it simpler
 
 * Sebastian starting with low-level benchmarks on JUWELS (Skylake partition)
   * see https://github.com/easybuilders/blis-eval/tree/main/low-level/dgemm
