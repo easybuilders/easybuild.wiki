@@ -60,21 +60,21 @@
     * update Changelog.rst and bump docs/conf.py
   * auto-update docs (make sure `eb` is using the release branch in all repos)
 
-(to minimize time waiting for tests, once the release notes PR for each repo is merged, the PR to master for that repo in the next step can be opened)
+(to minimize time waiting for tests, once the release notes PR for each repo is merged, the PR to 'main' branch for that repo in the next step can be opened)
 
 ## Release process
 
 * for repo in `easybuild-framework` `easybuild-easyblocks` `easybuild-easyconfigs` (**in this order**)
 
-  * open PR to merge release branch (e.g. 4.1.x) into master 
+  * open PR to merge release branch (e.g. 4.1.x) into 'main' branch 
 
-  * merge PRs to `master` once test suites pass in Travis & GitHub CI
+  * merge PRs to `main` branch once test suites pass in Travis & GitHub CI
 
   * create tags & push to GitHub; example:
     ```
     git fetch
-    git checkout master
-    git pull origin master
+    git checkout main
+    git pull origin main
     git status
     git log -n 2
     git tag -a easybuild-framework-v4.1.0 -m "easybuild-framework version 4.1.0 (release notes are available at https://easybuild.readthedocs.io/en/latest/Release_notes.html)"
@@ -87,7 +87,7 @@
 
     - for the other repos, refer to release notes (see https://github.com/easybuilders/easybuild-framework/releases/tag/easybuild-framework-v4.1.1)
 
-  * publish release on PyPI **from master branch in clean checkout of repository**, for example:
+  * publish release on PyPI **from main branch in clean checkout of repository**, for example:
     ```
     ./easybuild/scripts/create_source_tarball.sh easybuild-framework 4.1.0
     twine upload dist/easybuild-framework-4.1.0.tar.gz
@@ -99,11 +99,11 @@
 
 * in `easybuild` repo (**only after previous step was completed for all 3 repos**):
 
-  * merge develop into master
+  * merge develop into `main`
   * bump version in setup.py
   * publish release on PyPI repository
-  * open PR to master (check that the version bumps and release notes commits are there)
-  * merge PR to master 
+  * open PR to `main` (check that the version bumps and release notes commits are there)
+  * merge PR to main 
   * create release tags & push to GitHub
 
 * re-test bootstrap script
@@ -140,13 +140,13 @@
 
 ## Post-release
 
-* sync up `develop` branch with `master` & bump version to `<next version>.dev0` (see also `git log --patch easybuild/tools/version.py`)
+* sync up `develop` branch with `main` & bump version to `<next version>.dev0` (see also `git log --patch easybuild/tools/version.py`)
   ```
-  git checkout master
-  git pull origin master
+  git checkout main
+  git pull origin main
   git checkout develop
   git pull origin develop
-  git merge master 
+  git merge main 
   # easybuild-framework
   vim easybuild/tools/version.py
   # easybuild-easyblocks
