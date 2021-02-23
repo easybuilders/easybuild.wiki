@@ -116,7 +116,7 @@
   ```
 
 * if everything checks out: announce release
-  * update news section on website (& remove entry for previous version), see https://easybuilders.github.io/easybuild
+  * update news section on website (& remove entry for previous version), see https://easybuild.io
     ```
     # in easybuild repo
     git checkout gh-pages
