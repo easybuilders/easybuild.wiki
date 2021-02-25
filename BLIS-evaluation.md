@@ -8,7 +8,52 @@
 ## In scope
 
 * BLIS + libFLAME (LAPACK)
+* `gobff` vs `foss`
+* `iibff` vs `intel`
 * also FFTW?
+
+***
+
+# Notes meeting 20210225
+
+* numpy tests by Kenneth, see https://github.com/easybuilders/blis-eval/tree/main/apps/python
+  * need to double check how numpy was compiled on top of BLIS...
+  * also check with numpy built without optimizations (`-O0`)
+
+* larger matrix sizes for dgemm tests on JUWELS Skylake by Sebastian
+  * see https://github.com/easybuilders/blis-eval/blob/main/low-level/dgemm/eval/juwels/dgemm-juwels.ipynb
+
+* BLAS 3 BLIS tests by Sebastian
+  * https://github.com/flame/blis/tree/master/test/3
+  * running on JUWELS (Skylake), still running (~1h)
+
+* Sam: testing CP2K
+  * regression tests: same failures with `gobff/2020b` as with `foss/2020b` (?)
+
+* Åke: more correctness testing
+  * see https://github.com/easybuilders/blis-eval/tree/main/ake/blas-correctness-test
+  * BLIS results look pretty good, better than OpenBLAS
+  * need to take a detailed look at how bad the failures are
+
+* [BLAS-Tester](https://github.com/xianyi/BLAS-Tester) tool: see notes from Åke below
+
+* does it make sense to compile BLIS with `-march=native` enabled?
+
+* take a closer look at FlexiBLAS
+  * https://github.com/mpimd-csc/flexiblas - https://www.mpi-magdeburg.mpg.de/projects/flexiblas
+  * seems like a good choice for BLAS/LAPACK lib in toolchains?
+  * has some cool features, like profiling
+
+* stuff to look into:
+  * look into Åke's BLAS/LAPACK correctness stuff on AMD Rome => Kenneth
+  * check failing numpy tests => Kenneth
+  * BLAS 3 tests on JUWELS (Skylake, AMD Rome) => Sebastian
+  * study failing LAPACK tests a bit better + open issue to BLIS on this => Åke
+  * CP2K => Sam?
+  * HPL on a couple of systems => Bart
+    * stick to single socket to remove effects of interconnect, etc.
+    * HPL parameters need to be tweaked for different BLAS libraries...
+  * script to collect system info => Jure
 
 ***
 
