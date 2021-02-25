@@ -18,6 +18,9 @@
 # Notes meeting 20210225
 
 * numpy tests by Kenneth, see https://github.com/easybuilders/blis-eval/tree/main/apps/python
+  * failing numpy tests
+    * 5 tests fail with `gobff/2020b`
+    * 8 tests fail with `iibff/2020b`
   * need to double check how numpy was compiled on top of BLIS...
   * also check with numpy built without optimizations (`-O0`)
 
