@@ -2,6 +2,7 @@
 
 ## Practical
 
+* weekly update meetings at Thu 13:15 UTC (via Zoom: https://tiny.cc/eb_conf_call)
 * collect info & scripts in https://github.com/easybuilders/blis-eval
   * just push to `main` branch, no PRs needed
 
