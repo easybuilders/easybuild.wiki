@@ -6,7 +6,7 @@
 
 * Mar'21
   * Mar 1-5
-    * _easyconfigs_: ??? (*proposal*)
+    * _easyconfigs_: Alex (*proposal*)
     * _everything else_: ??? (*proposal*)
   * Mar 8-12
     * _easyconfigs_: ??? (*proposal*)
