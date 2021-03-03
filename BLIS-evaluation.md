@@ -18,6 +18,10 @@
 # Notes meeting 20210304
 
 * Kenneth (pre-meeting notes)
+  * BLIS test step:
+    * we run `make check`, which only runs a lightweight test (`checkblis-fast checkblas`, <1min)
+    * we should run `make test`, which runs a slightly longer test (~5min on Haswell)
+    * see also https://github.com/flame/blis/blob/master/docs/BuildSystem.md#step-3b-testing-optional + https://github.com/flame/blis/blob/master/docs/Testsuite.md
   * numpy (see https://github.com/easybuilders/blis-eval/tree/main/apps/python])
     * handful of tests in `numpy` test suite fail with `gobff/2020b` and `iibff/2020b`
       * not with `foss/2020b` or `intel/2020b`, so due to BLIS+libFLAME?
