@@ -102,7 +102,7 @@ Alphabetical list of attendees (XXX):
     * **framework**
       * *bug fixes*
         * using `-fno-math-errno` by default is causing numerical errors ([issue #3598](https://github.com/easybuilders/easybuild-framework/issues/3598))
-          * introduced in EasyBuild v3.6.0, see [PR #2388](https://github.com/easybuilders/easybuild-framework/pull/2388))
+          * introduced in EasyBuild v3.6.0, see [PR #2388](https://github.com/easybuilders/easybuild-framework/pull/2388)
         * performance improvements for easyconfig parsing ([PR #3555](https://github.com/easybuilders/easybuild-framework/pull/3555))
         * avoid `module use` in Lmod if possible to allow faster execution ([PR #3557](https://github.com/easybuilders/easybuild-framework/pull/3557))
       * *enhancements*
