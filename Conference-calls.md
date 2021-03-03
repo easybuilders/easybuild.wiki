@@ -25,7 +25,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed Mar 3rd 2021 (16:00 UTC)
 * topics:
   * update on recent developments
-  * (TBD)
+  * quick update on evaluation of BLIS for `foss` toolchain
+  * revamp of EasyBuild documentation
   * Q&A
 
 #### Future EasyBuild conference calls
