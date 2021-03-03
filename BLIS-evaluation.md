@@ -15,6 +15,27 @@
 
 ***
 
+# Notes meeting 20210304
+
+* Kenneth (pre-meeting notes)
+  * numpy (see https://github.com/easybuilders/blis-eval/tree/main/apps/python])
+    * handful of tests in `numpy` test suite fail with `gobff/2020b` and `iibff/2020b`
+      * not with `foss/2020b` or `intel/2020b`, so due to BLIS+libFLAME?
+      * same problem with `numpy` 1.19.4 (SciPy-bundle 2020.11) and latest `numpy` 1.20.1
+      * same problem with `gobff/2020.11` (BLIS version of `foss/2020a`)
+      * same problem on Intel Skylake and AMD Rome
+    * relevant links:
+      * numpy support for BLIS: https://github.com/numpy/numpy/issues/7372
+      * (closed) issues reporting similar test failures (`TestRandomDist.test_multivariate_normal[eigh]`): https://github.com/numpy/numpy/issues/15546, https://github.com/numpy/numpy/issues/16567
+    * TODO:
+      * Are others seeing the same test failures?
+        * see https://github.com/easybuilders/blis-eval/blob/main/apps/python/README.md
+      * Installing with `--skip-test-step`, reproduce problem outside of `numpy` tests?
+      * Open issue in `numpy` and/or `BLIS` repo(s)?
+    
+
+***
+
 # Notes meeting 20210225
 
 * numpy tests by Kenneth, see https://github.com/easybuilders/blis-eval/tree/main/apps/python
