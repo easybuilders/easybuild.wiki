@@ -4,21 +4,22 @@ Notes on the **168th** EasyBuild conference call, Wednesday March 3rd 2021 (16:0
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (14):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
+* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
-* Miguel Dias Costa (National University of Singapore)
-* Alexander Grund (TU Dresden, Germany)
+* Fotis Georgatos (SDSC, Switzerland)
+* Victor Holanda (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Robert Mijakovic (LuxProvide)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Alan O'Cais (JSC, Germany)
-* Jurij Pečar (EMBL, Germany)
+* Bart Oldeman (Compute Canada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Davide Vanzo (Microsoft HPC)
 
 #### Agenda
 
@@ -159,6 +160,10 @@ Alphabetical list of attendees (XXX):
   * app testing
     * CP2K (WIP)
     * [numpy](https://github.com/easybuilders/blis-eval/tree/main/apps/python)
+  * Mikael: any experiences with CMake-based builds?
+    * Sebastian has an example where it just worked
+    * Is CMake's standard FindBLAS aware of it?
+    * BLIS MT lib was renamed in AMD fork and not auto-detected?
 
 ### Revamp of EasyBuild documentation
 
@@ -177,7 +182,17 @@ Alphabetical list of attendees (XXX):
   * also supported by readthedocs.io
   * `.md` (Markdown) format, so requires "porting" of `.rst` documentation
 * working group to revamp docs + port to `mkdocs`?
+* set up a starting point with a couple of pages + auto-ported `.rst` to `.md` (with `pandoc`)
+* involve people who are quite new to EasyBuild to help out with this
 
 ### Q&A
 
-* 
+* Mikael: updates on merging of `foss` and `fosscuda` toolchains?
+  * can we "hot swap" in a UCX with CUDA support?
+  * make it configurable in EasyBuild which UCX is picked up (with or without CUDA)?
+    * add support to configure EasyBuild to it knows it's installing software for a GPU system?
+  * Åke: or just rebuild UCX (on GPU systems) once we have a compatible CUDA available?
+    * that's perhaps a bit painful to do in production...
+  * Bart: UCX has good plugin support
+    * we could also install the GPU-specific part of UCX as a separate module, which sets the right `$UCX_*` environment variables?
+  * let's make sure we merge `foss` and `fosscuda` for the 2021a common toolchains...
