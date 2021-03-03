@@ -115,7 +115,7 @@ Alphabetical list of attendees (XXX):
         * fix taking into account `--sysroot` when installing/using CMake *[EESSI]* ([PR #2247](https://github.com/easybuilders/easybuild-easyblocks/pull/2247) or [PR #2248](https://github.com/easybuilders/easybuild-easyblocks/pull/2248), latter is best option?)
         * treat files/directories of unpacked sources equally in `PackedBinary` generic easyblock ([PR #2306](https://github.com/easybuilders/easybuild-easyblocks/pull/2306))
         * RPackages: Change to using `R_LIBS_SITE` when installing RPackages ([PR #2326](https://github.com/easybuilders/easybuild-easyblocks/pull/2326))/pull/2325))
-        * set $NINJAFLAGS to make sure Ninja doesn't use all visible cores when building Qt5 ([PR #2338](https://github.com/easybuilders/easybuild-easyblocks/pull/2338))
+        * set `$NINJAFLAGS` to make sure Ninja doesn't use all visible cores when building Qt5 ([PR #2338](https://github.com/easybuilders/easybuild-easyblocks/pull/2338))
           * we should probably set `$NINJAFLAGS` more generally (in framework), to ensure we cover other software that uses `ninja` under the hood?
       * *enhancements*
         * enhance OpenBLAS easyblock to make it aware of `optarch` ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
