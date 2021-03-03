@@ -87,9 +87,9 @@ Alphabetical list of attendees (12):
       * *changes*
         * Update Bison (build) dependency for flex built with system compiler to v3.5.3 ([PR #12111](https://github.com/easybuilders/easybuild-easyconfigs/pull/12111))
         * move make 4.3 easyconfigs to GCCcore toolchain ([PR #12166](https://github.com/easybuilders/easybuild-easyconfigs/pull/12166))
-* to merge/fix/tackle soon
         * move most recent BLIS and libFLAME easyconfigs from GCC to GCCcore
  ([PR #12168](https://github.com/easybuilders/easybuild-easyconfigs/pull/12168))
+* to merge/fix/tackle soon
     * **framework** ([v4.3.3 milestone](https://github.com/easybuilders/easybuild-framework/milestone/81))
       * *bug fixes*
         * **(BLOCKER for v4.3.3)** Fix UTF-8 encoding errors when running EasyBuild with Python 3.0.x-3.6.x ([PR #3565](https://github.com/easybuilders/easybuild-framework/pull/3565))
