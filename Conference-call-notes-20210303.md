@@ -44,6 +44,7 @@ Alphabetical list of attendees (XXX):
         * symlink 'lib' to 'lib64' if it doesn't exist ([PR #3580](https://github.com/easybuilders/easybuild-framework/pull/3580))
           * mostly relevant for SLES (which favors `lib64`)
         * include `%(mpi_cmd_prefix)s` and `%(cuda_*)s` templates in output of `--avail-easyconfig-templates` ([PR #3586](https://github.com/easybuilders/easybuild-framework/pull/3586))
+          * relevant for auto-generated documentation on templates, see https://docs.easybuild.io/en/latest/version-specific/easyconfig_templates.html
         * fix `$BLAS_LIB_MT` for OpenBLAS, ensure `-lpthread` is included ([PR #3584](https://github.com/easybuilders/easybuild-framework/pull/3584)) **(((not included yet in EB v4.3.3)))**
         * avoid raised exception when getting output from interactive command in `run_cmd_qa` ([PR #3599](https://github.com/easybuilders/easybuild-framework/pull/3599)) **(((not included yet in EB v4.3.3)))**
       * *enhancements*
@@ -58,37 +59,45 @@ Alphabetical list of attendees (XXX):
             ```python
             dependencies = [("not_on_power", {'arch=*': '1.2.3', 'arch=POWER': False})]
             ```
-        * add "Citing" section to module files ([PR #3596](https://github.com/easybuilders/easybuild-framework/pull/3596))
+        * add "Citing" section to module files ([PR #3596](https://github.com/easybuilders/easybuild-framework/pull/3596)) **(((not included yet in EB v4.3.3)))**
           * controlled via new `citing` easyconfig parameter
       * *changes*
         * *(none)*
     * **easyblocks**
       * *bug fixes*
         * make sure the installation of `libiberty.a` in the binutils easyblock goes into a populated directory ([PR #2308](https://github.com/easybuilders/easybuild-easyblocks/pull/2308))
-        * fix for building GCC with `--sysroot` on ppc64le ([PR #2315](https://github.com/easybuilders/easybuild-easyblocks/pull/2315))
+        * fix for building GCC with `--sysroot` on `ppc64le` ([PR #2315](https://github.com/easybuilders/easybuild-easyblocks/pull/2315))
+        * fix Boost sanity check on `aarch64` ([PR #2341](https://github.com/easybuilders/easybuild-easyblocks/pull/2341))
+        * filter out user packages in LAMMPS easyblock if corresponding dependency isn't included + only set `-DUSER-INTEL` on `x86_64` systems ([PR #2254](https://github.com/easybuilders/easybuild-easyblocks/pull/2254))
+        * read MATLAB configuration file in binary mode to avoid UTF-8 encoding errors when using Python 3.6 ([PR #2340](https://github.com/easybuilders/easybuild-easyblocks/pull/2340))
       * *enhancements*
         * new generic easyblock for Intel oneAPI compilers ([PR #2305](https://github.com/easybuilders/easybuild-easyblocks/pull/2305))
           * using `intel-compilers` as software name, including `icc`/`icpc`/`ifort` (classic compilers) + `icx`/`icpx`/`ifx`/`dpcpp` (oneAPI compilers)
         * update impi easyblock for impi 2021.x (oneAPI) ([PR #2313](https://github.com/easybuilders/easybuild-easyblocks/pull/2313))
         * add sanity check commands to GCC (including LTO support) ([PR #2322](https://github.com/easybuilders/easybuild-easyblocks/pull/2322))
-      * *new software*
-        * *(none)*
+        * run motorBike tutorial case as sanity check for recent (community) OpenFOAM versions ([PR #2201](https://github.com/easybuilders/easybuild-easyblocks/pull/2201)) + add `foamMonitor` to sanity checks of OpenFOAM ([PR #2256](https://github.com/easybuilders/easybuild-easyblocks/pull/2256))
+        * update PETSc easyblock to take into account that ScaLAPACK installation may not have header files + fix building in parallel ([PR #2348](https://github.com/easybuilders/easybuild-easyblocks/pull/2348)) **(((not included yet in EB v4.3.3)))**
+        * update CP2K easyblock w.r.t. running regtest for CP2K v8.1 ([PR #2350](https://github.com/easybuilders/easybuild-easyblocks/pull/2350)) **(((not included yet in EB v4.3.3)))**
+        * make OpenCV easyblock aware of protobuf, libwebp and OpenEXR dependencies provided via EasyBuild ([PR #2346](https://github.com/easybuilders/easybuild-easyblocks/pull/2346))
+      * *support for new software*
+        * `intel-compilers` ([PR #2305](https://github.com/easybuilders/easybuild-easyblocks/pull/2305))
       * *changes*
         * misleading `--accept-eula` configuration option and a wildcard proposal ([issue #3595](https://github.com/easybuilders/easybuild-framework/issues/3595))
           * `--accept-eula` suggests boolean, should be `--accept-eula-for`...
           * + add support for using regular expression patterns rather than only hard strings (`--accept-eula-for='.*'`)
     * **easyconfigs**
-      * ~50 merged easyconfig PRs since last conf call!
+      * **over 100** merged easyconfig PRs since last conf call!
       * *bug fixes*
-        * 
+        * fix lack of optimisation for `SHAPEIT4` ([PR #12206](https://github.com/easybuilders/easybuild-easyconfigs/pull/12206), [PR #12207](https://github.com/easybuilders/easybuild-easyconfigs/pull/12207))
+        * fix source URL for libspatialite ([PR #12213](https://github.com/easybuilders/easybuild-easyconfigs/pull/12213))
       * *enhancements*
-        * update Clang 10+ deps & build extra tools ([PR #12013](https://github.com/easybuilders/easybuild-easyconfigs/pull/12013))
+        * verify checksum of all patch files in easyconfigs test suite ([PR #12221](https://github.com/easybuilders/easybuild-easyconfigs/pull/12221))
       * *new software*
         * `intel-compilers` v2020.1 ([PR #11982](https://github.com/easybuilders/easybuild-easyconfigs/pull/11982)) + impi v2021.1 ([PR #12026](https://github.com/easybuilders/easybuild-easyconfigs/pull/12026))
       * *software updates*
         * PyTorch 1.7.1 with `fosscuda/2020b` ([PR #12003](https://github.com/easybuilders/easybuild-easyconfigs/pull/12003))
       * *changes*
-        * 
+        * bump JasPer version to latest 2.0.24 for 2020b generation of easyconfigs + remove easyconfigs for ancient JasPer 2.0.1.4 with GCCcore/10.2.0 ([PR #12277](https://github.com/easybuilders/easybuild-easyconfigs/pull/12277))
 * to merge/fix/tackle soon
     * **framework**
       * *bug fixes*
@@ -106,22 +115,20 @@ Alphabetical list of attendees (XXX):
         * fix taking into account `--sysroot` when installing/using CMake *[EESSI]* ([PR #2247](https://github.com/easybuilders/easybuild-easyblocks/pull/2247) or [PR #2248](https://github.com/easybuilders/easybuild-easyblocks/pull/2248), latter is best option?)
         * treat files/directories of unpacked sources equally in `PackedBinary` generic easyblock ([PR #2306](https://github.com/easybuilders/easybuild-easyblocks/pull/2306))
         * RPackages: Change to using `R_LIBS_SITE` when installing RPackages ([PR #2326](https://github.com/easybuilders/easybuild-easyblocks/pull/2326))/pull/2325))
-        * added regex to replace `/lib/cpp` with `cpp` in OpenFOAM's wmake rules file ([PR #2331](https://github.com/easybuilders/easybuild-easyblocks/pull/2331))
+        * set $NINJAFLAGS to make sure Ninja doesn't use all visible cores when building Qt5 ([PR #2338](https://github.com/easybuilders/easybuild-easyblocks/pull/2338))
+          * we should probably set `$NINJAFLAGS` more generally (in framework), to ensure we cover other software that uses `ninja` under the hood?
       * *enhancements*
         * enhance OpenBLAS easyblock to make it aware of `optarch` ([PR #1946](https://github.com/easybuilders/easybuild-easyblocks/pull/1946))
           * (still) needs review + testing...
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318 ))
         * add support for including PTX code in PyTorch ([PR #2328](https://github.com/easybuilders/easybuild-easyblocks/pull/2328))
+        * enhance CUDA support in CP2K easyblock (WIP) ([PR #2349](https://github.com/easybuilders/easybuild-easyblocks/pull/2349))
+          * needs more work to control which GPU features CP2K is being built with...
       * *changes*
         * *(nothing)*
       * *new software*
         * add custom easyblock for:
-          * `ADIOS` ([PR #2070](https://github.com/easybuilders/easybuild-easyblocks/pull/2070))
-          * `JAX` ([PR #2262](https://github.com/easybuilders/easybuild-easyblocks/pull/2262))
-          * `RELION` ([PR #2274](https://github.com/easybuilders/easybuild-easyblocks/pull/2274))
-            * does adding an EasyBuild configuration option to specify the system job scheduler used make sense?
-            * yes, if it can help easyblocks to make proper decisions
-            * can also be useful for OpenMPI to opt-in to Slurm integration
+          * `NCCL` (built from source) ([PR #2337](https://github.com/easybuilders/easybuild-easyblocks/pull/2337))
     * **easyconfigs**
       * *bug fixes*
         * *(nothing major?)*        
