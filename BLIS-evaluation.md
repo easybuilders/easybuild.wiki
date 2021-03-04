@@ -28,6 +28,7 @@
       * same problem with `numpy` 1.19.4 (SciPy-bundle 2020.11) and latest `numpy` 1.20.1
       * same problem with `gobff/2020.11` (BLIS version of `foss/2020a`)
       * same problem on Intel Skylake and AMD Rome
+      * Åke: will test without -fno-math-errno to see if that makes a difference
     * relevant links:
       * numpy support for BLIS: https://github.com/numpy/numpy/issues/7372
       * (closed) issues reporting similar test failures (`TestRandomDist.test_multivariate_normal[eigh]`): https://github.com/numpy/numpy/issues/15546, https://github.com/numpy/numpy/issues/16567
@@ -36,7 +37,34 @@
         * see https://github.com/easybuilders/blis-eval/blob/main/apps/python/README.md
       * Installing with `--skip-test-step`, reproduce problem outside of `numpy` tests?
       * Open issue in `numpy` and/or `BLIS` repo(s)?
+
+* larger matrix sizes for dgemm tests on JUWELS Skylake by Sebastian
+  * see https://github.com/easybuilders/blis-eval/blob/main/low-level/dgemm/eval/juwels/dgemm-juwels.ipynb
+  * added results for AMD Rome 7742
+    * Single core performance good for all 3 implementations ~50 Gflops
+    * BLIS is fastest at socket/node level
+
+* BLAS 3 BLIS tests by Sebastian
+  * https://github.com/flame/blis/tree/master/test/3
+  * running on JUWELS (Skylake), still in progress, need to make plots
     
+* Sam: testing CP2K
+  * regression tests: more failures with `gobff/2020b` than with `foss/2020b` (?)
+    80 tests fail with segmentation faults, see
+    https://github.com/easybuilders/blis-eval/tree/main/apps/cp2k
+
+* Åke: more correctness testing -- no progress this week
+
+* [BLAS-Tester](https://github.com/xianyi/BLAS-Tester) tool: see notes from Åke below
+  * Sam ran them, correctness tests all passed, performance is a mixed bag
+  * Jure will run them too
+
+* stuff to look into:
+  * HPL on a couple of systems => Bart: still working on this, need to figure out
+    optimal MPI/OpenMP configuration for BLIS on Intel.
+  * script to collect system info => Jure:
+    https://github.com/easybuilders/blis-eval/blob/main/jpecar/checkenv.sh
+    everyone should run it and see if it works. Can also use lstopo output
 
 ***
 
