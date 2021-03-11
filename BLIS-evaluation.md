@@ -15,6 +15,56 @@
 
 ***
 
+# Notes meeting 20210311
+
+* Kenneth
+  * failing numpy tests
+    * build BLIS differently doesn't help, same tests fail
+      * run `make test` (rather than `make check`, which is only a minimal test suite)
+      * `toolchainopts = {'optarch': False, 'vectorize': False, 'lowopt': True, 'strict': True}`
+      * `buildopts = 'ENABLE_VERBOSE=yes'` (verbose build output)
+    * SciPy-bundle changes
+      * `toolchainopts = {'vectorize': False}`
+    * should also try with:
+      * `'noopt': True` => `-O0`
+      * `'debug': True`
+    * cause of these numerical problems is unclear...
+      * could use GCC's address sanitizer feature (asam) to find uninitialized variables
+    * FlexiBLAS: took a brief look at this, have something work on top of OpenBLAS+BLIS
+* Sam
+  * CP2K
+    * see https://github.com/easybuilders/blis-eval/blob/main/apps/cp2k/debug.md for GDB session to deep-dive into segfaulting CP2K run
+    * looks like it may be uninitialized value in libFLAME?
+    * should try to:
+      * also build libFLAME with stricter compilation options (incl. `noopt`)
+      * try using LAPACK rather than libFLAME (`goblf/2020b`)
+        * Åke has some patches for LAPACK that fix correctness issues
+        * see also https://github.com/akesandgren/lapack.git
+        * also run LAPACK test suite on top of libFLAME: https://github.com/easybuilders/blis-eval/tree/main/ake/blas-correctness-test
+      * same for numpy?
+  * BLAS-Tester
+    * we need to control sizes for the matrices (`-N`) and target FLOPS (`-F`)
+    * see https://github.com/easybuilders/blis-eval/blob/main/jpecar/run-blas-tester.sh
+    * Jure is not checking for failing tests yet, will do
+    * current runs vary a lot, too small?
+* Sebastian
+  * BLAS-3 results on Zen2 with `gobff/2020b` vs `foss/2020b` + `gomkl/2020b`
+     * single-threaded
+       * BLIS and OpenBLAS are very close
+       * large gap with MKL (+20% slower), but a lot better than with older MKL versions
+       * see https://github.com/easybuilders/blis-eval/blob/main/low-level/blas3/plots/jurecadc_zen2/l3_perf_zen2_nt1.pdf
+       * clearly better than https://github.com/flame/blis/blob/master/docs/graphs/large/l3_perf_zen2_nt1.pdf
+     * multi-threaded (single socket)
+       * BLIS is a lot better than OpenBLAS, and to lesser extent better than MKL
+       * https://github.com/easybuilders/blis-eval/blob/main/low-level/blas3/plots/jurecadc_zen2/l3_perf_zen2_jc4ic4jr4_nt64.pdf
+* what is our end goal for this?
+  * EB Tech Talk?
+  * paper?
+  * systems with diff. archs: x86_64 (Intel, AMD), Arm64 (Graviton2, A64FX), POWER9
+  * low-level benchmarks + apps like CP2K, numpy (once we figure out correctness testing)
+
+***
+
 # Notes meeting 20210304
 
 * Kenneth (pre-meeting notes)
