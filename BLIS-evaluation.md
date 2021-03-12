@@ -26,6 +26,10 @@
      * More results from Skylake and AMD EPYC (zen2)
        * Skylake has more errors than Broadwell
        * AMD (zen2) has the same amount as Broadwell
+   * LAPACK testing with libFlame (and refblas)
+     * libFLAME doesn't contain all the functions needed, so have to link with reflapack lib too.
+     * first test ```xlintsts < stest.in``` causes "Segmentation fault - invalid memory reference."
+       * https://github.com/flame/libflame/issues/46
 
 ***
 
