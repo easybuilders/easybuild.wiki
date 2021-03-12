@@ -21,7 +21,11 @@
   * BLAS testing
     * IEEE signalling issue reported to BLIS: https://github.com/flame/blis/issues/486
       * Only happens on Broadwell (BLIS compiles for haswell)
-      * Skylake and AMD EPYC is ok
+      * Skylake and AMD EPYC (zens2) are ok
+   * LAPACK testing (using BLIS only)
+     * More results from Skylake and AMD EPYC (zen2)
+       * Skylake has more errors than Broadwell
+       * AMD (zen2) has the same amount as Broadwell
 
 ***
 
