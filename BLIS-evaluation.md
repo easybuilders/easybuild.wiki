@@ -15,6 +15,16 @@
 
 ***
 
+# Notes meeting 20210318
+
+* Åke
+  * BLAS testing
+    * IEEE signalling issue reported to BLIS: https://github.com/flame/blis/issues/486
+      * Only happens on Broadwell (BLIS compiles for haswell)
+      * Skylake and AMD EPYC is ok
+
+***
+
 # Notes meeting 20210311
 
 * Kenneth
