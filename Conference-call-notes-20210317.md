@@ -6,8 +6,7 @@ Notes on the **168th** EasyBuild conference call, Wednesday March 17th 2021 (09:
 
 Alphabetical list of attendees (XXX):
 
-* Alan O'Cais Achilles (Jülich Supercomputing Centre, Germany)
-
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
 * Fotis Georgatos (SDSC, Switzerland)
