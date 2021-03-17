@@ -4,7 +4,7 @@ Notes on the **168th** EasyBuild conference call, Wednesday March 17th 2021 (09:
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (7):
 
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
