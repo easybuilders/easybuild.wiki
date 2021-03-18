@@ -23,6 +23,7 @@
       * Only happens on Broadwell (BLIS compiles for haswell)
       * Skylake and AMD EPYC (zens2) are ok
    * LAPACK testing (using BLIS only)
+     * see https://github.com/easybuilders/blis-eval/blob/main/ake/blas-correctness-test/Test_results.md
      * More results from Skylake and AMD EPYC (zen2)
        * Skylake has more errors than Broadwell
        * AMD (zen2) has the same amount as Broadwell
@@ -30,11 +31,44 @@
      * libFLAME doesn't contain all the functions needed, so have to link with reflapack lib too.
      * first test ```xlintsts < stest.in``` causes "Segmentation fault - invalid memory reference."
        * https://github.com/flame/libflame/issues/46
+* Kenneth
+  * numpy benchmarking: https://github.com/easybuilders/blis-eval/tree/main/apps/python
+    * OpenBLAS better than BLIS on low core counts (except 1)
+    * MKL is very jumpy on AMD (core pinning?)
+  * need to re-check pinning for MKL, and also check without `$OMP_*` for pinning
+  * toolchain for AMD forks for BLIS/libFLAME/ScaLAPACK/FFTW: `gobff/2021.03-amd`
+    * numpy tests keep failing
+  * TODO:
+    * non-x86_64 (Arm, POWER)
+    * complete results
+    * better pinning for MKL
+    * other functions?
+* Maxim
+  * very similar results for `foss/2020b` and `gobff/2020b` on Broadwell/Haswell
+  * not sure if these runs are reliable, too short
+* Sebastian
+  * testing with AMD forks (on top of JSC toolchains)
+  * libFLAME issues doesn't seem to be fixed
+  * problem reported with eigensolver in libFLAME, not fixed in AMD's fork
+  * naming of upstream BLIS vs AMD BLIS
+    * standard BLIS: `libblis.a` is multi-threaded when MT is enabled (or serial when MT is not enabled)
+    * AMD's fork uses a suffix for the MT build: `libblis-mt.a`...
+    * should we rename multi-threaded standard BLIS?
+    * assess perf. diff of serial vs multi-threaded BLIS
+  * HMNS would have to be changed too, to allow multiple different BLAS libraries in the same "branch"
+    * clash of module names for `gomkl` vs `foss` installations
+    * two possible solutions:
+      * add another level in the hierarchy for BLAS+LAPACK+FFTW
+        * copy `HierarchicalMNS` to a new MNS that adds an extra level
+      * use `versionsuffix` to discriminate between default BLAS library (e.g. BLIS) and others (e.g. `-mkl`)
+        * "fork" `HierarchicalMNS` to customize module name (add `-mkl` or `-blis`)
 
 * Sam
   * CP2K with goblf (BLIS, LAPACK, no libFLAME):
     * fixes all extra failed tests (summary now looks exactly the same as with foss)
-    * performance tests underway - need to use BLIS_NUM_THREADS?
+    * performance tests underway - need to use `$BLIS_NUM_THREADS`?
+      * 30% slower on Skylake (4 cores) at first sight?
+      * CP2K `popt` with `$OMP_NUM_THREADS`
 
 ***
 
