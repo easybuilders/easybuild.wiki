@@ -31,6 +31,11 @@
      * first test ```xlintsts < stest.in``` causes "Segmentation fault - invalid memory reference."
        * https://github.com/flame/libflame/issues/46
 
+* Sam
+  * CP2K with goblf (BLIS, LAPACK, no libFLAME):
+    * fixes all extra failed tests (summary now looks exactly the same as with foss)
+    * performance tests underway - need to use BLIS_NUM_THREADS?
+
 ***
 
 # Notes meeting 20210311
