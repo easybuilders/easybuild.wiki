@@ -36,6 +36,7 @@
     * OpenBLAS better than BLIS on low core counts (except 1)
     * MKL is very jumpy on AMD (core pinning?)
   * need to re-check pinning for MKL, and also check without `$OMP_*` for pinning
+    * Maxim: `export KMP_AFFINITY=granularity=fine,scatter`
   * toolchain for AMD forks for BLIS/libFLAME/ScaLAPACK/FFTW: `gobff/2021.03-amd`
     * numpy tests keep failing
   * TODO:
