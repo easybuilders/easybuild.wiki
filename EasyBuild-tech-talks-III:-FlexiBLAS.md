@@ -7,7 +7,7 @@
 * *speakers*: Martin Köhler (Max Planck Institute Magdeburg)
 * *date & time*:
   * Mon Mar 29th 2021 - 3pm UTC (5pm CEST)
-    * slides *(coming soon)* - *(recording)*
+    * slides *(coming soon)* - recording *(coming soon)*
 * abstract
   * *(coming soon)*
 * notes:
