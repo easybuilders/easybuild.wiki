@@ -1,10 +1,13 @@
 [*(back to overview of all EasyBuild Tech Talks)*](https://github.com/easybuilders/easybuild/wiki/EasyBuild-Tech-Talks)
 
-* *talk title*: **FlexiBLAS**
-* *speakers*: Martin
+* *talk title*: **FlexiBLAS - A BLAS and LAPACK wrapper library with runtime exchangable backends**
+* links:
+  * https://www.mpi-magdeburg.mpg.de/projects/flexiblas
+  * https://gitlab.mpi-magdeburg.mpg.de/software/flexiblas-release (GitHub mirror: https://github.com/mpimd-csc/flexiblas)
+* *speakers*: Martin Köhler (Max Planck Institute Magdeburg)
 * *date & time*:
   * Mon Mar 29th 2021 - 5pm CEST (XXX UTC)
-    * **[slides]** - **[recording]**
+    * slides *(coming soon)* - *(recording)*
 * abstract
   * *(coming soon)*
 * notes:
