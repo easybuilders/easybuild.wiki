@@ -1,3 +1,3 @@
+* [FlexiBLAS](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-III:-FlexiBLAS) - Martin Köhler<br/>*(Mon Mar 29 2021)*
 * [Arm](https://github.com/easybuilders/easybuild/wiki/EasyBuild-Tech-Talks-II:-Arm) - Chris Edsall (Univ. of Bristol)<br/>*(Wed Sept 30th 2020)*
 * [Open MPI](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-I:-Open-MPI) - Jeff Squyres (Cisco, Open MPI) & Ralph Castain (Intel, Open MPI, PMIx)<br/>*(Wed June 24th + Wed July 8th + Wed Aug 5th 2020)*
-* [FlexiBLAS](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-III:-FlexiBLAS) - Martin Köhler<br/>*(Mon Mar 29 2021)*
