@@ -6,7 +6,7 @@
   * https://gitlab.mpi-magdeburg.mpg.de/software/flexiblas-release (GitHub mirror: https://github.com/mpimd-csc/flexiblas)
 * *speakers*: Martin Köhler (Max Planck Institute Magdeburg)
 * *date & time*:
-  * Mon Mar 29th 2021 - 5pm CEST (XXX UTC)
+  * Mon Mar 29th 2021 - 3pm UTC (5pm CEST)
     * slides *(coming soon)* - *(recording)*
 * abstract
   * *(coming soon)*
