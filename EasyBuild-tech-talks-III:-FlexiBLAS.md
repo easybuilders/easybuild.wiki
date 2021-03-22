@@ -1,6 +1,6 @@
 [*(back to overview of all EasyBuild Tech Talks)*](https://github.com/easybuilders/easybuild/wiki/EasyBuild-Tech-Talks)
 
-* *talk title*: **FlexiBLAS - A BLAS and LAPACK wrapper library with runtime exchangable backends**
+* *talk title*: **FlexiBLAS - A BLAS and LAPACK wrapper library with runtime exchangeable backends**
 * links:
   * https://www.mpi-magdeburg.mpg.de/projects/flexiblas
   * https://gitlab.mpi-magdeburg.mpg.de/software/flexiblas-release (GitHub mirror: https://github.com/mpimd-csc/flexiblas)
