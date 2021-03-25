@@ -15,6 +15,36 @@
 
 ***
 
+# Notes meeting 20210325
+
+* Kenneth
+  * looked at FlexiBLAS at bit, half-working easyblock + easyconfig for it
+  * we could use FlexiBLAS as a toolchain component?
+    * collapses 
+    * pick BLAS/LAPACK to use at runtime, but this is a *global* setting (via `$FLEXIBLAS`)
+    * also complicates testing, for which BLAS backends do we run the numpy tests for example?
+  * Bart: single-threaded performance is probably more important than multi-threaded for BLAS?
+  * also supports profiling which BLAS/LAPACK functions are used
+
+* Jure: BLAS testing, all BLAS functions available in `blas-tester` evaluated
+  * see https://github.com/easybuilders/blis-eval/blob/main/jpecar
+  * we should come up with a way to compare/plot the results
+
+* Sam: CP2K benchmarking
+  * H2O-128 benchmark
+  * 30% performance hit with `goblf` vs `foss` (on Intel Skylake)...
+  * some profiling done, seems to be mostly `dgemm`?
+  * ~10% difference with direct `dgemm` benchmark (matrix size 1k-8k)
+    * mostly agrees with Jure's results
+  * ~20% with larger matrices (matrix size 10k)
+    * so 30% perf hit mostly due to dgemm?
+  * could look into FlexiBLAS profiling support to figure out dgemm matrix sizes used by CP2K
+  * should try to reproduce this via `numpy`, and also check on AMD Rome...
+
+* next meeting: Thu April 8th at 2.15pm CEST
+
+***
+
 # Notes meeting 20210318
 
 * Åke
