@@ -20,6 +20,19 @@
   * Mar 29 - Apr 2
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Åke (*OK*)
+* Apr'21
+  * Apr 5-9
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Apr 12-16
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Apr 19-23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Apr 26-30
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 
 ## Goals
