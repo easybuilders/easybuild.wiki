@@ -27,3 +27,6 @@ briefly as well. Using this technique, a bug in Goto/OpenBLAS was found, which s
 there for many years. 
 * notes:
   * we plan to record this session and make it available via the [EasyBuild YouTube channel](https://www.youtube.com/c/easybuilders) shortly afterwards
+  * Q&A:
+    * live during the Zoom session
+    * via the [#tech-talks channel in the EasyBuild Slack](https://easybuild.slack.com/archives/C016BP8LYJD)
