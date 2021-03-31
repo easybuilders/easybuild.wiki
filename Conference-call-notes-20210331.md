@@ -4,31 +4,19 @@ Notes on the **169th** EasyBuild conference call, Wednesday March 31st 2021 (15:
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Simon Branford (University of Birmingham, UK)
-* ‪André Gemünd (Fraunhofer Institute, Germany)
-* Robert Mijakovic (LuxProvide)
-* Fotis Georgatos (SDSC, Switzerland)
+Alphabetical list of attendees (11):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
+* Steve Davis (Smith College, US)
 * Fotis Georgatos (SDSC, Switzerland)
-* Victor Holanda (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Robert Mijakovic (LuxProvide)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (Compute Canada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Davide Vanzo (Microsoft HPC)
 
 #### Agenda
 
@@ -117,15 +105,19 @@ Alphabetical list of attendees (XXX):
         * make sure that VTK 9.0.1 links to libpython by configuring with -DVTK_PYTHON_OPTIONAL_LINK=OFF ([PR #12480](https://github.com/easybuilders/easybuild-easyconfigs/pull/12480))
         * fix numpy tests for recent SciPy-bundle easyconfig on POWER ([PR #12481](https://github.com/easybuilders/easybuild-easyconfigs/pull/12481))
       * *enhancements*
-        * require `sanity_pip_check` for all Python package/bundles ([PR #12464](https://github.com/easybuilders/easybuild-easyconfigs/pull/12464))
+        * require `sanity_pip_check` for all Python package/bundles touched in PRs ([PR #12464](https://github.com/easybuilders/easybuild-easyconfigs/pull/12464))
+           * also for stuff installed with `python setup.py install`
+           * because `pip check` will also see those packages
+           * if we don't enforce `sanity_pip_check` always, `pip check` may fail if dependency was installed via `setup.py` and was broken
       * *new software*
-        * ROCm ([PR #12299](https://github.com/easybuilders/easybuild-easyconfigs/pull/12299))\
+        * ROCm ([PR #12299](https://github.com/easybuilders/easybuild-easyconfigs/pull/12299))
           * probably needs more work...
         * AOMP ([PR #12018](https://github.com/easybuilders/easybuild-easyconfigs/pull/12018))
         * FlexiBLAS ([PR #12476](https://github.com/easybuilders/easybuild-easyconfigs/pull/12476))
       * *software updates*
         * PyTorch 1.8.0 ([PR #12347](https://github.com/easybuilders/easybuild-easyconfigs/pull/12347))
           * PyTorch only test against MKL which is probably connected to failures in their testsuite
+          * should probably be bumped to 1.8.1
         * `goblf/2020b` ([PR #12381](https://github.com/easybuilders/easybuild-easyconfigs/pull/12381))
 
 ### 2021a update of common toolchains
@@ -136,7 +128,10 @@ Alphabetical list of attendees (XXX):
   * Intel oneAPI versions of compilers, MPI, MKL?
 * BLAS/LAPACK component: OpenBLAS vs BLIS, maybe FlexiBLAS?
 * collapsing `foss` and `fosscuda` toolchains
+  * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
+  * `OMPI_MCA_mca_component_path` approach looks promising, maybe we should check with Jeff Squyres
+* HMNS should be updated to be aware of `intel-compilers` component
 
 ### Q&A
 
-* 
+* *(none)*
