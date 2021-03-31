@@ -25,7 +25,10 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed Mar 31st 2021 (17:00 CEST, 15:00 UTC)
 * topics:
   * update on recent developments
-  * (TBD)
+  * 2021a update of common toolchains
+    * outlook to component versions
+    * BLAS/LAPACK component: OpenBLAS vs BLIS, maybe FlexiBLAS?
+    * collapsing `foss` and `fosscuda` toolchains
   * Q&A
 
 #### Future EasyBuild conference calls
