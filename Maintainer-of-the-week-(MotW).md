@@ -11,7 +11,7 @@
 * Apr'21
   * Apr 5-9
     * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*OK*)
   * Apr 12-16
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Mikael (*proposal*)
@@ -20,7 +20,7 @@
     * _everything else_: Bart (*proposal*)
   * Apr 26-30
     * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Sam (*proposal*)
+    * _everything else_: Sam (*OK*)
 
 
 ## Goals
