@@ -7,9 +7,8 @@
 * *speaker*: Martin Köhler (Max Planck Institute Magdeburg)
 * *date & time*:
   * Mon Mar 29th 2021 - 3pm UTC (5pm CEST)
-    * slides *(coming soon)* - recording *(coming soon)*
-* **registration: https://webappsx.ugent.be/eventManager/events/flexiblas**
-  * attendance is free, but please register if you plan to attend!
+* slides *(coming soon)*
+* **recording ([YouTube](https://www.youtube.com/watch?v=EOp1tofn6DU))**
 * abstract
   * The Basic Linear Algebra Subroutines (BLAS) and the Linear Algebra Package 
 (LAPACK) are two of the most fundamental libraries in Scientific Computing. 
