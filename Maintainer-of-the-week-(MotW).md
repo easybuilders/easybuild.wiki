@@ -17,7 +17,7 @@
     * _everything else_: Mikael (*proposal*)
   * Apr 19-23
     * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Apr 26-30
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Sam (*OK*)
