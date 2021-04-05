@@ -4,10 +4,6 @@
 
 ## Planning
 
-* Mar'21
-  * Mar 29 - Apr 2
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Åke (*OK*)
 * Apr'21
   * Apr 5-9
     * _easyconfigs_: Miguel (*OK*)
