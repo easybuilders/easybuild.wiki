@@ -4,12 +4,13 @@ Notes on the **169th** EasyBuild conference call, Wednesday March 31st 2021 (15:
 
 #### Attendees
 
-Alphabetical list of attendees (11):
+Alphabetical list of attendees (12):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
 * Steve Davis (Smith College, US)
 * Fotis Georgatos (SDSC, Switzerland)
+* Alexander Grund (TU Dresden, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Terje Kvernes (University of Oslo, Norway)
