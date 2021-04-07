@@ -4,7 +4,7 @@ Notes on the **169th** EasyBuild conference call, Wednesday March 31st 2021 (15:
 
 #### Attendees
 
-Alphabetical list of attendees (12):
+Alphabetical list of attendees (13):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK)
