@@ -56,6 +56,7 @@
 * once those PRs are merged, in the `easybuild` repo:
   * also update `easybuild/docs/Release_notes.rst`
     * copy-paste from `RELEASE_NOTES` + fix syntax & formatting
+    * update the counts in the headers
     * preview in readthedocs.io
     * update Changelog.rst and bump docs/conf.py
   * auto-update docs (make sure `eb` is using the release branch in all repos)
@@ -102,7 +103,7 @@
   * merge develop into `main`
   * bump version in setup.py
   * publish release on PyPI repository
-  * open PR to `main` (check that the version bumps and release notes commits are there)
+  * open PR to `main` (check that the version bumps **and release notes** commits are there)
   * merge PR to main 
   * create release tags & push to GitHub
 
