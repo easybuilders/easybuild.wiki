@@ -43,11 +43,11 @@ Alphabetical list of attendees ():
       * *enhancements*
         * Avoid module call for `unuse()` for Lmod and set `$MODULEPATH` directly ([PR #3633](https://github.com/easybuilders/easybuild-framework/pull/3633))
         * update `validate_github_token` function to accept GitHub token in new format  ([PR #3632](https://github.com/easybuilders/easybuild-framework/pull/3632))
-        * mention easyblocks PR in gist when uploading test report for it + fix `clean_gists.py` script ([PR #3622](https://github.com/easybuilders/easybuild-framework/pull/3622)
-        * add templates for architecture independent Python wheels ([PR #3618](https://github.com/easybuilders/easybuild-framework/pull/3618)
+        * mention easyblocks PR in gist when uploading test report for it + fix `clean_gists.py` script ([PR #3622](https://github.com/easybuilders/easybuild-framework/pull/3622))
+        * add templates for architecture independent Python wheels ([PR #3618](https://github.com/easybuilders/easybuild-framework/pull/3618))
       * *changes*
         * test bootstrap script in separate workflow, and limit test configurations a bit ([PR #3646](https://github.com/easybuilders/easybuild-framework/pull/3646))
-        * deprecate --accept-eula, rename to --accept-eula-for + also accept regular expression value ([PR #3630](https://github.com/easybuilders/easybuild-framework/pull/3630)
+        * deprecate --accept-eula, rename to --accept-eula-for + also accept regular expression value ([PR #3630](https://github.com/easybuilders/easybuild-framework/pull/3630))
     * **easyblocks**
       * *bug fixes*
         * *(nothing major)*
