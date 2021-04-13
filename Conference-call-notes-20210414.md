@@ -53,10 +53,12 @@ Alphabetical list of attendees ():
         * fix permission on MATLAB installer config file so it can be written to ([PR #2385](https://github.com/easybuilders/easybuild-easyblocks/pull/2385))
         * Improve Python package version check and add unversioned_packages EC param ([PR #2377](https://github.com/easybuilders/easybuild-easyblocks/pull/2377))
         * Make the CUDA stub libs take preference over system libs when linking ([PR #2373](https://github.com/easybuilders/easybuild-easyblocks/pull/2373))
+        * also set `$TORCH_CUDA_ARCH_LIST` for PyTorch tests ([PR #2363](https://github.com/easybuilders/easybuild-easyblocks/pull/2363))
       * *enhancements*
         * add support for post install commands for python extensions ([PR #2381](https://github.com/easybuilders/easybuild-easyblocks/pull/2381))
         * set `$R_LIBS_SITE` rather than `$R_LIBS` when installing R packages ([PR #2326](https://github.com/easybuilders/easybuild-easyblocks/pull/2326))
         * * don't unpack `*.whl` files by default in generic `PythonPackage` easyblock ([PR #2366](https://github.com/easybuilders/easybuild-easyblocks/pull/2366))
+        * enhance cuDNN, CUDA, and Java easyblocks to support aarch64 ([PR #2356](https://github.com/easybuilders/easybuild-easyblocks/pull/2356))
       * *changes*
         * *(nothing major)*
     * **easyconfigs**
@@ -86,13 +88,11 @@ Alphabetical list of attendees ():
     * **easyblocks**
       * *bug fixes*
         * treat files/directories of unpacked sources equally in `PackedBinary` ([PR #2306](https://github.com/easybuilders/easybuild-easyblocks/pull/2306))
-        * also set `$TORCH_CUDA_ARCH_LIST` for PyTorch tests ([PR #2363](https://github.com/easybuilders/easybuild-easyblocks/pull/2363))
       * *enhancements*
         * enhance CUDA support in CP2K easyblock (WIP) ([PR #2349](https://github.com/easybuilders/easybuild-easyblocks/pull/2349))
           * this could use a review
           * currently requires a single value in `--cuda-compute-capabilities` EasyBuild configuration option or `cuda_compute_capabilities` easyconfig parameter
           * do we need custom easyconfig parameters to easily enable/disable the different GPU capabilities supported by CP2K?
-        * enhance cuDNN, CUDA, and Java easyblocks to support aarch64 ([PR #2356](https://github.com/easybuilders/easybuild-easyblocks/pull/2356))
         * add Java wrapper support to OpenMPI  ([PR #2360](https://github.com/easybuilders/easybuild-easyblocks/pull/2360))
           * still missing a matching easyconfig PR that leverages this?
         * enable installation of samples for CUDA > 10.1 ([PR #2374](https://github.com/easybuilders/easybuild-easyblocks/pull/2374))
