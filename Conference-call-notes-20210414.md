@@ -84,7 +84,7 @@ Alphabetical list of attendees ():
         * Allow for overriding rpath with higher priority paths ([PR 3650](https://github.com/easybuilders/easybuild-framework/pull/3650))
         * Lots of tweaks related to Lmod (PRs 3634, 3636, 3637)
       * *changes*
-        * 
+        * *(nothing major)*
     * **easyblocks**
       * *bug fixes*
         * treat files/directories of unpacked sources equally in `PackedBinary` ([PR #2306](https://github.com/easybuilders/easybuild-easyblocks/pull/2306))
@@ -98,15 +98,15 @@ Alphabetical list of attendees ():
         * enable installation of samples for CUDA > 10.1 ([PR #2374](https://github.com/easybuilders/easybuild-easyblocks/pull/2374))
         
       * *changes*
-        * 
+        * *(nothing major)*
       * *new software*
         * new easyblock for NCCL (built from source) ([PR #2337](https://github.com/easybuilders/easybuild-easyblocks/pull/2337))
         * custom easyblock for FlexiBLAS ([PR #2369](https://github.com/easybuilders/easybuild-easyblocks/pull/2369))
     * **easyconfigs**
       * *bug fixes*
-        * 
+        * *(nothing major)*
       * *enhancements*
-        * 
+        * *(nothing major)*
       * *new software*
         * ROCm ([PR #12299](https://github.com/easybuilders/easybuild-easyconfigs/pull/12299))
           * probably needs more work...
