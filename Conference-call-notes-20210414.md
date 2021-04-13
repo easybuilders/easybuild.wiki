@@ -33,19 +33,21 @@ Alphabetical list of attendees ():
 
 ### Recent developments
 
-* next release: some time in the coming weeks
-  * project for next release: https://github.com/orgs/easybuilders/projects/12
+* next release: a month or so since we just released last week
+  * project for next release: (**not created yet**)
     * to maintainers: **add issues/PRs you consider important there!**
 * recent changes
     * **framework**
       * *bug fixes*
-        * add option to write file from file-like object and use in `download_file` ([PR #3614](https://github.com/easybuilders/easybuild-framework/pull/3614))
-          * fixes crash when downloading large files with recent Python 3.x ([issue #3455](https://github.com/easybuilders/easybuild-framework/issues/3455))
-        * make sure that path to `eb` command is always found by tests ([PR #3617](https://github.com/easybuilders/easybuild-framework/pull/3617))
+        * Catch problems early on if `--github-user` is not specified for `--new-pr` & co ([PR #3644](https://github.com/easybuilders/easybuild-framework/pull/3644))
       * *enhancements*
-        * added configuration option to define the `env` command to use for shebangs ([PR #3613](https://github.com/easybuilders/easybuild-framework/pull/3613))
+        * Avoid module call for `unuse()` for Lmod and set `$MODULEPATH` directly ([PR #3633](https://github.com/easybuilders/easybuild-framework/pull/3633))
+        * update `validate_github_token` function to accept GitHub token in new format  ([PR #3632](https://github.com/easybuilders/easybuild-framework/pull/3632))
+        * mention easyblocks PR in gist when uploading test report for it + fix `clean_gists.py` script ([PR #3622](https://github.com/easybuilders/easybuild-framework/pull/3622)
+        * add templates for architecture independent Python wheels ([PR #3618](https://github.com/easybuilders/easybuild-framework/pull/3618)
       * *changes*
-        * *(none)*
+        * test bootstrap script in separate workflow, and limit test configurations a bit ([PR #3646](https://github.com/easybuilders/easybuild-framework/pull/3646))
+        * deprecate --accept-eula, rename to --accept-eula-for + also accept regular expression value ([PR #3630](https://github.com/easybuilders/easybuild-framework/pull/3630)
     * **easyblocks**
       * *bug fixes*
         * *(nothing major)*
