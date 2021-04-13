@@ -68,7 +68,7 @@ Alphabetical list of attendees ():
       * *enhancements*
         * *(nothing major)*
       * *new software*
-        * *(nothing major)*
+        * `goblf/2020b` ([PR #12381](https://github.com/easybuilders/easybuild-easyconfigs/pull/12381))
       * *noteworthy software updates*
         * *(nothing major)*
       * *noteworthy changes*
@@ -104,23 +104,17 @@ Alphabetical list of attendees ():
         * custom easyblock for FlexiBLAS ([PR #2369](https://github.com/easybuilders/easybuild-easyblocks/pull/2369))
     * **easyconfigs**
       * *bug fixes*
-        * make sure that VTK 9.0.1 links to libpython by configuring with -DVTK_PYTHON_OPTIONAL_LINK=OFF ([PR #12480](https://github.com/easybuilders/easybuild-easyconfigs/pull/12480))
-        * fix numpy tests for recent SciPy-bundle easyconfig on POWER ([PR #12481](https://github.com/easybuilders/easybuild-easyconfigs/pull/12481))
+        * 
       * *enhancements*
-        * require `sanity_pip_check` for all Python package/bundles touched in PRs ([PR #12464](https://github.com/easybuilders/easybuild-easyconfigs/pull/12464))
-           * also for stuff installed with `python setup.py install`
-           * because `pip check` will also see those packages
-           * if we don't enforce `sanity_pip_check` always, `pip check` may fail if dependency was installed via `setup.py` and was broken
+        * 
       * *new software*
         * ROCm ([PR #12299](https://github.com/easybuilders/easybuild-easyconfigs/pull/12299))
           * probably needs more work...
-        * AOMP ([PR #12018](https://github.com/easybuilders/easybuild-easyconfigs/pull/12018))
         * FlexiBLAS ([PR #12476](https://github.com/easybuilders/easybuild-easyconfigs/pull/12476))
       * *software updates*
         * PyTorch 1.8.0 ([PR #12347](https://github.com/easybuilders/easybuild-easyconfigs/pull/12347))
           * PyTorch only test against MKL which is probably connected to failures in their testsuite
           * should probably be bumped to 1.8.1
-        * `goblf/2020b` ([PR #12381](https://github.com/easybuilders/easybuild-easyconfigs/pull/12381))
 
 ### 2021a update of common toolchains
 
