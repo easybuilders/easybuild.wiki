@@ -50,15 +50,15 @@ Alphabetical list of attendees ():
         * deprecate --accept-eula, rename to --accept-eula-for + also accept regular expression value ([PR #3630](https://github.com/easybuilders/easybuild-framework/pull/3630))
     * **easyblocks**
       * *bug fixes*
-        * *(nothing major)*
+        * fix permission on MATLAB installer config file so it can be written to ([PR #2385](https://github.com/easybuilders/easybuild-easyblocks/pull/2385))
+        * Improve Python package version check and add unversioned_packages EC param ([PR #2377](https://github.com/easybuilders/easybuild-easyblocks/pull/2377))
+        * Make the CUDA stub libs take preference over system libs when linking ([PR #2373](https://github.com/easybuilders/easybuild-easyblocks/pull/2373))
       * *enhancements*
-        * make WRF and WPS easyblocks aware of `(pre)configopts` ([PR #2361](https://github.com/easybuilders/easybuild-easyblocks/pull/2361))
-        * enhance BWA easyblock: pass compiler flags + use filetools functions ([PR #2368](https://github.com/easybuilders/easybuild-easyblocks/pull/2368))
-        * enhance PythonPackage easyblock to catch faulty version (0.0.0) for installed Python packages ([PR #2367](https://github.com/easybuilders/easybuild-easyblocks/pull/2367))
+        * add support for post install commands for python extensions ([PR #2381](https://github.com/easybuilders/easybuild-easyblocks/pull/2381))
+        * set `$R_LIBS_SITE` rather than `$R_LIBS` when installing R packages ([PR #2326](https://github.com/easybuilders/easybuild-easyblocks/pull/2326))
+        * * don't unpack `*.whl` files by default in generic `PythonPackage` easyblock ([PR #2366](https://github.com/easybuilders/easybuild-easyblocks/pull/2366))
       * *changes*
-        * use `PYPI_SOURCE` as the default for source_urls of `PythonPackage` ([PR #2364](https://github.com/easybuilders/easybuild-easyblocks/pull/2364) + [PR #2370](https://github.com/easybuilders/easybuild-easyblocks/pull/2370))
-          * easyconfig files were updated accordingly (see for example [PR #12451](https://github.com/easybuilders/easybuild-easyconfigs/pull/12451))
-          * tests were enhanced to fail when `[PYPI_SOURCE]` is used in `source_urls` for Python packages ([PR #12456](https://github.com/easybuilders/easybuild-easyconfigs/pull/12456))
+        * *(nothing major)*
     * **easyconfigs**
       * over 50 merged easyconfig PRs since last conf call
       * *bug fixes*
@@ -68,28 +68,24 @@ Alphabetical list of attendees ():
       * *new software*
         * *(nothing major)*
       * *noteworthy software updates*
-        * VTK 9.0.1 ([PR #12461](https://github.com/easybuilders/easybuild-easyconfigs/pull/12461) + [PR #12480](https://github.com/easybuilders/easybuild-easyconfigs/pull/12480))
+        * *(nothing major)*
       * *noteworthy changes*
         * *(none)*
 * to merge/fix/tackle soon
     * **framework**
       * *bug fixes*
         * performance improvements for easyconfig parsing ([PR #3555](https://github.com/easybuilders/easybuild-framework/pull/3555))
-        * avoid `module use` in Lmod if possible to allow faster execution ([PR #3557](https://github.com/easybuilders/easybuild-framework/pull/3557))
+        * Re-enable write permissions when installing with read-only-installdir ([PR #3649](https://github.com/easybuilders/easybuild-framework/pull/3555))
       * *enhancements*
         * support additional features in easystack files
           * support for filtering via labels ([PR 3620](https://github.com/easybuilders/easybuild-framework/pull/3620))
-        * add templates for architecture independent Python wheels ([PR #3618](https://github.com/easybuilders/easybuild-framework/pull/3618))
-        * show the easyblocks repo and PR number when uploading a test report against that ([PR #3622](https://github.com/easybuilders/easybuild-framework/pull/3622))
+        * Allow for overriding rpath with higher priority paths ([PR 3650](https://github.com/easybuilders/easybuild-framework/pull/3650))
+        * Lots of tweaks related to Lmod (PRs 3634, 3636, 3637)
       * *changes*
-        * refactor the CI configuration to use inclusion instead of exclusion ([PR #3616](https://github.com/easybuilders/easybuild-framework/pull/3616))
-          * nice cleanup, but will require changing which test configuration *must* pass...
-          * implies that tests for all framework PRs will need to be re-triggered after this is merged
+        * 
     * **easyblocks**
       * *bug fixes*
         * treat files/directories of unpacked sources equally in `PackedBinary` ([PR #2306](https://github.com/easybuilders/easybuild-easyblocks/pull/2306))
-        * make the CUDA stub libs take preference over system libs when linking ([PR #2373](https://github.com/easybuilders/easybuild-easyblocks/pull/2373))
-          * fixes `GDRCopy` link error ([issue #12348](https://github.com/easybuilders/easybuild-easyconfigs/issues/12348))
         * also set `$TORCH_CUDA_ARCH_LIST` for PyTorch tests ([PR #2363](https://github.com/easybuilders/easybuild-easyblocks/pull/2363))
       * *enhancements*
         * enhance CUDA support in CP2K easyblock (WIP) ([PR #2349](https://github.com/easybuilders/easybuild-easyblocks/pull/2349))
@@ -100,9 +96,9 @@ Alphabetical list of attendees ():
         * add Java wrapper support to OpenMPI  ([PR #2360](https://github.com/easybuilders/easybuild-easyblocks/pull/2360))
           * still missing a matching easyconfig PR that leverages this?
         * enable installation of samples for CUDA > 10.1 ([PR #2374](https://github.com/easybuilders/easybuild-easyblocks/pull/2374))
-        * don't unpack `*.whl` files by default in generic `PythonPackage` easyblock ([PR #2366](https://github.com/easybuilders/easybuild-easyblocks/pull/2366))
+        
       * *changes*
-        * set `$R_LIBS_SITE` rather than `$R_LIBS` when installing R packages ([PR #2326](https://github.com/easybuilders/easybuild-easyblocks/pull/2326))
+        * 
       * *new software*
         * new easyblock for NCCL (built from source) ([PR #2337](https://github.com/easybuilders/easybuild-easyblocks/pull/2337))
         * custom easyblock for FlexiBLAS ([PR #2369](https://github.com/easybuilders/easybuild-easyblocks/pull/2369))
