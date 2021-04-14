@@ -4,7 +4,7 @@ Notes on the **170th** EasyBuild conference call, Wednesday April 14th 2021 (08:
 
 #### Attendees
 
-Alphabetical list of attendees ():
+Alphabetical list of attendees (9):
 
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
