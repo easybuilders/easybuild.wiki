@@ -160,7 +160,7 @@ Alphabetical list of attendees (9):
     * Will need to enhance MPI library, can't change UCX
   * `OMPI_MCA_mca_component_path` approach looks promising, maybe we should check with Jeff Squyres
     * Build UCX as normal, also `UCX+CUDA` (different name so we can have both at same time)
-    * Need 2 OpenMPI builds, build needed MCA components and set envvar to point to them in second OpenMPI build
+    * Need 2 OpenMPI builds, build additonal MCA components and set envvar to point to them in second OpenMPI build
       * Second build only enriches first installation
       * For a module hierarchy, the second build would sit in the tree of the first
   * Don't want to force CUDA on people
