@@ -75,7 +75,8 @@ Alphabetical list of attendees (9):
         * GCCcore 10.3.0
           * Will things break?...have to wait and see
           * PRs in preparation
-          * Back to the idea of making a script to find new versions
+          * the idea of automating version updates was raised
+            * this has come up many times in the past but no-one has really tried to tackle it
         * Started work on OpenMPI 4.1.1 (probably `foss/2021a`), waiting on release
       * *noteworthy changes*
         * *(none)*
@@ -84,7 +85,8 @@ Alphabetical list of attendees (9):
       * *bug fixes*
         * performance improvements for easyconfig parsing ([PR #3555](https://github.com/easybuilders/easybuild-framework/pull/3555))
         * Re-enable write permissions when installing with read-only-installdir ([PR #3649](https://github.com/easybuilders/easybuild-framework/pull/3555))
-          * Only problem would be a group that are responsible for installations of things like Python/R,...
+          * Only problem would be a group that are responsible for installations of things like Python/R, they would lose the ability to install additional modules
+          * JSC had a case where a software package actually silently used `pip` to install additional packages, which caused the pip check to fail for any other package. This would have prevented that.
       * *enhancements*
         * support additional features in easystack files
           * support for filtering via labels ([PR 3620](https://github.com/easybuilders/easybuild-framework/pull/3620))
