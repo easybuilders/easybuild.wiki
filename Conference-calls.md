@@ -22,26 +22,23 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Apr 28th 2021 (15:00 UTC, 17:00 CEST)
+* Wed May 12th 2021 (08:00 UTC, 10:00 CEST)
 * topics:
   * update on recent developments
-  * 2021a toolchains
-    * progress update
-    * BLAS toolchain for `foss/2021a`: stick to OpenBLAS, switch to FlexiBLAS or BLIS?
-    * approach to collapse of `foss` and `fosscuda`
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed May 12th 2021 (08:00 UTC, 10:00 CEST)
 * Wed May 26th 2021 (15:00 UTC, 17:00 CEST)
 
 ### Notes
 
 Notes on previous conference calls are available here:
- 
+
+ * [[Conference call notes 20210428]] 
  * [[Conference call notes 20210414]]
  * [[Conference call notes 20210331]]
  * [[Conference call notes 20210317]]
