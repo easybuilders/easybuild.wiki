@@ -71,6 +71,7 @@ Alphabetical list of attendees (XXX):
           * would be better to reuse existing `postinstallcmds` instead, see also framework [PR #3663](https://github.com/easybuilders/easybuild-framework/pull/3663) + easyblocks [PR #2404](https://github.com/easybuilders/easybuild-easyblocks/pull/2404)
       * *changes*
         * add option to disable `pip` connecting to PyPi (enable use of `--no-index`) ([PR #2390](https://github.com/easybuilders/easybuild-easyblocks/pull/2390))
+          * avoid periodic pip version check + avoid that pip checks PyPI for (updated) dependencies
     * **easyconfigs**
       * **over 150** (!) merged easyconfig PRs since last conf call
       * *bug fixes*
@@ -174,8 +175,17 @@ Alphabetical list of attendees (XXX):
     * easily collecting statistics on which BLAS/LAPACK functions are most relevant (focused continued evaluation)
 * collapsing `foss` and `fosscuda` toolchains
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
-
+  * we have a good way of handling this via an OpenMPI "plugin"
+    * to be installed via `gompi`, on top of UCX+CUDA
+  * what about `intelcuda`?
+    * do the same thing just for symmetry, unclear whether Intel MPI actually supports this functionality to leverage CUDA
+  * we won't really have a `fosscuda` toolchain anymore
+    * the OpenMPI CUDA plugin will just be a different dependency
+    * MPI+CUDA aware installations could be indicated via a `versionsuffix` 
+    * or another hierarchy level (cfr. ComputeCanada)
 
 ### Q&A
 
-* 
+* Mikael: `code-server` "extensions", which are just to be unpacked + copied
+  * doesn't really need proper extension support, just add stuff to unpacked to `sources` + copy via `postinstallcmds`?
+  * could consider making `Tarball` usable to install extensions...
