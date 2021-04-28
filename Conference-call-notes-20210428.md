@@ -7,6 +7,20 @@ Notes on the **171st** EasyBuild conference call, Wednesday April 28th 2021 (08:
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Åke
+* Mikael
+* Sam
+* Fotis
+* Kurt
+* Adam
+* Alexander
+* Bart
+* Francis Dang
+* Davide
+* Jörg
+* Robert
+* Sebastian
+* Simon
 
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
