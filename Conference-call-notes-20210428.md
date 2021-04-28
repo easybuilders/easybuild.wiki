@@ -163,6 +163,9 @@ Alphabetical list of attendees (15):
     * use OpenBLAS as only backend
     * easy testing with other BLAS/LAPACK backends (like BLIS)
     * easily collecting statistics on which BLAS/LAPACK functions are most relevant (focused continued evaluation)
+  * for now (in `develop`):
+    * define a `foss/2021.x` toolchain that's a candidate for `foss/2021a`, using FlexiBLAS with OpenBLAS backend
+    * evaluate progress during next conf call, decide then?
 * collapsing `foss` and `fosscuda` toolchains
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
   * we have a good way of handling this via an OpenMPI "plugin"
