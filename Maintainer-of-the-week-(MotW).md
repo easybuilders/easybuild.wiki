@@ -5,12 +5,24 @@
 ## Planning
 
 * Apr'21
-  * Apr 19-23
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Bart (*OK*)
   * Apr 26-30
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Sam (*OK*)
+
+* May'21
+  * May 3-7
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * May 10-14
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * May 17-21
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * May 24-28
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+
 
 
 ## Goals
@@ -458,3 +470,6 @@ Most recently updated issues/PRs:
   * Apr 12-16
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Mikael (*OK*)
+  * Apr 19-23
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Bart (*OK*)
