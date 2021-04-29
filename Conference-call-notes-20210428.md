@@ -85,7 +85,7 @@ Alphabetical list of attendees (15):
     * **framework**
       * *bug fixes*
         * performance improvements for easyconfig parsing ([PR #3555](https://github.com/easybuilders/easybuild-framework/pull/3555))
-        * re-enable write permissions when installing with `--read-only-installdir` ([PR #3649](https://github.com/easybuilders/easybuild-framework/pull/3555))
+        * re-enable write permissions when installing with `--read-only-installdir` ([PR #3649](https://github.com/easybuilders/easybuild-framework/pull/3649))
         * allow module-only on existing installations (without write permissions) ([PR #3659](https://github.com/easybuilders/easybuild-framework/pull/3659))
       * *enhancements*
         * support additional features in easystack files
