@@ -12,16 +12,16 @@
 * May'21
   * May 3-7
     * _easyconfigs_: Mikael (*proposal*)
-    * _everything else_: Alan (*proposal*)
-  * May 10-14
-    * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Bart (*proposal*)
+  * May 10-14
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Alan (*proposal*)
   * May 17-21
-    * _easyconfigs_: Simon (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
     * _everything else_: Miguel (*proposal*)
   * May 24-28
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
 
 
 
