@@ -5,9 +5,6 @@
 ## Planning
 
 * May'21
-  * May 3-7
-    * _easyconfigs_: Mikael (*OK*)
-    * _everything else_: Bart (*OK*)
   * May 10-14
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Alan (*OK*)
@@ -471,3 +468,8 @@ Most recently updated issues/PRs:
   * Apr 26-30
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Sam (*OK*)
+
+* May'21
+  * May 3-7
+    * _easyconfigs_: Mikael (*OK*)
+    * _everything else_: Bart (*OK*)
