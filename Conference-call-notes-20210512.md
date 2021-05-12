@@ -47,6 +47,7 @@ Alphabetical list of attendees (XXX):
         * allow amending easyconfig parameters which are not the default ([PR #3651](https://github.com/easybuilders/easybuild-framework/pull/3651))
         * add toolchain definition for `gofbf` (`foss` with FlexiBLAS rather than OpenBLAS) ([PR #3666](https://github.com/easybuilders/easybuild-framework/pull/3666))
         * add support for using `ARCH` constant in easyconfig files ([PR #3670](https://github.com/easybuilders/easybuild-framework/pull/3670))
+        * honor keyboard interrupt in '`eb`' command ([PR #3674](https://github.com/easybuilders/easybuild-framework/pull/3674))
       * *changes*
         * move `disable_templating` function into the `EasyConfig` class ([PR #3668](https://github.com/easybuilders/easybuild-framework/pull/3668))
           * see also [easyconfigs PR #12848](https://github.com/easybuilders/easybuild-easyconfigs/pull/12848)
@@ -98,7 +99,6 @@ Alphabetical list of attendees (XXX):
           * need to figure out how to correctly "switch" between `iccifort` and `intel-compiler` in subtoolchains...
         * add support for installing extensions in parallel **(WIP)** ([PR #3667](https://github.com/easybuilders/easybuild-framework/pull/3667))
         * allow tweaking of ECs from different toolchains ([PR #3669](https://github.com/easybuilders/easybuild-framework/pull/3669))
-        * honor keyboard interrupt in '`eb`' command ([PR #3674](https://github.com/easybuilders/easybuild-framework/pull/3674))
         * recursive module unload with limited depth for Cray toolchains problem report
 ([issue #3627](https://github.com/easybuilders/easybuild-framework/issues/3627))
       * *changes*
