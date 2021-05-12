@@ -4,19 +4,23 @@ Notes on the **172nd** EasyBuild conference call, Wednesday May 12th 2021 (08:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (16):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-
-* Åke Sandgren (Umeå University, Sweden)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Fotis Georgatos (SDSC, Switzerland) 
-* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Lev Lafayette (Univ. of Melbourne)
+* Thekla (Cyprus Institute)
+* Minas Trattou (Cyprus Institute)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Alexander Grund (TU Dresden, Germany)
+* Alan O'Cais (Jülich Supercomputer Centre, Germany)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Robert Mijakovic (LuxProvide)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Maxim Masserov (SURF, Netherlands)
+* Miguel Dias Costa (Univ. of Singapore)
+* Dinindu Senanayake (New Zealand eScience Infrastructure)
+* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
+* Alexander Grund (TU Dresden, Germany)
+* Alex Domingo (VUB, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (University of Birmingham, UK) 
 
@@ -40,6 +44,7 @@ Alphabetical list of attendees (XXX):
     * **framework**
       * *bug fixes*
         * don't skip sanity check for `--module-only --rebuild` ([PR #3645](https://github.com/easybuilders/easybuild-framework/pull/3645))
+          * currently doesn't sanity check extensions
           * `--module-only --force` still skips sanity check
         * re-enable write permissions when installing with `--read-only-installdir` ([PR #3649](https://github.com/easybuilders/easybuild-framework/pull/3649))
         * fix use of `--module-only` on existing installations without write permissions ([PR #3659](https://github.com/easybuilders/easybuild-framework/pull/3659))
@@ -55,6 +60,7 @@ Alphabetical list of attendees (XXX):
       * *bug fixes*
         * fix `installopts` before installing the extension in GROMACS easyblock ([PR #2391](https://github.com/easybuilders/easybuild-easyblocks/pull/2391))
         * set `$SANDCASTLE` when running PyTorch tests to disable some tests as-if we are on Facebooks CI ([PR #2412](https://github.com/easybuilders/easybuild-easyblocks/pull/2412)
+          * disables downloading stuff during testing from GitHub
       * *enhancements*
         * don't unpack `whl` files by default in generic `PythonPackage` easyblock ([PR #2366](https://github.com/easybuilders/easybuild-easyblocks/pull/2366))
         * make it possible to force disabling kernel features in Qt easyblock ([PR #2403](https://github.com/easybuilders/easybuild-easyblocks/pull/2403))
@@ -80,6 +86,10 @@ Alphabetical list of attendees (XXX):
         * OpenBLAS 0.3.15 ([PR #12653](https://github.com/easybuilders/easybuild-easyconfigs/pull/12653))
         * impi 2021.2.0 ([PR #12766](https://github.com/easybuilders/easybuild-easyconfigs/pull/12766))
         * PyTorch 1.8.1 with `foss/2020b` ([PR #12347](https://github.com/easybuilders/easybuild-easyconfigs/pull/12347))
+          * PyTorch 1.8.1 `fosscuda/2020b` is WIP ([PR #]())
+          * Alexander saw some failing tests on AMD EPYC systems with `foss/2020b`
+          * should we also have `eb --ignore-failing-tests` next to `eb --skip-test-step`?
+          * first failing GPU test aborts the whole test suite...
       * *noteworthy changes*
         * require `sanity_pip_check` for ***all*** Python package/bundles ([PR #12464](https://github.com/easybuilders/easybuild-easyconfigs/pull/12464))
 * to merge/fix/tackle soon
@@ -99,6 +109,7 @@ Alphabetical list of attendees (XXX):
           * need to figure out how to correctly "switch" between `iccifort` and `intel-compiler` in subtoolchains...
         * add support for installing extensions in parallel **(WIP)** ([PR #3667](https://github.com/easybuilders/easybuild-framework/pull/3667))
         * allow tweaking of ECs from different toolchains ([PR #3669](https://github.com/easybuilders/easybuild-framework/pull/3669))
+          * mostly relevant for `--try-amend`
         * recursive module unload with limited depth for Cray toolchains problem report
 ([issue #3627](https://github.com/easybuilders/easybuild-framework/issues/3627))
       * *changes*
@@ -163,17 +174,18 @@ Alphabetical list of attendees (XXX):
      * `imkl` 2021.2.0 (see [PR #12777](https://github.com/easybuilders/easybuild-easyconfigs/pull/12777))
        * `imkl` easyblock update done ([PR #2407](https://github.com/easybuilders/easybuild-easyblocks/pull/2407))
        * see toolchain fixes in framework (WIP, [PR #3665](https://github.com/easybuilders/easybuild-framework/pull/3665)) + 
-* BLAS/LAPACK component for `foss`; options:
-  * stick to OpenBLAS
-  * switch to BLIS
-    * (ongoing) evaluation (cfr. https://github.com/easybuilders/blis-eval) doesn't support this
-  * TODO (in `develop`):
-    * define a `foss/2021.04` toolchain that's a candidate for `foss/2021a`, using FlexiBLAS with OpenBLAS backend
-    * evaluate by building applications like CP2K, SciPy-bundle, etc. on top 
+* we should detect direct linking to OpenBLAS rather than FlexiBLAS in sanity check
+* TODO (in `develop`):
+  * define a `foss/2021.04` toolchain that's a candidate for `foss/2021a`, using FlexiBLAS with OpenBLAS backend
+  * evaluate by building applications like CP2K, SciPy-bundle, etc. on top 
 * collapsing `foss` and `fosscuda` toolchains
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
   * we have a good way of handling this via an OpenMPI "plugin"
     * to be installed via `gompi`, on top of UCX+CUDA
+    * Mikael is planning to look into tackling via UCX instead via their module system (with hardcoded stuff currently)
+      * introduce `$EBUCXPLUGINS` environment variable to make it more dynamic
+      * would be better to also supporting other MPI libraries in top of UCX like Intel MPI
+  * `fosscuda` would be a supertoolchain of `foss`
   * what about `intelcuda`?
     * do the same thing just for symmetry, unclear whether Intel MPI actually supports this functionality to leverage CUDA
   * we won't really have a `fosscuda` toolchain anymore
@@ -183,4 +195,4 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* *(none)*
