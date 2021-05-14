@@ -7,7 +7,7 @@
 * *speaker*: Martin Köhler (Max Planck Institute Magdeburg)
 * *date & time*:
   * Mon Mar 29th 2021 - 3pm UTC (5pm CEST)
-* slides *(coming soon)*
+* [slides (PDF)](https://easybuilders.github.io/easybuild/files/easybuild-tech-talks/easybuild_tech_talks_003_FlexiBLAS_20210329.pdf)
 * **recording ([YouTube](https://www.youtube.com/watch?v=EOp1tofn6DU))**
 * abstract
   * The Basic Linear Algebra Subroutines (BLAS) and the Linear Algebra Package 
