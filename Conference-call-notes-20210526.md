@@ -88,6 +88,8 @@ Alphabetical list of attendees (XXX):
         * make sure OpenFOAM sanity checks don't requite builddir write permissions ([PR #2415](https://github.com/easybuilders/easybuild-easyblocks/pull/2415))
       * *enhancements*
         * enhance Python easyblock: install pip2 when available, tweak defaults, create unversioned pip symlink ([PR #2388](https://github.com/easybuilders/easybuild-easyblocks/pull/2388))
+          * installing `pip` along with Python is opt-in in easyconfig via `install_pip = True`
+          * recommended to reinstall recent Python 3 installations to fix "corrupt" setuptools installation in there
         * create unused build dir when separate_build_dir is set in Meson and CMake EasyBlock ([PR #2419](https://github.com/easybuilders/easybuild-easyblocks/pull/2419))
         * enhance BWA easyblock to copy includes and libraries ([PR #2417](https://github.com/easybuilders/easybuild-easyblocks/pull/2417))
         * enable `sanity_pip_check` by default for `Python` easyconfigs if pip >= 9.0 will be installed ([PR #2423](https://github.com/easybuilders/easybuild-easyblocks/pull/2423))
@@ -148,6 +150,11 @@ Alphabetical list of attendees (XXX):
         * add patches for PyTorch 1.7.1 avoiding failures on POWER and A100 ([PR #12753](https://github.com/easybuilders/easybuild-easyconfigs/pull/12753))
         * improve check for multi-variant dependencies per generation of easyconfigs ([PR #12687](https://github.com/easybuilders/easybuild-easyconfigs/pull/12687))
         * update GCC 10.2 binutils to 2.35.2 to fix fatal issues on PPC ([PR #12920](https://github.com/easybuilders/easybuild-easyconfigs/pull/12920))
+          * some easyconfigs use `binutils` as runtime dep (like `Python`)
+          * ideally we should replace the `binutils` version everywhere, which is a very painful operation...
+          * extracting the specific commit to fix this issue isn't easy...
+          * or we just replace the binutils 2.35 sources with 2.35.2? only for POWER?
+          * should we use binutils/2.36 in 2021a with 2.36.1 sources to allow in-place updates?
       * *enhancements*
         * *(nothing major)*
       * *new software*
@@ -196,4 +203,19 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* *(none)*
+* Bennet: any problems expected between UCX/PMIx installed with EB vs UCX/PMIx used by Slurm?
+  * short answer: no, should work fine :)
+* Mikael: could EasyBuild be made more atomic when doing re-installations?
+  * currently:
+    * the module file is removed early on (we started doing that for a reason)
+    * existing install directory is removed when install step starts
+  * can we do better?
+    * temporary move the module file + install dir so it's easier to restore later?
+      * doesn't help with avoiding that users don't see the module for a while...
+* Mikael: EasyBuild checking with "full" module names like `Core/GCCcore/...` causes trouble when modules are spread across different directories
+   * painful when letting users install stuff in their home directory, because `<prefix>/modules/all` isn't in their `$MODULEPATH`
+   * can we avoid that EasyBuild uses the full module names internally when checking for dependencies?
+   * can EasyBuild automatically add `<prefix>` to `$MODULEPATH` when `<prefix>/Core` is there already?
+   * also module files that extend `$MODULEPATH` should iterate over existing `$MODULEPATH` for other "opportunities" to extend `$MODULEPATH`?
+* Victor: is there a fixed schedule for future EasyBuild releases?
+  * Kenneth: no, but release cadence is rougly every 4-6 weeks, and has been pretty stable over the last couple of years; see https://pypi.org/project/easybuild/#history
