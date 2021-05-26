@@ -45,18 +45,32 @@ Alphabetical list of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
+        * avoid metadata greedy behaviour when probing for external module metadata ([PR #3559](https://github.com/easybuilders/easybuild-framework/pull/3559))
+        * avoid picking up easyblocks outside of sandbox in framework tests ([PR #3680](https://github.com/easybuilders/easybuild-framework/pull/3680))
         * use `unload`/`load` in `ModuleGeneratorLua.swap_module`, since '`swap`' is not supported by Lmod ([PR #3685](https://github.com/easybuilders/easybuild-framework/pull/3685))
+        * make `get_config_obj` return a copy rather than a reference ([PR #3692](https://github.com/easybuilders/easybuild-framework/pull/3692))
+          * was required to fix problem in the easyconfigs test suite
+        * update `HierarchicalMNS` to also return '`Toolchain/<name>/<version>`' as `$MODULEPATH` extension for `cpe*` Cray toolchains ([PR #3686](https://github.com/easybuilders/easybuild-framework/pull/3686))
+        * make sure that `$TAPE` is unset when using piped `tar` ([PR #3698](https://github.com/easybuilders/easybuild-framework/pull/3698))
       * *enhancements*
-        * performance improvements for easyconfig parsing ([PR #3555](https://github.com/easybuilders/easybuild-framework/pull/3555))
+        * enhance `apply_regex_substitutions` to allow specifying action to take in case there are no matches ([PR #3440](https://github.com/easybuilders/easybuild-framework/pull/3440))
+        * performance improvements for easyconfig parsing and eb startup ([PR #3555](https://github.com/easybuilders/easybuild-framework/pull/3555))
+        * add support for multiple PRs in `--from-pr` ([PR #3605](https://github.com/easybuilders/easybuild-framework/pull/3605))
         * add support for prepending custom library paths in RPATH section ([PR #3650](https://github.com/easybuilders/easybuild-framework/pull/3650))
         * add support for `--sanity-check-only` + also run sanity check for extensions when using `--module-only` ([PR #3655](https://github.com/easybuilders/easybuild-framework/pull/3655))
         * add support for using oneAPI versions of 'intel' toolchain components ([PR #3665](https://github.com/easybuilders/easybuild-framework/pull/3665))
+        * extend sanity check step to check whether specific libraries are not linked into installed binaries/libraries ([PR #3678](https://github.com/easybuilders/easybuild-framework/pull/3678))
+          * see `--banned-linked-shared-libs` and `--required-linked-shared-libs` + corresponding easyconfig parameters (`banned_linked_shared_libs` + `required_linked_shared_libs`)
+        * add system agnostic function to locate shared libraries ([PR #3683](https://github.com/easybuilders/easybuild-framework/pull/3683))
+        * add `update_build_option` function to update specific build options after initializing the EasyBuild configuration ([PR #3684](https://github.com/easybuilders/easybuild-framework/pull/3684))
+        * add toolchain definition for Fujitsu ARM toolchain ([PR #3677]()https://github.com/easybuilders/easybuild-framework/pull/3677)
         * allow opting out of recursively unloaded of modules via `recursive_module_unload` easyconfig parameter ([PR #3689](https://github.com/easybuilders/easybuild-framework/pull/3689))
           * provides way out for [issue #3627](https://github.com/easybuilders/easybuild-framework/issues/3627) reported for Cray toolchains
+        * check for correct version values when parsing easystack file ([PR #3693](https://github.com/easybuilders/easybuild-framework/pull/3693))
         * run post-install commands specified for a specific extension via `postinstallcmds` ([PR #3696](https://github.com/easybuilders/easybuild-framework/pull/3696))
       * *changes*
         * deprecate adding a non-existing path to `$MODULEPATH` ([PR #3637](https://github.com/easybuilders/easybuild-framework/pull/3637))
-    * **easyblocks**
+        * tweak foss toolchain definition to switch from OpenBLAS to FlexiBLAS in `foss/2021a` ([PR #3679](https://github.com/easybuilders/easybuild-framework/pull/3679))
     * **easyblocks**
       * *bug fixes*
         * use explicit build toolset and compiler path in Boost easyblock ([PR #2402](https://github.com/easybuilders/easybuild-easyblocks/pull/2402))
@@ -65,19 +79,25 @@ Alphabetical list of attendees (XXX):
         * make sure OpenFOAM sanity checks don't requite builddir write permissions ([PR #2415](https://github.com/easybuilders/easybuild-easyblocks/pull/2415))
       * *enhancements*
         * enhance Python easyblock: install pip2 when available, tweak defaults, create unversioned pip symlink ([PR #2388](https://github.com/easybuilders/easybuild-easyblocks/pull/2388))
+        * create unused build dir when separate_build_dir is set in Meson and CMake EasyBlock ([PR #2419](https://github.com/easybuilders/easybuild-easyblocks/pull/2419))
         * enhance BWA easyblock to copy includes and libraries ([PR #2417](https://github.com/easybuilders/easybuild-easyblocks/pull/2417))
+        * enable `sanity_pip_check` by default for `Python` easyconfigs if pip >= 9.0 will be installed ([PR #2423](https://github.com/easybuilders/easybuild-easyblocks/pull/2423))
+        * update imkl easyblock to unpack example tarballs and set $MKL_EXAMPLES (+ some code cleanup) ([PR #2430](https://github.com/easybuilders/easybuild-easyblocks/pull/2430))
+        * make ScaLAPACK easyblock aware of FlexiBLAS ([PR #2427](https://github.com/easybuilders/easybuild-easyblocks/pull/2427))
+        * enhance FFTW easyblock to support SVE CPU feature and building with Fujitsu compiler ([PR #2425](https://github.com/easybuilders/easybuild-easyblocks/pull/2425))
       * new software
+        * add easyblock to install OpenSSL wrapper for OpenSSL installed in OS, or build and install OpenSSL from source if not available in OS ([PR #2429](https://github.com/easybuilders/easybuild-easyblocks/pull/2429))
         * custom easyblock for dm-reverb ([PR #2413](https://github.com/easybuilders/easybuild-easyblocks/pull/2413))
       * *changes*
         * *(none)*
     * **easyconfigs**
-      * over 75 easyconfig PRs merged since last conf call
+      * close 100 easyconfig PRs merged since last conf call
       * *bug fixes*
-        * 
+        * ...
       * *enhancements*
-        * 
+        * ...
       * *cleanup*
-        * 
+        * ...
       * *new software*
         * FlexiBLAS ([PR #12476](https://github.com/easybuilders/easybuild-easyconfigs/pull/12476))
       * *noteworthy software updates*
@@ -98,6 +118,7 @@ Alphabetical list of attendees (XXX):
         * support systems with more than 1024 cores ([PR #3701](https://github.com/easybuilders/easybuild-framework/pull/3701))
       * *changes*
         * *(nothing significant?)*
+    * **easyblocks**
       * *bug fixes*
         * treat files/directories of unpacked sources equally in `PackedBinary` ([PR #2306](https://github.com/easybuilders/easybuild-easyblocks/pull/2306))
         * `--module-only` doesn't always work as expected
@@ -107,20 +128,23 @@ Alphabetical list of attendees (XXX):
       * *enhancements*
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318))
         * allow for Perl modules being part of other, already installed Perl modules ([PR #2386](https://github.com/easybuilders/easybuild-easyblocks/pull/2386))
+        * including FlexiBLAS as the default BLAS in foss will require easyblock changes ([issue #2421](https://github.com/easybuilders/easybuild-easyblocks/issues/2421))
+        * should set `BLA_VENDOR` in `CMakeMake` easyblock if BLAS is in the toolchain ([PR #2420](https://github.com/easybuilders/easybuild-easyblocks/issues/2420))
       * *changes*
-        * *(none)*
+        * *(nothing major)*
       * *new software*
         * new easyblock for NCCL (built from source) ([PR #2337](https://github.com/easybuilders/easybuild-easyblocks/pull/2337))
     * **easyconfigs**
       * *bug fixes*
         * add patches for PyTorch 1.7.1 avoiding failures on POWER and A100 ([PR #12753](https://github.com/easybuilders/easybuild-easyconfigs/pull/12753))
         * improve check for multi-variant dependencies per generation of easyconfigs ([PR #12687](https://github.com/easybuilders/easybuild-easyconfigs/pull/12687))
+        * update GCC 10.2 binutils to 2.35.2 to fix fatal issues on PPC ([PR #12920](https://github.com/easybuilders/easybuild-easyconfigs/pull/12920))
       * *enhancements*
         * *(nothing major)*
       * *new software*
         * *(nothing major?)*
       * *software updates*
-        * *(nothing major?)*
+        * SciPy-bundle
 
 ### 2021a update of common toolchains
 
