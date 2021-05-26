@@ -22,17 +22,15 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed May 26th 2021 (15:00 UTC, 17:00 CEST)
+* Wed June 9th 2021 (08:00 UTC, 10:00 CEST)
 * topics:
-  * outlook to next EasyBuild release (v4.4.0)
-  * progress update on 2021a version of common toolchains
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed June 9th 2021 (08:00 UTC, 10:00 CEST)
 * Wed June 23rd 2021 (15:00 UTC, 17:00 CEST)
 * Wed July 7th 2021 (08:00 UTC, 10:00 CEST)
 * Wed July 21st 2021 (15:00 UTC, 17:00 CEST)
@@ -42,8 +40,9 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
- * [[Conference call notes 20210512]] 
- * [[Conference call notes 20210428]] 
+ * [[Conference call notes 20210526]]
+ * [[Conference call notes 20210512]]
+ * [[Conference call notes 20210428]]
  * [[Conference call notes 20210414]]
  * [[Conference call notes 20210331]]
  * [[Conference call notes 20210317]]
