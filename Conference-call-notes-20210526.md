@@ -7,6 +7,15 @@ Notes on the **173th** EasyBuild conference call, Wednesday May 26th 2021 (15:00
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Kurt
+* Åke
+* Victor
+* Terje
+* Sebastian
+* Jörg
+* Adam
+* Bart
+* Alexander
 
 
 
