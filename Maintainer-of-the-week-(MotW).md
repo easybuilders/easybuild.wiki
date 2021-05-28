@@ -17,6 +17,44 @@
     * _easyconfigs_: ??? (*proposal*)
     * _everything else_: ??? (*proposal*)
   * June 7-11
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 14-18
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 21-25
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 28 - July 2
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+
+* July'21
+  * July 5-9
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * July 12-16
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * July 19-23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * July 26-30
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+* Aug'21
+  * Aug 2-6
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Aug 9-13
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Aug 16-20
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Aug 23-27
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 
 
