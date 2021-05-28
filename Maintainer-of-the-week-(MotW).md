@@ -12,6 +12,9 @@
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
 
+* June'21
+  * May 31 - June 4
+
 
 
 ## Goals
