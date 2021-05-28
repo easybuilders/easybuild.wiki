@@ -14,6 +14,9 @@
 
 * June'21
   * May 31 - June 4
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * June 7-11
 
 
 
