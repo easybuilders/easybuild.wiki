@@ -4,14 +4,6 @@
 
 ## Planning
 
-* May'21
-  * May 17-21
-    * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Miguel (*OK*)
-  * May 24-28
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Åke (*OK*)
-
 * June'21
   * May 31 - June 4
     * _easyconfigs_: ??? (*proposal*)
@@ -517,3 +509,9 @@ Most recently updated issues/PRs:
   * May 10-14
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Alan (*OK*)
+  * May 17-21
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Miguel (*OK*)
+  * May 24-28
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Åke (*OK*)
