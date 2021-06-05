@@ -18,8 +18,8 @@
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Åke (*proposal*)
   * June 28 - July 2
-    * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Miguel (*OK*)
 
 * July'21
   * July 5-9
