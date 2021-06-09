@@ -9,7 +9,7 @@ Alphabetical list of attendees (10):
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Miguel Dias Costa (National University of Singapore)
 * Alexander Grund (TU Dresden, Germany)
-* Jorge Guerra (Universidad Polit écnica de Madrid, Spain)
+* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
