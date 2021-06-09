@@ -46,28 +46,56 @@ Alphabetical list of attendees (XXX):
         * drop support for Python 2.6 ([PR #3715](https://github.com/easybuilders/easybuild-framework/pull/3715))
     * **easyblocks**
       * *bug fixes*
-        * 
+        * correctly handle empty list of sources in `PythonPackage._should_unpack_source` ([PR #2442](https://github.com/easybuilders/easybuild-easyblocks/pull/2442))
+          * bug introduced in PR that skips unpacking of `*.whl` files
+        * make sure that self.python_cmd is set before using it in PythonPackage.sanity_check_step ([PR #2447](https://github.com/easybuilders/easybuild-easyblocks/pull/2447))
+          * required to avoid breaking `--module-only` for easyconfigs using `PythonBundle`, now that we're also checking extensions when using `--module-only` (unless `--skip-extensions` is used)
+        * only use siterc fix for NVHPC < 21.3 ([PR #2453](https://github.com/easybuilders/easybuild-easyblocks/pull/2453))
       * *enhancements*
-        * 
+        * enhance sanity check for Clang to verify if CUDA offload library was produced ([PR #2454](https://github.com/easybuilders/easybuild-easyblocks/pull/2454))
       * new software
-        * 
+        * add custom easyblock for FreeFEM ([PR #1969](https://github.com/easybuilders/easybuild-easyblocks/pull/1969))
+        * add custom easyblock for NCCL (built from source) ([PR #2337](https://github.com/easybuilders/easybuild-easyblocks/pull/2337) + [PR #2460](https://github.com/easybuilders/easybuild-easyblocks/pull/2460))
+        * add custom easyblock for AOMP (AMD OpenMP compiler) ([PR #2435](https://github.com/easybuilders/easybuild-easyblocks/pull/2435))
       * *changes*
         * *(none)*
     * **easyconfigs**
       * close 100 easyconfig PRs merged since last conf call
+      * **over 10,000 easyconfig PRs merged! \o/**
+        * `#10,000` was easyconfig for EasyBuild v4.4.0 ([PR #13012](https://github.com/easybuilders/easybuild-easyconfigs/pull/13012))
       * *bug fixes*
         * add patches for PyTorch 1.7.1 avoiding failures on POWER and A100 ([PR #12753](https://github.com/easybuilders/easybuild-easyconfigs/pull/12753))
-        * update GCC 10.2 binutils to 2.35.2 to fix fatal issues on PPC ([PR #12920](https://github.com/easybuilders/easybuild-easyconfigs/pull/12920))
+        * fix download URL for DB 18.1.40 ([PR #12974](https://github.com/easybuilders/easybuild-easyconfigs/pull/12974))
+        * fix test failure in TensorFlow 2.4.1 on recent CUDA drivers ([PR #12979](https://github.com/easybuilders/easybuild-easyconfigs/pull/12979))
+        * add elfutils as build dependency for Clang easyconfigs with CUDA dependency ([PR #13008](https://github.com/easybuilders/easybuild-easyconfigs/pull/13008) + [PR #13015](https://github.com/easybuilders/easybuild-easyconfigs/pull/13015))
+        * add patch to fix buffer overflow in OpenMPI 4.1.x ([PR #12983](https://github.com/easybuilders/easybuild-easyconfigs/pull/12983))
+        * add patch to fix installation of HDF 4.2.15 on aarch64 ([PR #13059](https://github.com/easybuilders/easybuild-easyconfigs/pull/13059))
+        * add new checksum of mvabund to R v4.0.4 ([PR #13020](https://github.com/easybuilders/easybuild-easyconfigs/pull/13020) + [PR #13021](https://github.com/easybuilders/easybuild-easyconfigs/pull/13021))
+        * fix checksum for snpEff 5.0 ([PR #13062](https://github.com/easybuilders/easybuild-easyconfigs/pull/13062))
       * *enhancements*
-        * ...
+        * add check to easyconfigs test suite to ensure OpenSSL wrapper is used in easyconfigs using a recent toolchain ([PR #13079](https://github.com/easybuilders/easybuild-easyconfigs/pull/13079))
       * *cleanup*
         * ...
       * *new software*
-        * 
+        * FreeFEM ([PR #9902](https://github.com/easybuilders/easybuild-easyconfigs/pull/9902))
+        * Fujitsu toolchain ([PR #13001](https://github.com/easybuilders/easybuild-easyconfigs/pull/13001))
+        * futhark ([PR #12921](https://github.com/easybuilders/easybuild-easyconfigs/pull/12921))
       * *noteworthy software updates*
-        * 
+        * PyTorch 1.7.1 with `fosscuda/2020a` ([PR #12991](https://github.com/easybuilders/easybuild-easyconfigs/pull/12991))
+        * PyTorch 1.8.1 with `foss/2020b` ([PR #12347](https://github.com/easybuilders/easybuild-easyconfigs/pull/12347))
+        * `gomkl/2021a` ([PR #12987](https://github.com/easybuilders/easybuild-easyconfigs/pull/12987))
+        * Mesa 21.1.1 + LLVM 11.1.0 ([PR #12943](https://github.com/easybuilders/easybuild-easyconfigs/pull/12943))
+        * AOCC 3.0.0 ([PR #12926](https://github.com/easybuilders/easybuild-easyconfigs/pull/12926))
+        * Qt5 5.15.2 ([PR #12946](https://github.com/easybuilders/easybuild-easyconfigs/pull/12946))
+        * R v4.0.5 with `foss/2020b` and `fosscuda/2020b` ([PR #12539](https://github.com/easybuilders/easybuild-easyconfigs/pull/12539))
+        * R v4.1.0 with `foss/2021a` ([PR #13032](https://github.com/easybuilders/easybuild-easyconfigs/pull/13032))
       * *noteworthy changes*
-        * 
+        * update easyconfigs for binutils 2.35 to use binutils 2.35.2 source tarball instead to pick up bug fixes ([PR #12967](https://github.com/easybuilders/easybuild-easyconfigs/pull/12967) + [PR #12988](https://github.com/easybuilders/easybuild-easyconfigs/pull/12988))
+        * promote `foss/2021.04` to `foss/2021a` ([PR #12975](https://github.com/easybuilders/easybuild-easyconfigs/pull/12975))
+        * promote intel/2021.03 to intel/2021a ([PR #12976](https://github.com/easybuilders/easybuild-easyconfigs/pull/12976))
+        * add UCX patch to allow overriding modules ([PR #12980](https://github.com/easybuilders/easybuild-easyconfigs/pull/12980))
+          * to facilitate collapse of `foss` and `fosscuda` (`2021a`)
+        * disable debuginfod for elfutils to minimize required dependencies ([PR #13034](https://github.com/easybuilders/easybuild-easyconfigs/pull/13034))
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
@@ -86,7 +114,7 @@ Alphabetical list of attendees (XXX):
         * add option to ignore failing test step (`--ignore-test-failure`) ([PR #3732](https://github.com/easybuilders/easybuild-framework/pull/3732))
         * finding modules with multiple modulepaths and HMNS ([issue #3703](https://github.com/easybuilders/easybuild-framework/issues/3703))
       * *changes*
-        * make sure that tests requiring a github token have 'github' in the test name so that they can be easily filtered ([PR #3730](https://github.com/easybuilders/easybuild-framework/pull/3730))
+        * make sure that tests requiring a github token have '`github`' in the test name so that they can be easily filtered ([PR #3730](https://github.com/easybuilders/easybuild-framework/pull/3730))
         * also enable static analysis for Python 2.7 ([PR #3725](https://github.com/easybuilders/easybuild-framework/pull/3725))
           * catches accidentally overwriting local variables in list comprehensions (like `--from-pr --include-easyblocks-from-pr` bug)
     * **easyblocks**
@@ -96,12 +124,21 @@ Alphabetical list of attendees (XXX):
           * we need a better way of catching this in tests
           * problem is that you typically need an actual installation to catch these problems, so can't be done in easyconfigs or easyblocks test suite run in CI
           * test installations done on `generoso` via `boegelbot` could be enhanced to catch problems with `--module-only`?
+        * explicitly use only OpenBLAS for PyTorch if MKL is not used ([PR #2448](https://github.com/easybuilders/easybuild-easyblocks/pull/2448))
+        * Fix CPU-only runtime for dpcpp-generated executables in custom easyblock for `intel-compilers` (oneAPI) ([PR #2457](https://github.com/easybuilders/easybuild-easyblocks/pull/2457))
       * *enhancements*
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318))
+        * add support for installing R extensions in parallel (WIP) ([PR #2408](https://github.com/easybuilders/easybuild-easyblocks/pull/2408))
+          * requires https://github.com/easybuilders/easybuild-framework/pull/3667
         * allow for Perl modules being part of other, already installed Perl modules ([PR #2386](https://github.com/easybuilders/easybuild-easyblocks/pull/2386))
         * including FlexiBLAS as the default BLAS in foss will require easyblock changes ([issue #2421](https://github.com/easybuilders/easybuild-easyblocks/issues/2421))
         * should set `BLA_VENDOR` in `CMakeMake` easyblock if BLAS is in the toolchain ([PR #2420](https://github.com/easybuilders/easybuild-easyblocks/issues/2420))
         * enhance `sitecfg` to support overriding core Python packages ([PR #2458](https://github.com/easybuilders/easybuild-easyblocks/pull/2458))
+        * enable make check and sanity check exec for OpenMPI ([PR #2444](https://github.com/easybuilders/easybuild-easyblocks/pull/2444))
+        * add CMake support for Amber 20 ([PR #2445](https://github.com/easybuilders/easybuild-easyblocks/pull/2445))
+        * enhance `ConfigureMake` generic easyblock to add support for building multiple build targets ([PR #2449](https://github.com/easybuilders/easybuild-easyblocks/pull/2449))
+        * update custom easyblock for Boost to always build single and multi threaded versions ([PR #2456](https://github.com/easybuilders/easybuild-easyblocks/pull/2456))
+        * update CMakeMake to handle old and new Boost/Boost.Python builds using custom easyblock for Boost ([PR #2461](https://github.com/easybuilders/easybuild-easyblocks/pull/2461))
       * *changes*
         * *(nothing major)*
       * *new software*
@@ -114,7 +151,8 @@ Alphabetical list of attendees (XXX):
       * *new software*
         * *(nothing major?)*
       * *software updates*
-        * SciPy-bundle
+        * SciPy-bundle with `intel/2021a` ([PR #12964](https://github.com/easybuilders/easybuild-easyconfigs/pull/12964))
+          * need to look into handful of failing tests...
 
 ### 2021a update of common toolchains
 
@@ -126,4 +164,4 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* custom AMD toolchain? (AOCC, AOMP, AMD BLIS, etc.)?
