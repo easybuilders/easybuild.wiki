@@ -4,23 +4,18 @@ Notes on the **174th** EasyBuild conference call, Wednesday June 9th 2021 (08:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
-
+Alphabetical list of attendees (10):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
-* Simon Branford (University of Birmingham, UK)
-* Bennet Fauber (Univ. of Michigan, US)
+* Miguel Dias Costa (National University of Singapore)
 * Alexander Grund (TU Dresden, Germany)
-* Victor Holanda Rusu (CSCS, Switzerland)
+* Jorge Guerra (Universidad Polit écnica de Madrid, Spain)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Terje Kvernes (Univ. of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Compute Canada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Åke Sandgren (Umeå University, Sweden)
 
 
 #### Agenda
@@ -36,6 +31,10 @@ Alphabetical list of attendees (XXX):
     * **framework**
       * *bug fixes*
         * various fixes for Fujitsu toolchain support ([PR #3704](https://github.com/easybuilders/easybuild-framework/pull/3704), [PR #3712](https://github.com/easybuilders/easybuild-framework/pull/3712), [PR #3713](https://github.com/easybuilders/easybuild-framework/pull/3713), [PR #3714](https://github.com/easybuilders/easybuild-framework/pull/3714), [PR #3717](https://github.com/easybuilders/easybuild-framework/pull/3717), [PR #3721](https://github.com/easybuilders/easybuild-framework/pull/3721), [PR #3731](https://github.com/easybuilders/easybuild-framework/pull/3731))
+          * Miguel: toolchain concept in EasyBuild helps a lot here
+            * now looking into `numpy`
+              * easy when you ignore the failing tests...
+              * currently fighting with numpy compiler detection
         * fix support for specifying multiple PRs to `--from-pr` ([PR #3707](https://github.com/easybuilders/easybuild-framework/pull/3707), [PR #3708](https://github.com/easybuilders/easybuild-framework/pull/3708))
         * avoid overwritting `pr_nr` in `post_pr_test_report` for reports with `--include-easyblocks-from-pr` ([PR #3724](https://github.com/easybuilders/easybuild-framework/pull/3724) + [PR #3726](https://github.com/easybuilders/easybuild-framework/pull/3726))
           * results in posting test report in easyblock PR rather than easyconfigs PR, but only when running EasyBuild on top of Python 2
@@ -56,6 +55,12 @@ Alphabetical list of attendees (XXX):
       * new software
         * add custom easyblock for FreeFEM ([PR #1969](https://github.com/easybuilders/easybuild-easyblocks/pull/1969))
         * add custom easyblock for NCCL (built from source) ([PR #2337](https://github.com/easybuilders/easybuild-easyblocks/pull/2337) + [PR #2460](https://github.com/easybuilders/easybuild-easyblocks/pull/2460))
+          * some PyTorch 1.8.1 tests fail with NCCL 2.8.3, fixed in NCCL 2.8.4
+          * currently can't patch NCCL due to binary install
+          * replacing NCCL 2.8.3 with 2.8.4 is painful (can lead to module clashes for stuff that's already installed)
+          * alternative: build NCCL from source + apply patch
+          * we do need to bump toolchain for NCCL to `GCCcore` from `system`
+          * see NCCL easyconfigs PRs https://github.com/easybuilders/easybuild-easyconfigs/pull/13071 + https://github.com/easybuilders/easybuild-easyconfigs/pull/12183
         * add custom easyblock for AOMP (AMD OpenMP compiler) ([PR #2435](https://github.com/easybuilders/easybuild-easyblocks/pull/2435))
       * *changes*
         * *(none)*
@@ -74,8 +79,6 @@ Alphabetical list of attendees (XXX):
         * fix checksum for snpEff 5.0 ([PR #13062](https://github.com/easybuilders/easybuild-easyconfigs/pull/13062))
       * *enhancements*
         * add check to easyconfigs test suite to ensure OpenSSL wrapper is used in easyconfigs using a recent toolchain ([PR #13079](https://github.com/easybuilders/easybuild-easyconfigs/pull/13079))
-      * *cleanup*
-        * ...
       * *new software*
         * FreeFEM ([PR #9902](https://github.com/easybuilders/easybuild-easyconfigs/pull/9902))
         * Fujitsu toolchain ([PR #13001](https://github.com/easybuilders/easybuild-easyconfigs/pull/13001))
@@ -108,6 +111,7 @@ Alphabetical list of attendees (XXX):
         * avoid using a priority in `prepend_module_path` (Lmod) to avoid costly module calls ([PR #3636](https://github.com/easybuilders/easybuild-framework/pull/3636))
         * add support for installing extensions in parallel **(WIP)** ([PR #3667](https://github.com/easybuilders/easybuild-framework/pull/3667))
         * add `make_extension_string` and `_make_extension_list` to `EasyBlock` ([PR #3697](https://github.com/easybuilders/easybuild-framework/pull/3697))
+          * related to avoiding duplicates in Perl extensions
         * enhance detection of patch files with better error messages ([PR #3709](https://github.com/easybuilders/easybuild-framework/pull/3709))
         * add per-step timing information ([PR #3716](https://github.com/easybuilders/easybuild-framework/pull/3716))
         * add module-write hook ([PR #3728](https://github.com/easybuilders/easybuild-framework/pull/3728))
@@ -138,6 +142,7 @@ Alphabetical list of attendees (XXX):
         * add CMake support for Amber 20 ([PR #2445](https://github.com/easybuilders/easybuild-easyblocks/pull/2445))
         * enhance `ConfigureMake` generic easyblock to add support for building multiple build targets ([PR #2449](https://github.com/easybuilders/easybuild-easyblocks/pull/2449))
         * update custom easyblock for Boost to always build single and multi threaded versions ([PR #2456](https://github.com/easybuilders/easybuild-easyblocks/pull/2456))
+          * included CMake modules are broken (and skipped) because we install Boost libraries multiple times
         * update CMakeMake to handle old and new Boost/Boost.Python builds using custom easyblock for Boost ([PR #2461](https://github.com/easybuilders/easybuild-easyblocks/pull/2461))
       * *changes*
         * *(nothing major)*
@@ -161,7 +166,30 @@ Alphabetical list of attendees (XXX):
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
   * status? (Mikael)
     * see [easyconfigs PR #12866](https://github.com/easybuilders/easybuild-easyconfigs/pull/12866)
+  * we wouldn't have `fosscuda/2021a` anymore, just depend on an extra dependency (`UCX-CUDA`) for GPU Direct RDMA support
+  * `CUDA` bundle that depends on `CUDAcore` + `UCX-CUDA` to use as dependency?
+  * CUDA support should be reflected in `versionsuffix`?
+  * Intel MPI probably doesn't even support GPU Direct?
+  * upstream UCX issue opened, developers were open to suggestion of environment variable
+  * currently hardcoded in `UCX-CUDA` easyconfig PR, could be better to have a custom easyblock for this?
+  * CUDA 11.1.3 is not supported with GCC 10.3
+    * known issues with GCC 10.3
+      * patches already available for a compiler error (C++ template parsing error)
+    * CUDA 11 is only compatible with GCC 9.x officially on `x86_64`
 
 ### Q&A
 
 * custom AMD toolchain? (AOCC, AOMP, AMD BLIS, etc.)?
+  * AOCC currently best compiler for CPUs, no GPU offloading support
+  * AOMP comes with ROCm, behind on CPU optimizations
+  * there's even a 3rd one (development only)
+  * can we include both AOCC and AOMP in an AMD toolchain?
+    * these compilers are not compatible for Fortran...
+  * would be a CPU and GPU variant?
+    * CPU: AOCC-based
+    * GPU: AOMP-based + ROCm
+* Alexander: include `GCC` rather than `binutils` as build dependency
+  * a lot easier, don't have to figure out which binutils version matched with GCCcore
+* Mikael: should be we be more careful with `$CPATH` when building binutils?
+  * there may be some mixup there...
+  * see problem reported by Mikael on having to build binutils 2.35.2 with system before the one with GCCcore
