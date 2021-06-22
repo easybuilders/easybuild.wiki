@@ -25,7 +25,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed June 23rd 2021 (15:00 UTC, 17:00 CEST)
 * topics:
   * overview of recent developments
-  * (TBD)
+  * support for metadata (checksums, etc.) outside of easyconfig files
+    * see https://github.com/easybuilders/easybuild-framework/issues/3746
   * Q&A
 
 #### Future EasyBuild conference calls
