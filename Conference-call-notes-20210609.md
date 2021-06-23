@@ -65,7 +65,7 @@ Alphabetical list of attendees (10):
       * *changes*
         * *(none)*
     * **easyconfigs**
-      * close 100 easyconfig PRs merged since last conf call
+      * close to 100 easyconfig PRs merged since last conf call
       * **over 10,000 easyconfig PRs merged! \o/**
         * `#10,000` was easyconfig for EasyBuild v4.4.0 ([PR #13012](https://github.com/easybuilders/easybuild-easyconfigs/pull/13012))
       * *bug fixes*
