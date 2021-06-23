@@ -7,6 +7,20 @@ Notes on the **175th** EasyBuild conference call, Wednesday June 23rd 2021 (15:0
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Åke
+* Adam
+* Davide
+* Jörg
+* Kurt
+* Alex
+* Mikael
+* Sebastian
+* Simon
+* Alexander
+* Bart
+* Sam
+(13)
+
 
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
@@ -49,7 +63,7 @@ Alphabetical list of attendees (XXX):
     * **easyblocks**
       * *bug fixes*
         * disable installation of bundled BioPerl and HTSLib if they are dependencies of VEP ([PR #2468](https://github.com/easybuilders/easybuild-easyblocks/pull/2468))
-        * enhance `intel_compiler` easyblock to inlude multipath include dir in `$CPATH` ([PR #2477](https://github.com/easybuilders/easybuild-easyblocks/pull/2477))
+        * enhance intel_compiler easyblock to include multiarch include dir in $CPATH ([PR #2477](https://github.com/easybuilders/easybuild-easyblocks/pull/2477))
       * *enhancements*
         * enhance `sitecfg` to support overriding core Python packages ([PR #2458](https://github.com/easybuilders/easybuild-easyblocks/pull/2458))
         * enhance `ConfigureMake` generic easyblock to add support for building multiple build targets ([PR #2449](https://github.com/easybuilders/easybuild-easyblocks/pull/2449), [PR #2480](https://github.com/easybuilders/easybuild-easyblocks/pull/2480))
@@ -71,9 +85,11 @@ Alphabetical list of attendees (XXX):
         * add patch for GCC 10.2.0 to fix internal compiler error on aarch64 ([PR #13086](https://github.com/easybuilders/easybuild-easyconfigs/pull/13086))
         * add patch to fix uniq operation in TensorFlow 2.4.1 ([PR #13181](https://github.com/easybuilders/easybuild-easyconfigs/pull/13181))
         * disable own avx detection of libfabric v1.12.1 ([PR #13215](https://github.com/easybuilders/easybuild-easyconfigs/pull/13215))
+          * only relevant for systems that don't have AVX2 support
         * add GCCcore-1[0-9].x to test_dep_versions_per_toolchain_generation ([PR #13243](https://github.com/easybuilders/easybuild-easyconfigs/pull/13243))
       * *enhancements*
         * groff requires makeinfo as a build dep, which requires Perl, which requires groff. Break cyclic redundancy by adding Perl-minimal and makeinfo-minimal ([PR #13163](https://github.com/easybuilders/easybuild-easyconfigs/pull/13163), [PR #13164](https://github.com/easybuilders/easybuild-easyconfigs/pull/13164), [PR #13165](https://github.com/easybuilders/easybuild-easyconfigs/pull/13165))
+          * `-minimal` should be `-bare`?
       * *new software*
         * AOMP ([PR #12909](https://github.com/easybuilders/easybuild-easyconfigs/pull/12909))
       * *noteworthy software updates*
@@ -132,6 +148,7 @@ Alphabetical list of attendees (XXX):
         * *(nothing major)*
       * *new software*
         * custom easyblocks for RepeatModeler ([PR #2470](https://github.com/easybuilders/easybuild-easyblocks/pull/2470)), crispr-dav ([PR #2487](https://github.com/easybuilders/easybuild-easyblocks/pull/2487))
+        * Mikael: PR coming up for UCX-CUDA
     * **easyconfigs**
       * *bug fixes*
         * improve check for multi-variant dependencies per generation of easyconfigs ([PR #12687](https://github.com/easybuilders/easybuild-easyconfigs/pull/12687))
@@ -158,6 +175,7 @@ Alphabetical list of attendees (XXX):
   * currently hardcoded in `UCX-CUDA` easyconfig PR, could be better to have a custom easyblock for this?
   * CUDA 11.1.3 is not supported with GCC 10.3
     * known issues with GCC 10.3
+      * see https://gcc.gnu.org/bugzilla/show_bug.cgi?id=100102
       * patches already available for a compiler error (C++ template parsing error)
     * CUDA 11 is only compatible with GCC 9.x officially on `x86_64`
 
@@ -165,7 +183,24 @@ Alphabetical list of attendees (XXX):
 
 * cfr. Maxime's [issue](https://github.com/easybuilders/easybuild-framework/issues/3746) + [PR](https://github.com/easybuilders/easybuild-framework/pull/3749) on `checksums.json`
    * and related [issue](https://github.com/easybuilders/easybuild-framework/issues/3744) by Alexander
+     * orthogonal idea, support for both could be implemented, and could make sense for different use cases
+   * checksums are not for humans, and hence don't really belong in easyconfigs?
+   * a separate `checksums.json` could clean up easyconfigs, avoid duplication of checksums across different easyconfigs
+   * could also cause trouble?
+     * merge conflicts on `checksums.json` (but should be rare and easy to resolve)
+     * "split-brain" situation: just an easyconfig file is not enough anymore
+       * already the case today with patch files!
+       * `eb` could have support for generating a stand-alone easyconfig file
+   * `checksums.json` idea could be extended to `metadata.json`
+     * to specify parameter values that typically don't change across versions (homepage, description, source URL, source filename template, ...)
+     * more intrusive than for checksums, since checksums are optional... (unless EasyBuild is configured with `--enforce-checksums`)
 
 ### Q&A
 
-* 
+* separate repository for EasyBuild documentation? `easybuild-docs`
+  * migrate from `.rst`/Sphinx to `.md`/`mkdocs` to lower the bar of contributing to the documentation
+  * Simon almost got put off updating the Installation docs because of `.rst`...
+  * Kenneth plans to set up an empty EasyBuild documentation site as a starting point
+    * with empty pages corresponding to the current documentation
+    * hope is that several people can then look into migrating one or a couple of pages...
+  * Simon: docs sprint to speed up migration?
