@@ -4,35 +4,22 @@ Notes on the **175th** EasyBuild conference call, Wednesday June 23rd 2021 (15:0
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Åke
-* Adam
-* Davide
-* Jörg
-* Kurt
-* Alex
-* Mikael
-* Sebastian
-* Simon
-* Alexander
-* Bart
-* Sam
-(13)
-
-
+Alphabetical list of attendees (14):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
-* Miguel Dias Costa (National University of Singapore)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Alexander Grund (TU Dresden, Germany)
-* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Compute Canada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-
+* Åke Sandgren (Umeå University, Sweden)
+* Davide Vanzo (Microsoft)
 
 #### Agenda
 
