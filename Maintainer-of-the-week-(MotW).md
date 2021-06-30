@@ -5,18 +5,6 @@
 ## Planning
 
 * June'21
-  * May 31 - June 4
-    * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Miguel (*OK*)
-  * June 7-11
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Sam (*OK*)
-  * June 14-18
-    * _easyconfigs_: Mikael (*OK*)
-    * _everything else_: Bart (*OK*)
-  * June 21-25
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Åke (*OK*)
   * June 28 - July 2
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Miguel (*OK*)
@@ -513,5 +501,19 @@ Most recently updated issues/PRs:
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Miguel (*OK*)
   * May 24-28
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Åke (*OK*)
+
+* June'21
+  * May 31 - June 4
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Miguel (*OK*)
+  * June 7-11
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Sam (*OK*)
+  * June 14-18
+    * _easyconfigs_: Mikael (*OK*)
+    * _everything else_: Bart (*OK*)
+  * June 21-25
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
