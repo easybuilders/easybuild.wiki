@@ -3,7 +3,8 @@
 * *talk title*: **Performance Optimizations & Best Practices for AMD Rome and Milan CPUs in HPC Environments**
 * *speakers*: **Evan Burness and Jithin Jose**, Principal Program Managers for High-Performance Computing in Microsoft Azure
 * *date & time*:
-  * Fri July 2nd 2021 - 16:00-17:30 UTC (09:00 PDT, 18:00 CEST)
+  * ~Fri July 2nd 2021 - 16:00-17:30 UTC (09:00 PDT, 18:00 CEST)~
+  * **rescheduled to Tue Aug 17th 2021 - 16:00-17:30 UTC (09:00 PDT, 18:00 CEST)**
 * free registration: **https://webappsx.ugent.be/eventManager/events/ebtechtalkamdromemilan**
   * only registered people will be sent the Zoom link!
 * slides *(coming soon)*
