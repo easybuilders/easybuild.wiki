@@ -11,30 +11,30 @@
 
 * July'21
   * July 5-9
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*proposal*)
   * July 12-16
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Miguel (*OK*)
   * July 19-23
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*proposal*)
   * July 26-30
     * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
 * Aug'21
   * Aug 2-6
-    * _easyconfigs_: Simon (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
     * _everything else_: Bart (*proposal*)
   * Aug 9-13
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Kenneth (*OK*)
   * Aug 16-20
-    * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Miguel (*OK*)
   * Aug 23-27
-    * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Åke (*OK*)
 
 
 
