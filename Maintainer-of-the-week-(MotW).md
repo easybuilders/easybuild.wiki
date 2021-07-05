@@ -12,15 +12,15 @@
 * July'21
   * July 5-9
     * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*OK*)
   * July 12-16
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Miguel (*OK*)
   * July 19-23
     * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*OK*)
   * July 26-30
-    * _easyconfigs_: Alex (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
     * _everything else_: Miguel (*OK*)
 * Aug'21
   * Aug 2-6
