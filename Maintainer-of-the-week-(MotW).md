@@ -25,7 +25,7 @@
 * Aug'21
   * Aug 2-6
     * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Aug 9-13
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Kenneth (*OK*)
