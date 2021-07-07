@@ -4,33 +4,17 @@ Notes on the **176th** EasyBuild conference call, Wednesday July 7th 2021 (08:00
 
 #### Attendees
 
-Alphabetical list of attendees (?):
-
-* Erica Bianco ()
-* Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Alexander Grund (TU Dresden, Germany)
-* Victor Holanda ()
-* Robert Mijakovic (LuxProvide)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* todo ...
-
-
+Alphabetical list of attendees (9):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
+* Erica Bianco (HPCNow!)
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
 * Alexander Grund (TU Dresden, Germany)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Compute Canada)
+* Victor Holanda (CSCS, Switzerland)
+* Robert Mijakovic (LuxProvide)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Davide Vanzo (Microsoft)
 
 #### Agenda
 
@@ -89,7 +73,7 @@ Alphabetical list of attendees (?):
       * *enhancements*
         * UCX-CUDA ([PR #13260](https://github.com/easybuilders/easybuild-easyconfigs/pull/13260))
       * *new software*
-        * freud-analysis ([PR #13354](https://github.com/easybuilders/easybuild-easyconfigs/pull/13354)), Vampire ([PR #13352](https://github.com/easybuilders/easybuild-easyconfigs/pull/13352)), LADR ([PR #13351](https://github.com/easybuilders/easybuild-easyconfigs/pull/13351)), DosageConvertor ([PR #13278](https://github.com/easybuilders/easybuild-easyconfigs/pull/13278)), OpenMM-PLUMED ([PR #13268](https://github.com/easybuilders/easybuild-easyconfigs/pull/13268)), RagTag ([PR #13247](https://github.com/easybuilders/easybuild-easyconfigs/pull/13247)), phototonic ([PR #13241](https://github.com/easybuilders/easybuild-easyconfigs/pull/13241)), HAL ([PR #13267](https://github.com/easybuilders/easybuild-easyconfigs/pull/13267)), 
+        * freud-analysis ([PR #13354](https://github.com/easybuilders/easybuild-easyconfigs/pull/13354)), Vampire ([PR #13352](https://github.com/easybuilders/easybuild-easyconfigs/pull/13352)), LADR ([PR #13351](https://github.com/easybuilders/easybuild-easyconfigs/pull/13351)), DosageConvertor ([PR #13278](https://github.com/easybuilders/easybuild-easyconfigs/pull/13278)), OpenMM-PLUMED ([PR #13268](https://github.com/easybuilders/easybuild-easyconfigs/pull/13268)), RagTag ([PR #13247](https://github.com/easybuilders/easybuild-easyconfigs/pull/13247)), phototonic ([PR #13241](https://github.com/easybuilders/easybuild-easyconfigs/pull/13241)), HAL ([PR #13267](https://github.com/easybuilders/easybuild-easyconfigs/pull/13267))
       * *noteworthy software updates*
         * *(nothing major)*
       * *noteworthy changes*
@@ -153,20 +137,20 @@ pull/13188))
 * TODO: ~~`fosscuda/2021a`~~ `foss/2021a + CUDA`
   * collapsing `foss` and `fosscuda` toolchains
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
-    * UCX Plugins [PR #2491](https://github.com/easybuilders/easybuild-easyblocks/pull/2491)
-    * UCX-CUDA [easyconfigs PR #13260](https://github.com/easybuilders/easybuild-easyconfigs/pull/13260)
-    * gcc (10.3) / nvcc fix ([easyconfigs PR #13310](https://github.com/easybuilders/easybuild-easyconfigs/pull/13310)
-  * OSU-Micro-Benchmarks v5.7.1, NCCL v2.9.9, magma v2.6.0 ([easyconfigs PR #13282](https://github.com/easybuilders/easybuild-easyconfigs/pull/13282)
+    * UCX Plugins [PR #2491](https://github.com/easybuilders/easybuild-easyblocks/pull/2491))
+    * UCX-CUDA [easyconfigs PR #13260](https://github.com/easybuilders/easybuild-easyconfigs/pull/13260))
+    * gcc (10.3) / nvcc fix ([easyconfigs PR #13310](https://github.com/easybuilders/easybuild-easyconfigs/pull/13310))
+  * OSU-Micro-Benchmarks v5.7.1, NCCL v2.9.9, magma v2.6.0 ([easyconfigs PR #13282](https://github.com/easybuilders/easybuild-easyconfigs/pull/13282))
 
 
 ### Q&A
 
-* PyQt5 sources not available
-  * LTS - available
-  * Other versions - not available
-  * see if there is an alternative / archive that we can add to easyconfig
+* Robert: PyQt5 sources not available
+  * Alex: LTS - available; other versions - not available
     * This is the download page for supported versions of Qt5: https://download.qt.io/archive/qt/ 
     * And this is the one for the rest of versions: https://download.qt.io/new_archive/qt/ 
-* Older easyconfig PRs
-  * trying to deal with these
-* UCX-CUDA and GDRCopy
+* Jörg: Older easyconfig PRs
+  * Simon: trying to deal with these
+  * Where there is a new version - replace old PR with new PR for the new version
+* Alex: UCX-CUDA and GDRCopy
+  * UCX-CUDA depends on GDRCopy
