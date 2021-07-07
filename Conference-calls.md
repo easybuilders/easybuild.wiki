@@ -22,8 +22,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed July 7th 2021 (08:00 UTC, 10:00 CEST)
-* hosted by Simon Branford
+* Wed July 21st 2021 (15:00 UTC, 17:00 CEST)
+  - hosted by Alan O'Cais
 * topics:
   * (TBD)
   * Q&A
@@ -32,8 +32,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed July 21st 2021 (15:00 UTC, 17:00 CEST)
-  - hosted by Alan O'Cais
 * Wed August 4th 2021 (08:00 UTC, 10:00 CEST)
 * Wed August 18th 2021 (15:00 UTC, 17:00 CEST)
 * Wed Sept 1st 2021 (08:00 UTC, 10:00 CEST)
@@ -43,6 +41,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20210707]]
  * [[Conference call notes 20210623]]
  * [[Conference call notes 20210609]]
  * [[Conference call notes 20210526]]
