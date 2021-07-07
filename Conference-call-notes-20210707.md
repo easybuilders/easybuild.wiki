@@ -1,12 +1,13 @@
 (back to [[Conference calls]])
 
-Notes on the **176th** EasyBuild conference call, Wednesday Jul7 7th 2021 (08:00 UTC)
+Notes on the **176th** EasyBuild conference call, Wednesday July 7th 2021 (08:00 UTC)
 
 #### Attendees
 
 Alphabetical list of attendees (?):
 
-
+* Simon Branford (Univ. of Birmingham, UK)
+* todo ...
 
 
 
@@ -55,12 +56,12 @@ Alphabetical list of attendees (?):
     * **easyblocks**
       * *bug fixes*
         * always add distinct_host_configuration=false to build command for TensorFlow ([PR #2459](https://github.com/easybuilders/easybuild-easyblocks/pull/2459))
+        * Don't overwrite all of exts_default_options in TensorFlow easyblock ([PR #2494](https://github.com/easybuilders/easybuild-easyblocks/pull/2494))
         * always strip output from "gcc -print-multiarch" in intel-compilers easyblock ([PR #2489](https://github.com/easybuilders/easybuild-easyblocks/pull/2489))
         * enhance GCC easyblock to make sure that system GCC provides LTO support, and disable LTO when building MPFR if not ([PR #2498](https://github.com/easybuilders/easybuild-easyblocks/pull/2498))
         * rework the dependency handling of OpenMPI to use explicit configure options to disable features if required dependency is not provided  ([PR #2500](https://github.com/easybuilders/easybuild-easyblocks/pull/2500))
         * correctly check whether --with-ucx is used as OpenMPI configure option (taking into account --with-ucx=no) ([PR #2501](https://github.com/easybuilders/easybuild-easyblocks/pull/2501))
         * Fix CPU-only runtime for dpcpp-generated executables in custom easyblock for intel-compilers ([PR #2457](https://github.com/easybuilders/easybuild-easyblocks/pull/2457))
-        * Don't overwrite all of exts_default_options in TensorFlow easyblock ([PR #2494](https://github.com/easybuilders/easybuild-easyblocks/pull/2494))
         * Enhance sitecustomize.py script installed by Python easyblock to fix support for virtualenv ([PR #2483](https://github.com/easybuilders/easybuild-easyblocks/pull/2483))
         * change Bundle easyblock to also collect altroot and altversion in the module step so they are set when running --module-only ([PR #2485](https://github.com/easybuilders/easybuild-easyblocks/pull/2485))
         * don't use list value for command to detect installed Python packages in TensorFlow easyblock ([PR #2469](https://github.com/easybuilders/easybuild-easyblocks/pull/2469))
@@ -80,13 +81,13 @@ Alphabetical list of attendees (?):
       * *bug fixes*
         * add patch for GCCcore 10.3.0 to prevent issues when compiling with nvcc ([PR #13310](https://github.com/easybuilders/easybuild-easyconfigs/pull/13310))
       * *enhancements*
-        *  ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/))
-      * *new software*
-        *  ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/))
-      * *noteworthy software updates*
-        *  ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/))
-      * *noteworthy changes*
         * UCX-CUDA ([PR #13260](https://github.com/easybuilders/easybuild-easyconfigs/pull/13260))
+      * *new software*
+        * freud-analysis ([PR #13354](https://github.com/easybuilders/easybuild-easyconfigs/pull/13354)), Vampire ([PR #13352](https://github.com/easybuilders/easybuild-easyconfigs/pull/13352)), LADR ([PR #13351](https://github.com/easybuilders/easybuild-easyconfigs/pull/13351)), DosageConvertor ([PR #13278](https://github.com/easybuilders/easybuild-easyconfigs/pull/13278)), OpenMM-PLUMED ([PR #13268](https://github.com/easybuilders/easybuild-easyconfigs/pull/13268)), RagTag ([PR #13247](https://github.com/easybuilders/easybuild-easyconfigs/pull/13247)), phototonic ([PR #13241](https://github.com/easybuilders/easybuild-easyconfigs/pull/13241)), HAL ([PR #13267](https://github.com/easybuilders/easybuild-easyconfigs/pull/13267)), 
+      * *noteworthy software updates*
+        * *(nothing major)*
+      * *noteworthy changes*
+        * *(nothing major)*
 pull/13188))
     * **documentation**
        * *(none)*
@@ -136,18 +137,20 @@ pull/13188))
       * *enhancements*
         * *(nothing major)*
       * *new software*
-        * *(nothing major?)*
+        * *(nothing major)*
       * *software updates*
         * SciPy-bundle with `intel/2021a` ([PR #12964](https://github.com/easybuilders/easybuild-easyconfigs/pull/12964))
           * need to look into handful of failing tests...
 
 ### 2021a update of common toolchains
 
-* TODO: `fosscuda/2021a`
+* TODO: ~~`fosscuda/2021a`~~ `foss/2021a + CUDA`
   * collapsing `foss` and `fosscuda` toolchains
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
-    * UCX-CUDA merged [easyconfigs PR #13260](https://github.com/easybuilders/easybuild-easyconfigs/pull/13260)
-    * gcc (10.3) / nvcc fix ([easyconfigs PR #13310](https://github.com/easybuilders/easybuild-easyconfigs/pull/13310
+    * UCX Plugins [PR #2491](https://github.com/easybuilders/easybuild-easyblocks/pull/2491)
+    * UCX-CUDA [easyconfigs PR #13260](https://github.com/easybuilders/easybuild-easyconfigs/pull/13260)
+    * gcc (10.3) / nvcc fix ([easyconfigs PR #13310](https://github.com/easybuilders/easybuild-easyconfigs/pull/13310)
+  * OSU-Micro-Benchmarks v5.7.1, NCCL v2.9.9, magma v2.6.0 ([easyconfigs PR #13282](https://github.com/easybuilders/easybuild-easyconfigs/pull/13282)
 
 
 ### Q&A
