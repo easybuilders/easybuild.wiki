@@ -6,7 +6,13 @@ Notes on the **176th** EasyBuild conference call, Wednesday July 7th 2021 (08:00
 
 Alphabetical list of attendees (?):
 
+* Erica Bianco ()
 * Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Alexander Grund (TU Dresden, Germany)
+* Victor Holanda ()
+* Robert Mijakovic (LuxProvide)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * todo ...
 
 
@@ -155,4 +161,12 @@ pull/13188))
 
 ### Q&A
 
-* ???
+* PyQt5 sources not available
+  * LTS - available
+  * Other versions - not available
+  * see if there is an alternative / archive that we can add to easyconfig
+    * This is the download page for supported versions of Qt5: https://download.qt.io/archive/qt/ 
+    * And this is the one for the rest of versions: https://download.qt.io/new_archive/qt/ 
+* Older easyconfig PRs
+  * trying to deal with these
+* UCX-CUDA and GDRCopy
