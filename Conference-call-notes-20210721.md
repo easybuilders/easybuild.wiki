@@ -95,8 +95,6 @@ pull/13188))
           * problem is that you typically need an actual installation to catch these problems, so can't be done in easyconfigs or easyblocks test suite run in CI
           * test installations done on `generoso` via `boegelbot` could be enhanced to catch problems with `--module-only`?
         * explicitly use only OpenBLAS for PyTorch if MKL is not used ([PR #2448](https://github.com/easybuilders/easybuild-easyblocks/pull/2448))
-        * fixed sanity check for later versions of molpro ([PR #2499](https://github.com/easybuilders/easybuild-easyblocks/pull/2499))
-        * Handle failure of running nvidia-smi in TensorFlow tests ([PR #2506](https://github.com/easybuilders/easybuild-easyblocks/pull/2506))
       * *enhancements*
         * Remove redundant CPATH entry of tbb modules ([PR #2511](https://github.com/easybuilders/easybuild-easyblocks/pull/2511))
         * Simplify Boost easyblock ([PR #2513](https://github.com/easybuilders/easybuild-easyblocks/pull/2513))
@@ -111,11 +109,10 @@ pull/13188))
         * including FlexiBLAS as the default BLAS in foss will require easyblock changes ([issue #2421](https://github.com/easybuilders/easybuild-easyblocks/issues/2421))
         * should set `BLA_VENDOR` in `CMakeMake` easyblock if BLAS is in the toolchain ([PR #2420](https://github.com/easybuilders/easybuild-easyblocks/issues/2420))
         * enable make check and sanity check exec for OpenMPI ([PR #2444](https://github.com/easybuilders/easybuild-easyblocks/pull/2444))
-        * enhance Java easyblock to define %(jdkarch)s template ([PR #2472](https://github.com/easybuilders/easybuild-easyblocks/pull/2472))
       * *changes*
         * *(nothing major)*
       * *new software*
-        * custom easyblocks for RepeatModeler ([PR #2470](https://github.com/easybuilders/easybuild-easyblocks/pull/2470)), crispr-dav ([PR #2487](https://github.com/easybuilders/easybuild-easyblocks/pull/2487)), ORCA ([PR #2504](https://github.com/easybuilders/easybuild-easyblocks/pull/2504))
+        * custom easyblocks for RepeatModeler ([PR #2470](https://github.com/easybuilders/easybuild-easyblocks/pull/2470)), crispr-dav ([PR #2487](https://github.com/easybuilders/easybuild-easyblocks/pull/2487))
     * **easyconfigs**
       * *bug fixes*
         * *(nothing major)*
