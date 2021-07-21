@@ -6,15 +6,13 @@ Notes on the **177th** EasyBuild conference call, Wednesday July 21st 2021 (08:0
 
 Alphabetical list of attendees (9):
 
-* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
-* Erica Bianco (HPCNow!)
-* Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
-* Alexander Grund (TU Dresden, Germany)
-* Victor Holanda (CSCS, Switzerland)
-* Robert Mijakovic (LuxProvide)
+* Alan O'Cais (JSC)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Fotis Georgatos (EPFL)
+* Alexander Grund (TU Dresden, Germany)
+* Davide Vanzo (Microsoft)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 
 #### Agenda
 
@@ -72,8 +70,15 @@ pull/13188))
       * *reported bugs / bug fixes*
         * Make logdir writable also when --stop/--fetch is given ([PR #3771](https://github.com/easybuilders/easybuild-framework/pull/3771))
         * Delete all included easyblock modules before importing them one by one ([PR #3780](https://github.com/easybuilders/easybuild-framework/pull/3780))
+          * Should only have impacted Python2 (at least according to the test case added)
+        * Flexiblas doesn't have static libs but we still populate environment variables (without checking them)
+          * Can Flexiblas even support static libs?
+            * Looking at the build scripts, it should probably work
+          * Only reason codes use these is because that's the only way we provide a list of those libraries
+            * Should supply an equivalent list for the shared libs
       * *enhancements*
         * Filter out duplicate paths added to module files ([PR #3770](https://github.com/easybuilders/easybuild-framework/pull/3770))
+          * Can get duplication from easyconfigs/easyblocks
         * support additional features in easystack files
           * support for filtering via labels ([PR #3620](https://github.com/easybuilders/easybuild-framework/pull/3620))
         * avoid using a priority in `prepend_module_path` (Lmod) to avoid costly module calls ([PR #3636](https://github.com/easybuilders/easybuild-framework/pull/3636))
@@ -99,9 +104,12 @@ pull/13188))
       * *enhancements*
         * Remove redundant CPATH entry of tbb modules ([PR #2511](https://github.com/easybuilders/easybuild-easyblocks/pull/2511))
         * Simplify Boost easyblock ([PR #2513](https://github.com/easybuilders/easybuild-easyblocks/pull/2513))
+          * Still waiting for feedback
         * Reduce the number of command line args for CMake configure ([PR #2514](https://github.com/easybuilders/easybuild-easyblocks/pull/2514))
         * Add Ampere to Lammps ([PR #2510](https://github.com/easybuilders/easybuild-easyblocks/pull/2510))
+          * Another open PR for later LAMMPS versions exists (but doesn't need to hold this back)
         * Clean up installation of Tkinter ([PR #2510](https://github.com/easybuilders/easybuild-easyblocks/pull/2509))
+          * Little concern about backwards compatability
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318))
         * add support for installing R extensions in parallel (WIP) ([PR #2408](https://github.com/easybuilders/easybuild-easyblocks/pull/2408))
           * requires https://github.com/easybuilders/easybuild-framework/pull/3667
@@ -129,12 +137,36 @@ pull/13188))
 * TODO: ~~`fosscuda/2021a`~~ `foss/2021a + CUDA`
   * collapsing `foss` and `fosscuda` toolchains
   * see https://github.com/easybuilders/easybuild-easyconfigs/issues/12484
-    * UCX Plugins [PR #2491](https://github.com/easybuilders/easybuild-easyblocks/pull/2491))
-    * UCX-CUDA [easyconfigs PR #13260](https://github.com/easybuilders/easybuild-easyconfigs/pull/13260))
+    * UCX part done
     * gcc (10.3) / nvcc fix ([easyconfigs PR #13310](https://github.com/easybuilders/easybuild-easyconfigs/pull/13310))
-  * OSU-Micro-Benchmarks v5.7.1, NCCL v2.9.9, magma v2.6.0 ([easyconfigs PR #13282](https://github.com/easybuilders/easybuild-easyconfigs/pull/13282))
+    * Basically new thread at the bottom of that issue
+      * https://github.com/easybuilders/easybuild-easyconfigs/issues/12484#issuecomment-869893927
+      * Should perhaps enhance the test suite to catch a CUDA dep and enforce using a versionsuffix
+  * OSU-Micro-Benchmarks v5.7.1, NCCL v2.10.3, magma v2.6.0 ([easyconfigs PR #13282](https://github.com/easybuilders/easybuild-easyconfigs/pull/13282))
+    * Still undecided but this is a proposal could work
+
+  * It's possible to update CUDA without updating the drivers using `cuda-compat` packages. This seems to work, wondering if we should consider supporting this in the CUDA easyblock?
 
 
 ### Q&A
 
-* 
+* Should we archive some of the older stuff?
+  * Intel 2017 for example is a struggle due to licence changes, FOSS 2017 still works
+  * Archiving doesn't mean deleting, so may not need a major version bump
+* Work ongoing on Alphafold, deps on FOSS level are done. Next step is an easyconfig for Alphafold itself.
+  * They now have a release and build instructions for a non-docker use case
+  * Can use a later version of `kalign` according to the author of that (which you can get from GitHub)
+  * As long as we use tagged releases, we should be fine
+    * Running the test step is of course a good idea
+    * Does the test suite need all the data files? They are huge...
+  * Final "build" is just a set of python scripts, so should be reasonably straightforward
+    * Some versions seem to unnecessarily strict in the requirements (like `SciPy`)
+* `Python-bare` and `Perl-minimal` exist now
+  * Should we separate out the Python/Perl packages and use a bundle for these instead?
+  * Could take a similar approach to Boost and have `Python.bare` and a bundle called `Python`
+    * Little weird with easyblocks used by these, but it works
+  * Could do it in the next toolchain?
+* Do we support the latest version of Spack in EasyBuild?
+  * Older versions work fine
+  * Later versions moved to using `setenv` scripts which doesn't work well with Lmod (e.g., `0.16`)
+  * Lmod has a translation tool for environment scripts, but any logic would be lost
