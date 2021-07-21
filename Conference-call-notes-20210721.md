@@ -48,7 +48,7 @@ Alphabetical list of attendees (9):
         * remove Python 2.6 from list of supported Python versions in setup.py ([PR #2507](https://github.com/easybuilders/easybuild-easyblocks/pull/2507))
         * fixed sanity check for later versions of molpro ([PR #2499](https://github.com/easybuilders/easybuild-easyblocks/pull/2499))
     * **easyconfigs**
-      * over 57 easyconfig PRs merged since last conf call!
+      * over 50 easyconfig PRs merged since last conf call!
       * *bug fixes*
         * Avoid dependency on system GTK+ in GTK+ themes ([PR #13449](https://github.com/easybuilders/easybuild-easyconfigs/pull/13449))
         * avoid downloading old numpy version during install for h5py ([PR #13428](https://github.com/easybuilders/easybuild-easyconfigs/pull/13428))
