@@ -47,6 +47,7 @@ Alphabetical list of attendees (9):
         * update sanity check in ESMF easyblock to take into account new binary names from version 8.1.0 onwards ([PR #2512](https://github.com/easybuilders/easybuild-easyblocks/pull/2512))
         * remove Python 2.6 from list of supported Python versions in setup.py ([PR #2507](https://github.com/easybuilders/easybuild-easyblocks/pull/2507))
         * fixed sanity check for later versions of molpro ([PR #2499](https://github.com/easybuilders/easybuild-easyblocks/pull/2499))
+        * Use `report_test_failure()` in TF ([PR #2519](https://github.com/easybuilders/easybuild-easyblocks/pull/2519))
     * **easyconfigs**
       * over 50 easyconfig PRs merged since last conf call!
       * *bug fixes*
@@ -101,7 +102,6 @@ pull/13188))
         * Reduce the number of command line args for CMake configure ([PR #2514](https://github.com/easybuilders/easybuild-easyblocks/pull/2514))
         * Add Ampere to Lammps ([PR #2510](https://github.com/easybuilders/easybuild-easyblocks/pull/2510))
         * Clean up installation of Tkinter ([PR #2510](https://github.com/easybuilders/easybuild-easyblocks/pull/2509))
-        * Use report_test_failure in TF ([PR #2519](https://github.com/easybuilders/easybuild-easyblocks/pull/2519))
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318))
         * add support for installing R extensions in parallel (WIP) ([PR #2408](https://github.com/easybuilders/easybuild-easyblocks/pull/2408))
           * requires https://github.com/easybuilders/easybuild-framework/pull/3667
