@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **176th** EasyBuild conference call, Wednesday July 7th 2021 (08:00 UTC)
+Notes on the **177th** EasyBuild conference call, Wednesday July 21st 2021 (08:00 UTC)
 
 #### Attendees
 
