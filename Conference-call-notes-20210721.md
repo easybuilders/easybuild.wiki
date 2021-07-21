@@ -76,6 +76,7 @@ pull/13188))
             * Looking at the build scripts, it should probably work
           * Only reason codes use these is because that's the only way we provide a list of those libraries
             * Should supply an equivalent list for the shared libs
+          * Issue opened at https://github.com/easybuilders/easybuild-framework/issues/3783 but there is a lot of discussion already in Slack
       * *enhancements*
         * Filter out duplicate paths added to module files ([PR #3770](https://github.com/easybuilders/easybuild-framework/pull/3770))
           * Can get duplication from easyconfigs/easyblocks
@@ -144,8 +145,7 @@ pull/13188))
       * Should perhaps enhance the test suite to catch a CUDA dep and enforce using a versionsuffix
   * OSU-Micro-Benchmarks v5.7.1, NCCL v2.10.3, magma v2.6.0 ([easyconfigs PR #13282](https://github.com/easybuilders/easybuild-easyconfigs/pull/13282))
     * Still undecided but this is a proposal could work
-
-  * It's possible to update CUDA without updating the drivers using `cuda-compat` packages. This seems to work, wondering if we should consider supporting this in the CUDA easyblock?
+  * It's possible to update CUDA without updating the drivers using `cuda-compat-*` packages. This seems to work, wondering if we should consider supporting this in the CUDA easyblock?
 
 
 ### Q&A
