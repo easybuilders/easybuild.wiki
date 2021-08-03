@@ -128,6 +128,35 @@ Alphabetical list of attendees (XXX):
 
 * 
 
+### AlphaFold
+
+- Status of Alpha-Fold EC file:​
+- The following EC are already around:​
+  - `cuDNN-8.0.5.39-CUDA-11.1.1.eb`​
+  - `Python-3.8.6-GCCcore-10.2.0.eb`
+  - `TensorFlow-2.5.0-foss-2020b.eb/TensorFlow-2.5.0-fosscuda-2020b.eb`
+  - `SciPy-bundle-2020.11-foss-2020b.eb/SciPy-bundle-2020.11-fosscuda-2020b.eb`
+​- The following EC were created and uploaded:
+  - `OpenMM-7.5.1-fosscuda-2020b.eb/OpenMM-7.5.1-foss-2020b.eb (PR: 13452)`
+  - `pdbfixer-1.7-GCCcore-10.2.0.eb (PR: 13464)`
+  - `hhsuite-3.3.0-foss-2020b.eb (PR: 13459)`
+  - `kalign-2.04-gcccore-10.2.0.eb/kalign-3.3.1-gcccore-10.2.0.eb (PR: 13463)`
+  - `Biopython-1.78-foss-2020b-Python-3.8.6.eb (PR: 13574)`
+- These are working EC for Python (PR: 13571)
+  - `opt-einsum-3.3.0-foss-2020b.eb` 
+  - `immutabledict-2.1.0-1.1.0-foss-2020b.eb` 
+  - `dm-tree-0.1.5-foss-2020b.eb`
+  - `fastcache-1.1.0-foss-2020b.eb`
+  - `absl-py-0.13.0-foss-2020b.eb`
+- These are currently not working EC for Python (PR: 13572)
+  - `ml-collection--foss-2020b.eb`
+​  - `jax-0.1.55-foss-2020b.eb`
+  - `jaxlib-0.1.69-foss-2020b.eb`
+  - `chex-0.0.8-foss-2020b.eb`
+  - `dm-haiku-0.0.3-foss-2020b.eb`
+- Basically, this procedure is being followed:
+  - https://github.com/kalininalab/alphafold_non_docker
+
 ### Q&A
 
 * 
