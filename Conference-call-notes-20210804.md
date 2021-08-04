@@ -6,21 +6,23 @@ Notes on the **178th** EasyBuild conference call, Wednesday Aug 4th 2021 (08:00 
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
+* Victor
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Alexander Grund (TU Dresden, Germany)
-* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Compute Canada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+
+
+
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Åke Sandgren (Umeå University, Sweden)
-* Davide Vanzo (Microsoft)
+
 
 #### Agenda
 
@@ -158,6 +160,8 @@ Alphabetical list of attendees (XXX):
   - https://github.com/kalininalab/alphafold_non_docker
 
 ### Q&A
+
+* generoso
 
 * Again over 500 open easyconfig PRs... Ideas for changes we can/should make to keep up a bit better?
   * Coordinated pre-release merge sprints?
