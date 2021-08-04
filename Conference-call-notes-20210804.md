@@ -14,6 +14,7 @@ Alphabetical list of attendees (XXX):
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Mikael
 
 
 
@@ -40,6 +41,7 @@ Alphabetical list of attendees (XXX):
     * **framework**
       * *bug fixes*
         * fix `verify_imports` by deleting all imported modules before re-importing them one by one ([PR #3780](https://github.com/easybuilders/easybuild-framework/pull/3780))
+          * related to including multiple easyblocks from a PR via `--include-easyblocks-from-pr` and inheritance
       * *enhancements*
         * *(none)*
       * *changes*
@@ -74,6 +76,9 @@ Alphabetical list of attendees (XXX):
         * include easyblocks from multiple PRs at the same time ([PR #3792](https://github.com/easybuilders/easybuild-framework/pull/3792))
         * no static libraries available for FlexiBLAS ([PR #3783](https://github.com/easybuilders/easybuild-framework/issues/3783))
           * problem with GROMACS, see [issue #2521](https://github.com/easybuilders/easybuild-easyblocks/issues/2521)
+          * see issue in FlexiBLAS repo w.r.t. static linking
+          * we should let framework define a list of shared libs, and then update easyblocks to use them
+          * should we check whether libraries exist before including them in `$BLAS_STATIC_LIBS`
         * `find_software_name_for_patch` can fail when non UTF8 files exist ([PR #3781](https://github.com/easybuilders/easybuild-framework/issues/3781))
         * add optimal optimization flags for Intel compilers on AMD CPUs ([PR #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
           * `-xHost` results in only using SSE2 on AMD systems...
@@ -107,7 +112,6 @@ Alphabetical list of attendees (XXX):
         * *(nothing major)*
       * *new software*
         * custom easyblocks for RepeatModeler ([PR #2470](https://github.com/easybuilders/easybuild-easyblocks/pull/2470)), CRISPR-DAV ([PR #2487](https://github.com/easybuilders/easybuild-easyblocks/pull/2487))
-        * Mikael: PR coming up for UCX-CUDA
     * **easyconfigs**
       * *bug fixes*
         * improve check for multi-variant dependencies per generation of easyconfigs ([PR #12687](https://github.com/easybuilders/easybuild-easyconfigs/pull/12687))
@@ -124,11 +128,14 @@ Alphabetical list of attendees (XXX):
 
 #### 2021a foss+CUDA
 
-* 
+* some libraries on top of foss+CUDA: [PR #13282](https://github.com/easybuilders/easybuild-easyconfigs/pull/13282)
 
 #### 2021b
 
-* 
+* base will probably be GCC 11.2
+* OpenBLAS 0.3.17 tests fail on Intel systems when built with GCC 11.2
+  * worth trying without `-free-vectorize`?
+* also PR for Perl with GCC 11.2: split up in `Perl-bare` and `Perl`
 
 ### AlphaFold
 
@@ -138,7 +145,7 @@ Alphabetical list of attendees (XXX):
   - `Python-3.8.6-GCCcore-10.2.0.eb`
   - `TensorFlow-2.5.0-foss-2020b.eb/TensorFlow-2.5.0-fosscuda-2020b.eb`
   - `SciPy-bundle-2020.11-foss-2020b.eb/SciPy-bundle-2020.11-fosscuda-2020b.eb`
-​- The following EC were created and uploaded:
+- The following EC were created and uploaded:
   - `OpenMM-7.5.1-fosscuda-2020b.eb/OpenMM-7.5.1-foss-2020b.eb (PR: 13452)`
   - `pdbfixer-1.7-GCCcore-10.2.0.eb (PR: 13464)`
   - `hhsuite-3.3.0-foss-2020b.eb (PR: 13459)`
@@ -161,10 +168,21 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* generoso
+* Victor: generoso needs to be updated
+  * install new cluster and migrate, or update in place?
+  * Kenneth: this deserves a separate meeting...
 
 * Again over 500 open easyconfig PRs... Ideas for changes we can/should make to keep up a bit better?
   * Coordinated pre-release merge sprints?
   * More aggressively closing old/stale PRs?
     * Automatically close PRs that have no activity for > 6 months or 1 year (unless a `do-not-close` label is present)?
     * Could use `stale` GitHub Action for this: https://github.com/actions/stale
+
+* Alan: PR merged for MPICH easyconfig
+  * toolchain that includes MPICH?
+    * `fossm`? `fossmpich`?
+  * do we want to start adding easyconfigs for a toolchain like this too?
+    * good way to communicate that others are using this toolchain, and easyconfigs are working
+  * MPICH only allows to be built on top of either UCX or libfabric, not both (unclear why...)
+  * Kurt: Clang-based toolchain would also be interesting, since most vendor compilers are based on Clang (AMD, Cray, Intel)
+  * Kenneth: would a Clang+MPICH based toolchain be the best way forward then? seems like uncharted territory (and unclear how to deal with Fortran)
