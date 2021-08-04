@@ -4,25 +4,17 @@ Notes on the **178th** EasyBuild conference call, Wednesday Aug 4th 2021 (08:00 
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (9):
 
-* Victor
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
 * Alexander Grund (TU Dresden, Germany)
+* Victor Holanda Rusu (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Mikael
-
-
-
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 
 
 #### Agenda
