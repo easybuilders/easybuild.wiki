@@ -37,14 +37,17 @@ Alphabetical list of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * ...
+        * fix `verify_imports` by deleting all imported modules before re-importing them one by one ([PR #3780](https://github.com/easybuilders/easybuild-framework/pull/3780))
       * *enhancements*
-        * ...
+        * *(none)*
       * *changes*
-        * ...
+        * *(none)*
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * handle failure of running nvidia-smi in TensorFlow tests ([PR #2506](https://github.com/easybuilders/easybuild-easyblocks/pull/2506))
+        * honor `--ignore-test-failure` in PythonPackage ([PR #2516](https://github.com/easybuilders/easybuild-easyblocks/pull/2516))
+        * fix sanity-check and debug builds of TensorFlow ([PR #2522](https://github.com/easybuilders/easybuild-easyblocks/pull/2522))
+        * correct cleanup of single-letter local variable in `__init__` of easybuild.easyblocks ([PR #2524](https://github.com/easybuilders/easybuild-easyblocks/pull/2524))
       * *enhancements*
         * ...
       * new easyblocks
@@ -52,66 +55,63 @@ Alphabetical list of attendees (XXX):
       * *changes*
         * ...
     * **easyconfigs**
-      * over 100 easyconfig PRs merged since last conf call!
+      * ~80 easyconfig PRs merged since last conf call!
       * *bug fixes*
-        * ...
+        * *(nothing major)*
       * *enhancements*
-        * ...
+        * *(nothing major)*
       * *new software*
-        * ...
+        * *(nothing major)*
       * *noteworthy software updates*
-        * ...
+        * GCC 11.2 ([PR #13530](https://github.com/easybuilders/easybuild-easyconfigs/pull/13530))
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
-        * *(nothing major?)*
+        * make logdir writable also when `--stop`/`--fetch` is given ([PR #3771](https://github.com/easybuilders/easybuild-framework/pull/3771))
+        * don't parse patch files as EasyConfigs when searching for patch usage ([PR #3786](https://github.com/easybuilders/easybuild-framework/pull/3786))
+        * include easyblocks from multiple PRs at the same time ([PR #3792](https://github.com/easybuilders/easybuild-framework/pull/3792))
+        * no static libraries available for FlexiBLAS ([PR #3783](https://github.com/easybuilders/easybuild-framework/issues/3783))
+          * problem with GROMACS, see [issue #2521](https://github.com/easybuilders/easybuild-easyblocks/issues/2521)
+        * `find_software_name_for_patch` can fail when non UTF8 files exist ([PR #3781](https://github.com/easybuilders/easybuild-framework/issues/3781))
+        * add optimal optimization flags for Intel compilers on AMD CPUs ([PR #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
+          * `-xHost` results in only using SSE2 on AMD systems...
+        * broken download for PyTorch 1.9.0 because of `v1.9.0` branch that was shadowing `v1.9.0` tag (see [upstream issue](https://github.com/pytorch/pytorch/issues/62657))
+          * does this point out a bug in the way we download sources from a Git repo?
       * *enhancements*
-        * support additional features in easystack files
-          * support for filtering via labels ([PR #3620](https://github.com/easybuilders/easybuild-framework/pull/3620))
         * avoid using a priority in `prepend_module_path` (Lmod) to avoid costly module calls ([PR #3636](https://github.com/easybuilders/easybuild-framework/pull/3636))
         * add support for installing extensions in parallel **(WIP)** ([PR #3667](https://github.com/easybuilders/easybuild-framework/pull/3667))
+          * needs more test + a dedicated unit test
+          * should be marked experimental at first?
         * finding modules with multiple modulepaths and HMNS ([issue #3703](https://github.com/easybuilders/easybuild-framework/issues/3703))
-        * add support for NVHPC-based toolchains ([PR #3736](https://github.com/easybuilders/easybuild-framework/pull/3736))
-        * add `--review-pr-max` and `--review-pr-filter` options to limit easyconfigs shown in multi-diff (WIP) ([PR #3754](https://github.com/easybuilders/easybuild-framework/pull/3754))
+        * check for recursive symlinks by default before copying a folder  ([PR #3784](https://github.com/easybuilders/easybuild-framework/pull/3784))
+        * add `easybuild.tools.LooseVersion` ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
+          * required because `distutils` which provides `LooseVersion` will be removed in Python 3.10+ ...
       * *changes*
-        * also enable static analysis for Python 2.7 ([PR #3725](https://github.com/easybuilders/easybuild-framework/pull/3725))
-          * catches accidentally overwriting local variables in list comprehensions (like `--from-pr --include-easyblocks-from-pr` bug)
-        * add per-extension timing ([PR #3734](https://github.com/easybuilders/easybuild-framework/pull/3734))
+        * fully drop support code for Python < 2.7 ([PR #3788](https://github.com/easybuilders/easybuild-framework/pull/3788))
+        * test suite improvements ([PR #3790](https://github.com/easybuilders/easybuild-framework/pull/3790))
     * **easyblocks**
-      * *bug fixes*
-        * treat files/directories of unpacked sources equally in `PackedBinary` ([PR #2306](https://github.com/easybuilders/easybuild-easyblocks/pull/2306))
-        * `--module-only` doesn't always work as expected
-          * we need a better way of catching this in tests
-          * problem is that you typically need an actual installation to catch these problems, so can't be done in easyconfigs or easyblocks test suite run in CI
-          * test installations done on `generoso` via `boegelbot` could be enhanced to catch problems with `--module-only`?
+      * *reported bugs / bug fixes*
         * explicitly use only OpenBLAS for PyTorch if MKL is not used ([PR #2448](https://github.com/easybuilders/easybuild-easyblocks/pull/2448))
-        * Fix CPU-only runtime for dpcpp-generated executables in custom easyblock for `intel-compilers` (oneAPI) ([PR #2457](https://github.com/easybuilders/easybuild-easyblocks/pull/2457))
-        * fix detection of installed Python packages in TensorFlow ([PR #2469](https://github.com/easybuilders/easybuild-easyblocks/pull/2469))
-        * enhance `sitecustomize.py` script installed by Python easyblock to fix support for virtualenv ([PR #2483](https://github.com/easybuilders/easybuild-easyblocks/pull/2483))
-        * change `Bundle` easyblcok to collect altroot and altversion later so that they appear in the module when running `--module-only` ([PR #2485](https://github.com/easybuilders/easybuild-easyblocks/pull/2485))
+        * clean up installation of Tkinter ([PR #2509](https://github.com/easybuilders/easybuild-easyblocks/pull/2509))
       * *enhancements*
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318))
         * add support for installing R extensions in parallel (WIP) ([PR #2408](https://github.com/easybuilders/easybuild-easyblocks/pull/2408))
-          * requires https://github.com/easybuilders/easybuild-framework/pull/3667
-        * allow for Perl modules being part of other, already installed Perl modules ([PR #2386](https://github.com/easybuilders/easybuild-easyblocks/pull/2386))
-        * including FlexiBLAS as the default BLAS in foss will require easyblock changes ([issue #2421](https://github.com/easybuilders/easybuild-easyblocks/issues/2421))
-        * should set `BLA_VENDOR` in `CMakeMake` easyblock if BLAS is in the toolchain ([PR #2420](https://github.com/easybuilders/easybuild-easyblocks/issues/2420))
         * enable make check and sanity check exec for OpenMPI ([PR #2444](https://github.com/easybuilders/easybuild-easyblocks/pull/2444))
-        * update custom easyblock for Boost to always build single and multi threaded versions ([PR #2456](https://github.com/easybuilders/easybuild-easyblocks/pull/2456))
-          * included CMake modules are broken (and skipped) because we install Boost libraries multiple times
-        * update CMakeMake to handle old and new Boost/Boost.Python builds using custom easyblock for Boost ([PR #2461](https://github.com/easybuilders/easybuild-easyblocks/pull/2461))
-        * enhance Java easyblock to define %(jdkarch)s template ([PR #2472](https://github.com/easybuilders/easybuild-easyblocks/pull/2472))
-        * enhance Hypre easyblock to enable CUDA support ([PR #2482](https://github.com/easybuilders/easybuild-easyblocks/pull/2482))
+        * add Ampere to LAMPPS ([PR #2510](https://github.com/easybuilders/easybuild-easyblocks/pull/2510))
+        * add support for imkl 2021.x to various easyblocks ([issue #2526](https://github.com/easybuilders/easybuild-easyblocks/issues/2526))
+          * Amber ([PR #2527](https://github.com/easybuilders/easybuild-easyblocks/pull/2527)), BerkeleyGW ([PR #2528](https://github.com/easybuilders/easybuild-easyblocks/pull/2528)), CP2K ([PR #2529](https://github.com/easybuilders/easybuild-easyblocks/pull/2529)), FreeFEM ([PR #2530](https://github.com/easybuilders/easybuild-easyblocks/pull/2530)), GROMACS ([PR #2531](https://github.com/easybuilders/easybuild-easyblocks/pull/2531)), numexpr ([PR #2532](https://github.com/easybuilders/easybuild-easyblocks/pull/2532))
+        * OpenSSL-1.1.eb does not install corresponding pkg-config ([PR #2525](https://github.com/easybuilders/easybuild-easyblocks/issues/2525))
       * *changes*
         * *(nothing major)*
       * *new software*
-        * custom easyblocks for RepeatModeler ([PR #2470](https://github.com/easybuilders/easybuild-easyblocks/pull/2470)), crispr-dav ([PR #2487](https://github.com/easybuilders/easybuild-easyblocks/pull/2487))
+        * custom easyblocks for RepeatModeler ([PR #2470](https://github.com/easybuilders/easybuild-easyblocks/pull/2470)), CRISPR-DAV ([PR #2487](https://github.com/easybuilders/easybuild-easyblocks/pull/2487))
         * Mikael: PR coming up for UCX-CUDA
     * **easyconfigs**
       * *bug fixes*
         * improve check for multi-variant dependencies per generation of easyconfigs ([PR #12687](https://github.com/easybuilders/easybuild-easyconfigs/pull/12687))
       * *enhancements*
-        * *(nothing major)*
+        * various PRs for easyconfigs with GCCcore 11.2.0 as toolchain (prep for `2021b` common toolchains)
+          * OpenBLAS 0.3.17 ([PR #13580](https://github.com/easybuilders/easybuild-easyconfigs/pull/13580))
       * *new software*
         * *(nothing major?)*
       * *software updates*
@@ -159,4 +159,8 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* 
+* Again over 500 open easyconfig PRs... Ideas for changes we can/should make to keep up a bit better?
+  * Coordinated pre-release merge sprints?
+  * More aggressively closing old/stale PRs?
+    * Automatically close PRs that have no activity for > 6 months or 1 year (unless a `do-not-close` label is present)?
+    * Could use `stale` GitHub Action for this: https://github.com/actions/stale
