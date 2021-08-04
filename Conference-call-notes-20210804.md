@@ -151,12 +151,15 @@ Alphabetical list of attendees (9):
   - `absl-py-0.13.0-foss-2020b.eb`
 - These are currently not working EC for Python ([PR #13572](https://github.com/easybuilders/easybuild-easyconfigs/pull/13572))
   - `ml-collection--foss-2020b.eb`
-​  - `jax-0.1.55-foss-2020b.eb`
+  - `jax-0.1.55-foss-2020b.eb`
   - `jaxlib-0.1.69-foss-2020b.eb`
   - `chex-0.0.8-foss-2020b.eb`
   - `dm-haiku-0.0.3-foss-2020b.eb`
 - Basically, this procedure is being followed:
   - https://github.com/kalininalab/alphafold_non_docker
+- What about the `docker` required dependency?
+  - Only needed for a particular script, may be fine to ignore
+  - Looks like just Python bindings to Docker, could be an easy install?
 
 ### Q&A
 
