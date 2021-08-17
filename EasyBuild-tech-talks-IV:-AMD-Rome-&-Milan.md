@@ -8,6 +8,7 @@
 * free registration: **https://webappsx.ugent.be/eventManager/events/ebtechtalkamdromemilan**
   * only registered people will be sent the Zoom link!
 * slides *(coming soon)*
+* YouTube live stream: https://youtu.be/nuQ1YpSqrzo
 * recording *(coming soon)*
 * abstract
   * The Azure HPC team will share learnings, data, and recommendations from its global deployment of AMD EPYC CPUs (Rome/Zen2 and Milan/Zen3) and NVIDIA Networking 200 Gb HDR InfiniBand as part of the Azure HBv2 and HBv3 virtual machines for diverse and scalable high-performance computing workloads. The goal of the presentation is to provide the members of the broader HPC community with empowering information and guidance for their own roles and use-cases.
