@@ -44,7 +44,7 @@ Alphabetical list of attendees (13):
 * recent changes
     * **framework**
       * *bug fixes*
-        * fix verify_imports by deleting all imported modules before re-importing them one by one (PR #3780](https://github.com/easybuilders/easybuild-framework/pull/3780))
+        * fix verify_imports by deleting all imported modules before re-importing them one by one ([PR #3780](https://github.com/easybuilders/easybuild-framework/pull/3780))
           * fixes bug when including multiple easyblocks and running `eb` on top of Python 2
         * don't add directory that doesn't include any files to `$PATH` or `$LD_LIBRARY_PATH` ([PR #3769](https://github.com/easybuilders/easybuild-framework/pull/3769))
         * don't parse patch files as easyconfigs when searching for where patch file is used ([PR #3786](https://github.com/easybuilders/easybuild-framework/pull/3786))
@@ -149,7 +149,7 @@ Alphabetical list of attendees (13):
   * Python 3.9.6: [#13633](https://github.com/easybuilders/easybuild-easyconfigs/pull/13633)
   * UCX + UCX-CUDA 1.11.0: [#13634](https://github.com/easybuilders/easybuild-easyconfigs/pull/13634) + [#13667](https://github.com/easybuilders/easybuild-easyconfigs/pull/13667)
   * + ~50 other PRs
-* easyconfig for OpenMPI 4.1.1 with `GCCcore/11.2.0`: https://github.com/easybuilders/easybuild-easyconfigs/pull/13668
+* easyconfig for OpenMPI 4.1.1 with `GCCcore/11.2.0` ([#13668](https://github.com/easybuilders/easybuild-easyconfigs/pull/13668))
    * same OpenMPI as in `foss/2021a`
    * should we wait until OpenMPI 4.1.2 is released?
    * is OpenMPI 4.1.1 actually compatible with PMIx 4.x?
@@ -159,8 +159,10 @@ Alphabetical list of attendees (13):
 
 ### AlphaFold
 
-- WIP PR for AlphaFold easyconfig (foss/2020b): https://github.com/easybuilders/easybuild-easyconfigs/pull/13744
+- WIP PR for AlphaFold easyconfig (foss/2020b): [#13744](https://github.com/easybuilders/easybuild-easyconfigs/pull/13744)
   * but AlphaFold doesn't seem well suited to be run CPU-only...
+    - 15x speedup when running on P100 GPU (for the `small_bfd` dataset)
+    - `bfd` vs `small_bfd` is 100x in data volume (~1.7TB vs 17GB)
   * easyconfig for required `aria2` dependency merged via [PR #13709](https://github.com/easybuilders/easybuild-easyconfigs/pull/13709)
   * easyconfig for required `jax` dependency merged via [PR #13622](https://github.com/easybuilders/easybuild-easyconfigs/pull/13622)
 
