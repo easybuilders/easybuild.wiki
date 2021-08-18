@@ -12,6 +12,13 @@ Alphabetical list of attendees (XXXX):
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Simon
 * Åke
+* John
+* Jörg
+* Sebastian
+* Adam
+* Fotis
+* Jose Sergio Hleap
+* Davide
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
@@ -45,6 +52,7 @@ Alphabetical list of attendees (XXXX):
       * *enhancements*
         * also define `$BLAS_SHARED_LIBS` & co in build environment (analogous to `$BLAS_STATIC_LIBS`) ([PR #3800](https://github.com/easybuilders/easybuild-framework/pull/3800))
           * required for fixing installing of GROMACS with `foss/2021a` (due to FlexiBLAS), see [easyblocks issue #2521](https://github.com/easybuilders/easybuild-easyblocks/issues/2521)
+          * Victor: what about Cray toolchains?
         * report use of `--ignore-test-failure` in success message in output ([PR #3806](https://github.com/easybuilders/easybuild-framework/pull/3806))
         * add `--filter-ecs` options to filter out easyconfigs from set of easyconfigs to install ([PR #3796](https://github.com/easybuilders/easybuild-framework/pull/3796))
       * *changes*
@@ -146,7 +154,9 @@ Alphabetical list of attendees (XXXX):
    * same OpenMPI as in `foss/2021a`
    * should we wait until OpenMPI 4.1.2 is released?
    * is OpenMPI 4.1.1 actually compatible with PMIx 4.x?
+   * `foss/2021b` is important for GPU software (GCC 11.2 is officially supported in latest CUDA) 
 * PR for `intel/2021.07` (candidate for `intel/2021b`): [#13639](https://github.com/easybuilders/easybuild-easyconfigs/pull/13639)
+  * unofficially, latest Intel versions should be compatible with GCC 11.2 ...
 
 ### AlphaFold
 
@@ -160,10 +170,18 @@ Alphabetical list of attendees (XXXX):
   * corresponding (updated) `jax` easyconfigs (`foss/2020b` + `fosscuda/2020b`): https://github.com/easybuilders/easybuild-easyconfigs/pull/13760
     * still some trouble with the test suite
     * several tests fail, even when setting various magic environment variables to steer the tests
+      * patch out the broken tests
     * trouble in multi-GPU context
     * severely overloading cores when running tests in parallel (even close to a fork bomb...)
   
 
 ### Q&A
 
-* 
+* Mikael: no more releases of Qt 5.15.x
+  * we should start looking into Qt6 soon-ish
+  * latest bugfix releases of 5.15.x are not public...
+* Mikael: should we start having GTK2 and GTK3?
+  * they seem to be compatible to have both active at the same time
+* Fotis: who was looking into GitLab integration for testing EasyBuild?
+  * to enable use of `--new-pr` to a GitLab repository
+  * it's possible to combine GitLab CI/CD to test GitHub repositories
