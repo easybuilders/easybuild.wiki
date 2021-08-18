@@ -35,9 +35,15 @@ Alphabetical list of attendees (XXXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * add upstream patch for GCC 9.x, 10.x, 11.x to avoid spurious FPE on avx512 (affects UCX) ([PR #13628](https://github.com/easybuilders/easybuild-easyconfigs/pull/13628))
+        * fix verify_imports by deleting all imported modules before re-importing them one by one (PR #3780](https://github.com/easybuilders/easybuild-framework/pull/3780))
+          * fixes bug when including multiple easyblocks and running `eb` on top of Python 2
+        * don't add directory that doesn't include any files to `$PATH` or `$LD_LIBRARY_PATH` ([PR #3769](https://github.com/easybuilders/easybuild-framework/pull/3769))
+        * don't parse patch files as easyconfigs when searching for where patch file is used ([PR #3786](https://github.com/easybuilders/easybuild-framework/pull/3786))
       * *enhancements*
-        * *(none)*
+        * also define `$BLAS_SHARED_LIBS` & co in build environment (analogous to `$BLAS_STATIC_LIBS`) ([PR #3800](https://github.com/easybuilders/easybuild-framework/pull/3800))
+          * required for fixing installing of GROMACS with `foss/2021a` (due to FlexiBLAS), see [easyblocks issue #2521](https://github.com/easybuilders/easybuild-easyblocks/issues/2521)
+        * report use of `--ignore-test-failure` in success message in output ([PR #3806](https://github.com/easybuilders/easybuild-framework/pull/3806))
+        * add `--filter-ecs` options to filter out easyconfigs from set of easyconfigs to install ([PR #3796](https://github.com/easybuilders/easybuild-framework/pull/3796))
       * *changes*
         * create libtinfo symlinks in easyconfigs for ncurses 6.2 (PR [#13660](https://github.com/easybuilders/easybuild-easyconfigs/pull/13660) + [#13661](https://github.com/easybuilders/easybuild-easyconfigs/pull/13661))
     * **easyblocks**
@@ -55,6 +61,7 @@ Alphabetical list of attendees (XXXX):
     * **easyconfigs**
       * **~150 easyconfig PRs merged since last conf call!**
       * *bug fixes*
+        * add upstream patch for GCC 9.x, 10.x, 11.x to avoid spurious FPE on avx512 (affects UCX) ([PR #13628](https://github.com/easybuilders/easybuild-easyconfigs/pull/13628))
         * enable EGL in recent libepoxy easyconfigs ([PR #13684](https://github.com/easybuilders/easybuild-easyconfigs/pull/13684))
       * *enhancements*
         * *(nothing major)*
@@ -67,18 +74,10 @@ Alphabetical list of attendees (XXXX):
     * **framework**
       * *reported bugs / bug fixes*
         * make logdir writable also when `--stop`/`--fetch` is given ([PR #3771](https://github.com/easybuilders/easybuild-framework/pull/3771))
-        * don't parse patch files as EasyConfigs when searching for patch usage ([PR #3786](https://github.com/easybuilders/easybuild-framework/pull/3786))
-        * include easyblocks from multiple PRs at the same time ([PR #3792](https://github.com/easybuilders/easybuild-framework/pull/3792))
-        * no static libraries available for FlexiBLAS ([PR #3783](https://github.com/easybuilders/easybuild-framework/issues/3783))
-          * problem with GROMACS, see [issue #2521](https://github.com/easybuilders/easybuild-easyblocks/issues/2521)
-          * see issue in FlexiBLAS repo w.r.t. static linking
-          * we should let framework define a list of shared libs, and then update easyblocks to use them
-          * should we check whether libraries exist before including them in `$BLAS_STATIC_LIBS`
-        * `find_software_name_for_patch` can fail when non UTF8 files exist ([PR #3781](https://github.com/easybuilders/easybuild-framework/issues/3781))
         * add optimal optimization flags for Intel compilers on AMD CPUs ([PR #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
           * `-xHost` results in only using SSE2 on AMD systems...
-        * broken download for PyTorch 1.9.0 because of `v1.9.0` branch that was shadowing `v1.9.0` tag (see [upstream issue](https://github.com/pytorch/pytorch/issues/62657))
-          * does this point out a bug in the way we download sources from a Git repo?
+        * make sure git clone with a tag argument actually downloads a tag ([PR #3795](https://github.com/easybuilders/easybuild-framework/pull/3795))
+        * correctly resolve templates for patches in extensions when uploading to GitHub ([PR #3805](https://github.com/easybuilders/easybuild-framework/pull/3805))
       * *enhancements*
         * avoid using a priority in `prepend_module_path` (Lmod) to avoid costly module calls ([PR #3636](https://github.com/easybuilders/easybuild-framework/pull/3636))
         * add support for installing extensions in parallel **(WIP)** ([PR #3667](https://github.com/easybuilders/easybuild-framework/pull/3667))
@@ -88,9 +87,11 @@ Alphabetical list of attendees (XXXX):
         * check for recursive symlinks by default before copying a folder  ([PR #3784](https://github.com/easybuilders/easybuild-framework/pull/3784))
         * add `easybuild.tools.LooseVersion` ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
           * required because `distutils` which provides `LooseVersion` will be removed in Python 3.10+ ...
+        * allow optarch values to be partial maps including vector extensions ([PR #3797](https://github.com/easybuilders/easybuild-framework/pull/3797))
       * *changes*
         * fully drop support code for Python < 2.7 ([PR #3788](https://github.com/easybuilders/easybuild-framework/pull/3788))
         * test suite improvements ([PR #3790](https://github.com/easybuilders/easybuild-framework/pull/3790))
+        * performance improvements of tests ([PR #3802](https://github.com/easybuilders/easybuild-framework/pull/3802))
     * **easyblocks**
       * *reported bugs / bug fixes*
         * explicitly use only OpenBLAS for PyTorch if MKL is not used ([PR #2448](https://github.com/easybuilders/easybuild-easyblocks/pull/2448))
