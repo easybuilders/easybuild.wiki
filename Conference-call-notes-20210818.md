@@ -6,17 +6,20 @@ Notes on the **179th** EasyBuild conference call, Wednesday Aug 18th 2021 (15:00
 
 Alphabetical list of attendees (XXXX):
 
+* Alex
+* Victor Holanda Rusu (CSCS, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
-
-
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Simon
+* Åke
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
 * Alexander Grund (TU Dresden, Germany)
-* Victor Holanda Rusu (CSCS, Switzerland)
+
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
+
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 
 
