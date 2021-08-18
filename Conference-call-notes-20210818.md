@@ -4,30 +4,29 @@ Notes on the **179th** EasyBuild conference call, Wednesday Aug 18th 2021 (15:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXXX):
-
-* Alex
-* Victor Holanda Rusu (CSCS, Switzerland)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Simon
-* Åke
-* John
-* Jörg
-* Sebastian
-* Adam
-* Fotis
-* Jose Sergio Hleap
-* Davide
+Alphabetical list of attendees (13):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* Alexander Grund (TU Dresden, Germany)
-
-* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
-
+* John Dey (Fred Hutch, Seattle, US)
+* Alex Domingo (VUB, Belgium)
+* Fotis Georgatos (SDSC, Switzerland)
+* Jose Sergio Hleap (SHARCNET, Canada)
+* Victor Holanda Rusu (CSCS, Switzerland)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Davide Vanzo (Microsoft Azure)
+
+
+
+
+
+
+
+
 
 
 #### Agenda
