@@ -22,18 +22,21 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed August 18th 2021 (15:00 UTC, 17:00 CEST)
+* Wed Sept 1st 2021 (08:00 UTC, 10:00 CEST)
 * topics:
   * update on recent developments
-  * update on support for installing AlphaFold
+  * *(TBD)*
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Sept 1st 2021 (08:00 UTC, 10:00 CEST)
 * Wed Sept 15th 2021 (15:00 UTC, 17:00 CEST)
+* Wed Sept 29th 2021 (08:00 UTC, 10:00 CEST)
+* Wed Oct 13th 2021 (15:00 UTC, 17:00 CEST)
+* Wed Oct 27th 2021 (08:00 UTC, 10:00 CEST)
+
 
 ### Notes
 
