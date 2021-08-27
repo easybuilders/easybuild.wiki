@@ -4,13 +4,23 @@
 
 ## Planning
 
-* Aug'21
-  * Aug 16-20
-    * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Miguel (*OK*)
-  * Aug 23-27
-    * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Åke (*OK*)
+* Sep'21
+  * Aug 30-Sep 3
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * Sep 6-10
+    * _easyconfigs_: Alex (*proposal*)
+    * _everything else_: Simon (*proposal*)
+  * Sep 13-17
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Åke (*proposal*)
+  * Sep 20-24
+    * _easyconfigs_: Sebastian (*proposal*)
+    * _everything else_: Mikael (*proposal*)
+  * Sep 27-Oct 1
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
+
 
 
 
@@ -518,3 +528,9 @@ Most recently updated issues/PRs:
   * Aug 9-13
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Kenneth (*OK*)
+  * Aug 16-20
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Miguel (*OK*)
+  * Aug 23-27
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Åke (*OK*)
