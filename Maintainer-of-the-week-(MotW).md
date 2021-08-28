@@ -7,7 +7,7 @@
 * Sep'21
   * Aug 30-Sep 3
     * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Sep 6-10
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Simon (*proposal*)
@@ -15,11 +15,11 @@
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Åke (*proposal*)
   * Sep 20-24
-    * _easyconfigs_: Sebastian (*proposal*)
+    * _easyconfigs_: Sebastian (*OK*)
     * _everything else_: Mikael (*proposal*)
   * Sep 27-Oct 1
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
 
 
 
