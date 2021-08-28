@@ -10,7 +10,7 @@
     * _everything else_: Bart (*OK*)
   * Sep 6-10
     * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Simon (*proposal*)
+    * _everything else_: Simon (*OK*)
   * Sep 13-17
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Åke (*proposal*)
