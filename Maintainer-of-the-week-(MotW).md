@@ -12,11 +12,11 @@
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Simon (*OK*)
   * Sep 13-17
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
   * Sep 20-24
     * _easyconfigs_: Sebastian (*OK*)
-    * _everything else_: Mikael (*proposal*)
+    * _everything else_: Mikael (*OK*)
   * Sep 27-Oct 1
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*OK*)
