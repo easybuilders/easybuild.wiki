@@ -7,6 +7,12 @@ Notes on the **179th** EasyBuild conference call, Wednesday Aug 18th 2021 (15:00
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Jörg
+* Alexander
+* Adam
+* Simon
+* Sam
+* Terje
 
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
