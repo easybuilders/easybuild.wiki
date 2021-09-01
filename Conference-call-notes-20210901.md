@@ -34,6 +34,10 @@ Alphabetical list of attendees (XXX):
   * last release: EasyBuild v4.4.1 (July 6th)
   * ETA next release: ASAP
   * over 400 merged easyconfig PRs since last release...
+  * TODO
+    * clean up 4.4.2 milestones, move stuff to "release after 4.4.2" milestone
+    * merge last couple of (bug fix) PRs
+    * regression test 
 * recent changes
     * **framework**
       * *bug fixes*
@@ -64,12 +68,12 @@ Alphabetical list of attendees (XXX):
         * enable make check and sanity check exec for OpenMPI ([PR #2444](https://github.com/easybuilders/easybuild-easyblocks/pull/2444))
         * simplify Boost easyblock ([PR #2513](https://github.com/easybuilders/easybuild-easyblocks/pull/2513))
     * **easyconfigs**
-      * **> 130 easyconfig PRs merged since last conf call!**
+      * **more than 130 easyconfig PRs merged since last conf call!**
       * *bug fixes*
         * add patch to fix building Qt5 v5.10.1 against newer glibc ([PR #13730](https://github.com/easybuilders/easybuild-easyconfigs/pull/13730))
         * fix PCRE dependency for GDAL 3.2.1 and 3.3.0, don't use PCRE2 ([PR #13861](https://github.com/easybuilders/easybuild-easyconfigs/pull/13861))
         * fix sanity check error for OpenCV v4.5.1 by adding (and using) freetype and HarfBuzz dependencies ([PR #12517](https://github.com/easybuilders/easybuild-easyconfigs/pull/12517))
-        * various PRs to add missing `pkg-config` build dependency
+        * various PRs to add missing `pkg-config` build dependency (cfr. [PR #13538](https://github.com/easybuilders/easybuild-easyconfigs/pull/13538) for `Rust`)
       * *enhancements*
         * *(nothing major)*
       * *new software*
@@ -81,7 +85,7 @@ Alphabetical list of attendees (XXX):
         * GIMP ([PR #13216](https://github.com/easybuilders/easybuild-easyconfigs/pull/13216))
         * CRISPR-DAV ([PR #13139](https://github.com/easybuilders/easybuild-easyconfigs/pull/13139))
       * *noteworthy software updates*
-        * > 75 PRs with software updates...
+        * more than 75 PRs with software updates...
         * lots of easyconfigs with updated software versions using `GCCcore/11.2.0` toolchain (prep for `2021b` generation of easyconfigs)
         * OpenFOAM v2106 ([PR #13266](https://github.com/easybuilders/easybuild-easyconfigs/pull/13266)) + OpenFOAM 9 ([PR #13767](https://github.com/easybuilders/easybuild-easyconfigs/pull/13767)) with `foss/2021a`
         * GROMACS 2021.03 with `foss/2021a` (FlexiBLAS) ([PR #13772](https://github.com/easybuilders/easybuild-easyconfigs/pull/13772))
@@ -104,29 +108,29 @@ Alphabetical list of attendees (XXX):
       * *changes*
         * fully drop support code for Python < 2.7 ([PR #3788](https://github.com/easybuilders/easybuild-framework/pull/3788))
         * test suite improvements ([PR #3790](https://github.com/easybuilders/easybuild-framework/pull/3790))
+        * use OpenBLAS directly on POWER for foss toolchain ([PR #3809](https://github.com/easybuilders/easybuild-framework/pull/3809))
+           * see also [easyconfigs PR #13836](https://github.com/easybuilders/easybuild-easyconfigs/pull/13836)
     * **easyblocks**
       * *reported bugs / bug fixes*
-        * explicitly use only OpenBLAS for PyTorch if MKL is not used ([PR #2448](https://github.com/easybuilders/easybuild-easyblocks/pull/2448))
-        * clean up installation of Tkinter ([PR #2509](https://github.com/easybuilders/easybuild-easyblocks/pull/2509))
-        * reset `runtest` in `CMakePythonPackage` [PR #2536](https://github.com/easybuilders/easybuild-easyblocks/pull/2536)
+        * *(nothing major?)*
       * *enhancements*
-        * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318))
+        * *(nothing major?)*
         * add support for installing R extensions in parallel (WIP) ([PR #2408](https://github.com/easybuilders/easybuild-easyblocks/pull/2408))
       * *changes*
-        * ...
+        * *(nothing major?)*
       * *new software*
-        * custom easyblocks for:
-           * Darshan ([PR #2548](https://github.com/easybuilders/easybuild-easyblocks/pull/2548))
+        * *(nothing major?)*
     * **easyconfigs**
-      * *bug fixes*
-        * pkg-config build dependency for Rust ([PR #13538](https://github.com/easybuilders/easybuild-easyconfigs/pull/13538))
-          * blocked by missing `*.pc` file for OpenSSL wrapper ([easyblocks issue #2525](https://github.com/easybuilders/easybuild-easyblocks/issues/2525))
+      * *bug reports & fixes*
+        * cuDNN version mismatch for TensorFlow 2.5.0 ([issue #13796](https://github.com/easybuilders/easybuild-easyconfigs/issues/13796))
+        * only set maxparallel for jax extension itself ([PR #13851](https://github.com/easybuilders/easybuild-easyconfigs/pull/13851))
+          * requires https://github.com/easybuilders/easybuild-framework/pull/3811 (WIP)
+        * update to libjxl 0.5 + disable building of man pages ([PR #13829](https://github.com/easybuilders/easybuild-easyconfigs/pull/13829))
+        * patch reframe script to ensure Python packages are picked up from ReFrame installation directory in recent ReFrame easyconfigs ([PR #13844](https://github.com/easybuilders/easybuild-easyconfigs/pull/13844))
       * *enhancements*
-        * ...
+        * *(nothing major?)*
       * *new software*
-        * GIMP ([PR #13216](https://github.com/easybuilders/easybuild-easyconfigs/pull/13216))
-        * pangolin (PRs [#13119](https://github.com/easybuilders/easybuild-easyconfigs/pull/13119), [#13681](https://github.com/easybuilders/easybuild-easyconfigs/pull/13681), [#13733](https://github.com/easybuilders/easybuild-easyconfigs/pull/13733))
-        * UShER (PRs [#13694](https://github.com/easybuilders/easybuild-easyconfigs/pull/13694), [#13708](https://github.com/easybuilders/easybuild-easyconfigs/pull/13708))
+        * *(nothing major?)*
       * *software updates*
         * SciPy-bundle with `intel/2021a` ([PR #12964](https://github.com/easybuilders/easybuild-easyconfigs/pull/12964))
           * need to look into handful of failing tests...
@@ -137,7 +141,8 @@ Alphabetical list of attendees (XXX):
 
 * for now: `foss/2021.07` and `intel/2021.07` (candidates for `2021b` after testing confirms they work well)
 * base: `GCCcore/11.2.0`
-  * unofficially, latest Intel versions should be compatible with GCC 11.2 ...
+  * ~unofficially, latest Intel versions should be compatible with GCC 11.2 ...~
+  * Sebastian got word that "Intel compiler 2021.3.0 is ***not*** compatible with GCC 11.2.0"
 * merged easyconfigs PRs with `GCCcore/11.2.0`:
   * OpenMPI v4.1.1: [#13668](https://github.com/easybuilders/easybuild-easyconfigs/pull/13668)
   * `foss/2021.07` ([PR #13788](https://github.com/easybuilders/easybuild-easyconfigs/pull/13788))
