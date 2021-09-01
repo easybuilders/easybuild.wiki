@@ -102,6 +102,7 @@ Alphabetical list of attendees (7):
         * test suite improvements ([PR #3790](https://github.com/easybuilders/easybuild-framework/pull/3790))
         * use OpenBLAS directly on POWER for foss toolchain ([PR #3809](https://github.com/easybuilders/easybuild-framework/pull/3809))
            * see also [easyconfigs PR #13836](https://github.com/easybuilders/easybuild-easyconfigs/pull/13836)
+           * required because of segfault in FlexiBLAS on POWER, due to bug in GCC; see [issue #12968](https://github.com/easybuilders/easybuild-easyconfigs/issues/12968)
     * **easyblocks**
       * *reported bugs / bug fixes*
         * *(nothing major?)*
