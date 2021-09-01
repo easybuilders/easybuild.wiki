@@ -40,21 +40,29 @@ Alphabetical list of attendees (XXX):
         * make logdir writable also when `--stop`/`--fetch` is given ([PR #3771](https://github.com/easybuilders/easybuild-framework/pull/3771))
         * check for recursive symlinks by default before copying a folder  ([PR #3784](https://github.com/easybuilders/easybuild-framework/pull/3784))
       * *enhancements*
-        * ...
+        * speed up `set_parallel` method in EasyBlock class ([PR #3812](https://github.com/easybuilders/easybuild-framework/pull/3812))
+        * add `get_cuda_cc_template_value` method to EasyConfig class ([PR #3807](https://github.com/easybuilders/easybuild-framework/pull/3807))
       * *changes*
+        * add per-extension timing in output produced by `eb` command ([PR #3734](https://github.com/easybuilders/easybuild-framework/pull/3734))
         * speed up tests by caching checked paths in `set_tmpdir` + less test cases for `test_compiler_dependent_optarch` ([PR #3802](https://github.com/easybuilders/easybuild-framework/pull/3802))
     * **easyblocks**
       * *bug fixes*
+        * copy the list to avoid changing the original lists in `DEFAULT_TARGETS_MAP` for Clang and LLVM ([PR #2556](https://github.com/easybuilders/easybuild-easyblocks/pull/2556))
         * fix motorBike test in sanity check for OpenFOAM 9 ([PR #254](https://github.com/easybuilders/easybuild-easyblocks/pull/2544))
-        * OpenSSL-1.1.eb does not install corresponding pkg-config file ([PR #2525](https://github.com/easybuilders/easybuild-easyblocks/issues/2525))
+        * generate and install pkg-config files for OpenSSL wrapper ([PR #2549](https://github.com/easybuilders/easybuild-easyblocks/pull/2549))
+        * keep symlinks in cuDNN installations ([PR #2550](https://github.com/easybuilders/easybuild-easyblocks/pull/2550))
+        * use `${BLAS,LAPACK}_SHARED_LIBS` in GROMACS easyblock for FlexiBLAS-based toolchains ([PR #2552](https://github.com/easybuilders/easybuild-easyblocks/pull/2552))
       * *enhancements*
-        * ...
+        * update ABAQUS easyblock to support installation of v2020 ([PR #2034](https://github.com/easybuilders/easybuild-easyblocks/pull/2034))
+        * don't run "setup.py config" for numpy >= 1.21, since it's no longer supported ([PR #2554](https://github.com/easybuilders/easybuild-easyblocks/pull/2554))
+        * update WIEN2k easyblock to handle new intel versions, WIEN2k v21, Perl dependency and tuning of dimension parameters ([PR #2558](https://github.com/easybuilders/easybuild-easyblocks/pull/2558))
       * new easyblocks
          * RepeatModeler ([PR #2470](https://github.com/easybuilders/easybuild-easyblocks/pull/2470))
          * CRISPR-DAV ([PR #2487](https://github.com/easybuilders/easybuild-easyblocks/pull/2487))
          * jaxlib ([PR #2545](https://github.com/easybuilders/easybuild-easyblocks/pull/2545))
       * *changes*
         * enable make check and sanity check exec for OpenMPI ([PR #2444](https://github.com/easybuilders/easybuild-easyblocks/pull/2444))
+        * simplify Boost easyblock ([PR #2513](https://github.com/easybuilders/easybuild-easyblocks/pull/2513))
     * **easyconfigs**
       * **> 130 easyconfig PRs merged since last conf call!**
       * *bug fixes*
@@ -80,8 +88,9 @@ Alphabetical list of attendees (XXX):
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
-        * add optimal optimization flags for Intel compilers on AMD CPUs ([PR #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
+        * add optimal optimization flags for Intel compilers on AMD CPUs ([issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
           * `-xHost` results in only using SSE2 on AMD systems...
+        * allow optarch values to be partial maps including vector extensions ([PR #3797](https://github.com/easybuilders/easybuild-framework/pull/3797)
         * make sure git clone with a tag argument actually downloads a tag ([PR #3795](https://github.com/easybuilders/easybuild-framework/pull/3795))
         * correctly resolve templates for patches in extensions when uploading to GitHub ([PR #3805](https://github.com/easybuilders/easybuild-framework/pull/3805))
       * *enhancements*
@@ -92,7 +101,6 @@ Alphabetical list of attendees (XXX):
         * finding modules with multiple modulepaths and HMNS ([issue #3703](https://github.com/easybuilders/easybuild-framework/issues/3703))
         * add `easybuild.tools.LooseVersion` ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
           * required because `distutils` which provides `LooseVersion` will be removed in Python 3.10+ ...
-        * allow optarch values to be partial maps including vector extensions ([PR #3797](https://github.com/easybuilders/easybuild-framework/pull/3797))
       * *changes*
         * fully drop support code for Python < 2.7 ([PR #3788](https://github.com/easybuilders/easybuild-framework/pull/3788))
         * test suite improvements ([PR #3790](https://github.com/easybuilders/easybuild-framework/pull/3790))
@@ -105,7 +113,7 @@ Alphabetical list of attendees (XXX):
         * enhance test and install step of `CMakePythonPackage` easyblock ([PR #2318](https://github.com/easybuilders/easybuild-easyblocks/pull/2318))
         * add support for installing R extensions in parallel (WIP) ([PR #2408](https://github.com/easybuilders/easybuild-easyblocks/pull/2408))
       * *changes*
-        * *(nothing major)*
+        * ...
       * *new software*
         * custom easyblocks for:
            * Darshan ([PR #2548](https://github.com/easybuilders/easybuild-easyblocks/pull/2548))
