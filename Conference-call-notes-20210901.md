@@ -1,32 +1,18 @@
 (back to [[Conference calls]])
 
-Notes on the **179th** EasyBuild conference call, Wednesday Aug 18th 2021 (15:00 UTC)
+Notes on the **180th** EasyBuild conference call, Wednesday Aug Sept 1st 2021 (15:00 UTC)
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (7):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Jörg
-* Alexander
-* Adam
-* Simon
-* Sam
-* Terje
-
-
-* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* John Dey (Fred Hutch, Seattle, US)
-* Alex Domingo (VUB, Belgium)
-* Fotis Georgatos (SDSC, Switzerland)
-* Jose Sergio Hleap (SHARCNET, Canada)
-* Victor Holanda Rusu (CSCS, Switzerland)
+* Alexander Grund (TU Dresden, Germany
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Åke Sandgren (Umeå University, Sweden)
+* Terje Kvernes (University of Oslo, Norway)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Davide Vanzo (Microsoft Azure)
 
 
 #### Agenda
@@ -161,4 +147,8 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Sam: include common build dependencies like `pkg-config` with toolchain?
+  * see long-standing open issue?
+  * better/easier approach is probably to test in environment without `pkg-config` in OS (through containers)
+* Jörg: offering help with use of containers
+  * see https://github.com/sassy-crick/Singularity-Easybuild
