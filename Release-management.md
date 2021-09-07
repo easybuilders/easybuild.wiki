@@ -107,13 +107,11 @@
   * merge PR to main 
   * create release tags & push to GitHub
 
-* re-test bootstrap script
+* test ```pip install easybuild```
   ```
   export PREFIX=/tmp/$USER/eb410
   mkdir -p $PREFIX
-  cd $PREFIX
-  curl -O https://raw.githubusercontent.com/hpcugent/easybuild-framework/develop/easybuild/scripts/bootstrap_eb.py
-  MODULEPATH= PYTHONPATH= python bootstrap_eb.py $PREFIX
+  pip install --prefix $PREFIX easybuild
   ```
 
 * if everything checks out: announce release
