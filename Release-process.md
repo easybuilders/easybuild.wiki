@@ -108,6 +108,10 @@ Finally, announce the newly released version through the various channels, i.e.:
 
 See [[Release schedule]] .
 
+### Step 7: Upload EasyBuild source tarballs to sources mirror
+
+https://sources.easybuild.io/e/EasyBuild (fosshost)
+
 ### Step 7: Update EasyBuild spec in OpenHPC repo
 
 See `components/dev-tools/easybuild/SPECS/easybuild.spec` @ https://github.com/openhpc/ohpc
