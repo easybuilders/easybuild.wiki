@@ -57,7 +57,7 @@ Alphabetical list of attendees (XXX):
       * *changes*
         * *(none)*
     * **easyconfigs**
-      * *over 100 easyconfig PRs merged since last conf call!**
+      * **over 100 easyconfig PRs merged since last conf call!**
       * *bug fixes*
         * fix ITK easyconfigs ([PR #13619](https://github.com/easybuilders/easybuild-easyconfigs/pull/13619))
         * fix LAMMPS 3Mar2020 easyconfigs using `intel` toolchain on AMD CPUs by patching out hardcoded `-xHost` ([PR #11577](https://github.com/easybuilders/easybuild-easyconfigs/pull/11577))
@@ -85,11 +85,11 @@ Alphabetical list of attendees (XXX):
         * TensorFlow 2.6.0 with `foss/2021a`, CPU-only ([PR #13883](https://github.com/easybuilders/easybuild-easyconfigs/pull/13883)) + GPU ([#13877](https://github.com/easybuilders/easybuild-easyconfigs/pull/13877))
       * changes
         * update to libjxl 0.5 + disable building of man pages ([PR #13829](https://github.com/easybuilders/easybuild-easyconfigs/pull/13829))
-* to merge/fix/tackle soon
         * rename `CUDAcore` to `CUDA` for v11.3.1 and v11.4.1 after merging `foss`/`fosscuda`, to ensure that `get_software_root('CUDA')` used in easyblocks works ([PR #13874](https://github.com/easybuilders/easybuild-easyconfigs/pull/13874))
         * update CMake build dependency for Eigen 3.3.4 + 3.3.5 using system toolchain ([PR #13889](https://github.com/easybuilders/easybuild-easyconfigs/pull/13889))
         * use GTK2 and GTK3 as dependencies rather than GTK+ for easyconfigs using `GCC/10.3.0` toolchain ([PR #13900](https://github.com/easybuilders/easybuild-easyconfigs/pull/13900))
         * remove superflous `-DCMAKE_BUILD_TYPE=Release` configuration option in various easyconfigs (PR [#13615](https://github.com/easybuilders/easybuild-easyconfigs/pull/13615), [#13614](https://github.com/easybuilders/easybuild-easyconfigs/pull/13614), [PR #13621](https://github.com/easybuilders/easybuild-easyconfigs/pull/13621))
+* to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
         * add optimal optimization flags for Intel compilers on AMD CPUs ([issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
@@ -122,12 +122,13 @@ Alphabetical list of attendees (XXX):
         * *(nothing major?)*
     * **easyconfigs**
       * *bug reports & fixes*
+        * remove superflous `-DCMAKE_BUILD_TYPE` ([PR #13384](https://github.com/easybuilders/easybuild-easyconfigs/pull/13384))
         * Add OpenSSL dependency to Kent_tools 418 easyconfig to fix a link error ([PR #13989](https://github.com/easybuilders/easybuild-easyconfigs/pull/13989))
       * *enhancements*
         * *(nothing major?)*
       * *new software*
-        * *(nothing major?)*
-      * *software updates*
+        * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
+      * *noteworthy software updates*
         * SciPy-bundle with `intel/2021a` ([PR #12964](https://github.com/easybuilders/easybuild-easyconfigs/pull/12964))
           * need to look into handful of failing tests...
 
@@ -136,7 +137,9 @@ Alphabetical list of attendees (XXX):
 #### 2021b (WIP!)
 
 * for now: `foss/2021.07` and `intel/2021.07` (candidates for `2021b` after testing confirms they work well)
-* updates?
+  * `foss/2021.07`: included with EasyBuild v4.4.2 release
+  * `intel/2021.07`: WIP at [PR #13639](https://github.com/easybuilders/easybuild-easyconfigs/pull/13639)
+* support for GCC 11.2 is expected in upcoming `intel-compilers` 2021.4 release...
 
 ### TensorFlow performance
 
