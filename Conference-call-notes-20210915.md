@@ -1,20 +1,23 @@
 (back to [[Conference calls]])
 
-Notes on the **181st** EasyBuild conference call, Wednesday Aug Sept 15th 2021 (15:00 UTC)
+Notes on the **181st** EasyBuild conference call, Wednesday Sept 15th 2021 (15:00 UTC)
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (12):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Simon Branford (Univ. of Birmingham, UK)
+* Fotis Georgatos (SDSC, Switzerland)
+* Jasper Grimm (University of York, UK)
 * Alexander Grund (TU Dresden, Germany
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Terje Kvernes (University of Oslo, Norway)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Daniel Lopez (CESGA, Spain)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Compute Canada)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-
+* Åke Sandgren (Umeå University, Sweden)
+* Davide Vanzo (Microsoft Azure)
 
 #### Agenda
 
@@ -148,7 +151,33 @@ Alphabetical list of attendees (XXX):
   * boils down to difference in threading mode: OpenMP vs Eigen
   * workaround to remedy the issue: `export OMP_NUM_THREADS=1` to avoid massive oversubscription of cores due to too many threads
   * too big a hammer to let TensorFlow modules set `$OMP_NUM_THREADS` to `1`...
+  * something to raise to Tensorflow SIG Build mailing list/meeting?
 
 ### Q&A
 
-* ...
+* Fotis: text user interface for EasyBuild?
+  * s-lang (see Midnight Commander) or dialog
+  * also see (new) Textual Python library
+  * any interest in this?
+* Jörg: working on `medaka` (which requires TensorFlow v2.2.3) (see [PR #...]())
+  * dependency for arctic, longread_umi, etc.
+* Bart: add support to FlexiBLAS easyblock to also support switching to MKL as backend
+  * why was BLIS not added as a dependency for FlexiBLAS?
+    * broken tests (see opened issue), and you can let FlexiBLAS use BLIS as a backend anyway by letting it pick up `libblas.so`
+* Mikael: NVHPC toolchain as proper toolchain?
+  * should indicate CUDA version as a `versionsuffix`?
+    * or not, and silently use a particular CUDA we control
+  * `toolchain =` doesn't allow specifying a versionsuffix for the toolchain yet
+  * Åke: NVHPC can also be installed without a CUDA component
+    * and then CUDA can be used as a proper dependency
+* Mikael: building less documentation to avoid having to add (build) dependencies to Perl
+  * we also break `man` in some OSs because of a huge `$MANPATH` (there's a hard limit of like 500 chars?)
+    * limitation of 128 *entries* in `$MANPATH`
+  * is adding documentation to our installations really useful?
+  * Kurt: not installing man pages could mean that users see outdated man page if tool is also installed in the OS (e.g. `man python`)
+  * Åke: stop adding man pages for stuff built with `system` toolchain?
+  * do we need to add an EasyBuild configuration option to control installing man pages?
+  * a setup where there's no `perl` in the OS is pretty weird
+  * disabling building docs saves quite a bit of build time when building from scratch (no `Perl` build dep requires for `flex`, etc.)
+  * EasyBuild could park build dependencies in a separate install directory, so they can be removed easily if desired
+    * just need to make sure that stuff that's *also* a runtime dependency is installed in the right place (e.g. `binutils`)
