@@ -62,9 +62,12 @@ Alphabetical list of attendees (XXX):
         * fix ITK easyconfigs ([PR #13619](https://github.com/easybuilders/easybuild-easyconfigs/pull/13619))
         * fix LAMMPS 3Mar2020 easyconfigs using `intel` toolchain on AMD CPUs by patching out hardcoded `-xHost` ([PR #11577](https://github.com/easybuilders/easybuild-easyconfigs/pull/11577))
         * update to more recent Meson build dependency for `GCCcore/8.3.0` easyconfigs to fix failing RPATH sanity check ([PR #13910](https://github.com/easybuilders/easybuild-easyconfigs/pull/13910))
-        * add patch for OpenBLAS 0.3.15 (for `foss/2020b`) to fix failing numpy tests on aarch64 ([PR #13923](https://github.com/easybuilders/easybuild-easyconfigs/pull/13923))
+        * add patch for OpenBLAS 0.3.15 (for `foss/2020b`) to fix failing numpy tests on aarch64 ([PR #13923]((https://github.com/easybuilders/easybuild-easyconfigs/pull/13923))
+        * add UnZip build dependency to recent TensorFlow easyconfigs ([PR #13958](https://github.com/easybuilders/easybuild-easyconfigs/pull/13958), [PR #13959](https://github.com/easybuilders/easybuild-easyconfigs/pull/13959), [PR #13960](https://github.com/easybuilders/easybuild-easyconfigs/pull/13960))
+        * add additional valid checksum for lhs 1.1.1 extension in recent R 4.0.x and 4.1.0 easyconfigs ([PR #13969](https://github.com/easybuilders/easybuild-easyconfigs/pull/13969))
+        * add missing Brotli dependency to freetype 2.10.x ([PR #13915](https://github.com/easybuilders/easybuild-easyconfigs/pull/13915))
       * *enhancements*
-        * ...
+        * *(nothing major)*
       * *new software*
         * `DFT-D4` ([PR #12803](https://github.com/easybuilders/easybuild-easyconfigs/pull/12803))
         * `AutoGeneS` ([PR #13903](https://github.com/easybuilders/easybuild-easyconfigs/pull/13903))
@@ -86,7 +89,7 @@ Alphabetical list of attendees (XXX):
         * rename `CUDAcore` to `CUDA` for v11.3.1 and v11.4.1 after merging `foss`/`fosscuda`, to ensure that `get_software_root('CUDA')` used in easyblocks works ([PR #13874](https://github.com/easybuilders/easybuild-easyconfigs/pull/13874))
         * update CMake build dependency for Eigen 3.3.4 + 3.3.5 using system toolchain ([PR #13889](https://github.com/easybuilders/easybuild-easyconfigs/pull/13889))
         * use GTK2 and GTK3 as dependencies rather than GTK+ for easyconfigs using `GCC/10.3.0` toolchain ([PR #13900](https://github.com/easybuilders/easybuild-easyconfigs/pull/13900))
-        * remove superflous `-DCMAKE_BUILD_TYPE=Release` configuration option in various easyconfigs (PR [#13615](https://github.com/easybuilders/easybuild-easyconfigs/pull/13615))
+        * remove superflous `-DCMAKE_BUILD_TYPE=Release` configuration option in various easyconfigs (PR [#13615](https://github.com/easybuilders/easybuild-easyconfigs/pull/13615), [#13614](https://github.com/easybuilders/easybuild-easyconfigs/pull/13614), [PR #13621](https://github.com/easybuilders/easybuild-easyconfigs/pull/13621))
     * **framework**
       * *reported bugs / bug fixes*
         * add optimal optimization flags for Intel compilers on AMD CPUs ([issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
@@ -119,7 +122,7 @@ Alphabetical list of attendees (XXX):
         * *(nothing major?)*
     * **easyconfigs**
       * *bug reports & fixes*
-        * ...
+        * Add OpenSSL dependency to Kent_tools 418 easyconfig to fix a link error ([PR #13989](https://github.com/easybuilders/easybuild-easyconfigs/pull/13989))
       * *enhancements*
         * *(nothing major?)*
       * *new software*
