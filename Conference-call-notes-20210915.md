@@ -43,6 +43,7 @@ Alphabetical list of attendees (12):
         * Use Rich (if available) to show progress bar when installing easyconfigs ([PR #3823](https://github.com/easybuilders/easybuild-framework/pull/3823) + [PR #3826](https://github.com/easybuilders/easybuild-framework/pull/3826))
           * can be disabled via `--disable-show-progress-bar` or `--output-style=basic`
         * add `--output-style` configuration option, which can be used to disable use of Rich or type of any colored output ([PR #3833](https://github.com/easybuilders/easybuild-framework/pull/3833))
+        * add support for checking required/optional EasyBuild dependencies via '`eb --check-eb-deps`' ([PR #3829](https://github.com/easybuilders/easybuild-framework/pull/3829))
       * *changes*
         * ...
     * **easyblocks**
