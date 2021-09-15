@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **180th** EasyBuild conference call, Wednesday Aug Sept 1st 2021 (15:00 UTC)
+Notes on the **180th** EasyBuild conference call, Wednesday Sept 1st 2021 (15:00 UTC)
 
 #### Attendees
 
