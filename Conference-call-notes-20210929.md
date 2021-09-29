@@ -123,8 +123,8 @@ Alphabetical list of attendees (8):
   * Arm/POWER are in some sense considered to be "secondary" platforms
   * good to get PRs that work on x86_64 merged, can be a starting point
   * Kurt: also applies to compilers to some extent (cfr. Clang support in Boost easyblock)
-* Alan/Bart: hiding away build dependencies for bootstrapping a toolchain from users
-  * install these in a separate install directory (only keep modules separate in `modules/bootstrap`?)
+* Alan/Bart: hide away from users build dependencies used for bootstrapping a toolchain
+  * install these in a separate install directory (only just keep modules separate in `modules/bootstrap`?)
   * also relevant for Perl minimal installation
   * extra option in easyconfig for this (`bootstrap_only = True`)?
-  * mark stuff to be only used for bootstrap + only ever be used as build dependency
+  * mark stuff to be only used for bootstrap, which should imply they can only ever be used as build dependency (or as a full dep of another bootstrap easyconfig)
