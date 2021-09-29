@@ -8,6 +8,10 @@ Alphabetical list of attendees (XXX):
 
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Simon
+* Jörg
+* Kurt
+* Alan
 
 * Fotis Georgatos (SDSC, Switzerland)
 * Jasper Grimm (University of York, UK)
@@ -122,4 +126,5 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Jörg: what can we, should we do when software which is needed does not compile on PPC and/or ARM
+  * see https://github.com/easybuilders/easybuild-easyconfigs/pull/13852
