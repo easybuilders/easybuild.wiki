@@ -4,25 +4,16 @@ Notes on the **182nd** EasyBuild conference call, Wednesday Sept 29th 2021 (08:0
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (8):
 
-
+* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Simon
-* Jörg
-* Kurt
-* Alan
-
-* Fotis Georgatos (SDSC, Switzerland)
-* Jasper Grimm (University of York, UK)
-* Alexander Grund (TU Dresden, Germany
-
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Daniel Lopez (CESGA, Spain)
-* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Åke Sandgren (Umeå University, Sweden)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Miguel Dias Costa (Univ. of Singapore)
 
 #### Agenda
 
@@ -78,6 +69,8 @@ Alphabetical list of attendees (XXX):
     * **framework**
       * *reported bugs / bug fixes*
         * In several of the compiler toolchains, some of the `toolchainopts` seem to have no effect ([issue #3838](https://github.com/easybuilders/easybuild-framework/issues/3838))
+          * should add a check to framework test suite to avoid that this can happen
+          * examples: `lto`/`loop` for GCC toolchain
         * Sources for extensions are still downloaded with `--module-only` ([issue #3849](https://github.com/easybuilders/easybuild-framework/issues/3849))
       * *enhancements*
         * also dump environment to reprod directory ([PR #3851](https://github.com/easybuilders/easybuild-framework/pull/3851))
@@ -105,7 +98,6 @@ Alphabetical list of attendees (XXX):
     * **easyconfigs**
       * *bug reports & fixes*
         * remove superflous `-DCMAKE_BUILD_TYPE` ([PR #13384](https://github.com/easybuilders/easybuild-easyconfigs/pull/13384))
-        * Add OpenSSL dependency to Kent_tools 418 easyconfig to fix a link error ([PR #13989](https://github.com/easybuilders/easybuild-easyconfigs/pull/13989))
       * *enhancements*
         * Add CI check for `CMAKE_BUILD_TYPE` ([PR #14008](https://github.com/easybuilders/easybuild-easyconfigs/pull/14008))
       * *new software*
@@ -128,3 +120,11 @@ Alphabetical list of attendees (XXX):
 
 * Jörg: what can we, should we do when software which is needed does not compile on PPC and/or ARM
   * see https://github.com/easybuilders/easybuild-easyconfigs/pull/13852
+  * Arm/POWER are in some sense considered to be "secondary" platforms
+  * good to get PRs that work on x86_64 merged, can be a starting point
+  * Kurt: also applies to compilers to some extent (cfr. Clang support in Boost easyblock)
+* Alan/Bart: hiding away build dependencies for bootstrapping a toolchain from users
+  * install these in a separate install directory (only keep modules separate in `modules/bootstrap`?)
+  * also relevant for Perl minimal installation
+  * extra option in easyconfig for this (`bootstrap_only = True`)?
+  * mark stuff to be only used for bootstrap + only ever be used as build dependency
