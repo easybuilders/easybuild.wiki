@@ -45,9 +45,9 @@ Alphabetical list of attendees (XXX):
         * change `copy_file` function to raise an error when trying to copy non-existing file ([PR #3836](https://github.com/easybuilders/easybuild-framework/pull/3836))
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * *(none)*
       * *enhancements*
-        * ...
+        * add support for specifying subdirectory for target installation directory in `CMakeMake` ([PR #2579](https://github.com/easybuilders/easybuild-easyblocks/pull/2579))
       * new easyblocks
          * *(none)*
       * *changes*
@@ -55,20 +55,28 @@ Alphabetical list of attendees (XXX):
     * **easyconfigs**
       * ~75 easyconfig PRs merged since last conf call
       * *bug fixes*
-        * ...
+        * correctly specify install prefix for CUDA in OSU-Micro-Benchmarks after renaming CUDAcore to CUDA for 2021a ([PR #14063](https://github.com/easybuilders/easybuild-easyconfigs/pull/14063))
+        * add patch to fix failing file system cache test for jax 0.2.19 on recent Linux kernels ([PR #14067](https://github.com/easybuilders/easybuild-easyconfigs/pull/14067), [PR #14070](https://github.com/easybuilders/easybuild-easyconfigs/pull/14070))
+        * remove h5py 3.x dependency for Keras with 2020b toolchain, since TensorFlow provides (and requires) h5py 2.x ([PR #14052](https://github.com/easybuilders/easybuild-easyconfigs/pull/14052))
+        * add patch for BLIS 0.8.1 to fix dgemm FPE signalling on Broadwell ([PR #14018](https://github.com/easybuilders/easybuild-easyconfigs/pull/14018))
       * *enhancements*
-        * *(nothing major)*
+        * ...
       * *new software*
         * ...
       * *noteworthy software updates*
-        * ...
+        * CP2K 8.2 ([PR #13180](https://github.com/easybuilders/easybuild-easyconfigs/pull/13180))
+        * jax 0.2.20 with `foss/2021a` ([PR #14003](https://github.com/easybuilders/easybuild-easyconfigs/pull/14003))
+        * medaka 1.4.3 with `foss/2020b` ([PR #13853](https://github.com/easybuilders/easybuild-easyconfigs/pull/13853))
+        * QuantumESPRESSO 6.8 with `foss/2021` + `intel/2021a` ([PR #14033](https://github.com/easybuilders/easybuild-easyconfigs/pull/14033))
       * changes
         * ...
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
-        * ...
+        * In several of the compiler toolchains, some of the `toolchainopts` seem to have no effect ([issue #3838](https://github.com/easybuilders/easybuild-framework/issues/3838))
+        * Sources for extensions are still downloaded with `--module-only` ([issue #3849](https://github.com/easybuilders/easybuild-framework/issues/3849))
       * *enhancements*
+        * also dump environment to reprod directory ([PR #3851](https://github.com/easybuilders/easybuild-framework/pull/3851))
         * use separate different progress bars for different aspects of the installations being performed **(WIP)** ([PR #3844](https://github.com/easybuilders/easybuild-framework/pull/3844)) 
         * Add option to make `sanity_check_paths` arch dependent ([PR #3845](https://github.com/easybuilders/easybuild-framework/pull/3845))
         * add support for collecting GPU info (via nvidia-smi), and include it in --show-system-info and test report ([PR #3851](https://github.com/easybuilders/easybuild-framework/pull/3851))
@@ -76,16 +84,18 @@ Alphabetical list of attendees (XXX):
         * Deprecate use of ec['parallel'] and fix updating the template value ([PR #3842](https://github.com/easybuilders/easybuild-framework/pull/3842))
     * **easyblocks**
       * *reported bugs / bug fixes*
-        * Prevent OpenMPI from failing on machines with less than 8 cores ([PR #2570](https://github.com/easybuilders/easybuild-easyblocks/pull/2570))
-          * caused by sanity check that was added to OpenMPI easyblock recently (see [PR #2444](https://github.com/easybuilders/easybuild-easyblocks/pull/2444))
+        * Make sure EasyBuild easyblock respects requested version of Python ([PR #2581](https://github.com/easybuilders/easybuild-easyblocks/pull/2581))
+        * restore RPATH wrappers for OpenMPI sanity check (WIP) ([PR #2582](https://github.com/easybuilders/easybuild-easyblocks/pull/2582))
+        * fix installation of libcp2k for recent CP2K versions ([PR #2585](https://github.com/easybuilders/easybuild-easyblocks/pull/2585))
+        * update CP2K easyblock to use `-D__MKL` ([PR #2586](https://github.com/easybuilders/easybuild-easyblocks/pull/2586))
       * *enhancements*
-        * add support for installing R extensions in parallel (WIP) ([PR #2408](https://github.com/easybuilders/easybuild-easyblocks/pull/2408))
         * enhance GCC easyblock to add support for AMD GPU offloading ([PR #2578](https://github.com/easybuilders/easybuild-easyblocks/pull/2578))
-        * reduce the number of command line args for CMake configure ([PR #2514](https://github.com/easybuilders/easybuild-easyblocks/pull/2514))
         * enhance TensorFlow easyblock to take into account provided OpenSSL dependency ([PR #2575](https://github.com/easybuilders/easybuild-easyblocks/pull/2575))
-        * enable MKL-DNN/oneDNN usage for aarch64 CPUs in TensorFlow 2.5+ ([PR #2574](https://github.com/easybuilders/easybuild-easyblocks/pull/2574))
+        * enhance Rpm generic easyblock to support installing tarball of RPMs (by unpacking it first) + take into account `(pre)installopts` ([PR #2580](https://github.com/easybuilders/easybuild-easyblocks/pull/2580))
+        * enhance COMSOL easyblock to change permission on build directory during extract step (to allow using patches) ([PR #2584](https://github.com/easybuilders/easybuild-easyblocks/pull/2584))
       * *changes*
-        * *(nothing major?)*
+        * don't use `--config=mkl` for TensorFlow 2.4+ ([PR #2583](https://github.com/easybuilders/easybuild-easyblocks/pull/2583))
+          * cfr. reported performance problems for CPU-only TensorFlow installations ([issue #2577](https://github.com/easybuilders/easybuild-easyblocks/issues/2577)), which can worked around via `export OMP_NUM_THREADS=1`
       * *new software*
         * *(nothing major?)*
     * **easyconfigs**
@@ -93,7 +103,7 @@ Alphabetical list of attendees (XXX):
         * remove superflous `-DCMAKE_BUILD_TYPE` ([PR #13384](https://github.com/easybuilders/easybuild-easyconfigs/pull/13384))
         * Add OpenSSL dependency to Kent_tools 418 easyconfig to fix a link error ([PR #13989](https://github.com/easybuilders/easybuild-easyconfigs/pull/13989))
       * *enhancements*
-        * *(nothing major?)*
+        * Add CI check for `CMAKE_BUILD_TYPE` ([PR #14008](https://github.com/easybuilders/easybuild-easyconfigs/pull/14008))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
       * *noteworthy software updates*
