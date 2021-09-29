@@ -36,7 +36,9 @@ Alphabetical list of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * ...
+        * disable progress bars when running the tests to avoid messing up test suite output ([PR #3835](https://github.com/easybuilders/easybuild-framework/pull/3835))
+        * fix broken test by taking into account changed error raised by Python 3.9.7 when copying directory via `shutil.copyfile` ([PR #3840](https://github.com/easybuilders/easybuild-framework/pull/3840))
+        * ensure newer location of CUDA stubs is taken into account by RPATH filter ([PR #3850](https://github.com/easybuilders/easybuild-framework/pull/3850))
       * *enhancements*
         * ...
       * *changes*
@@ -65,19 +67,13 @@ Alphabetical list of attendees (XXX):
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
-        * add optimal optimization flags for Intel compilers on AMD CPUs ([issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
-          * `-xHost` results in only using SSE2 on AMD systems...
-          * see also ([PR #3797](https://github.com/easybuilders/easybuild-framework/pull/3797)
+        * ...
       * *enhancements*
-        * avoid using a priority in `prepend_module_path` (Lmod) to avoid costly module calls ([PR #3636](https://github.com/easybuilders/easybuild-framework/pull/3636))
-        * add support for installing extensions in parallel **(WIP)** ([PR #3667](https://github.com/easybuilders/easybuild-framework/pull/3667))
-          * needs more test + a dedicated unit test
-          * should be marked experimental at first?
-        * finding modules with multiple modulepaths and HMNS ([issue #3703](https://github.com/easybuilders/easybuild-framework/issues/3703))
-        * filter out duplicate paths added to module files ([PR #3770](https://github.com/easybuilders/easybuild-framework/pull/3770))
+        * use separate different progress bars for different aspects of the installations being performed **(WIP)** ([PR #3844](https://github.com/easybuilders/easybuild-framework/pull/3844)) 
+        * Add option to make `sanity_check_paths` arch dependent ([PR #3845](https://github.com/easybuilders/easybuild-framework/pull/3845))
+        * add support for collecting GPU info (via nvidia-smi), and include it in --show-system-info and test report ([PR #3851](https://github.com/easybuilders/easybuild-framework/pull/3851))
       * *changes*
-        * fully drop support code for Python < 2.7 ([PR #3788](https://github.com/easybuilders/easybuild-framework/pull/3788))
-        * test suite improvements ([PR #3790](https://github.com/easybuilders/easybuild-framework/pull/3790))
+        * Deprecate use of ec['parallel'] and fix updating the template value ([PR #3842](https://github.com/easybuilders/easybuild-framework/pull/3842))
     * **easyblocks**
       * *reported bugs / bug fixes*
         * Prevent OpenMPI from failing on machines with less than 8 cores ([PR #2570](https://github.com/easybuilders/easybuild-easyblocks/pull/2570))
