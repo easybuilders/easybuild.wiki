@@ -26,6 +26,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * topics:
   * update on recent developments
   * *(TBD)*
+  * https://github.com/easybuilders/easybuild-easyconfigs/issues/14121
   * Q&A
 
 #### Future EasyBuild conference calls
