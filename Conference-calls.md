@@ -27,6 +27,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
   * update on recent developments
   * *(TBD)*
   * https://github.com/easybuilders/easybuild-easyconfigs/issues/14121
+  * https://github.com/open-mpi/ompi/issues/8823
   * Q&A
 
 #### Future EasyBuild conference calls
