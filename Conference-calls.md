@@ -22,25 +22,27 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Oct 13th 2021 (15:00 UTC, 17:00 CEST)
+* Wed Oct 27th 2021 (08:00 UTC, 10:00 CEST)
 * topics:
   * update on recent developments
-  * support for using Intel SVML in numpy ([issue #14121](https://github.com/easybuilders/easybuild-easyconfigs/issues/14121))
-  * broken PMIx detection in OpenMPI 4.x ([upstream issue #8823](https://github.com/open-mpi/ompi/issues/8823))
-  * `Perl-minimal` as wrapper around system Perl in the style of OpenSSL?
-    * I.e., there are a couple of early parts of the foss toolchain that has a builddep on Perl that we currently ignore and just assume that there is a system perl. GCCcore, help2man, groff, OpenBLAS, OpenMPI, FFTW, and OpenSSL.
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Oct 27th 2021 (08:00 UTC, 10:00 CEST)
+* Wed Nov 10th 2021 (16:00 UTC, 17:00 CET)
+* Wed Nov 24th 2021 (09:00 UTC, 10:00 CET)
+* Wed Dec 8th 2021 (16:00 UTC, 17:00 CET)
+* Wed Dec 22nd 2021 (09:00 UTC, 10:00 CET)
+* Wed Jan 5th 2022 (16:00 UTC, 17:00 CET)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20211013]]
  * [[Conference call notes 20210929]]
  * [[Conference call notes 20210915]]
  * [[Conference call notes 20210901]]
