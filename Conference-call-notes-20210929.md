@@ -73,7 +73,7 @@ Alphabetical list of attendees (8):
           * examples: `lto`/`loop` for GCC toolchain
         * Sources for extensions are still downloaded with `--module-only` ([issue #3849](https://github.com/easybuilders/easybuild-framework/issues/3849))
       * *enhancements*
-        * also dump environment to reprod directory ([PR #3851](https://github.com/easybuilders/easybuild-framework/pull/3851))
+        * also dump environment to reprod directory ([PR #3374](https://github.com/easybuilders/easybuild-framework/pull/3374))
         * use separate different progress bars for different aspects of the installations being performed **(WIP)** ([PR #3844](https://github.com/easybuilders/easybuild-framework/pull/3844)) 
         * Add option to make `sanity_check_paths` arch dependent ([PR #3845](https://github.com/easybuilders/easybuild-framework/pull/3845))
         * add support for collecting GPU info (via nvidia-smi), and include it in --show-system-info and test report ([PR #3851](https://github.com/easybuilders/easybuild-framework/pull/3851))
