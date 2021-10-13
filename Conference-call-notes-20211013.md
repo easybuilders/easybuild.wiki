@@ -98,8 +98,11 @@ Alphabetical list of attendees (10):
     * **easyconfigs**
       * *bug reports & fixes*
         * remove superfluous `-DCMAKE_BUILD_TYPE` ([PR #13384](https://github.com/easybuilders/easybuild-easyconfigs/pull/13384))
-        * TensorFlow `tf.matmul` ends up using CPU backend for 32bit floats [issue #14120](https://github.com/easybuilders/easybuild-easyconfigs/issues/14120)
-          * fine in TensorFlow 2.6.0...
+        * TensorFlow `tf.matmul` ends up using CPU backend for 32bit floats ([issue #14120](https://github.com/easybuilders/easybuild-easyconfigs/issues/14120))
+          * low/wrong performance for matrix multiplication with certain data types (32-bit float, probably also 16-bit)
+          * TensorFlow seems to favor MKL on CPU over GPU, unclear why...
+          * should we auto-disable use of `mkl-dnn` when building on GPU?
+          * working fine in TensorFlow 2.6.0 (check changelog?)
       * *enhancements*
         * Add CI check for `CMAKE_BUILD_TYPE` ([PR #14008](https://github.com/easybuilders/easybuild-easyconfigs/pull/14008))
       * changes
