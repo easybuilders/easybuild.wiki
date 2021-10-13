@@ -26,9 +26,9 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * topics:
   * update on recent developments
   * *(TBD)*
-  * https://github.com/easybuilders/easybuild-easyconfigs/issues/14121
-  * https://github.com/open-mpi/ompi/issues/8823
-  * Perl-minimal as wrapper around system perl in the style of OpenSSL?
+  * support for using Intel SVML in numpy ([issue #14121](https://github.com/easybuilders/easybuild-easyconfigs/issues/14121))
+  * broken PMIx detection in OpenMPI 4.x ([upstream issue #8823](https://github.com/open-mpi/ompi/issues/8823))
+  * `Perl-minimal` as wrapper around system Perl in the style of OpenSSL?
     * I.e., there are a couple of early parts of the foss toolchain that has a builddep on Perl that we currently ignore and just assume that there is a system perl. GCCcore, help2man, groff, OpenBLAS, OpenMPI, FFTW, and OpenSSL.
   * Q&A
 
