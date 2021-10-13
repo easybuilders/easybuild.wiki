@@ -28,6 +28,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
   * *(TBD)*
   * https://github.com/easybuilders/easybuild-easyconfigs/issues/14121
   * https://github.com/open-mpi/ompi/issues/8823
+  * Perl-minimal as wrapper around system perl in the style of OpenSSL?
+    * I.e., there are a couple of early parts of the foss toolchain that has a builddep on Perl that we currently ignore and just assume that there is a system perl. GCCcore, help2man, groff, OpenBLAS, OpenMPI, FFTW, and OpenSSL.
   * Q&A
 
 #### Future EasyBuild conference calls
