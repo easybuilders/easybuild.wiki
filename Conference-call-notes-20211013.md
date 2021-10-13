@@ -4,17 +4,18 @@ Notes on the **183th** EasyBuild conference call, Wednesday Oct 13th 2021 (15:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
+Alphabetical list of attendees (10):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* asper Grimm (University of York, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Miguel Dias Costa (Univ. of Singapore)
+* Robert Mijakovic (LuxProvide)
+* Mikael Öhman (Chalmers University of Technology, Sweden
+* Bart Oldeman (Compute Canada)
+* Åke Sandgren (Umeå University, Sweden) 
+* Alexandre Strube (Jülich Supercomputing Centre, Germany)
 
 #### Agenda
 
@@ -48,6 +49,11 @@ Alphabetical list of attendees (XXX):
         * enhance FlexiBLAS easyblock to support building with Intel MKL (imkl) as backend ([PR #2588](https://github.com/easybuilders/easybuild-easyblocks/pull/2588))
           * related easyconfigs PR: [#14082](https://github.com/easybuilders/easybuild-easyconfigs/pull/14082)
           * requires pulling `imkl` to compiler-only toolchain, to avoid having to use an MPI toolchain for FlexiBLAS...
+          * add separate easyconfig for MKL FFTW wrappers (`imkl-fftw`?)
+          * is it worth renaming `imkl` to `mkl` or `intel-mkl`?
+            * is possible, but rather painful
+          * `imkl` should only be added as a dependency for FlexiBLAS on `x86_64`
+            * can be done via `arch=` in dependency version
         * update MATLAB easyblock for 2021b (jre is no longer included) ([PR #2589](https://github.com/easybuilders/easybuild-easyblocks/pull/2589))
         * update OpenCV easyblock to detect GTK3 and GTK2 dependencies (next to GTK+) ([PR #2591](https://github.com/easybuilders/easybuild-easyblocks/pull/2591))
         * enhance COMSOL easyblock to change permission on build directory during extract step (to allow using patches) ([PR #2598](https://github.com/easybuilders/easybuild-easyblocks/pull/2598))
@@ -92,6 +98,8 @@ Alphabetical list of attendees (XXX):
     * **easyconfigs**
       * *bug reports & fixes*
         * remove superfluous `-DCMAKE_BUILD_TYPE` ([PR #13384](https://github.com/easybuilders/easybuild-easyconfigs/pull/13384))
+        * TensorFlow `tf.matmul` ends up using CPU backend for 32bit floats [issue #14120](https://github.com/easybuilders/easybuild-easyconfigs/issues/14120)
+          * fine in TensorFlow 2.6.0...
       * *enhancements*
         * Add CI check for `CMAKE_BUILD_TYPE` ([PR #14008](https://github.com/easybuilders/easybuild-easyconfigs/pull/14008))
       * changes
@@ -120,15 +128,31 @@ Alphabetical list of attendees (XXX):
 
 * see https://www.phoronix.com/scan.php?page=news_item&px=Intel-Numpy-AVX-512-Landed
 * [easyconfigs issue #14121](https://github.com/easybuilders/easybuild-easyconfigs/issues/14121)
+* nice performance boost for AVX-512 systems
+* will be included in next numpy release
+* seems to be opt-in?
+* some of these changes affect accuracy as well (but still good enough?)
+  * seems similar to precision when using Intel MKL
+* some tweaks needed for numpy
 
 ### Broken PMIx detection in OpenMPI 4.x
 
 * see https://github.com/open-mpi/ompi/issues/8823
+* easy to patch, cfr. https://github.com/artpol84/ompi/commit/47202ca8191ba857fb7707223118c5800310e1ed
+* for a wide range of OpenMPI versions (except v4.1.1)
 
 ### Perl-minimal as wrapper around system Perl in the style of OpenSSL?
 
-* ...
+* only relevant for stuff building with `system` toolchain
+* assume that necessary Perl modules are available
+* only symlink `bin/perl` to system Perl?
+* fall back to building Perl from source
+* should be hidden
+* Kurt: other option could be to add a module that should be installed if OS dependency is missing
+* we should hide more build dependencies like binutils with system, Python-bare, etc.
+  * only going forward, since there would be impact for existing stuff
 
 ### Q&A
 
-* ...
+* Anyone tried to build TensorFlow on top of ROCm with EasyBuild?
+  * Kurt: not yet in LUMI...
