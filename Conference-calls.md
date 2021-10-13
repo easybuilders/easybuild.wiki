@@ -25,7 +25,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed Oct 13th 2021 (15:00 UTC, 17:00 CEST)
 * topics:
   * update on recent developments
-  * *(TBD)*
   * support for using Intel SVML in numpy ([issue #14121](https://github.com/easybuilders/easybuild-easyconfigs/issues/14121))
   * broken PMIx detection in OpenMPI 4.x ([upstream issue #8823](https://github.com/open-mpi/ompi/issues/8823))
   * `Perl-minimal` as wrapper around system Perl in the style of OpenSSL?
