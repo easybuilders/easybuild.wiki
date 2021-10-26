@@ -8,7 +8,7 @@ Alphabetical list of attendees (10):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* asper Grimm (University of York, UK)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Robert Mijakovic (LuxProvide)
