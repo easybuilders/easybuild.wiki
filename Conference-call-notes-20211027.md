@@ -119,7 +119,7 @@ Alphabetical list of attendees (XXX):
             * skipping of installed extensions and sanity check for extensions is still done sequentially
         * detect download failure due to outdated certificate and print helpful warning? ([issue #3863](https://github.com/easybuilders/easybuild-framework/issues/3863))
       * *changes*
-        * ...
+        * print the hook messages only for debug-mode ([PR #3843](https://github.com/easybuilders/easybuild-framework/pull/3843))
     * **easyblocks**
       * *reported bugs / bug fixes*
         * ...
@@ -151,14 +151,8 @@ Alphabetical list of attendees (XXX):
 
 #### 2021b (WIP!)
 
-* for now: `foss/2021.07` and `intel/2021.09` (candidates for `2021b` after testing confirms they work well)
-  * `foss/2021.07`: included with EasyBuild v4.4.2 release
-  * `intel/2021.09`: WIP at [PR #14085](https://github.com/easybuilders/easybuild-easyconfigs/pull/14085)
-      * includes `intel-compilers` 2021.4 release, which support GCC 11.2
-      * includes `impi` 2021.4 **on top of UCX 1.11.2**
-* [PR #14090](https://github.com/easybuilders/easybuild-easyconfigs/pull/14090) (+ [PR #14091](https://github.com/easybuilders/easybuild-easyconfigs/pull/14091)) suggests bumping UCX to 1.11.2 (from 1.11.0) for the OpenMPI involved in `foss/2021.07`
-* failing tests for `SciPy-bundle` with `foss/2021.07` ([PR #13789](https://github.com/easybuilders/easybuild-easyconfigs/pull/13789))
-* **toolchain working group to follow up on this** (?)
+* ready to promote `foss/2021.07` to `foss/2021b` and `intel/2021.09` to `intel/2021b`?
+* first merge FFTW 3.3.10 + update in `foss/2021.07`
 
 
 ### Q&A
