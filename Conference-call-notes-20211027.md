@@ -180,4 +180,7 @@ Alphabetical list of attendees (10):
   * should we ask Michael Klemm is he's up for doing an EasyBuild Tech Talk on this?
     * ROCm software stack, HIP & related tools, different AMD compilers, ...
 * Jörg: is Intel oneAPI free for use in academia?
-  * as far as we know: no, this was changed compared to previous versions
+  * as far as we know: yes (no license is needed)
+  * you only need to pay to get support
+  * this was changed compared to previous versions
+  * cfr. https://www.intel.com/content/www/us/en/developer/articles/news/free-intel-software-developer-tools.html
