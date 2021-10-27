@@ -4,28 +4,18 @@ Notes on the **184th** EasyBuild conference call, Wednesday Oct 27th 2021 (15:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Kurt
-* Jörg
-* Jorge
-* Alex
-* Alan
-* Sebastian
-* Jurij Pecar
-* Simon
-
+Alphabetical list of attendees (10):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* Jasper Grimm (University of York, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jorge Guerra (Universidad Polit écnica de Madrid, Spain)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Robert Mijakovic (LuxProvide)
-* Mikael Öhman (Chalmers University of Technology, Sweden
-* Bart Oldeman (Compute Canada)
-* Åke Sandgren (Umeå University, Sweden) 
-* Alexandre Strube (Jülich Supercomputing Centre, Germany)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Jurij Pečar (EMBL, Germany)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 
 #### Agenda
 
@@ -106,7 +96,7 @@ Alphabetical list of attendees (XXX):
       * changes
         * updates for `foss/2021.07` (to be promoted to `foss/2021b`):
             * UCX(-CUDA) 1.11.2 as dependency for OpenMPI 4.1.1 + NCCL 2.10.3 ([PR #14090](https://github.com/easybuilders/easybuild-easyconfigs/pull/14090))
-            * FIXME libfabric 1.13.2 as dependency for OpenMPI 4.1.1 + add it as a dependency for PMIx ([PR #14176](https://github.com/easybuilders/easybuild-easyconfigs/pull/14176))
+            * libfabric 1.13.2 as dependency for OpenMPI 4.1.1 + add it as a dependency for PMIx ([PR #14176](https://github.com/easybuilders/easybuild-easyconfigs/pull/14176))
             * OpenBLAS 0.3.18 as dependency for FlexiBLAS 3.0.4 ([PR #14167](https://github.com/easybuilders/easybuild-easyconfigs/pull/14167))
         * updates for `intel/2021.09`
             * use `imkl` with `system` toolchain + `imkl-FFTW` ([PR #14195](https://github.com/easybuilders/easybuild-easyconfigs/pull/14195)
@@ -162,13 +152,13 @@ Alphabetical list of attendees (XXX):
 * ready to promote `foss/2021.07` to `foss/2021b` and `intel/2021.09` to `intel/2021b`?
 * first merge FFTW 3.3.10 + update in `foss/2021.07`
 
-
 ### Q&A
 
 * Kurt: status of easystack support?
   * some issues with using multiple versionsuffix for a specific software version?
 * Kurt: how compatible is a custom repository with easyconfigs/easyblocks using GPLv3 with the central repositories using GPLv2
-  * https://www.ifross.org/en/what-difference-between-gplv2-and-gplv3
+  * some sites are using a GPLv3 license in their repository, does that lead to a compatibility problem?
+  * see https://www.ifross.org/en/what-difference-between-gplv2-and-gplv3
 * Kurt: some interest from PDC in Sweden to work together with LUMI on using EasyBuild common toolchains on Cray Slingshot systems
 * Alex: NVIDIA only provides NCCL builds with specific CUDA versions, while we make different combinations, is that a problem?
   * recent NCCL versions are built from source in EasyBuild, so should be OK?
