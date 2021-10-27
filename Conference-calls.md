@@ -22,17 +22,16 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed Oct 27th 2021 (08:00 UTC, 10:00 CEST)
+* Wed Nov 10th 2021 (16:00 UTC, 17:00 CET)
 * topics:
   * update on recent developments
-  * promoting candidates for `2021b` common toolchains
+  * (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed Nov 10th 2021 (16:00 UTC, 17:00 CET)
 * Wed Nov 24th 2021 (09:00 UTC, 10:00 CET)
 * Wed Dec 8th 2021 (16:00 UTC, 17:00 CET)
 * Wed Dec 22nd 2021 (09:00 UTC, 10:00 CET)
@@ -42,6 +41,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20211027]]
  * [[Conference call notes 20211013]]
  * [[Conference call notes 20210929]]
  * [[Conference call notes 20210915]]
