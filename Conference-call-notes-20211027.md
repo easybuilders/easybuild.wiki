@@ -167,9 +167,27 @@ Alphabetical list of attendees (XXX):
 
 * Kurt: status of easystack support?
   * some issues with using multiple versionsuffix for a specific software version?
-* Kurt: how compatible is a custom repository with easyconfigs/easyblocks using GPLv3 with the central repositories using GPLv2 
-* Kurt: some interest from KTH in Sweden to work together with LUMI on using EasyBuild common toolchains on Cray Slingshot systems
+* Kurt: how compatible is a custom repository with easyconfigs/easyblocks using GPLv3 with the central repositories using GPLv2
+  * https://www.ifross.org/en/what-difference-between-gplv2-and-gplv3
+* Kurt: some interest from PDC in Sweden to work together with LUMI on using EasyBuild common toolchains on Cray Slingshot systems
 * Alex: NVIDIA only provides NCCL builds with specific CUDA versions, while we make different combinations, is that a problem?
   * recent NCCL versions are built from source in EasyBuild, so should be OK?
   * NVIDIA only provides recent NCCL builds for CUDA 11.0 and 11.4
     * probably because CUDA 11.0 is considered a long-term release?
+  * similar issue with cuDNN compatibility matrix
+  * can we make the NCCL easyblock run tests?
+* Alan: impact of splitting up `imkl` and `imkl-FFTW`
+  * opens the door to pull down `SciPy-bundle` down to compiler-only level (if we flesh out `mpi4py`)
+* Sebastian: is ROCm being built with EasyBuild at LUMI?
+  * Kurt: not currently, ROCm is provided as a part of the Cray software stack, but there's interest in changing this (cfr. collaboration with PDC)
+  * Sebastian is asking in the context of a meeting with AMD (Michael Klemm)
+    * it seems they're willing to help out if needed
+  * see Jürgen's work on ROCm at https://github.com/easybuilders/easybuild-easyconfigs/pull/14156
+    * Sebastian is planning to reach out to Jürgen regarding potential collaboration with AMD
+  * some hardcoded stuff (like assuming `/opt/rocm` or having everything installed in a single place) are slowly being fleshed out from ROCm (partially due to pressure some Spack)
+  * would be nice to figure out first what we would like to get out of it + which questions we have
+  * Kurt: multiple different compilers from AMD, unclear which is best option for what, how compatible they are, etc.
+  * should we ask Michael Klemm is he's up for doing an EasyBuild Tech Talk on this?
+    * ROCm software stack, HIP & related tools, different AMD compilers, ...
+* Jörg: is Intel oneAPI free for use in academia?
+  * as far as we know: no, this was changed compared to previous versions
