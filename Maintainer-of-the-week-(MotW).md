@@ -10,18 +10,18 @@
 * Nov'21
   * Nov 1-5
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * Nov 8-12
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Simon (*proposal*)
   * Nov 15-19
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Bart (*proposal*)
   * Nov 22-26
     * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * Nov 29 - Dec 3
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Sam (*proposal*)
 
 
