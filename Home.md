@@ -1,6 +1,6 @@
 ## Documentation
 
-**Documentation for EasyBuild is now available at http://easybuild.readthedocs.org/, which should be treated as the main documentation hub from now on.**
+**Documentation for EasyBuild is now available at https://docs.easybuild.io, which should be treated as the main documentation hub from now on.**
 
 The pages that are still available here are either not considered to be part of the documentation (e.g., meeting notes, etc.), or still need to be ported to the _Read the Docs_ platform.
 
