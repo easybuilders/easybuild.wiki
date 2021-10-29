@@ -13,16 +13,16 @@
     * _everything else_: Åke (*OK*)
   * Nov 8-12
     * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Simon (*proposal*)
+    * _everything else_: Simon (*OK*)
   * Nov 15-19
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Bart (*proposal*)
   * Nov 22-26
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Åke (*OK*)
   * Nov 29 - Dec 3
     * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Sam (*proposal*)
+    * _everything else_: Sam (*OK*)
 
 
 ## Goals
