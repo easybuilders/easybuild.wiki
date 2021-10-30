@@ -9,7 +9,7 @@
 
 * Nov'21
   * Nov 1-5
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
   * Nov 8-12
     * _easyconfigs_: Miguel (*OK*)
