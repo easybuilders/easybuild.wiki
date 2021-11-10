@@ -8,15 +8,22 @@ Alphabetical list of attendees (XXX):
 
 * Bart Oldeman (ComputeCanada)
 
+* Mikael Öhman (C3SE)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Alexandre Strube (Jülich Supercomputing Centre, Germany)
+* Terje Kvernes (University of Oslo, Norway)
+* Davide Vanzo (Microsoft)
+* Fotis Georgatos (EPFL)
+* Ake
+
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jorge Guerra (Universidad Polit écnica de Madrid, Spain)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
 * Jurij Pečar (EMBL, Germany)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 
 #### Agenda
 
@@ -119,6 +126,8 @@ Alphabetical list of attendees (XXX):
         * ...
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
+        * https://github.com/easybuilders/easybuild-easyconfigs/pull/14270
+          Does MATLAB really need LD_LIBRARY_PATH?
       * *noteworthy software updates*
         * PyTorch 1.10.0 with `foss/2021a` + CUDA-11.3.1 ([PR #14233](https://github.com/easybuilders/easybuild-easyconfigs/pull/14233))
           * blocked by failing tests, which seem to be resolved now?
@@ -126,4 +135,5 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* PackagingCon in progress. Can be followed via YouTube livestreams.
+* 
