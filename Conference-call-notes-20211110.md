@@ -6,24 +6,17 @@ Notes on the **185th** EasyBuild conference call, Wednesday Nov 10th 2021 (16:00
 
 Alphabetical list of attendees (XXX):
 
-* Bart Oldeman (ComputeCanada)
-
-* Mikael Öhman (C3SE)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
-* Alan O'Cais (Jülich Supercomputing Centre, Germany)
-* Alexandre Strube (Jülich Supercomputing Centre, Germany)
-* Terje Kvernes (University of Oslo, Norway)
-* Davide Vanzo (Microsoft)
 * Fotis Georgatos (EPFL)
-* Ake
-
-* Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Jorge Guerra (Universidad Polit écnica de Madrid, Spain)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Jurij Pečar (EMBL, Germany)
+* Terje Kvernes (University of Oslo, Norway)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Alan O'Cais (Jülich Supercomputing Centre, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden
+* Bart Oldeman (Compute Canada)
+* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
+* Alexandre Strube (Jülich Supercomputing Centre, Germany)
+* Davide Vanzo (Microsoft)
 
 #### Agenda
 
