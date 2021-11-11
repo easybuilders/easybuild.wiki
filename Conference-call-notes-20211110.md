@@ -4,7 +4,7 @@ Notes on the **185th** EasyBuild conference call, Wednesday Nov 10th 2021 (16:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (11):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
 * Fotis Georgatos (EPFL, Switzerland)
