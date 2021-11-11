@@ -111,4 +111,4 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* [PackagingCon](https://pretalx.com/packagingcon-2021/) in progress. Can be followed via YouTube livestream.
+* [PackagingCon](https://pretalx.com/packagingcon-2021/) in progress. Recorded talks will be put on the [YouTube PackagingCon channel](https://www.youtube.com/channel/UCGjb8FEgGAfMaQ98bVjNVJg).
