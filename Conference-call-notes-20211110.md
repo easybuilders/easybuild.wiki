@@ -7,7 +7,7 @@ Notes on the **185th** EasyBuild conference call, Wednesday Nov 10th 2021 (16:00
 Alphabetical list of attendees (XXX):
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
-* Fotis Georgatos (EPFL)
+* Fotis Georgatos (EPFL, Switzerland)
 * Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
 * Alan O'Cais (Jülich Supercomputing Centre, Germany)
@@ -16,7 +16,7 @@ Alphabetical list of attendees (XXX):
 * Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Alexandre Strube (Jülich Supercomputing Centre, Germany)
-* Davide Vanzo (Microsoft)
+* Davide Vanzo (Microsoft HPC)
 
 #### Agenda
 
@@ -56,8 +56,6 @@ Alphabetical list of attendees (XXX):
         * enhance PETSc easyblock to run tests in parallel ([PR #2601](https://github.com/easybuilders/easybuild-easyblocks/pull/2601))
         * detect problem with compiling CPU detection code in configure output in GROMACS easyblock ([PR #2609](https://github.com/easybuilders/easybuild-easyblocks/pull/2609))
         * add custom custom easyconfig parameter '`backends`' in FlexiBLAS easyblock to specify backends ([PR #2605](https://github.com/easybuilders/easybuild-easyblocks/pull/2605))
-      * new easyblocks
-         * ...
       * *changes*
         * don't use `--config=mkl` for TensorFlow 2.4+ ([PR #2583](https://github.com/easybuilders/easybuild-easyblocks/pull/2583))
           * cfr. reported performance problems for CPU-only TensorFlow installations ([issue #2577](https://github.com/easybuilders/easybuild-easyblocks/issues/2577)), which can worked around via `export OMP_NUM_THREADS=1`
@@ -66,8 +64,6 @@ Alphabetical list of attendees (XXX):
       * ~100 easyconfig PRs merged since last conf call
       * *bug fixes*
         * add patch for GROMACS 2019.3 easyconfigs using CMake 3.15.3 to fix CPU detection ([PR #14212](https://github.com/easybuilders/easybuild-easyconfigs/pull/14212))
-      * *enhancements*
-        * ...
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * `nnU-Net` ([PR #14249](https://github.com/easybuilders/easybuild-easyconfigs/pull/14249))
@@ -92,13 +88,7 @@ Alphabetical list of attendees (XXX):
         * `builddir` not set correctly when `build_in_installdir = True` and running `--sanity-check-only` ([issue #3895](https://github.com/easybuilders/easybuild-framework/issues/3895))
       * *enhancements*
         * determine which extensions can be skipped in parallel (if `--parallel-extensions-install` is enabled) ([PR #3890](https://github.com/easybuilders/easybuild-framework/pull/3890))
-      * *changes*
-        * ...
     * **easyblocks**
-      * *reported bugs / bug fixes*
-        * ...
-      * *enhancements*
-        * ...
       * *changes*
         * allow oversubscription of MPI ranks w.r.t. available cores in sanity check
           * see also [issue #13945](https://github.com/easybuilders/easybuild-easyconfigs/issues/13945): OpenMPI does not build on machine with six cores
@@ -108,18 +98,11 @@ Alphabetical list of attendees (XXX):
           * it would be better to have a central fix for this in framework, or at least something that can be leveraged easily from easyblocks/easyconfigs?
             * `self.toolchain.allow_mpi_oversubscription()` to call in `sanity_check_step` of specific easyblocks?
             * support for using `sanity_check_allow_mpi_oversubscription = True` in easyconfigs?
-      * *new software*
-        * *(nothing major?)*
+            * build option, configuration parameter?
     * **easyconfigs**
-      * *bug reports & fixes*
-        * ...
-      * *enhancements*
-        * ...
-      * changes
-        * ...
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
-        * https://github.com/easybuilders/easybuild-easyconfigs/pull/14270
+        * [PR #14270](https://github.com/easybuilders/easybuild-easyconfigs/pull/14270)
           Does MATLAB really need LD_LIBRARY_PATH?
       * *noteworthy software updates*
         * PyTorch 1.10.0 with `foss/2021a` + CUDA-11.3.1 ([PR #14233](https://github.com/easybuilders/easybuild-easyconfigs/pull/14233))
@@ -128,5 +111,4 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* PackagingCon in progress. Can be followed via YouTube livestreams.
-* 
+* [PackagingCon](https://pretalx.com/packagingcon-2021/) in progress. Can be followed via YouTube livestream.
