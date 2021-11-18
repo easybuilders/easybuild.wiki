@@ -4,16 +4,7 @@
 
 ## Planning
 
-* Oct'21
-
-
 * Nov'21
-  * Nov 1-5
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Åke (*OK*)
-  * Nov 8-12
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Simon (*OK*)
   * Nov 15-19
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Bart (*OK*)
@@ -23,6 +14,34 @@
   * Nov 29 - Dec 3
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Sam (*OK*)
+
+* Dec'21
+  * Dec 6-10
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Dec 13-17
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Dec 20-24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Dec 27-31
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+
+* Jan'22
+  * Jan 3-7
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Jan 10-14
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Jan 17-21
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * Jan 24-28
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 
 ## Goals
@@ -560,3 +579,11 @@ Most recently updated issues/PRs:
   * Oct 25-29
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*OK*)
+
+* Nov'21
+  * Nov 1-5
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Åke (*OK*)
+  * Nov 8-12
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Simon (*OK*)
