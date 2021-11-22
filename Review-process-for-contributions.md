@@ -6,7 +6,7 @@ This process is important to **ensure stability of the `develop` branches, and h
 
 1. Visual review of EasyConfig
    * Does it look ok in general?
-   * Is the toolchain not deprected? (if it is, point to [this page](https://docs.easybuild.io/en/latest/Deprecated-easyconfigs.html?highlight=deprecated#deprecated-toolchains), suggest to create PR for newer toolchain, and close current PR)
+   * Is the toolchain not deprecated? (if it is, point to [this page](https://docs.easybuild.io/en/latest/Deprecated-easyconfigs.html?highlight=deprecated#deprecated-toolchains), suggest to create PR for newer toolchain, and close current PR)
    * Does it use the right toolchain? (move to lower toolchain if appropriate)
    * Does it have a sanity check command? Typically a `--version` or `--help` suffices. (note: not needed if EasyBlock implement a default, e.g. PythonPackage by default will try `import %(namelower)s`)
    * Does it require a `versionsuffix`? (e.g. no more `-Python` since `2021`; `CUDA` should be in suffix since `2021`, etc)
