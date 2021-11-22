@@ -19,7 +19,7 @@ This process is important to **ensure stability of the `develop` branches, and h
    * If not: are failures clear? Does the contributor need help interpreting them?
 4. Compare to similar EasyConfig files
    * `eb --review-pr <#PR>` (see [here](https://docs.easybuild.io/en/latest/Integration_with_GitHub.html?highlight=review-pr#reviewing-easyconfig-pull-requests-review-pr))
-   * Check that (only) relevant parts were changed compared to previous EasyConfigs. E.g. for version update: version and (if a newer toolchain was used) versions of dependencies.
+   * Check that (only) relevant parts were changed compared to previous EasyConfigs. E.g. for version update: version and (if a newer toolchain was used) versions of toolchain & dependencies.
 5. Test the PR
    * `eb --from-pr <#PR> --rebuild --robot --upload-test-report` (see [here](https://docs.easybuild.io/en/latest/Integration_with_GitHub.html?highlight=review#uploading-test-reports-upload-test-report))
    * Ask boegelbot to test: `@boegelbot please test @generoso` (optional: pass `CORE_CNT=XX` or `EB_ARGS=--<some_eb_option>`)
