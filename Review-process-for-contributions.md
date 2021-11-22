@@ -2,6 +2,34 @@ Contributions to EasyBuild, made via [pull requests](https://github.com/easybuil
 
 This process is important to **ensure stability of the `develop` branches, and high quality and timely releases**.
 
+## Checklist EasyConfig reviewing
+
+1. Visual review of EasyConfig
+  * Does it look ok in general?
+  * Is the toolchain not deprected? (if it is, point to [this page](https://docs.easybuild.io/en/latest/Deprecated-easyconfigs.html?highlight=deprecated#deprecated-toolchains), suggest to create PR for newer toolchain, and close current PR)
+  * Does it use the right toolchain? (move to lower toolchain if appropriate)
+  * Does it have a sanity check command? Typically a `--version` or `--help` suffices. (note: not needed if EasyBlock implement a default, e.g. PythonPackage by default will try `import %(namelower)s`)
+  * Does it require a `versionsuffix`? (e.g. no more `-Python` since `2021`; `CUDA` should be in suffix since `2021`, etc)
+  * Is the order of keywords ok? (not a hard requirement, but convention is to list in the order that items are used/executed)
+2. Visual review of patches
+  * Does it contain a comment at the top about the issue the patch solves? Preferably, a reference to an EasyBuild Github issue, or an issue page of the software in question
+  * Is there an upstream PR? If so, include in comment so it is clear when the patch becomes obsolete.
+3. CI test suite
+  * Does it pass?
+  * If not: are failures clear? Does the contributor need help interpreting them?
+4. Compare to similar EasyConfig files
+  * `eb --review-pr <#PR>` (see [here](https://docs.easybuild.io/en/latest/Integration_with_GitHub.html?highlight=review-pr#reviewing-easyconfig-pull-requests-review-pr))
+  * Check that (only) relevant parts were changed compared to previous EasyConfigs. E.g. for version update: version and (if a newer toolchain was used) versions of dependencies.
+5. Test the PR
+  * `eb --from-pr <#PR> --rebuild --robot --upload-test-report` (see [here](https://docs.easybuild.io/en/latest/Integration_with_GitHub.html?highlight=review#uploading-test-reports-upload-test-report))
+  * Ask boegelbot to test: `@boegelbot please test @generoso` (optional: pass `CORE_CNT=XX` or `EB_ARGS=--<some_eb_option>`)
+  * Test on a local system. Preferably with different OS and CPU than Generoso.
+  * Mostly, 2 tests (Generoso and local system) are ok. For key software (e.g. toolchain components or very commonly used software such as `GROMACS`, `TensorFlow`, `OpenFOAM` etc) or if you potentially expect issues on other types of systems (CPU/OS), more tests may be warranted.
+6. Merge the PR
+  * `eb --merge-pr <#PR>`
+  * Automatically checks target branch (develop), CI (should pass), last test report (should be succesful), review status (no pending reviews, at least one approved review), milestone (is it set?)
+  * Check if relevant labels are set (update of existing EasyConfig/bugfix? New version? Etc)
+
 ## Review process details
 
 Reviews mainly consist of evaluating the technical aspect of contributions, which includes **functionality** (_what is being contributed?_) and **code** (_how was it implemented?_). Another aspect that is consider is **style** (_how does the code look?_).
