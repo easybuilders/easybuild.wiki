@@ -33,15 +33,18 @@ Alphabetical list of attendees (XXX):
     * **framework**
       * *bug fixes*
         * only remove lock if it was created in the same EasyBuild session (not if it existed already) ([PR #3889](https://github.com/easybuilders/easybuild-framework/pull/3889))
+        * don't try to ensure absolute path for path part of `repositorypath` ([PR #3889](https://github.com/easybuilders/easybuild-framework/pull/3899))
+          * required to fully fix regression w.r.t. using remote Git repository as easyconfigs archive ([issue #3892](https://github.com/easybuilders/easybuild-framework/issues/3892))
       * *enhancements*
         * determine which extensions can be skipped in parallel (if `--parallel-extensions-install` is enabled) ([PR #3890](https://github.com/easybuilders/easybuild-framework/pull/3890))
       * *changes*
         * ...
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * remove newline from package description (required to avoid installation error with setuptools>=59.0.0) ([PR #2623](https://github.com/easybuilders/easybuild-easyblocks/pull/2623))
+        * update CP2K easyblock to use `-D__MKL` for CP2K versions newer than 2.3 ([PR #2586](https://github.com/easybuilders/easybuild-easyblocks/pull/2586))
       * *enhancements*
-        * ...
+        * update Inspector easyblock for recent versions (>= 2021, oneAPI versions) ([PR #2624](https://github.com/easybuilders/easybuild-easyblocks/pull/2624))
       * *changes*
         * ...
     * **easyconfigs**
@@ -58,11 +61,20 @@ Alphabetical list of attendees (XXX):
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
-        * TODO: fully fix regression w.r.t. using remote Git repository as easyconfigs archive ([issue #3892](https://github.com/easybuilders/easybuild-framework/issues/3892))
-        * `builddir` not set correctly when `build_in_installdir = True` and running `--sanity-check-only` ([issue #3895](https://github.com/easybuilders/easybuild-framework/issues/3895))
+        * fix `builddir` value when `--sanity-check-only` is used and `buildininstalldir` is enabled ([PR #3900](https://github.com/easybuilders/easybuild-framework/pull/3900))
+          * fixes ([issue #3895](https://github.com/easybuilders/easybuild-framework/issues/3895))
+        * `git_config` confuses branches and tags ([issue #3902](https://github.com/easybuilders/easybuild-framework/issues/3902))
       * *enhancements*
         * ...
     * **easyblocks**
+      * bug fixes
+        * set `wm_*` class variable in OpenFOAM easyblock when using `--sanity-check-only` ([PR #2616](https://github.com/easybuilders/easybuild-easyblocks/pull/2616))
+      * enhancements
+        * enhance Amber easyblock for AmberTools ([PR #2618](https://github.com/easybuilders/easybuild-easyblocks/pull/2618))
+        * add option to control MKL-DNN in jaxlib ([PR #2619](https://github.com/easybuilders/easybuild-easyblocks/pull/2619))
+        * update SAMtools easyblock to support installation of SAMtools 1.14 ([PR #2620](https://github.com/easybuilders/easybuild-easyblocks/pull/2620))
+        * add option to ignore PLUMED version check for GROMACS ([PR #2621](https://github.com/easybuilders/easybuild-easyblocks/pull/2621))
+        * update PyTorch easyblock to avoid RPATH linking to CUDA stubs library in `libcaffe2_nvrtc.so` ([PR #2622](https://github.com/easybuilders/easybuild-easyblocks/pull/2622))
       * *changes*
         * allow oversubscription of MPI ranks w.r.t. available cores in sanity check
           * see also [issue #13945](https://github.com/easybuilders/easybuild-easyconfigs/issues/13945): OpenMPI does not build on machine with six cores
@@ -73,6 +85,9 @@ Alphabetical list of attendees (XXX):
             * `self.toolchain.allow_mpi_oversubscription()` to call in `sanity_check_step` of specific easyblocks?
             * support for using `sanity_check_allow_mpi_oversubscription = True` in easyconfigs?
             * build option, configuration parameter?
+      * new software
+        * add custom easyblock for Clang-AOMP ([PR #2617](https://github.com/easybuilders/easybuild-easyblocks/pull/2617))
+          * required for dependencies of HIP/ROCm 4.5.0
     * **easyconfigs**
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
