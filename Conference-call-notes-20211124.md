@@ -45,17 +45,22 @@ Alphabetical list of attendees (XXX):
         * update CP2K easyblock to use `-D__MKL` for CP2K versions newer than 2.3 ([PR #2586](https://github.com/easybuilders/easybuild-easyblocks/pull/2586))
       * *enhancements*
         * update Inspector easyblock for recent versions (>= 2021, oneAPI versions) ([PR #2624](https://github.com/easybuilders/easybuild-easyblocks/pull/2624))
+        * update SAMtools easyblock to support installation of SAMtools 1.14 ([PR #2620](https://github.com/easybuilders/easybuild-easyblocks/pull/2620))        
       * *changes*
         * ...
     * **easyconfigs**
-      * ~100 easyconfig PRs merged since last conf call
+      * >50 easyconfig PRs merged since last conf call
       * *bug fixes*
-        * ...
+        * `set $DALTON_TMPDIR` to build directory to run Dalton tests (PR #14341](https://github.com/easybuilders/easybuild-easyconfigs/pull/14341))
+        * add patch for libfabric v1.12.1 to fix '`unknown link width 0x10`' warning ([PR #14387](https://github.com/easybuilders/easybuild-easyconfigs/pull/14387))
+        * add patch for Kent_tools v422 to ensure OpenSSL dependency is used + add missing freetype dependency ([PR #14325](https://github.com/easybuilders/easybuild-easyconfigs/pull/14325))
+        * add pkg-config build dependency to Python easyconfigs, to ensure OpenSSL wrapper is detected ([PR #14316](https://github.com/easybuilders/easybuild-easyconfigs/pull/14316))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
         * PyTorch 1.10.0 with `foss/2021a` + CUDA-11.3.1 ([PR #14233](https://github.com/easybuilders/easybuild-easyconfigs/pull/14233))
+        * CUDA 11.5.0 ([PR #14372](https://github.com/easybuilders/easybuild-easyconfigs/pull/14372))
       * changes
         * ...
 * to merge/fix/tackle soon
@@ -72,7 +77,6 @@ Alphabetical list of attendees (XXX):
       * enhancements
         * enhance Amber easyblock for AmberTools ([PR #2618](https://github.com/easybuilders/easybuild-easyblocks/pull/2618))
         * add option to control MKL-DNN in jaxlib ([PR #2619](https://github.com/easybuilders/easybuild-easyblocks/pull/2619))
-        * update SAMtools easyblock to support installation of SAMtools 1.14 ([PR #2620](https://github.com/easybuilders/easybuild-easyblocks/pull/2620))
         * add option to ignore PLUMED version check for GROMACS ([PR #2621](https://github.com/easybuilders/easybuild-easyblocks/pull/2621))
         * update PyTorch easyblock to avoid RPATH linking to CUDA stubs library in `libcaffe2_nvrtc.so` ([PR #2622](https://github.com/easybuilders/easybuild-easyblocks/pull/2622))
       * *changes*
@@ -91,10 +95,14 @@ Alphabetical list of attendees (XXX):
     * **easyconfigs**
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
-        * [PR #14270](https://github.com/easybuilders/easybuild-easyconfigs/pull/14270)
-          Does MATLAB really need LD_LIBRARY_PATH?
+        * HIP ([PR #14339](https://github.com/easybuilders/easybuild-easyconfigs/pull/14339))
+        * ROCm ([PR #14355](https://github.com/easybuilders/easybuild-easyconfigs/pull/14355)
       * *noteworthy software updates*
         * ...
+      * changes
+        * remove imkl builddependency from FlexiBLAS ([PR #14335](https://github.com/easybuilders/easybuild-easyconfigs/pull/14335))
+        * avoid Rust build dependency for Python by installing pre-built wheel for `cryptography` ([issue #14320](https://github.com/easybuilders/easybuild-easyconfigs/issues/14320))
+        * replace pkg-config with pkgconf ([issue #14390](https://github.com/easybuilders/easybuild-easyconfigs/issues/14390))
 
 
 ### Q&A
