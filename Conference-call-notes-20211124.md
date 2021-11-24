@@ -7,6 +7,13 @@ Notes on the **186th** EasyBuild conference call, Wednesday Nov 24th 2021 (09:00
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent)
+* Sam
+* Robert
+* Alex
+* Jörg
+* Jurij
+* Victor
+* Adam
 
 
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
@@ -49,9 +56,9 @@ Alphabetical list of attendees (XXX):
       * *changes*
         * ...
     * **easyconfigs**
-      * >50 easyconfig PRs merged since last conf call
+      * `>50` easyconfig PRs merged since last conf call
       * *bug fixes*
-        * `set $DALTON_TMPDIR` to build directory to run Dalton tests (PR #14341](https://github.com/easybuilders/easybuild-easyconfigs/pull/14341))
+        * `set $DALTON_TMPDIR` to build directory to run Dalton tests [PR #14341](https://github.com/easybuilders/easybuild-easyconfigs/pull/14341))
         * add patch for libfabric v1.12.1 to fix '`unknown link width 0x10`' warning ([PR #14387](https://github.com/easybuilders/easybuild-easyconfigs/pull/14387))
         * add patch for Kent_tools v422 to ensure OpenSSL dependency is used + add missing freetype dependency ([PR #14325](https://github.com/easybuilders/easybuild-easyconfigs/pull/14325))
         * add pkg-config build dependency to Python easyconfigs, to ensure OpenSSL wrapper is detected ([PR #14316](https://github.com/easybuilders/easybuild-easyconfigs/pull/14316))
@@ -101,10 +108,31 @@ Alphabetical list of attendees (XXX):
         * ...
       * changes
         * remove imkl builddependency from FlexiBLAS ([PR #14335](https://github.com/easybuilders/easybuild-easyconfigs/pull/14335))
+          * don't belong in `foss` toolchain, also requires accepting accepting the Intel oneAPI EULA
         * avoid Rust build dependency for Python by installing pre-built wheel for `cryptography` ([issue #14320](https://github.com/easybuilders/easybuild-easyconfigs/issues/14320))
+          * Sam: could/should we use our own pre-built wheel for `cryptography`?
+          * could be uploaded to https://sources.easybuild.io
         * replace pkg-config with pkgconf ([issue #14390](https://github.com/easybuilders/easybuild-easyconfigs/issues/14390))
 
 
 ### Q&A
 
-* ...
+* Victor: any updates on EasyBuild User Meeting?
+  * still being planned, will likely be planned in week Jan 24-28 2021 (more news soon...)
+  * online only, about half time
+  * hackathon session to focus effort on specific aspects (like generating toolchain easyconfigs)
+* any updates on easystack files?
+  * still same status as it was a while ago
+  * plans in EESSI project to actively work on enhancing the support (and making it stable)
+* any efforts of testing installation of and installed easyconfigs?
+  * a shared location for ReFrame tests for installations would be nice
+  * should we set up a dedicated repository on `easybuild-testing` (or under `EESSI` organization?)
+  * important aspect here is to avoid system-specific stuff in tests (like # cores, # GPUs, etc.)
+    * Victor: recent developments in ReFrame to facilitate this
+       * see ReFrame documentation:
+         * https://reframe-hpc.readthedocs.io/en/stable/tutorial_advanced.html?highlight=variable#writing-a-run-only-regression-test
+         * https://reframe-hpc.readthedocs.io/en/stable/manpage.html?highlight=variable#cmdoption-S
+    * Sam: also reference values for performance are very system-specific
+    * related tool by Victor to do performance monitoring over time
+    * Kenneth: building up a "database" for measured performance values
+  * see also task #6 in EESSI hackathon: https://github.com/EESSI/meetings/wiki/EESSI-hackathon-Dec'21
