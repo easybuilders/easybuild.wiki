@@ -4,11 +4,6 @@
 
 ## Planning
 
-* Nov'21
-  * Nov 29 - Dec 3
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Sam (*OK*)
-
 * Dec'21
   * Dec 6-10
     * _easyconfigs_: ??? (*proposal*)
@@ -587,3 +582,6 @@ Most recently updated issues/PRs:
   * Nov 22-26
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Åke (*OK*)
+  * Nov 29 - Dec 3
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Sam (*OK*)
