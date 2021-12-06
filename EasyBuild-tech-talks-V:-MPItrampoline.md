@@ -5,7 +5,7 @@
   * https://github.com/eschnett/MPItrampoline
 * *speaker*: Erik Schnetter (Perimeter Institute)
 * *date & time*:
-  * Mon Dec 22nd 2021 - 16:00 UTC
+  * Mon 20 Dec 2021 - 16:00 UTC
 * free registration: **https://webappsx.ugent.be/eventManager/events/ebtechtalkmpitrampoline**
   * only registered people will be sent the Zoom link!
 * slides *(coming soon)*
