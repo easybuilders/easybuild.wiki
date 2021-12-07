@@ -6,8 +6,8 @@
 
 * Dec'21
   * Dec 6-10
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Miguel (*OK*)
   * Dec 13-17
     * _easyconfigs_: ??? (*proposal*)
     * _everything else_: ??? (*proposal*)
