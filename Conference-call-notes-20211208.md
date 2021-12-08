@@ -4,28 +4,19 @@ Notes on the **187th** EasyBuild conference call, Wednesday Dec 8th 2021 (16:00 
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (11):
 
+* Simon Branford (Univ. of Birmingham, UK)
+* John Dey (Fred Hutch, Seattle, US)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
+* Bob Dröge (Univ. of Groningen, Netherlands)
+* Fotis Georgatos (EPFL, Switzerland)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Alexandre Strube
-* Åke Sandgren
-* Simon Branford
-* Bob Dröge
-* Jurij Pecar
-* Mikael Öhman
-* Fotis Georgatos
-* John Dey
-* Bart Oldeman
-* Em Dragowsky
-
-
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Robert Mijakovic (LuxProvide)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden) 
+* Bart Oldeman (ComputeCanada)
 * Jurij Pečar (EMBL, Germany)
-* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Victor Holanda (CSCS, Switzerland)
+* Åke Sandgren (Umeå University, Sweden)
+* Alexandre Strube (Jülich Supercomputer Centre, Germany)
 
 
 #### Agenda
