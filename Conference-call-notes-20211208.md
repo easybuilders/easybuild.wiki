@@ -7,6 +7,16 @@ Notes on the **187th** EasyBuild conference call, Wednesday Dec 8th 2021 (16:00 
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Alexandre Strube
+* Åke Sandgren
+* Simon Branford
+* Bob Dröge
+* Jurij Pecar
+* Mikael Öhman
+* Fotis Georgatos
+* John Dey
+* Bart Oldeman
+* Em Dragowsky
 
 
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
@@ -67,13 +77,14 @@ Alphabetical list of attendees (XXX):
           * drop-in replacement for `pkg-config` (see also [issue #14390](https://github.com/easybuilders/easybuild-easyconfigs/issues/14390))
       * *noteworthy software updates*
         * OpenMPI v4.1.2 ([PR #14425](https://github.com/easybuilders/easybuild-easyconfigs/pull/14425))
-        * OpenCV ([PR #14115](https://github.com/easybuilders/easybuild-easyconfigs/pull/14115))
+        * OpenCV v4.5.3 ([PR #14115](https://github.com/easybuilders/easybuild-easyconfigs/pull/14115))
         * PyTorch v1.10.1 with `foss/2021a` (CPU-only) ([PR #14460](https://github.com/easybuilders/easybuild-easyconfigs/pull/14460))
         * `pangolin` with more recent `pangoLEARN` ([PR #14310](https://github.com/easybuilders/easybuild-easyconfigs/pull/14310))
           * used in context of COVID-19 Omicron variant
       * changes
         * comment out imkl build dependency for FlexiBLAS 3.0.4 with GCC/11.2.0 ([PR #14335](https://github.com/easybuilders/easybuild-easyconfigs/pull/14335))
           * doesn't belong in `foss` toolchain, also requires accepting accepting the Intel oneAPI EULA
+          * Bart: a "wrapper" library can be added to the imkl installation so it can be used easily as a FlexiBLAS backend (via `$FLEXIBLAS_DEFAULT`)
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
@@ -86,7 +97,6 @@ Alphabetical list of attendees (XXX):
       * bug fixes
         * set `wm_*` class variable in OpenFOAM easyblock when using `--sanity-check-only` ([PR #2616](https://github.com/easybuilders/easybuild-easyblocks/pull/2616))
       * enhancements
-        * 
         * add option to control MKL-DNN in jaxlib ([PR #2619](https://github.com/easybuilders/easybuild-easyblocks/pull/2619))
         * add CUDA support in SuiteSparse easyblock ([PR #2627](https://github.com/easybuilders/easybuild-easyblocks/pull/2627))
       * *changes*
@@ -114,4 +124,14 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Mikael: apps to test UCX-CUDA with?
+  * some microbenchmarks assume CUDA support and segfault if it is not there...
+  * (Åke) PyTorch checks for smcuda in ompi_info output
+     * added a patch to also check for ucx_info output
+  * LAMMPS: see recent Slack thread
+    * should probably ask OpenMPI community
+  * 2 mechanisms to check whether OpenMPI supports CUDA
+    * in header file (used by LAMMPS) => doesn't work with UCX-CUDA approach (but it's patchable)
+    * function call to check at runtime, but only checks OPAL things (not UCX)...
+       * does OPAL basically mean BTL? UCX does not fall under this...
+  * Bart: on Omnipath cluster, using PSM2 library with CUDA support (since UCX doesn't work well there)
