@@ -9,28 +9,28 @@
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Miguel (*OK*)
   * Dec 13-17
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Alex (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Dec 20-24
     * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _everything else_: Bob (*proposal*)
   * Dec 27-31
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Sam (*proposal*)
 
 * Jan'22
   * Jan 3-7
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Simon (*proposal*)
+    * _everything else_: Miguel (*proposal*)
   * Jan 10-14
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Alan (*proposal*)
   * Jan 17-21
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Åke (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * Jan 24-28
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Alex (*proposal*)
+    * _everything else_: Miguel (*proposal*)
 
 
 ## Goals
