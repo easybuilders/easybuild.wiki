@@ -9,8 +9,8 @@
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Miguel (*OK*)
   * Dec 13-17
-    * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Bart (*OK*)
   * Dec 20-24
     * _easyconfigs_: ??? (*proposal*)
     * _everything else_: Bob (*proposal*)
