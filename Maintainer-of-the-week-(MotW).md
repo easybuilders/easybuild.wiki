@@ -15,19 +15,19 @@
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Kenneth (*OK*)
   * Dec 27-31
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Sam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Sam (*OK*)
 
 * Jan'22
   * Jan 3-7
-    * _easyconfigs_: Simon (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
     * _everything else_: Miguel (*OK*)
   * Jan 10-14
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*proposal*)
   * Jan 17-21
     * _easyconfigs_: Åke (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * Jan 24-28
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Miguel (*OK*)
