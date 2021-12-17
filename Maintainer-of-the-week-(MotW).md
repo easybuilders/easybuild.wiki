@@ -21,7 +21,7 @@
 * Jan'22
   * Jan 3-7
     * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
   * Jan 10-14
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Alan (*proposal*)
@@ -30,7 +30,7 @@
     * _everything else_: Bart (*proposal*)
   * Jan 24-28
     * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
 
 
 ## Goals
