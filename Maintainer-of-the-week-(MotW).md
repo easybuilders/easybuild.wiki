@@ -24,12 +24,12 @@
     * _everything else_: Miguel (*OK*)
   * Jan 10-14
     * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*OK*)
   * Jan 17-21
     * _easyconfigs_: Åke (*OK*)
     * _everything else_: Bart (*OK*)
   * Jan 24-28
-    * _easyconfigs_: Alex (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
     * _everything else_: Miguel (*OK*)
 
 
