@@ -12,8 +12,8 @@
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Bart (*OK*)
   * Dec 20-24
-    * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Kenneth (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Kenneth (*OK*)
   * Dec 27-31
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Sam (*proposal*)
