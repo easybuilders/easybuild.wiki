@@ -8,7 +8,7 @@
   * Mon 20 Dec 2021 - 16:00 UTC
 * free registration: **https://webappsx.ugent.be/eventManager/events/ebtechtalkmpitrampoline**
   * only registered people will be sent the Zoom link!
-* YouTube live stream: https://www.youtube.com/watch?v=fioCswje9Y0
+* YouTube live stream: https://www.youtube.com/watch?v=g3iGSwhzgj8
 * slides *(coming soon)*
 * recording *(coming soon)*
 * abstract
