@@ -8,9 +8,8 @@
   * Mon 20 Dec 2021 - 16:00 UTC
 * free registration: **https://webappsx.ugent.be/eventManager/events/ebtechtalkmpitrampoline**
   * only registered people will be sent the Zoom link!
-* YouTube live stream: https://www.youtube.com/watch?v=g3iGSwhzgj8
-* slides *(coming soon)*
-* recording *(coming soon)*
+* slides https://easybuild.io/files/easybuild-tech-talks/easybuild_tech_talks_005_MPItrampoline_2021-12-20.pdf
+* recording: https://www.youtube.com/watch?v=g3iGSwhzgj8
 * abstract
   * MPI (the Message Passing Interface) is "the" standard when it comes to
 inter-process communication in HPC (High Performance Computing)
