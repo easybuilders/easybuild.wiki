@@ -38,11 +38,23 @@ Alphabetical list of attendees (XXX):
         * ...
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * set `wm_*` class variables in OpenFOAM easyblock constructor (to fix `--sanity-check-only`) ([PR #2616](https://github.com/easybuilders/easybuild-easyblocks/pull/2616))
+        * fix patching of CMakeLists.txt in for Eigen v3.4 ([PR #2633](https://github.com/easybuilders/easybuild-easyblocks/pull/2633))
+        * skip netcdf4-python tests that require network connectivity ([PR #2634](https://github.com/easybuilders/easybuild-easyblocks/pull/2634))
+        * fix shebang of scripts in Perl installation if installation prefix is too long ([PR #2640](https://github.com/easybuilders/easybuild-easyblocks/pull/2640))
+        * enhance IntelBase easyblock to avoid crash when `$USER` is not set ([PR #2642](https://github.com/easybuilders/easybuild-easyblocks/pull/2642))
       * *enhancements*
-        * ...
+        * update AOCC easyblock to support version 3.2.0 ([PR #2643](https://github.com/easybuilders/easybuild-easyblocks/pull/2643))
+        * remove necessity for license for oneAPI versions (>= 2021.x) in itac easyblock ([PR #2492](https://github.com/easybuilders/easybuild-easyblocks/pull/2492))
+        * add option to control MKL-DNN in jaxlib ([PR #2619](https://github.com/easybuilders/easybuild-easyblocks/pull/2619))
+        * add CUDA support in SuiteSparse easyblock ([PR #2627](https://github.com/easybuilders/easybuild-easyblocks/pull/2627))
+        * add option to not copy the license file for Gurobi ([PR #2639](https://github.com/easybuilders/easybuild-easyblocks/pull/2639) + [PR #2641](https://github.com/easybuilders/easybuild-easyblocks/pull/2641))
+        * use all available cores for running Perl test suite ([PR #2637](https://github.com/easybuilders/easybuild-easyblocks/pull/2637))
+        * don't grep for specific version in `--version` output of Intel compiler commands for versions 2022.x ([PR #2644](https://github.com/easybuilders/easybuild-easyblocks/pull/2644))
       * *changes*
-        * ...
+        * allow oversubscription in OpenMPI sanity check ([PR #2611](https://github.com/easybuilders/easybuild-easyblocks/pull/2611))
+      * new software
+        * add custom easyblock for Clang-AOMP ([PR #2617](https://github.com/easybuilders/easybuild-easyblocks/pull/2617))
     * **easyconfigs**
       * over 100 easyconfig PRs merged since last conf call!
       * *bug fixes*
@@ -67,15 +79,11 @@ Alphabetical list of attendees (XXX):
         * deprecate use of patch files that don't have a filename ending with `.patch` ([PR #3920](https://github.com/easybuilders/easybuild-framework/pull/3920))
     * **easyblocks**
       * bug fixes
-        * set `wm_*` class variable in OpenFOAM easyblock when using `--sanity-check-only` ([PR #2616](https://github.com/easybuilders/easybuild-easyblocks/pull/2616))
+        * ...
       * enhancements
-        * add option to control MKL-DNN in jaxlib ([PR #2619](https://github.com/easybuilders/easybuild-easyblocks/pull/2619))
-        * add CUDA support in SuiteSparse easyblock ([PR #2627](https://github.com/easybuilders/easybuild-easyblocks/pull/2627))
+        * ...
       * *changes*
-        * allow oversubscription in OpenMPI sanity check ([PR #2611](https://github.com/easybuilders/easybuild-easyblocks/pull/2611))
-      * new software
-        * add custom easyblock for Clang-AOMP ([PR #2617](https://github.com/easybuilders/easybuild-easyblocks/pull/2617))
-          * required for dependencies of HIP/ROCm 4.5.0 (see [PR #14339](https://github.com/easybuilders/easybuild-easyconfigs/pull/14339) and [PR #14355](https://github.com/easybuilders/easybuild-easyconfigs/pull/14355))
+        * ...
     * **easyconfigs**
       * bug fixes
         * pass tests on `A*` GPUs by setting '`NVIDIA_TF32_OVERRIDE=0`' in jax 0.2.19 ([PR #14502](https://github.com/easybuilders/easybuild-easyconfigs/pull/14502))
