@@ -32,7 +32,8 @@ Alphabetical list of attendees (XXX):
       * *bug fixes*
         * ...
       * *enhancements*
-        * ...
+        * allow oversubscription in sanity check for OpenMPI-based toolchains ([PR #3909](https://github.com/easybuilders/easybuild-framework/pull/3909))
+        * automatically prepend env-for-shebang value with sysroot ([PR #3919](https://github.com/easybuilders/easybuild-framework/pull/3919))
       * *changes*
         * ...
     * **easyblocks**
@@ -58,10 +59,12 @@ Alphabetical list of attendees (XXX):
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
-        * ...
+        * change `copy_file` to ignore failing copy of file metadata by using `shutil.copyfile` + `shutil.copystat` rather than `shutil.copy2` ([PR #3912](https://github.com/easybuilders/easybuild-framework/pull/3912))
+          * motivated by problems that occur when copying files from filesystem with extra attributes (like CernVM-FS), see [issue #3910](https://github.com/easybuilders/easybuild-framework/issues/3910)
       * *enhancements*
-        * allow oversubscription in sanity check for OpenMPI-based toolchains ([PR #3909](https://github.com/easybuilders/easybuild-framework/pull/3909))
-          * see also [easyblocks PR #2615](https://github.com/easybuilders/easybuild-easyblocks/pull/2615) (allow oversubscription in OpenFOAM sanity check)
+        * extend framework to enable modules to ship RPATH wrappers ([issue #3918](https://github.com/easybuilders/easybuild-framework/issues/3918))
+      * *changes*
+        * deprecate use of patch files that don't have a filename ending with `.patch` ([PR #3920](https://github.com/easybuilders/easybuild-framework/pull/3920))
     * **easyblocks**
       * bug fixes
         * set `wm_*` class variable in OpenFOAM easyblock when using `--sanity-check-only` ([PR #2616](https://github.com/easybuilders/easybuild-easyblocks/pull/2616))
