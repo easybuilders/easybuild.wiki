@@ -56,18 +56,36 @@ Alphabetical list of attendees (XXX):
       * new software
         * add custom easyblock for Clang-AOMP ([PR #2617](https://github.com/easybuilders/easybuild-easyblocks/pull/2617))
     * **easyconfigs**
-      * over 100 easyconfig PRs merged since last conf call!
+      * **~150** easyconfig PRs merged since last conf call!
       * *bug fixes*
-        * ...
+        * fix `homepage` and `source_urls` for GLIMMER 3.02b ([PR #7945](https://github.com/easybuilders/easybuild-easyconfigs/pull/7945))
+        * don't add bin subdir to $PATH in ReFrame easyconfigs ([PR #14415](https://github.com/easybuilders/easybuild-easyconfigs/pull/14415))
+        * pass tests on `A*` GPUs by setting '`NVIDIA_TF32_OVERRIDE=0`' in jax 0.2.19 ([PR #14502](https://github.com/easybuilders/easybuild-easyconfigs/pull/14502))
+        * seed in PCRE2 sources to fix broken MariaDB 10.5.8 + 10.6.4 easyconfigs ([PR #14537](https://github.com/easybuilders/easybuild-easyconfigs/pull/14537))
+        * add patch for Rust 1.52.2 and 1.54.0 to fix build when using alternate sysroot ([PR #14584](https://github.com/easybuilders/easybuild-easyconfigs/pull/14584))
+        * specify compiler to use in WildMagic easyconfig ([PR #14594](https://github.com/easybuilders/easybuild-easyconfigs/pull/14594))
+        * fix broken patch file for recent GPAW versions ([PR #14619](https://github.com/easybuilders/easybuild-easyconfigs/pull/14619))
+        * add alternative checksum for Siesta-4.1-MaX-1.0 ([PR #14643](https://github.com/easybuilders/easybuild-easyconfigs/pull/14643))
+        * add missing PCRE dependency for pullseq + add sanity check commands ([PR #14650](https://github.com/easybuilders/easybuild-easyconfigs/pull/14650))
       * *enhancements*
-        * ...      
+        * include output of failing code style check in message produced by failing easyconfigs style test ([PR #14578](https://github.com/easybuilders/easybuild-easyconfigs/pull/14578))     
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * ...
+        * Clang-AOMP ([PR #14327](https://github.com/easybuilders/easybuild-easyconfigs/pull/14327))
+        * HIP ([PR #14339](https://github.com/easybuilders/easybuild-easyconfigs/pull/14339))
+        * ROCm ([PR #14355](https://github.com/easybuilders/easybuild-easyconfigs/pull/14355)
+        * mold ([PR #14595](https://github.com/easybuilders/easybuild-easyconfigs/pull/14595))
       * *noteworthy software updates*
-        * ...
+        * `intel/2022.00` ([PR #14620](https://github.com/easybuilders/easybuild-easyconfigs/pull/14620))
+        * CUDAcore 11.4.0 ([PR #13301](https://github.com/easybuilders/easybuild-easyconfigs/pull/13301))
+        * jax 0.2.24 with `foss/2021a` + CUDA 11.3.1 ([PR #14334](https://github.com/easybuilders/easybuild-easyconfigs/pull/14334))
+        * numba 0.54.1 with `foss/2021b` (on top of LLVM 12.0.1) ([PR #14575](https://github.com/easybuilders/easybuild-easyconfigs/pull/14575))
+        * OpenFOAM v2112 ([PR #14636](https://github.com/easybuilders/easybuild-easyconfigs/pull/14636))
+        * Qt5 v5.15.2 ([PR #14017](https://github.com/easybuilders/easybuild-easyconfigs/pull/14017))
+        * SuiteSparse v5.10.1 w/ `foss/2021a` + CUDA 11.3.1 ([PR #14637](https://github.com/easybuilders/easybuild-easyconfigs/pull/14637))
       * changes
-        * ...
+        * consistently use 'Grace' software name + sync homepage/source_urls + fix easyconfig for Grace v5.1.25 with foss/2021a ([PR #14493](https://github.com/easybuilders/easybuild-easyconfigs/pull/14493))
+        * update Java 1.8 wrapper to 1.8.0_311 for x86_64 ([PR #14644](https://github.com/easybuilders/easybuild-easyconfigs/pull/14644))
 * to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
@@ -79,23 +97,24 @@ Alphabetical list of attendees (XXX):
         * deprecate use of patch files that don't have a filename ending with `.patch` ([PR #3920](https://github.com/easybuilders/easybuild-framework/pull/3920))
     * **easyblocks**
       * bug fixes
-        * ...
+        * *(nothing major)*
       * enhancements
-        * ...
+        * convert version numbers to stricly numerical in Siesta easyblock ([PR #2553](https://github.com/easybuilders/easybuild-easyblocks/pull/2553))
+        * install and load RPATH wrappers in GCCcore module **(WIP)** ([PR #2638](https://github.com/easybuilders/easybuild-easyblocks/pull/2638))
       * *changes*
-        * ...
+        * *(nothing major)*
     * **easyconfigs**
       * bug fixes
-        * pass tests on `A*` GPUs by setting '`NVIDIA_TF32_OVERRIDE=0`' in jax 0.2.19 ([PR #14502](https://github.com/easybuilders/easybuild-easyconfigs/pull/14502))
-        * don't add bin subdir to $PATH in ReFrame easyconfigs ([PR #14415](https://github.com/easybuilders/easybuild-easyconfigs/pull/14415))
+        * fix checksum and versions of annovar v20191024 ([PR #14579](https://github.com/easybuilders/easybuild-easyconfigs/pull/14579))
+        * use `%(arch)s` template to avoid hardcoding x86_64 in recent XML-LibXML easyconfigs ([PR #14655](https://github.com/easybuilders/easybuild-easyconfigs/pull/14655))
+        * Rust-1.54.0-GCCcore-11.2.0.eb does not use OpenSSL from deps and fails ([issue #14647](https://github.com/easybuilders/easybuild-easyconfigs/issues/14647))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
-        * HIP ([PR #14339](https://github.com/easybuilders/easybuild-easyconfigs/pull/14339))
-        * ROCm ([PR #14355](https://github.com/easybuilders/easybuild-easyconfigs/pull/14355)
       * *noteworthy software updates*
         * AlphaFold v2.1.1 with `foss/2021a` ([PR #14500](https://github.com/easybuilders/easybuild-easyconfigs/pull/14500))
+        * Bazel 3.7.2 w/ `GCCcore/11.2.0` ([PR #14654](https://github.com/easybuilders/easybuild-easyconfigs/pull/14654))
       * changes
-        * consolidate easyconfigs for grace/Grace ([PR #14493](https://github.com/easybuilders/easybuild-easyconfigs/pull/14493))
+        * bundle LAPACKE with FlexiBLAS ([PR #14591](https://github.com/easybuilders/easybuild-easyconfigs/pull/14591))
 
 ### Q&A
 
