@@ -4,18 +4,16 @@ Notes on the **188th** EasyBuild conference call, Wednesday 5 Jan 2022 (09:00 UT
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
+Alphabetical list of attendees (8):
 
 * Simon Branford (Univ. of Birmingham, UK)
-* Bob Dröge (Univ. of Groningen, Netherlands)
-* Fotis Georgatos (EPFL, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden) 
-* Jurij Pečar (EMBL, Germany)
-* Åke Sandgren (Umeå University, Sweden)
+* Miguel Dias Costa (Univ. of Singapore)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Terje Kvernes (University of Oslo, Norway)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Lars Viklund (Umeå University, Sweden)
+* Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
 * Alexandre Strube (Jülich Supercomputer Centre, Germany)
-
 
 #### Agenda
 
@@ -73,7 +71,7 @@ Alphabetical list of attendees (XXX):
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * Clang-AOMP ([PR #14327](https://github.com/easybuilders/easybuild-easyconfigs/pull/14327))
         * HIP ([PR #14339](https://github.com/easybuilders/easybuild-easyconfigs/pull/14339))
-        * ROCm ([PR #14355](https://github.com/easybuilders/easybuild-easyconfigs/pull/14355)
+        * ROCm ([PR #14355](https://github.com/easybuilders/easybuild-easyconfigs/pull/14355))
         * mold ([PR #14595](https://github.com/easybuilders/easybuild-easyconfigs/pull/14595))
       * *noteworthy software updates*
         * `intel/2022.00` ([PR #14620](https://github.com/easybuilders/easybuild-easyconfigs/pull/14620))
@@ -115,7 +113,15 @@ Alphabetical list of attendees (XXX):
         * Bazel 3.7.2 w/ `GCCcore/11.2.0` ([PR #14654](https://github.com/easybuilders/easybuild-easyconfigs/pull/14654))
       * changes
         * bundle LAPACKE with FlexiBLAS ([PR #14591](https://github.com/easybuilders/easybuild-easyconfigs/pull/14591))
+          * required for EIGENSOFT
+          * Jörg also hit a missing LAPACKE somewhere
+          * should LAPACKE just be a separate easyconfig file?
 
 ### Q&A
 
-* ...
+* Jörg: PyTorch with CUDA support is failing in test step, unclear why
+  * using `foss/2021a` toolchain
+  * follow-up via Slack to try and figure out what's wrong...
+  * Alexandre has been trying to get PyTorch to build with GCC 11.x
+* Jörg: open PR for BGEN ([PR #14150](https://github.com/easybuilders/easybuild-easyconfigs/pull/14150))
+  * library isn't being installed when using `Waf` easyblock, that's why `CmdCp` is used
