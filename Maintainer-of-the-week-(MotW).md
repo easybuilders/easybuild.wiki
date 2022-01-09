@@ -5,9 +5,6 @@
 ## Planning
 
 * Jan'22
-  * Jan 3-7
-    * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Miguel (*OK*)
   * Jan 10-14
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*OK*)
@@ -585,3 +582,8 @@ Most recently updated issues/PRs:
   * Dec 27-31
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Sam (*OK*)
+
+* Jan'22
+  * Jan 3-7
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Miguel (*OK*)
