@@ -4,29 +4,20 @@ Notes on the **189th** EasyBuild conference call, Wednesday 19 Jan 2022 (16:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (12):
 
+* Simon Branford (University of Birmingham, UK)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Jure
-* Alexandre
-* Kurt
-* Mikael
-* Jasper
-* Bart
-* Jörg
-* Simon
-* Åke
-* Adam
-* Sam
-
-
-* Simon Branford (Univ. of Birmingham, UK)
-* Miguel Dias Costa (Univ. of Singapore)
-* Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
-* Lars Viklund (Umeå University, Sweden)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
+* Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (NIHR Biomedical Research Centre, UK)
-* Alexandre Strube (Jülich Supercomputer Centre, Germany)
+* Åke Sandgren (Umeå University, Sweden)
+* Alexandre Strube (JSC, Germany)
+* Adam Huffman (Big Data Institute, Oxford, UK) 
 
 #### Agenda
 
@@ -134,7 +125,7 @@ Alphabetical list of attendees (XXX):
         * MPItrampoline (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
       * *noteworthy software updates*
         * AlphaFold v2.1.1 with `foss/2021a` ([PR #14500](https://github.com/easybuilders/easybuild-easyconfigs/pull/14500))
-        * ...
+          * tests are failing on A100 GPU cluster @ HPC-UGent?
       * changes
         * ...
 
