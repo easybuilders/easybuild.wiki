@@ -44,9 +44,15 @@ Alphabetical list of attendees (XXX):
         * deprecate use of patch files that don't have a filename ending with `.patch` ([PR #3920](https://github.com/easybuilders/easybuild-framework/pull/3920))
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * fix quotes in definition of default platform macro and enhance sanity check in GATE easyblock ([PR #2645](https://github.com/easybuilders/easybuild-easyblocks/pull/2645))
+        * avoid excessively long shebang line in compile script for WRF ([PR #2648](https://github.com/easybuilders/easybuild-easyblocks/pull/2648))
+        * fix checking of Intel Fortran compiler version in CP2K easyblock for recent toolchains ([PR #2651](https://github.com/easybuilders/easybuild-easyblocks/pull/2651))
       * *enhancements*
         * convert version numbers to stricly numerical in Siesta easyblock ([PR #2553](https://github.com/easybuilders/easybuild-easyblocks/pull/2553))
+        * update Libint easyblock for LibInt v2.7.0 which requires configuring via CMake ([PR #2650](https://github.com/easybuilders/easybuild-easyblocks/pull/2650))
+        * add sanity check command for Bazel ([PR #2653](https://github.com/easybuilders/easybuild-easyblocks/pull/2653))
+        * add support for enabling sanity checks for specific components in the `Bundle` easyblock ([PR #2649](https://github.com/easybuilders/easybuild-easyblocks/pull/2649))
+        * add util subdirectory to $PATH for WPS ([PR #2658](https://github.com/easybuilders/easybuild-easyblocks/pull/2658))
       * *changes*
         * ...
       * new software
@@ -56,7 +62,8 @@ Alphabetical list of attendees (XXX):
       * *bug fixes*
         * fix checksum and versions of annovar v20191024 ([PR #14579](https://github.com/easybuilders/easybuild-easyconfigs/pull/14579))
       * *enhancements*
-        * ...
+        * bundle LAPACKE with FlexiBLAS 3.0.4 ([PR #14591](https://github.com/easybuilders/easybuild-easyconfigs/pull/14591))
+          * required for EIGENSOFT (see [PR #14592](https://github.com/easybuilders/easybuild-easyconfigs/pull/14592))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
@@ -80,8 +87,12 @@ Alphabetical list of attendees (XXX):
       * enhancements
         * install and load RPATH wrappers in GCCcore module **(WIP)** ([PR #2638](https://github.com/easybuilders/easybuild-easyblocks/pull/2638))
           * current implementation is a proof-of-concept, several changes in framework required to be implemented cleanly (see [issue #3918](https://github.com/easybuilders/easybuild-framework/issues/3918))
+        * update Mathematica easyblock for version 13 ([PR #2652](https://github.com/easybuilders/easybuild-easyblocks/pull/2652))
+        * update NAMD easyblock to allow non-system csh ([PR #2654](https://github.com/easybuilders/easybuild-easyblocks/pull/2654))
+        * set CUDA target architecture(s) for GROMACS based on `cuda_cc_semicolon_sep` template value ([PR #2655](https://github.com/easybuilders/easybuild-easyblocks/pull/2655))
+        * enhance CUDA easyblock to create version independent pkgconfig files ([PR #2656](https://github.com/easybuilders/easybuild-easyblocks/pull/2656))
       * *changes*
-        * *(nothing major)*
+        *  set cairo as default bitmaptype for `R` in `etc/Rprofile.site` ([PR #2647](https://github.com/easybuilders/easybuild-easyblocks/issues/2647))
     * **easyconfigs**
       * bug fixes
         * ...
@@ -91,10 +102,7 @@ Alphabetical list of attendees (XXX):
         * AlphaFold v2.1.1 with `foss/2021a` ([PR #14500](https://github.com/easybuilders/easybuild-easyconfigs/pull/14500))
         * ...
       * changes
-        * bundle LAPACKE with FlexiBLAS ([PR #14591](https://github.com/easybuilders/easybuild-easyconfigs/pull/14591))
-          * required for EIGENSOFT
-          * Jörg also hit a missing LAPACKE somewhere
-          * should LAPACKE just be a separate easyconfig file?
+        * ...
 
 ### Q&A
 
