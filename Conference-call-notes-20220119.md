@@ -116,6 +116,7 @@ Alphabetical list of attendees (XXX):
         * add patch for hard-coded checksum value of downloaded source file in the source code of RDKit 2021.03.4 ([PR #14743](https://github.com/easybuilders/easybuild-easyconfigs/pull/14743))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
+        * MPItrampoline (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
       * *noteworthy software updates*
         * AlphaFold v2.1.1 with `foss/2021a` ([PR #14500](https://github.com/easybuilders/easybuild-easyconfigs/pull/14500))
         * ...
