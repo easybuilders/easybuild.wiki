@@ -50,27 +50,42 @@ Alphabetical list of attendees (XXX):
       * *enhancements*
         * convert version numbers to stricly numerical in Siesta easyblock ([PR #2553](https://github.com/easybuilders/easybuild-easyblocks/pull/2553))
         * update Libint easyblock for LibInt v2.7.0 which requires configuring via CMake ([PR #2650](https://github.com/easybuilders/easybuild-easyblocks/pull/2650))
+        * update Mathematica easyblock for version 13 ([PR #2652](https://github.com/easybuilders/easybuild-easyblocks/pull/2652))
         * add sanity check command for Bazel ([PR #2653](https://github.com/easybuilders/easybuild-easyblocks/pull/2653))
         * add support for enabling sanity checks for specific components in the `Bundle` easyblock ([PR #2649](https://github.com/easybuilders/easybuild-easyblocks/pull/2649))
-        * add util subdirectory to $PATH for WPS ([PR #2658](https://github.com/easybuilders/easybuild-easyblocks/pull/2658))
+        * update NAMD easyblock to allow non-system csh ([PR #2654](https://github.com/easybuilders/easybuild-easyblocks/pull/2654))
+        * add util subdirectory to `$PATH` for WPS ([PR #2658](https://github.com/easybuilders/easybuild-easyblocks/pull/2658))
       * *changes*
         * ...
       * new software
         * ...
     * **easyconfigs**
-      * **~XXX** easyconfig PRs merged since last conf call!
+      * **>75** easyconfig PRs merged since last conf call!
       * *bug fixes*
         * fix checksum and versions of annovar v20191024 ([PR #14579](https://github.com/easybuilders/easybuild-easyconfigs/pull/14579))
+        * add patch to fix memory leak in OpenMPI that heavily affects CP2K, SIESTA, QuantumESPRESSO, VASP, ...  ([PR #14726](https://github.com/easybuilders/easybuild-easyconfigs/pull/14726))
+        * set `$GRPC_PYTHON_BUILD_EXT_COMPILER_JOBS` for installing grcpio extension in Ray-project + TensorFlow easyconfigs ([PR #14728](https://github.com/easybuilders/easybuild-easyconfigs/pull/14728), [PR #14729](https://github.com/easybuilders/easybuild-easyconfigs/pull/14729), [PR #14730](https://github.com/easybuilders/easybuild-easyconfigs/pull/14730))
+        * enforce using internal boost for bcl2fastq2 with a GCC 10.x toolchain ([PR #14741](https://github.com/easybuilders/easybuild-easyconfigs/pull/14741))
+        * do not use external libgcrypt or python for libxslt with recent toolchains ([PR #14756](https://github.com/easybuilders/easybuild-easyconfigs/pull/14756))
+        * fix CVE-2021-23437 in Pillow v7 and v8 + update to Pillow v8.3.2 in easyconfigs using a 2021b toolchain ([PR #14765](https://github.com/easybuilders/easybuild-easyconfigs/pull/14765))
+        * also install libaio.so.1 symlink in easyconfigs for libaio v0.3.112 ([PR #14745](https://github.com/easybuilders/easybuild-easyconfigs/pull/14745))
       * *enhancements*
-        * bundle LAPACKE with FlexiBLAS 3.0.4 ([PR #14591](https://github.com/easybuilders/easybuild-easyconfigs/pull/14591))
+        * bundle LAPACKE with FlexiBLAS 3.0.4 ([PR #14591](https://github.com/easybuilders/easybuild-easyconfigs/pull/14591) + [PR #14769](https://github.com/easybuilders/easybuild-easyconfigs/pull/14769))
           * required for EIGENSOFT (see [PR #14592](https://github.com/easybuilders/easybuild-easyconfigs/pull/14592))
+        * add yaml-cpp dependency to Trilinos 12.12.1 with foss/2019b ([PR #14547](https://github.com/easybuilders/easybuild-easyconfigs/pull/14547))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
+        * Java 15 + 17 ([PR #14666](https://github.com/easybuilders/easybuild-easyconfigs/pull/14666) + [PR #14667](https://github.com/easybuilders/easybuild-easyconfigs/pull/14667))
         * Bazel 3.7.2 w/ `GCCcore/11.2.0` ([PR #14654](https://github.com/easybuilders/easybuild-easyconfigs/pull/14654) + [PR #14734](https://github.com/easybuilders/easybuild-easyconfigs/pull/14734))
+        * SciPy-bundle 2021.12 with `foss/2021b` + Python 2.7.18 ([PR #14712](https://github.com/easybuilders/easybuild-easyconfigs/pull/14712))
+        * CP2K 8.2 with `intel/2021a` ([PR #14732](https://github.com/easybuilders/easybuild-easyconfigs/pull/14732))
+        * GTK+ 3.24.31 ([PR #14742](https://github.com/easybuilders/easybuild-easyconfigs/pull/14742))
       * changes
-        * ...
+        * update build dependencies for recent binutils + GCCcore easyconfigs to avoid depending on M4 1.4.18 with system toolchain ([PR #14731](https://github.com/easybuilders/easybuild-easyconfigs/pull/14731) + [PR #14755](https://github.com/easybuilders/easybuild-easyconfigs/pull/14755))
+          * to work around problems with M4 1.4.18 on recent systems, cfr. [issue #14727](https://github.com/easybuilders/easybuild-easyconfigs/issues/14727)
+        * bump nbconvert extension in recent IPython easyconfigs to version 6.4.0 ([PR #14738](https://github.com/easybuilders/easybuild-easyconfigs/pull/14738))
     * **framework**
       * *reported bugs / bug fixes*
         * enhance RPATH wrappers to avoid duplicate/useless entries ([issue #3534](https://github.com/easybuilders/easybuild-framework/issues/3534))
@@ -87,15 +102,18 @@ Alphabetical list of attendees (XXX):
       * enhancements
         * install and load RPATH wrappers in GCCcore module **(WIP)** ([PR #2638](https://github.com/easybuilders/easybuild-easyblocks/pull/2638))
           * current implementation is a proof-of-concept, several changes in framework required to be implemented cleanly (see [issue #3918](https://github.com/easybuilders/easybuild-framework/issues/3918))
-        * update Mathematica easyblock for version 13 ([PR #2652](https://github.com/easybuilders/easybuild-easyblocks/pull/2652))
-        * update NAMD easyblock to allow non-system csh ([PR #2654](https://github.com/easybuilders/easybuild-easyblocks/pull/2654))
         * set CUDA target architecture(s) for GROMACS based on `cuda_cc_semicolon_sep` template value ([PR #2655](https://github.com/easybuilders/easybuild-easyblocks/pull/2655))
         * enhance CUDA easyblock to create version independent pkgconfig files ([PR #2656](https://github.com/easybuilders/easybuild-easyblocks/pull/2656))
       * *changes*
         *  set cairo as default bitmaptype for `R` in `etc/Rprofile.site` ([PR #2647](https://github.com/easybuilders/easybuild-easyblocks/issues/2647))
     * **easyconfigs**
+      * **over 530 open pull requests...**
+        * large backlog (>300) of PRs that were opened longer than 6 months ago
+        * plus an additional ~100 PRs that were opened longer than 2 months ago
+        * **time for another hackathon with a strong focus on cleaning up old/stale PRs?**
+      * ![](https://easybuild.io/files/easybuild-easyconfigs_PR_stats_all.png) ![](https://easybuild.io/files/easybuild-easyconfigs_PR_stats_year.png)
       * bug fixes
-        * ...
+        * add patch for hard-coded checksum value of downloaded source file in the source code of RDKit 2021.03.4 ([PR #14743](https://github.com/easybuilders/easybuild-easyconfigs/pull/14743))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
       * *noteworthy software updates*
