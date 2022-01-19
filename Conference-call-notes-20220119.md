@@ -140,4 +140,10 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Jörg: problems with OpenMPI on system with multiple different networks supported
+  * how to set `$UCX_*` environment variables that influence OpenMPI test environment
+  * Mikael: could be done via a custom hook (by tweaking `preconfigopts` + `modextravars`)
+    * Åke: look at `contrib` subdirectory in `easybuild-framework` repository
+  * just for testing: `UCX_TLS=tcp eb ...` works too (only for the installation, won't be added to the module file)
+  * see also Lua script that is included in OpenMPI module files by ComputeCanada via `modluafooter`
+    * https://github.com/ComputeCanada/software-stack-config/blob/main/lmod/openmpi_custom.lua
