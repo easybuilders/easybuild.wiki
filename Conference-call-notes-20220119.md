@@ -7,7 +7,17 @@ Notes on the **189th** EasyBuild conference call, Wednesday 19 Jan 2022 (16:00 U
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-
+* Jure
+* Alexandre
+* Kurt
+* Mikael
+* Jasper
+* Bart
+* Jörg
+* Simon
+* Åke
+* Adam
+* Sam
 
 
 * Simon Branford (Univ. of Birmingham, UK)
@@ -68,6 +78,7 @@ Alphabetical list of attendees (XXX):
         * enforce using internal boost for bcl2fastq2 with a GCC 10.x toolchain ([PR #14741](https://github.com/easybuilders/easybuild-easyconfigs/pull/14741))
         * do not use external libgcrypt or python for libxslt with recent toolchains ([PR #14756](https://github.com/easybuilders/easybuild-easyconfigs/pull/14756))
         * fix CVE-2021-23437 in Pillow v7 and v8 + update to Pillow v8.3.2 in easyconfigs using a 2021b toolchain ([PR #14765](https://github.com/easybuilders/easybuild-easyconfigs/pull/14765))
+          * should we also patch Pillow-SIMD for this CVE? => check with Alex?
         * also install libaio.so.1 symlink in easyconfigs for libaio v0.3.112 ([PR #14745](https://github.com/easybuilders/easybuild-easyconfigs/pull/14745))
       * *enhancements*
         * bundle LAPACKE with FlexiBLAS 3.0.4 ([PR #14591](https://github.com/easybuilders/easybuild-easyconfigs/pull/14591) + [PR #14769](https://github.com/easybuilders/easybuild-easyconfigs/pull/14769))
@@ -111,6 +122,10 @@ Alphabetical list of attendees (XXX):
         * large backlog (>300) of PRs that were opened longer than 6 months ago
         * plus an additional ~100 PRs that were opened longer than 2 months ago
         * **time for another hackathon with a strong focus on cleaning up old/stale PRs?**
+        * some software is a big time sink (TensorFlow, PyTorch, AlphaFold)
+        * a lot of time is spent on waiting rebuilding stuff
+          * can we add support for setting a "breakpoint" after which checkpoint of build/install directory is taken + environment
+        * add support for starting an interactive shell with correct environment/working directory + command in dumped script
       * ![](https://easybuild.io/files/easybuild-easyconfigs_PR_stats_all.png) ![](https://easybuild.io/files/easybuild-easyconfigs_PR_stats_year.png)
       * bug fixes
         * add patch for hard-coded checksum value of downloaded source file in the source code of RDKit 2021.03.4 ([PR #14743](https://github.com/easybuilders/easybuild-easyconfigs/pull/14743))
