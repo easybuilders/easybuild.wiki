@@ -6,7 +6,7 @@
 
 * Feb'22
   * 31 Jan - 4 Feb
-    * _easyconfigs_: ??? (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
     * _everything else_: ??? (*proposal*)
   * 7-11 Feb
     * _easyconfigs_: ??? (*proposal*)
