@@ -7,19 +7,19 @@
 * Feb'22
   * 31 Jan - 4 Feb
     * _easyconfigs_: Alex (*OK*)
-    * _everything else_: ??? (*proposal*)
+    * _everything else_: Alan (*OK*)
   * 7-11 Feb
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 14-18 Feb
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Simon (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * 21-25 Feb
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 28 Feb - 4 Mar
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Alex (*proposal*)
 
 
 ## Goals
