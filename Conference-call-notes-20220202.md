@@ -71,8 +71,9 @@ Alphabetical list of attendees (XXX):
         * extend framework to enable modules to ship RPATH wrappers ([issue #3918](https://github.com/easybuilders/easybuild-framework/issues/3918))
         * allow setting extension-specific envars in module file ([PR #3948](https://github.com/easybuilders/easybuild-framework/pull/3948))
         * add a "`clone_into`" field to git_config source specification ([PR #3949](https://github.com/easybuilders/easybuild-framework/pull/3949))
+        * add support for optional comment parameter for extensions ([issue #3946](https://github.com/easybuilders/easybuild-framework/issues/3946))
       * *changes*
-        * ...
+        * meaningful error output (and actual location of the log file on the line about log files) ([issue #3915](https://github.com/easybuilders/easybuild-framework/issues/3915))
     * **easyblocks**
       * bug fixes
         * ...
