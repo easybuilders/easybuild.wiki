@@ -25,6 +25,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed 2 Feb 2022 (09:00 UTC, 10:00 CET)
 * topics:
   * update on recent developments
+  * OpenMPI 5.x, can no longer do CUDA support separately
   * (TBD)
   * Q&A
 
