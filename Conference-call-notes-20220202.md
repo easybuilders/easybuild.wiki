@@ -43,9 +43,11 @@ Alphabetical list of attendees (XXX):
         * ...
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * convert version numbers to stricly numerical in Siesta easyblock ([PR #2553](https://github.com/easybuilders/easybuild-easyblocks/pull/2553))
       * *enhancements*
-        * ...
+        * update NAMD easyblock to allow non-system csh ([PR #2654](https://github.com/easybuilders/easybuild-easyblocks/pull/2654))
+        * enhance CUDA easyblock to create version independent pkgconfig files ([PR #2656](https://github.com/easybuilders/easybuild-easyblocks/pull/2656))
+        * also run easyblocks test suite with Python 3.8-3.10 ([PR #2664](https://github.com/easybuilders/easybuild-easyblocks/pull/2664))
       * *changes*
         * ...
       * new software
@@ -76,13 +78,20 @@ Alphabetical list of attendees (XXX):
         * meaningful error output (and actual location of the log file on the line about log files) ([issue #3915](https://github.com/easybuilders/easybuild-framework/issues/3915))
     * **easyblocks**
       * bug fixes
-        * ...
-      * enhancements
-        * ...
         * set CUDA target architecture(s) for GROMACS based on `cuda_cc_semicolon_sep` template value ([PR #2655](https://github.com/easybuilders/easybuild-easyblocks/pull/2655))
-        * enhance CUDA easyblock to create version independent pkgconfig files ([PR #2656](https://github.com/easybuilders/easybuild-easyblocks/pull/2656))
+        * update Siesta EasyBlock to use serial FFTW ([PR #2662](https://github.com/easybuilders/easybuild-easyblocks/pull/2662))
+        * enhance Geant4 easyblock: add support for optional build options ([PR #2659](https://github.com/easybuilders/easybuild-easyblocks/pull/2659))
+      * enhancements
+        * add support to NAMD easyblock to opt out of building with CUDA support even if CUDA is included as dependency ([PR #2666](https://github.com/easybuilders/easybuild-easyblocks/pull/2666))
+      * *updates*
+        * remove vulnerable binaries from sanity check of HDF5, no longer installed by default with HDF5 1.10.8 ([PR #2670](https://github.com/easybuilders/easybuild-easyblocks/pull/2670))
+        * update sanity check in CUDA EasyBlock: CUDA 11.6 no longer includes samples ([PR #2669](https://github.com/easybuilders/easybuild-easyblocks/pull/2669))
+      * new software
+        * add custom easyblock for reticulate R package ([PR #2668](https://github.com/easybuilders/easybuild-easyblocks/pull/2668))
+          * see also [PR #2665](https://github.com/easybuilders/easybuild-easyblocks/pull/2665)
       * *changes*
         * set cairo as default bitmaptype for `R` in `etc/Rprofile.site` ([PR #2647](https://github.com/easybuilders/easybuild-easyblocks/issues/2647))
+        * revisit default use of `ld.gold` in binutils easyblock ([PR #2657](https://github.com/easybuilders/easybuild-easyblocks/issues/2657))
     * **easyconfigs**
       * bug fixes
         * ...
