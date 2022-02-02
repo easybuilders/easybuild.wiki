@@ -9,17 +9,17 @@
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Alan (*OK*)
   * 7-11 Feb
-    * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Bart (*OK*)
   * 14-18 Feb
-    * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Åke (*OK*)
   * 21-25 Feb
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Bart (*OK*)
   * 28 Feb - 4 Mar
-    * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Alex (*OK*)
 
 
 ## Goals
