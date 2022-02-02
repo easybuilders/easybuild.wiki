@@ -7,6 +7,17 @@ Notes on the **190th** EasyBuild conference call, Wednesday 2 Feb 2022 (09:00 UT
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Kurt
+* Åke
+* Jure
+* Jörg
+* Terje
+* Jorge Guerra
+* Sam
+* Mikael
+* Thomas
+* Adam
+* Alex Domingo
 
 * Simon Branford (University of Birmingham, UK)
 * Jasper Grimm (University of York, UK)
@@ -97,6 +108,7 @@ Alphabetical list of attendees (XXX):
           * see also [PR #2665](https://github.com/easybuilders/easybuild-easyblocks/pull/2665)
       * *changes*
         * set cairo as default bitmaptype for `R` in `etc/Rprofile.site` ([PR #2647](https://github.com/easybuilders/easybuild-easyblocks/issues/2647))
+          * see also https://github.com/easybuilders/easybuild/issues/772 for matplotlib
         * revisit default use of `ld.gold` in binutils easyblock ([PR #2657](https://github.com/easybuilders/easybuild-easyblocks/issues/2657))
     * **easyconfigs**
       * bug fixes
