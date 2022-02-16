@@ -7,7 +7,21 @@ Notes on the **191st** EasyBuild conference call, Wednesday 16 Feb 2022 (16:00 U
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-
+* Jörg
+* Em Dragowsky
+* Jasper Grimm
+* Kurt Lust
+* Mikael Öhman
+* Åke Sandgren
+* Alex Domingo
+* Simon Branford
+* Jure Pečar
+* Sebastian Achilles
+* Adam Huffman
+* Erica Bianco
+* Bart Oldeman
+* Alan O'Cais
+* Fotis Georgatos
 
 
 * Kurt Lust (Univ. of Antwerpen - LUMI)
@@ -120,6 +134,10 @@ Alphabetical list of attendees (XXX):
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * MPItrampoline (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
+          * Alan: using MPItrampoline as a toolchain component to replace OpenMPI should be relatively
+          * actually allowing switching to a different MPI library is a bit more complex, definitely needs a custom easyblock to install MPItrampoline wrapper libraries
+          * Mikael: building software that queries for CUDA support in OpenMPI on top of MPItrampoline is probably not going to work out (for example LAMMPS)
+          * unclear whether using MPItrampoline as a toolchain component will work well enough to be used in a common toolchain... maybe only opt-in where it makes sense?
         * OpenAI-Gym ([PR #14779](https://github.com/easybuilders/easybuild-easyconfigs/pull/14779))
       * *noteworthy software updates*
         * AlphaFold v2.1.2
@@ -160,6 +178,9 @@ Alphabetical list of attendees (XXX):
 ### OpenMPI + CUDA, OpenMPI 5.x
 
 * **updates since last conf call (2022-02-02)?**
+* Åke: see https://github.com/easybuilders/easybuild-easyconfigs/pull/14919
+  * feedback wanted!
+  * this is just a starting point, also need `OpenMPI-CUDA` (will need a custom easyblock)
 * ...
 * `foss` + CUDA + UCX-CUDA apparently doesn't fully work as expected...
 * can we avoid having to go back to `fosscuda`?
