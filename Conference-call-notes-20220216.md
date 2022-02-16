@@ -143,6 +143,8 @@ Alphabetical list of attendees (XXX):
 * new repository: https://github.com/easybuilders/easybuild-containers
   * starting point for testing EasyBuild in container images
   * `Dockerfile` for different OSs
+  * Docker images are built automatically through GitHub Actions
+  * can be consumed using Singularity, for example: `singularity shell docker://ghcr.io/easybuilders/opensuse-15.4`
   * only bare minimum of packages is installed: Python + Lmod
   * more stuff definitely needs to be added: `tar`, `patch`, `make`, etc.
 * TODO:
