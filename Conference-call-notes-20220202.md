@@ -28,7 +28,7 @@ Alphabetical list of attendees (12):
 ### Recent developments
 
 * release timeline
-  * latest release: EasyBuild v4.5.2 (24 Jan 2020)
+  * latest release: EasyBuild v4.5.2 (24 Jan 2022)
   * ETA next release: end of Feb'22?
 * recent changes
     * **framework**
