@@ -6,35 +6,32 @@ Notes on the **191st** EasyBuild conference call, Wednesday 16 Feb 2022 (16:00 U
 
 Alphabetical list of attendees (XXX):
 
+* Sebastian Achilles (JSC, Germany)
+* Erica Bianco (HPCNow!)
+* Alex Domingo (VUB, Belgium)
+* Em Dragowsky (CWRU, US)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Jörg
-* Em Dragowsky
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kurt Lust (Univ. of Antwerpen - LUMI)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
+* Jurij Pečar (EMBL, Germany) 
+* Jörg Saßmannshausen
+* Åke Sandgren (Umeå University, Sweden)
+
 * Jasper Grimm
-* Kurt Lust
-* Mikael Öhman
-* Åke Sandgren
-* Alex Domingo
 * Simon Branford
-* Jure Pečar
-* Sebastian Achilles
-* Adam Huffman
-* Erica Bianco
-* Bart Oldeman
-* Alan O'Cais
+
+
+
 * Fotis Georgatos
 
 
-* Kurt Lust (Univ. of Antwerpen - LUMI)
-* Åke Sandgren (Umeå University, Sweden)
-* Jurij Pečar (EMBL, Germany) 
-* Jörg Saßmannshausen
-* Terje Kvernes (University of Oslo, Norway)
-* Jorge Guerra (Universidad Politécnica de Madrid, Spain
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Thomas Röblitz (Univ. of Bergen, Norway)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+
+
+
+
+
 
 #### Agenda
 
