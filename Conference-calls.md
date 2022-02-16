@@ -22,23 +22,23 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 16 Feb 2022 (16:00 UTC, 17:00 CET)
+* Wed 2 Mar 2022 (09:00 UTC, 10:00 CET)
 * topics:
   * update on recent developments
-  * broader testing (different OSs)
+  * ... (TBD)
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed 2 Mar 2022 (09:00 UTC, 10:00 CET)
 * Wed 16 Mar 2022 (16:00 UTC, 17:00 CET)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20220216]]
  * [[Conference call notes 20220202]]
  * [[Conference call notes 20220119]]
  * [[Conference call notes 20220105]]
