@@ -25,7 +25,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed 16 Feb 2022 (16:00 UTC, 17:00 CET)
 * topics:
   * update on recent developments
-  * (TBD)
+  * broader testing (different OSs)
   * Q&A
 
 #### Future EasyBuild conference calls
