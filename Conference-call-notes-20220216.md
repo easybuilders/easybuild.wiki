@@ -4,34 +4,24 @@ Notes on the **191st** EasyBuild conference call, Wednesday 16 Feb 2022 (16:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (16):
 
 * Sebastian Achilles (JSC, Germany)
 * Erica Bianco (HPCNow!)
+* Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (VUB, Belgium)
 * Em Dragowsky (CWRU, US)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (Univ. of Antwerpen - LUMI)
+* Alan O'Cais (CECAM)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (ComputeCanada)
 * Jurij Pečar (EMBL, Germany) 
 * Jörg Saßmannshausen
 * Åke Sandgren (Umeå University, Sweden)
-
-* Jasper Grimm
-* Simon Branford
-
-
-
-* Fotis Georgatos
-
-
-
-
-
-
-
+* Fotis Georgatos (EPFL, Switzerland)
 
 #### Agenda
 
@@ -174,33 +164,16 @@ Alphabetical list of attendees (XXX):
 
 ### OpenMPI + CUDA, OpenMPI 5.x
 
-* **updates since last conf call (2022-02-02)?**
-* Åke: see https://github.com/easybuilders/easybuild-easyconfigs/pull/14919
-  * feedback wanted!
-  * this is just a starting point, also need `OpenMPI-CUDA` (will need a custom easyblock)
-* ...
 * `foss` + CUDA + UCX-CUDA apparently doesn't fully work as expected...
-* can we avoid having to go back to `fosscuda`?
 * see [easyconfigs issue #14801](https://github.com/easybuilders/easybuild-easyconfigs/issues/14801)
 * see upstream issue "`Specific OSU benchmarks segfault when non-CUDA aware OpenMPI 4.1.1 compiled with CUDA-aware UCX`" @ https://github.com/open-mpi/ompi/issues/9906
-* Mikael: OpenMPI's OPAL has some custom code when built on top of CUDA
-  * custom `opal_cuda_memcpy` (via `MEMCPY_CUDA` macro) with additional check whether it's on a GPU
-* things to change:
-  * enable OPAL CUDA support in OpenMPI (but without requiring CUDA)
-    * Åke: requires change to `--with-cuda` to add support for enabling CUDA-awareness by using `--with-cuda=yes`
-  * add OpenMPI-CUDA for CUDA mca bits (only install specific *.so` libraries)
-* OpenMPI 5.x
-  * recent change is problematic, essentially adds hard dependency on CUDA (cfr. https://github.com/open-mpi/ompi/commit/deb37ac03fff566b0ad235734f63213ec0775c72)
-  * see also https://github.com/open-mpi/ompi/issues/9762
-* can we build a full OpenMPI with CUDA dep and use that to shadow OpenMPI without CUDA?
-  * may cause trouble, even depending on order in which things are loaded...
-* foss + CUDA is a problem when using certain MPI collectives with CUDA buffers
-  * which is a quite specific use case
-  * we should try and fix this also for the `foss/2021a`/`foss/2021b` toolchains, not just going forward for `foss/2022a`
-* Åke: same CUDA-aware problems will pop up with UCC library (see https://ucfconsortium.org/projects/ucc/)
-* relevant: Alex' FOSDEM'22 talk: https://fosdem.org/2022/schedule/event/exascale_pmi
-* is there an OpenMPI community call we can jump into to explain our problems and how we plan to fix it
+* Åke: working proof-of-concept patched OpenMPI @ https://github.com/easybuilders/easybuild-easyconfigs/pull/14919
+  * feedback wanted!
+  * this is just a starting point, also need `OpenMPI-CUDA` (will need a custom easyblock)
 
 ### Q&A
 
-* ...
+* Alexandre: support for skipping failing (tests for) extensions
+  * big hammer: `--skip-failing-exts`
+    * would be useful for `R`: try installing all extensions, don't give up if one or more fail
+  * `TensorFlow` and `PyTorch` easyblocks should be made aware of `--ignore-test-failure`
