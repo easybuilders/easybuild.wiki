@@ -10,7 +10,7 @@
     * _everything else_: Alex (*OK*)
 * Mar'22
   * 7-11 Mar
-    * _easyconfigs_: Caspar (*proposal*)
+    * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Åke (*proposal*)
   * 14-18 Mar
     * _easyconfigs_: Lars (*proposal*)
@@ -23,13 +23,13 @@
     * _everything else_: Sam (*proposal*)
 * Apr'22
   * 4-8 Apr
-    * _easyconfigs_: Jasper (*proposal*)
+    * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Simon (*proposal*)
   * 11-15 Apr
     * _easyconfigs_: Lars (*proposal*)
     * _everything else_: Åke (*proposal*)
   * 18-22 Apr
-    * _easyconfigs_: Caspar (*proposal*)
+    * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Adam (*proposal*)
   * 25-29 Apr
     * _easyconfigs_: Sam (*proposal*)
