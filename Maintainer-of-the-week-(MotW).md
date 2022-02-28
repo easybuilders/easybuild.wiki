@@ -26,7 +26,7 @@
     * _easyconfigs_: Jasper (*proposal*)
     * _everything else_: Simon (*proposal*)
   * 11-15 Apr
-    * _easyconfigs_: Alex (*proposal*)
+    * _easyconfigs_: Lars (*proposal*)
     * _everything else_: Åke (*proposal*)
   * 18-22 Apr
     * _easyconfigs_: Caspar (*proposal*)
