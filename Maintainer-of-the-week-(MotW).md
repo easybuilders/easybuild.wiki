@@ -5,38 +5,35 @@
 ## Planning
 
 * Feb'22
-  * 21-25 Feb
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Bart (*OK*)
   * 28 Feb - 4 Mar
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Alex (*OK*)
 * Mar'22
   * 7-11 Mar
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * 14-18 Mar
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Lars (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 21-25 Mar
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Simon (*proposal*)
+    * _everything else_: Alex (*proposal*)
   * 28 Mar - 1 Apr
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sebastian (*proposal*)
+    * _everything else_: Sam (*proposal*)
 * Apr'22
   * 4-8 Apr
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 11-15 Apr
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Alex (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * 18-22 Apr
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Adam (*proposal*)
   * 25-29 Apr
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
 
 ## Goals
 
@@ -629,3 +626,6 @@ Most recently updated issues/PRs:
   * 14-18 Feb
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Åke (*OK*)
+  * 21-25 Feb
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Bart (*OK*)
