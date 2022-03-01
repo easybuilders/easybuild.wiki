@@ -39,19 +39,25 @@ Alphabetical list of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * only check for patches when using --new-pr if easyconfigs repository is target ([PR #3966](https://github.com/easybuilders/easybuild-framework/pull/3966))
+        * only check for patches when using `--new-pr` if easyconfigs repository is target ([PR #3966](https://github.com/easybuilders/easybuild-framework/pull/3966))
            * fix for problem that was introduced in [PR #3759](https://github.com/easybuilders/easybuild-framework/pull/3759)
       * *enhancements*
-        * add a "`clone_into`" field to git_config source specification ([PR #3949](https://github.com/easybuilders/easybuild-framework/pull/3949))
+        * add a '`clone_into`' field to git_config source specification ([PR #3949](https://github.com/easybuilders/easybuild-framework/pull/3949))
+          * docs update @ [PR #789](https://github.com/easybuilders/easybuild/pull/789)
+        * add nvompi toolchain definition (NVHPC + OpenMPI) ([PR #3969](https://github.com/easybuilders/easybuild-framework/pull/3969))
+        * add nvompi toolchain definition (NVHPC + ParaStationMPI) ([PR #3970](https://github.com/easybuilders/easybuild-framework/pull/3970))
+        * add `gmpit` toolchain definition (GCC + MPItrampoline) ([PR #3971](https://github.com/easybuilders/easybuild-framework/pull/3971))
       * *changes*
         * enable code linting check for all supported Python versions ([PR #3725](https://github.com/easybuilders/easybuild-framework/pull/3725))
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * make sure TensorFlow doesn't see the `nvptx-none` dir when searching for gcc include dir ([PR #2682](https://github.com/easybuilders/easybuild-easyblocks/pull/2682))
       * *enhancements*
-        * ...
+        * enhance MRtrix easyblock: build in parallel + enable OpenMP support for MRtrix >= 3.0 ([PR #2685](https://github.com/easybuilders/easybuild-easyblocks/pull/2685))
+        * enhance Tarball easyblock to support using it for installing extensions ([PR #2688](https://github.com/easybuilders/easybuild-easyblocks/pull/2688))
+        * enhance Gurobi easyblock to also update $MATLABPATH ([PR #2691](https://github.com/easybuilders/easybuild-easyblocks/pull/2691))
       * *updates*
-        * ...
+        * update Clang-AOMP easyblock to add support for ROCm v5.0 ([PR #2681](https://github.com/easybuilders/easybuild-easyblocks/pull/2681))
       * *changes*
         * ...
       * new software
@@ -66,7 +72,10 @@ Alphabetical list of attendees (XXX):
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
-        * ...
+       * AlphaFold v2.1.2
+          * `foss/2020b` + `fosscuda/2020b` ([PR #14905](https://github.com/easybuilders/easybuild-easyconfigs/pull/14905))
+          * `foss/2021a` ([PR #14985](https://github.com/easybuilders/easybuild-easyconfigs/pull/14985))
+          * `foss/2021a` + CUDA 11.3.1 ([PR #14986](https://github.com/easybuilders/easybuild-easyconfigs/pull/14986))
       * changes
         * ...
     * **framework**
@@ -74,10 +83,12 @@ Alphabetical list of attendees (XXX):
         * ...
       * *enhancements*
         * allow tweaking of easyconfigs from different toolchains ([PR #3669](https://github.com/easybuilders/easybuild-framework/pull/3669))
+        * add a 'sync pr' message when the PR has a mergeable state but is showing a failed status for the test suite on the last commit ([PR #3967](https://github.com/easybuilders/easybuild-framework/pull/3967))
         * add end-to-end test for running EasyBuild in different Linux distros using containers ([PR #3968](https://github.com/easybuilders/easybuild-framework/pull/3968))
           * using containers from [`easybuild-containers` repo](https://github.com/orgs/easybuilders/packages?repo_name=easybuild-containers)
         * use '`zypper search -i`' to check whether specified OS dependency is installed on openSUSE ([PR #3973](https://github.com/easybuilders/easybuild-framework/pull/3973))
         * add support for post-install patches ([PR #3974](https://github.com/easybuilders/easybuild-framework/pull/3974))
+        * support for using environment variables inside modextrapaths/modextravars ([issue #3972](https://github.com/easybuilders/easybuild-framework/issues/3972))
       * *changes*
         * ...
     * **easyblocks**
@@ -85,16 +96,15 @@ Alphabetical list of attendees (XXX):
         * set `$NINJAFLAGS` to make sure Ninja doesn't use all visible cores when building Qt5 ([PR #2338[(https://github.com/easybuilders/easybuild-easyblocks/pull/2338))
           * so be done more generally in EasyBuild framework instead?
           * perhaps only when `Ninja` is included as a build dependency?
-        * make sure TensorFlow doesn't see the `nvptx-none` dir when searching for gcc include dir ([PR #2682](https://github.com/easybuilders/easybuild-easyblocks/pull/2682))
-        * make OpenSSL aware of host CA certs ([issue #2674](https://github.com/easybuilders/easybuild-easyblocks/issues/2674))
+        * enable system SSL certificates in OpenSSL installations ([PR #2683](https://github.com/easybuilders/easybuild-easyblocks/pull/2683))
+          * to fix ([issue #2674](https://github.com/easybuilders/easybuild-easyblocks/issues/2674))
       * enhancements
-        * enhance Geant4 easyblock: add support for optional build options ([PR #2659](https://github.com/easybuilders/easybuild-easyblocks/pull/2659))
         * add automatic CUDA support for ELPA ([PR #2673](https://github.com/easybuilders/easybuild-easyblocks/pull/2673))
+        * enhance Clang easyblock to add support for building with AMDGPU offload ([PR #2684](https://github.com/easybuilders/easybuild-easyblocks/pull/2684))
+        *  avoid dependency on 'which' command in sanity check for Python, use 'command -v' instead ([PR #2687](https://github.com/easybuilders/easybuild-easyblocks/pull/2687))
       * *updates*
-        * update NEURON easyblock to use CMakeMake for recent versions ([PR #2304](https://github.com/easybuilders/easybuild-easyblocks/pull/2304))
-        * update IPP easyblock to support versions >= 2021.2 ([PR #2672](https://github.com/easybuilders/easybuild-easyblocks/pull/2672))
-        * update Clang-AOMP easyblock to add support for ROCm v5.0 ([PR #2681](https://github.com/easybuilders/easybuild-easyblocks/pull/2681))
-        * add fix_shebang to install_step of PythonPackage easyblock so that we can fix shebangs when installing extensions ([PR #2680](https://github.com/easybuilders/easybuild-easyblocks/pull/2680))
+        * update wxPython easyblock to support wxPython v4.1 ([PR #2689](https://github.com/easybuilders/easybuild-easyblocks/pull/2689))
+        * update Siesta EasyBlock to support GCC 10+ ([PR #2690](https://github.com/easybuilders/easybuild-easyblocks/pull/2690))
       * new software
         * ...
       * *changes*
@@ -107,19 +117,9 @@ Alphabetical list of attendees (XXX):
         * ...
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
-        * MPItrampoline (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
-          * Alan: using MPItrampoline as a toolchain component to replace OpenMPI should be relatively
-          * actually allowing switching to a different MPI library is a bit more complex, definitely needs a custom easyblock to install MPItrampoline wrapper libraries
-          * Mikael: building software that queries for CUDA support in OpenMPI on top of MPItrampoline is probably not going to work out (for example LAMMPS)
-          * unclear whether using MPItrampoline as a toolchain component will work well enough to be used in a common toolchain... maybe only opt-in where it makes sense?
-        * OpenAI-Gym ([PR #14779](https://github.com/easybuilders/easybuild-easyconfigs/pull/14779))
+        * MPItrampoline-based toolchain (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
       * *noteworthy software updates*
-        * AlphaFold v2.1.2
-          * `foss/2020b` + `fosscuda/2020b` ([PR #14905](https://github.com/easybuilders/easybuild-easyconfigs/pull/14905))
-          * `foss/2021a` ([PR #14985](https://github.com/easybuilders/easybuild-easyconfigs/pull/14985))
-          * `foss/2021a` + CUDA 11.3.1 ([PR #14986](https://github.com/easybuilders/easybuild-easyconfigs/pull/14986))
         * RoseTTAFold v1.0.0 ([PR #13795](https://github.com/easybuilders/easybuild-easyconfigs/pull/13795))
-        * QuantumESPRESSO v7.0 ([PR #14841](https://github.com/easybuilders/easybuild-easyconfigs/pull/14841))
         * TensorFlow v2.7.1 (WIP) ([PR #14990](https://github.com/easybuilders/easybuild-easyconfigs/pull/14990))
 
 ### Broader testing
@@ -160,7 +160,4 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* Alexandre: support for skipping failing (tests for) extensions
-  * big hammer: `--skip-failing-exts`
-    * would be useful for `R`: try installing all extensions, don't give up if one or more fail
-  * `TensorFlow` and `PyTorch` easyblocks should be made aware of `--ignore-test-failure`
+* ...
