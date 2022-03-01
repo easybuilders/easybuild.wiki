@@ -11,29 +11,29 @@
 * Mar'22
   * 7-11 Mar
     * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * 14-18 Mar
-    * _easyconfigs_: Lars (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Lars (*OK*)
+    * _everything else_: Bart (*OK*)
   * 21-25 Mar
-    * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Alex (*OK*)
   * 28 Mar - 1 Apr
-    * _easyconfigs_: Sebastian (*proposal*)
-    * _everything else_: Sam (*proposal*)
+    * _easyconfigs_: Sebastian (*OK*)
+    * _everything else_: Sam (*OK*)
 * Apr'22
   * 4-8 Apr
     * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Simon (*proposal*)
+    * _everything else_: Simon (*OK*)
   * 11-15 Apr
-    * _easyconfigs_: Lars (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Lars (*OK*)
+    * _everything else_: Åke (*OK*)
   * 18-22 Apr
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Caspar (*OK*)
   * 25-29 Apr
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Bart (*OK*)
 
 ## Goals
 
