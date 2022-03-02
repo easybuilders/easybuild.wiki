@@ -4,25 +4,19 @@ Notes on the **192nd** EasyBuild conference call, Wednesday 2 Mar 2022 (09:00 UT
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (10):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Sebastian Achilles (JSC, Germany)
-* Erica Bianco (HPCNow!)
-* Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (VUB, Belgium)
-* Em Dragowsky (CWRU, US)
-* Jasper Grimm (University of York, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (Univ. of Antwerpen - LUMI)
-* Alan O'Cais (CECAM)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (ComputeCanada)
-* Jurij Pečar (EMBL, Germany) 
 * Jörg Saßmannshausen
+* Jurij Pečar (EMBL, Germany)
 * Åke Sandgren (Umeå University, Sweden)
-* Fotis Georgatos (EPFL, Switzerland)
+* Sebastien Moretti (SIB, Switzerland)
+* Lars Viklund (Umeå University, Sweden)
+* Robert Mijakovic (LuxProvide)
+
 
 #### Agenda
 
@@ -45,7 +39,7 @@ Alphabetical list of attendees (XXX):
         * add a '`clone_into`' field to git_config source specification ([PR #3949](https://github.com/easybuilders/easybuild-framework/pull/3949))
           * docs update @ [PR #789](https://github.com/easybuilders/easybuild/pull/789)
         * add nvompi toolchain definition (NVHPC + OpenMPI) ([PR #3969](https://github.com/easybuilders/easybuild-framework/pull/3969))
-        * add nvompi toolchain definition (NVHPC + ParaStationMPI) ([PR #3970](https://github.com/easybuilders/easybuild-framework/pull/3970))
+        * add nvpsmpi toolchain definition (NVHPC + ParaStationMPI) ([PR #3970](https://github.com/easybuilders/easybuild-framework/pull/3970))
         * add `gmpit` toolchain definition (GCC + MPItrampoline) ([PR #3971](https://github.com/easybuilders/easybuild-framework/pull/3971))
       * *changes*
         * enable code linting check for all supported Python versions ([PR #3725](https://github.com/easybuilders/easybuild-framework/pull/3725))
@@ -103,7 +97,7 @@ Alphabetical list of attendees (XXX):
         * ...
     * **easyblocks**
       * bug fixes
-        * set `$NINJAFLAGS` to make sure Ninja doesn't use all visible cores when building Qt5 ([PR #2338[(https://github.com/easybuilders/easybuild-easyblocks/pull/2338))
+        * set `$NINJAFLAGS` to make sure Ninja doesn't use all visible cores when building Qt5 ([PR #2338](https://github.com/easybuilders/easybuild-easyblocks/pull/2338))
           * so be done more generally in EasyBuild framework instead?
           * perhaps only when `Ninja` is included as a build dependency?
         * enable system SSL certificates in OpenSSL installations ([PR #2683](https://github.com/easybuilders/easybuild-easyblocks/pull/2683))
@@ -139,6 +133,8 @@ Alphabetical list of attendees (XXX):
         * DIRAC v22.0 ([PR #15008](https://github.com/easybuilders/easybuild-easyconfigs/pull/15008))
         * RoseTTAFold v1.0.0 ([PR #13795](https://github.com/easybuilders/easybuild-easyconfigs/pull/13795))
         * TensorFlow v2.7.1 (WIP) ([PR #14990](https://github.com/easybuilders/easybuild-easyconfigs/pull/14990))
+          * failing tests are for new features of TensorFlow
+          * ignore these failing tests for now, report upstream
 
 ### Broader testing
 
@@ -190,7 +186,8 @@ g++ -std=c++11   -g -DIN_GCC     -fno-exceptions -fno-rtti -fasynchronous-unwind
 * Åke: working proof-of-concept patched OpenMPI @ https://github.com/easybuilders/easybuild-easyconfigs/pull/14919
   * feedback wanted!
   * this is just a starting point, also need `OpenMPI-CUDA` (will need a custom easyblock)
+  * patches could be sent upstream to `4.1` branch as a way of communicating what we want to be able to do with OpenMPI 5.0 (without patches)?
 
 ### Q&A
 
-* ...
+* Åke: working on VisIt easyconfig...
