@@ -10,12 +10,12 @@ Alphabetical list of attendees (10):
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (Univ. of Antwerpen - LUMI)
-* Jörg Saßmannshausen
+* Jörg Saßmannshausen (Imperial College London, UK)
 * Jurij Pečar (EMBL, Germany)
 * Åke Sandgren (Umeå University, Sweden)
 * Sebastien Moretti (SIB, Switzerland)
 * Lars Viklund (Umeå University, Sweden)
-* Robert Mijakovic (LuxProvide)
+* Robert Mijakovic (LuxProvide, Luxembourg)
 
 
 #### Agenda
