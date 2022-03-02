@@ -63,21 +63,31 @@ Alphabetical list of attendees (XXX):
       * new software
         * ...
     * **easyconfigs**
-      * ~XXX easyconfig PRs merged since last conf call!
+      * over 50 easyconfig PRs merged since last conf call
       * *bug fixes*
-        * ...
+        * avoid excessively long shebang in Autoconf/Automake Perl scripts + promote Perl to runtime dependency + fix Perl shebang for intltool ([PR #15055](https://github.com/easybuilders/easybuild-easyconfigs/pull/15055))
+        * add patch to fix linking error for imread extension in scikit-image easyconfigs using intel toolchain ([PR #15054](https://github.com/easybuilders/easybuild-easyconfigs/pull/15054))
+        * consistently enable usempi toolchain option in OSU-Micro-Benchmarks easyconfigs ([PR #15039](https://github.com/easybuilders/easybuild-easyconfigs/pull/15039))
+        * add patches for mauveAligner to fix build on RHEL8 ([PR #15049](https://github.com/easybuilders/easybuild-easyconfigs/pull/15049))
+        * fix python shebang in cutadapt script for cutadapt 1.18 w/ GCCcore/8.3.0 ([PR #15059](https://github.com/easybuilders/easybuild-easyconfigs/pull/15059))
       * *enhancements*
-        * ...
+        * add check to verify that patch files touched in PRs have a description in place ([PR #15061](https://github.com/easybuilders/easybuild-easyconfigs/pull/15061))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * ...
+        * Devito ([PR #14984](https://github.com/easybuilders/easybuild-easyconfigs/pull/14984))
+        * GraphMap ([PR #15044](https://github.com/easybuilders/easybuild-easyconfigs/pull/15044))
+        * Hydra ([PR #14980](https://github.com/easybuilders/easybuild-easyconfigs/pull/14980))
+        * Optuna ([PR #15021](https://github.com/easybuilders/easybuild-easyconfigs/pull/15021))
+        * porefoam ([PR #15067](https://github.com/easybuilders/easybuild-easyconfigs/pull/15067))
+        * STRique ([PR #14980](https://github.com/easybuilders/easybuild-easyconfigs/pull/14980))
       * *noteworthy software updates*
        * AlphaFold v2.1.2
           * `foss/2020b` + `fosscuda/2020b` ([PR #14905](https://github.com/easybuilders/easybuild-easyconfigs/pull/14905))
           * `foss/2021a` ([PR #14985](https://github.com/easybuilders/easybuild-easyconfigs/pull/14985))
           * `foss/2021a` + CUDA 11.3.1 ([PR #14986](https://github.com/easybuilders/easybuild-easyconfigs/pull/14986))
+       * shovill v1.1.0 ([PR #15043](https://github.com/easybuilders/easybuild-easyconfigs/pull/15043))
       * changes
-        * ...
+        * disable building of documentation for DBus 1.13.18 ([PR #15010](https://github.com/easybuilders/easybuild-easyconfigs/pull/15010))
     * **framework**
       * *reported bugs / bug fixes*
         * ...
@@ -101,7 +111,7 @@ Alphabetical list of attendees (XXX):
       * enhancements
         * add automatic CUDA support for ELPA ([PR #2673](https://github.com/easybuilders/easybuild-easyblocks/pull/2673))
         * enhance Clang easyblock to add support for building with AMDGPU offload ([PR #2684](https://github.com/easybuilders/easybuild-easyblocks/pull/2684))
-        *  avoid dependency on 'which' command in sanity check for Python, use 'command -v' instead ([PR #2687](https://github.com/easybuilders/easybuild-easyblocks/pull/2687))
+        *  avoid dependency on '`which`' command in sanity check for Python, use '`command -v`' instead ([PR #2687](https://github.com/easybuilders/easybuild-easyblocks/pull/2687))
       * *updates*
         * update wxPython easyblock to support wxPython v4.1 ([PR #2689](https://github.com/easybuilders/easybuild-easyblocks/pull/2689))
         * update Siesta EasyBlock to support GCC 10+ by adding `-fallow-argument-mismatch` Fortran compiler option ([PR #2690](https://github.com/easybuilders/easybuild-easyblocks/pull/2690))
@@ -111,14 +121,22 @@ Alphabetical list of attendees (XXX):
         * ...
     * **easyconfigs**
       * bug fixes
+        * add missing xxd build dependency for recent PLUMED versions (2.6.2, 2.7.x) ([PR #14847](https://github.com/easybuilders/easybuild-easyconfigs/pull/14847))
+        * downgrade dependency on nodejs and use jupyter-server-proxy in jupyter-matlab-proxy and configurable-http-proxy ([PR #14942](https://github.com/easybuilders/easybuild-easyconfigs/pull/14942))
+        * patch for Clang-9.0.1-GCCcore ([PR #15007](https://github.com/easybuilders/easybuild-easyconfigs/pull/15007))
+        * fix GBprocesS easyconfig by switching to source tarball created using git_config ([PR #15048](https://github.com/easybuilders/easybuild-easyconfigs/pull/15048))
+        * fix installation of RDKit by using `-DBoost_NO_BOOST_CMAKE=ON` ([PR #15051](https://github.com/easybuilders/easybuild-easyconfigs/pull/15051))
         * R-4.1.2-foss-2021b.eb install failing ([issue #15005](https://github.com/easybuilders/easybuild-easyconfigs/issues/15005))
           * includes some suggested changes w.r.t. PROJ + NLopt that we should apply?
+          * to be tested in (fat?) container image
       * enhancements
         * ...
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * MPItrampoline-based toolchain (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
+        * OpenFAST ([PR #15032](https://github.com/easybuilders/easybuild-easyconfigs/pull/15032))
       * *noteworthy software updates*
+        * DIRAC v22.0 ([PR #15008](https://github.com/easybuilders/easybuild-easyconfigs/pull/15008))
         * RoseTTAFold v1.0.0 ([PR #13795](https://github.com/easybuilders/easybuild-easyconfigs/pull/13795))
         * TensorFlow v2.7.1 (WIP) ([PR #14990](https://github.com/easybuilders/easybuild-easyconfigs/pull/14990))
 
@@ -131,10 +149,12 @@ Alphabetical list of attendees (XXX):
   * container images available for both `x86_64` and `aarch64`
   * can be used with Singularity (`x86_64` vs `aarch64` will be picked automatically by Singularity)
 ```
+singularity shell docker://ghcr.io/easybuilders/centos-7.9
+singularity shell docker://ghcr.io/easybuilders/centos-8.4
+singularity shell docker://ghcr.io/easybuilders/fedora-35
+singularity shell docker://ghcr.io/easybuilders/opensuse-15.3
 singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
-singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
-singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
-singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
+singularity shell docker://ghcr.io/easybuilders/ubuntu-20.04
 ```
 * current status:
   * OS packages installed in container images so `R-4.1.2-foss-2021b.eb` and all dependencies can be installed
@@ -143,10 +163,12 @@ singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
     * openSUSE 15.4 (now switch to 15.3 since 15.4 is alpha)
     * Ubuntu 20.04
   * WIP:
-    * CentOS 8.4 (EOL)
-    * Rocky Linux 8.5
-    * Fedora 35
-    * build issue with `GCCcore/11.2.0` to be figured out:
+    * all containers on `aarch64`
+    * `x86_64`:
+      * CentOS 8.4 (EOL)
+      * Rocky Linux 8.5
+      * Fedora 35
+      * build issue with `GCCcore/11.2.0` to be figured out:
 ```
 g++ -std=c++11   -g -DIN_GCC     -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wno-error=format-diag -Wno-format -Wmissing-format-attribute -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H  -DGENERATOR_FILE -fno-PIE -static-libstdc++ -static-libgcc  -no-pie -o build/genenums \
     build/genenums.o build/read-md.o build/errors.o ../build-x86_64-pc-linux-gnu/libiberty/libiberty.a
