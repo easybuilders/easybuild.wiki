@@ -9,7 +9,7 @@ Alphabetical list of attendees (10):
 * Alex Domingo (VUB, Belgium)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Kurt Lust (Univ. of Antwerpen - LUMI)
+* Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Jurij Pečar (EMBL, Germany)
 * Åke Sandgren (Umeå University, Sweden)
