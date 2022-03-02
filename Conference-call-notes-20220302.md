@@ -104,7 +104,7 @@ Alphabetical list of attendees (XXX):
         *  avoid dependency on 'which' command in sanity check for Python, use 'command -v' instead ([PR #2687](https://github.com/easybuilders/easybuild-easyblocks/pull/2687))
       * *updates*
         * update wxPython easyblock to support wxPython v4.1 ([PR #2689](https://github.com/easybuilders/easybuild-easyblocks/pull/2689))
-        * update Siesta EasyBlock to support GCC 10+ ([PR #2690](https://github.com/easybuilders/easybuild-easyblocks/pull/2690))
+        * update Siesta EasyBlock to support GCC 10+ by adding `-fallow-argument-mismatch` Fortran compiler option ([PR #2690](https://github.com/easybuilders/easybuild-easyblocks/pull/2690))
       * new software
         * ...
       * *changes*
