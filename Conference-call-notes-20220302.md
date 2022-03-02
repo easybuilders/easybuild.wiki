@@ -124,30 +124,41 @@ Alphabetical list of attendees (XXX):
 
 ### Broader testing
 
-* EasyBuild v4.5.2 was crashing hard on SLES-based OSs (fixed in EasyBuild v4.5.3)
-* We should have caught this prior to the release of EasyBuild v4.5.2...
-* Current testing is too focused on RHEL derivates (mainly CentOS 7 + Rocky Linux 8 currently)
-* We should start using container images to test (selected?) contributions in more OS configurations
-  * Different distros + versions (CentOS, Rocky, Ubuntu, openSUSE, ...)
-  * Standard vs minimal vs fat configurations
-    * `standard`: `g++` and other common packages installed in OS
-    * `minimal`: only the bare minimum required by EasyBuild: `python(3)`, `module`, `tar`, `gzip`, `bzip2`, `patch`, `make`, ...
-    * `fat`: also packages that are often available in the OS, and are known to cause trouble sometimes (`Boost`, `cmake`, ...)
-* This blows up the matrix of test configurations up *a lot*, so we have to make choices...
-  * on `generoso` (Rocky Linux 8): ~1.3TB of disk space used for ~5.1k software installations (excl. sources)
-  * only use `standard` configuration for building compilers, otherwise use `minimal`?
-  * focus on CentOS 7 + Rocky 8 (all contributions)
-  * make testing with other OSs opt-in, or avoid blocking PRs in case of problems that are not easy to fix?
-* new repository: https://github.com/easybuilders/easybuild-containers
-  * starting point for testing EasyBuild in container images
-  * `Dockerfile` for different OSs
-  * Docker images are built automatically through GitHub Actions
-  * can be consumed using Singularity, for example: `singularity shell docker://ghcr.io/easybuilders/opensuse-15.4`
-  * only bare minimum of packages is installed: Python + Lmod
-  * more stuff definitely needs to be added: `tar`, `patch`, `make`, etc.
-* TODO:
-  * set up container recipes for `standard` vs `minimal` vs `fat`
-  * maybe *generate* container recipes to facilitate maintenance?
+* Goal: broader testing of EasyBuild, in different (controlled) OS environment
+* using container images: https://github.com/easybuilders/easybuild-containers
+  * https://github.com/orgs/easybuilders/packages?repo_name=easybuild-containers
+  * containers include basic OS + list of packages required by EasyBuild (`python`, `Lmod`, `make`, `patch`, etc.)
+  * container images available for both `x86_64` and `aarch64`
+  * can be used with Singularity (`x86_64` vs `aarch64` will be picked automatically by Singularity)
+```
+singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
+singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
+singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
+singularity shell docker://ghcr.io/easybuilders/rockylinux-8.5
+```
+* current status:
+  * OS packages installed in container images so `R-4.1.2-foss-2021b.eb` and all dependencies can be installed
+  * working (on `x86_64`):
+    * CentOS 7.9
+    * openSUSE 15.4 (now switch to 15.3 since 15.4 is alpha)
+    * Ubuntu 20.04
+  * WIP:
+    * CentOS 8.4 (EOL)
+    * Rocky Linux 8.5
+    * Fedora 35
+    * build issue with `GCCcore/11.2.0` to be figured out:
+```
+g++ -std=c++11   -g -DIN_GCC     -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wno-error=format-diag -Wno-format -Wmissing-format-attribute -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H  -DGENERATOR_FILE -fno-PIE -static-libstdc++ -static-libgcc  -no-pie -o build/genenums \
+    build/genenums.o build/read-md.o build/errors.o ../build-x86_64-pc-linux-gnu/libiberty/libiberty.a
+../../gcc/read-md.h:327: error: undefined reference to 'operator delete(void*)'
+../../gcc/read-md.c:1043: error: undefined reference to 'operator delete(void*)'
+```
+* future work:
+  * let `boegelbot` test PRs in multiple different containers on `generoso`
+    * which ones should we consider "tier 1" (tests *must* be successful)?
+  * minimal vs standard vs fat container images
+    * minimal: without C/C++ compiler, Perl, etc.
+    * fat: incl. stuff is often installed system-wide, like Boost, CMake, `pkg-config`, etc.
 
 ### OpenMPI + CUDA, OpenMPI 5.x
 
