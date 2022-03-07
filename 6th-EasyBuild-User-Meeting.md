@@ -1,6 +1,6 @@
 Collecting ideas for next EasyBuild User Meeting, to be held online some time early 2021.
 
-**Most recent agenda and practical information for the 6th EasyBuild User Meeting is available at https://easybuild.io/eum.**
+**Most recent agenda and practical information for the 6th EasyBuild User Meeting is available at https://easybuild.io/eum21.**
 
 ## Discussion topics
 
