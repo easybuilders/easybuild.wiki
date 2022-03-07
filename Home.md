@@ -75,8 +75,8 @@ The pages that are still available here are either not considered to be part of 
 * [[2nd EasyBuild User Meeting]]: Feb 8-10th 2017, JSC (Jülich, Germany)
 * [[3rd EasyBuild User Meeting]]: Jan 30th - Feb 1st 2018, SurfSARA (Amsterdam, Netherlands)
 * [[4th EasyBuild User Meeting]]: Jan 30th - Feb 1st 2019, UCLouvain (Louvain-la-Neuve, Belgium)
-* [[5th EasyBuild User Meeting]]: Jan 29th - Jan 31st 2019, HPCNow! (Barcelona, Spain)
-* [[6th EasyBuild User Meeting]]: Jan 25th - Jan 29th 2020 (virtual)
+* [[5th EasyBuild User Meeting]]: Jan 29th - Jan 31st 2020, HPCNow! (Barcelona, Spain)
+* [[6th EasyBuild User Meeting]]: Jan 25th - Jan 29th 2021 (virtual)
 
 ### EasyBuild hackathons
 
