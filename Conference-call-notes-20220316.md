@@ -74,6 +74,7 @@ Alphabetical list of attendees (15):
       * changes
         * downgrade dependency on nodejs + use jupyter-server-proxy in jupyter-matlab-proxy and configurable-http-proxy easyconfigs ([PR #14942](https://github.com/easybuilders/easybuild-easyconfigs/pull/14942))
         * consistently use system toolchain in EasyBuild easyconfigs ([PR #15126](https://github.com/easybuilders/easybuild-easyconfigs/pull/15126))
+* to merge/fix/tackle soon 
     * **framework**
       * *reported bugs / bug fixes*
         * log files in robot build leak into each other ([issue #3533](https://github.com/easybuilders/easybuild-framework/issues/3533))
