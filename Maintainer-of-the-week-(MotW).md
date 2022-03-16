@@ -5,9 +5,6 @@
 ## Planning
 
 * Mar'22
-  * 7-11 Mar
-    * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Åke (*OK*)
   * 14-18 Mar
     * _easyconfigs_: Lars (*OK*)
     * _everything else_: Bart (*OK*)
@@ -628,3 +625,8 @@ Most recently updated issues/PRs:
   * 28 Feb - 4 Mar
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Alex (*OK*)
+
+* Mar'22
+  * 7-11 Mar
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Åke (*OK*)
