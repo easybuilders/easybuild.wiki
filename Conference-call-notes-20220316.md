@@ -4,25 +4,25 @@ Notes on the **193rd** EasyBuild conference call, Wednesday 16 Mar 2022 (16:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (15):
 
 * Simon Branford (Univ. of Birmingham, UK)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
+* Fotis Georgatos (EPFL, Switzerland)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
+* Filip Kružík (INUITS)
 * Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
 * Sebastien Moretti (SIB, Switzerland)
+* Alan O'Cais (CECAM)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (ComputeCanada)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
 * Chase Schuette (Caterpillar Inc.)
   * learned about EasyBuild at SC'21 webinar
   * using Ubuntu 18.04
-* Bart
-* Jasper
-* Mikael
-
-* Fotis
-* Em
-* Filip
 
 
 #### Agenda
