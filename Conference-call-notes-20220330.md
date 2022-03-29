@@ -33,6 +33,7 @@ Alphabetical list of attendees (XXX):
 * release timeline
   * latest release: EasyBuild v4.5.3 (11 Feb 2022)
   * ETA next release: this week (most likely 31 March 2022)
+    * release is being prepared in `4.5.x` branches, no problems raised during regression test
 * recent changes
     * **framework**
       * *bug fixes*
