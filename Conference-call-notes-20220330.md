@@ -4,27 +4,15 @@ Notes on the **194th** EasyBuild conference call, Wednesday 30 Mar 2022 (08:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (8):
 
 * Simon Branford (Univ. of Birmingham, UK)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Jurij
-* Jörg Saßmannshausen (Imperial College London, UK)
-* Åke
-* Alex
-* Sebastien Moretti
-* Jasper
-
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
-* Fotis Georgatos (EPFL, Switzerland)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Filip Kružík (INUITS)
-* Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
-* Alan O'Cais (CECAM)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (ComputeCanada)
+* Jurij Pečar (EMBL, Germany
+* Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
 
 
@@ -149,3 +137,7 @@ Alphabetical list of attendees (XXX):
 * Clang build issue in [PR #15074](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074)
   * Clang 13.0 fails to build on Ubuntu/Debian systems if nvptx64 target is enabled
   * Åke is looking into this
+* Jörg: Rust was trying to use all 256 cores even though only 64 cores were available
+  * results in big slowdown because available cores are overloaded
+  * opened issue upstream: https://github.com/rust-lang/rust/issues/95177
+  * should look into Rust's bootstrap script to see if we can control how much cores it uses (some environment variable?)
