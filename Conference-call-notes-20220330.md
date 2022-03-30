@@ -6,9 +6,14 @@ Notes on the **194th** EasyBuild conference call, Wednesday 30 Mar 2022 (08:00 U
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
 * Simon Branford (Univ. of Birmingham, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Jurij
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke
+* Alex
+* Sebastien Moretti
+
 * Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Fotis Georgatos (EPFL, Switzerland)
 * Jasper Grimm (University of York, UK)
@@ -19,7 +24,6 @@ Alphabetical list of attendees (XXX):
 * Alan O'Cais (CECAM)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (ComputeCanada)
-* Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
 
 
@@ -140,4 +144,4 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Clang build issue in [PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074)
