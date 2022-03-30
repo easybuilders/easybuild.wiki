@@ -114,6 +114,9 @@ Alphabetical list of attendees (XXX):
         * replace assertions by highlight in JIT tests to simple regex matches in PyTorch v1.10.0 tests ([PR #15073](https://github.com/easybuilders/easybuild-easyconfigs/pull/15073))
         * installation of easybuild-easyconfigs fails because `easybuild/easyconfigs/p/path.py` is not a regular file ([issue #3984](https://github.com/easybuilders/easybuild-framework/issues/3984))
           * similar (?) installation issues with `pip` reported at https://github.com/easybuilders/easybuild/issues/790
+          * seems like culprit is a breaking change in setuptools v61.0 for Python packages that don't include any Python files (as is the case for `easybuild-easyconfigs`)
+        * fix failing sanity check for PRINSEQ ([PR #15205](https://github.com/easybuilders/easybuild-easyconfigs/pull/15205))
+          * regression caused by making `Tarball` derive from `ExtensionEasyblock` (cfr. https://github.com/easybuilders/easybuild-easyblocks/pull/2688)
       * enhancements
         * ...
       * *new software*
