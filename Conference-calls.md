@@ -22,7 +22,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 30 Mar 2022 (08:00 UTC, 10:00 CEST)
+* Wed 13 Apr 2022 (15:00 UTC, 17:00 CEST)
+  * hosted by Simon Branford (Univ. of Birmingham)
 * topics:
   * update on recent developments
   * (TBD)
@@ -32,7 +33,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 13 Apr 2022 (15:00 UTC, 17:00 CEST)
 * Wed 27 Apr 2022 (08:00 UTC, 10:00 CEST)
 * Wed 11 May 2022 (15:00 UTC, 17:00 CEST)
 * Wed 25 May 2022 (08:00 UTC, 10:00 CEST)
@@ -41,6 +41,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20220330]]
  * [[Conference call notes 20220316]]
  * [[Conference call notes 20220302]]
  * [[Conference call notes 20220216]]
