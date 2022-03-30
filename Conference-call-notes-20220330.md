@@ -13,6 +13,7 @@ Alphabetical list of attendees (XXX):
 * Åke
 * Alex
 * Sebastien Moretti
+* Jasper
 
 * Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Fotis Georgatos (EPFL, Switzerland)
@@ -116,6 +117,7 @@ Alphabetical list of attendees (XXX):
           * includes some suggested changes w.r.t. PROJ + NLopt that we should apply?
           * to be tested in (fat?) container image
         * replace assertions by highlight in JIT tests to simple regex matches in PyTorch v1.10.0 tests ([PR #15073](https://github.com/easybuilders/easybuild-easyconfigs/pull/15073))
+           * seems like these tests only fail when using build directory on shared filesystems like GPFS
         * installation of easybuild-easyconfigs fails because `easybuild/easyconfigs/p/path.py` is not a regular file ([issue #3984](https://github.com/easybuilders/easybuild-framework/issues/3984))
           * similar (?) installation issues with `pip` reported at https://github.com/easybuilders/easybuild/issues/790
           * seems like culprit is a breaking change in setuptools v61.0 for Python packages that don't include any Python files (as is the case for `easybuild-easyconfigs`)
@@ -144,4 +146,6 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* Clang build issue in [PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074)
+* Clang build issue in [PR #15074](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074)
+  * Clang 13.0 fails to build on Ubuntu/Debian systems if nvptx64 target is enabled
+  * Åke is looking into this
