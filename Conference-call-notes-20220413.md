@@ -132,3 +132,11 @@ Mikael:
   * patch OpenMPI - for CUDA awareness
   * MPItrampoline
   * PR with OpenMPI
+
+Sebastien:
+* InterProScan
+  * large dataset bundled
+  * remove this from the bundle
+  * separate package / or manual download
+    * depends on size and ease of download
+    * also link between version of software and data
