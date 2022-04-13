@@ -4,16 +4,19 @@ Notes on the **195th** EasyBuild conference call, Wednesday 13th April 2022 (15:
 
 #### Attendees
 
-Alphabetical list of attendees (8):
+Alphabetical list of attendees (11):
 
 * Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* John Dey (Fred Hutch, Seattle, US)
 * Jasper Grimm (University of York, UK)
-* Kenneth Hoste (HPC-UGent, Belgium)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
+* Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
 * Sebastien Moretti (SIB, Switzerland)
-* Jurij Pečar (EMBL, Germany
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
+* Alexandre Strube (JSC, Germany)
+* Lars Viklund (Umeå University, Sweden)
 
 
 #### Agenda
@@ -117,3 +120,15 @@ Alphabetical list of attendees (8):
 
 ### Q&A
 
+Jörg:
+* software in containers - os level packages
+  * user space vs os - replacing OS package
+  * requirement for LibUUID - this is now in util-linux
+* GROMACS with IvyBridge - failing tests
+  * generic build
+
+Mikael:
+* OpenMPI/CUDA
+  * patch OpenMPI - for CUDA awareness
+  * MPItrampoline
+  * PR with OpenMPI
