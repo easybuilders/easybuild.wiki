@@ -53,7 +53,7 @@ Alphabetical list of attendees (11):
       * new software
         * ...
     * **easyconfigs**
-      * over 50 easyconfig PRs merged since last conf call
+      * quieter fortnight since last conf call
       * *bug fixes*
         * ...
       * *enhancements*
@@ -64,7 +64,7 @@ Alphabetical list of attendees (11):
       * *noteworthy software updates*
         * ...
       * changes
-        * .../easybuild-easyconfigs/pull/15149))
+        * ...
 * to merge/fix/tackle soon 
     * **framework**
       * *reported bugs / bug fixes*
