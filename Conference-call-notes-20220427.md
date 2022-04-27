@@ -6,16 +6,18 @@ Notes on the **196th** EasyBuild conference call, Wednesday 27 April 2022 (08:00
 
 Alphabetical list of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
 * Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Jasper Grimm (University of York, UK)
-* Sebastien Moretti (SIB, Switzerland)
-* Jurij Pečar (EMBL, Germany
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Diana Iusan (Uppsala Univ., Sweden)
+* Tjerje Kvernes (University of Oslo, Norway)
+* Pavlin Mitev (Uppsala Univ., Sweden)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
 
+* Jurij Pečar
+* Kurt Lust
+* Jasper Grimm
 
 #### Agenda
 
@@ -92,6 +94,7 @@ Alphabetical list of attendees (XXX):
         * ...
       * *changes*
         * don't use gold linker by default for GCC >= 11.3 ([PR #2711](https://github.com/easybuilders/easybuild-easyblocks/pull/2711))
+          * https://github.com/rui314/mold
     * **easyconfigs**
       * **now over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
       * bug fixes
@@ -117,6 +120,7 @@ Alphabetical list of attendees (XXX):
           * failing `jax` tests on A100?
         * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
         * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
+          * call for testing by others, and keep an eye on result of test suite...
         * GCC 11.3.0 ([PR #15311](https://github.com/easybuilders/easybuild-easyconfigs/pull/15311))
       * changes
         * ...
