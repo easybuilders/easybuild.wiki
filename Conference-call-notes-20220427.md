@@ -4,20 +4,19 @@ Notes on the **196th** EasyBuild conference call, Wednesday 27 April 2022 (08:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (11):
 
 * Simon Branford (Univ. of Birmingham, UK)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Diana Iusan (Uppsala Univ., Sweden)
 * Tjerje Kvernes (University of Oslo, Norway)
+* Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
 * Pavlin Mitev (Uppsala Univ., Sweden)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-
-* Jurij Pečar
-* Kurt Lust
-* Jasper Grimm
 
 #### Agenda
 
@@ -94,7 +93,8 @@ Alphabetical list of attendees (XXX):
         * ...
       * *changes*
         * don't use gold linker by default for GCC >= 11.3 ([PR #2711](https://github.com/easybuilders/easybuild-easyblocks/pull/2711))
-          * https://github.com/rui314/mold
+          * in the future, we should also support easily using another linker (like the new `mold`, cfr. https://github.com/rui314/mold)
+          * would make sense to support a toolchain option like `'use_linker': 'mold'` for this
     * **easyconfigs**
       * **now over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
       * bug fixes
@@ -118,6 +118,7 @@ Alphabetical list of attendees (XXX):
         * Qt6 ([PR #15096](https://github.com/easybuilders/easybuild-easyconfigs/pull/15096))
         * AlphaFold v2.2.0 ([PR #15129](https://github.com/easybuilders/easybuild-easyconfigs/pull/15129))
           * failing `jax` tests on A100?
+          * Sam: easy way out, just use older `jax` version that is still supported
         * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
         * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
           * call for testing by others, and keep an eye on result of test suite...
@@ -125,14 +126,28 @@ Alphabetical list of attendees (XXX):
       * changes
         * ...
 
-### 2022a update of common toolchain
+### 2022a update of common toolchains
 
-* GCC 10.3 as base (see [PR #15311](https://github.com/easybuilders/easybuild-easyconfigs/pull/15311))
+* GCC 11.3 as base (see [PR #15311](https://github.com/easybuilders/easybuild-easyconfigs/pull/15311))
   * with `ld.bfd` as default linker (rather than `ld.gold`, which is no longer actively maintained)
 * `foss/2022a`:
-  * ...
+  * latest OpenMPI 4.x (not 5.0.0)
+  * latest FlexiBLAS/OpenBLAS(/BLIS)
+  * FFTW, ScaLAPACK
 * `intel/2022a`:
-  * ...
+  * latest currently is oneAPI 2022 update 1
+  * unclear whether 2022 update 2 release is close or not
+* other software versions
+  * Python 3.10?
+* tests
+  * SciPy-bundle, CP2K, OpenFOAM, ...
+
 ### Q&A
 
-* ...
+* Jörg: problems with installing latest version of OpenMOLCAS
+  * linking issues after only updating the OpenMOLCAS version
+    * see discussion in Slack
+  * different problem when building manually after setting up build environment
+    * Intel compiler not finding its own libraries
+    * can be fixed by patching CMake's link.txt
+    * maybe EasyBuild does more magic in the build environment (environment variables being set)?
