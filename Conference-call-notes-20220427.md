@@ -35,7 +35,9 @@ Alphabetical list of attendees (XXX):
       * *enhancements*
         * ...
       * *changes*
-        * ...
+        * change 'eb' command to import easybuild to check if it's working ([PR #3995](https://github.com/easybuilders/easybuild-framework/pull/3995))
+          * makes `eb` command significantly more responsive, because testing import of `easybuild.main` is quite expensive
+          * just checking whether "`import easybuild`" works is way too generic though, using `easybuild.framework` would better (fixed in [PR #3998](https://github.com/easybuilders/easybuild-framework/pull/3998))
     * **easyblocks**
       * *bug fixes*
         * ...
@@ -48,40 +50,56 @@ Alphabetical list of attendees (XXX):
       * new software
         * ...
     * **easyconfigs**
-      * over XXX easyconfig PRs merged since last conf call
+      * ~75 easyconfig PRs merged since last overview (2022-03-30)
       * *bug fixes*
-        * ...
+        * use `x.py` to boostrap Rust so that build options are properly passed through ([PR #15211](https://github.com/easybuilders/easybuild-easyconfigs/pull/15211))
+        * add missing dependencies for SlamDunk ([PR #15301](https://github.com/easybuilders/easybuild-easyconfigs/pull/15301))
+        * define $HHLIB as path to HH-suite installation directory, required by Perl scripts ([PR #15324](https://github.com/easybuilders/easybuild-easyconfigs/pull/15324))
+        * remove pkg-config use from SeqLib configure patch (avoids problem due to faulty autoconf macro) ([PR #15316](https://github.com/easybuilders/easybuild-easyconfigs/pull/15316))
+        * update source URLs for YAXT 0.9.x to fix download ([PR #15323](https://github.com/easybuilders/easybuild-easyconfigs/pull/15323))
       * *enhancements*
         * ...
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
-        * ...
+        * GTDB-Tk v2.0.0 ([PR #15317](https://github.com/easybuilders/easybuild-easyconfigs/pull/15317))
       * changes
-        * ...
+        * use OpenSSL wrapper dependency for CMake 3.18.4 with system toolchain ([PR #15227](https://github.com/easybuilders/easybuild-easyconfigs/pull/15227))
+        * add R dependency to vcflib 1.0.3, and move from `GCC/11.2.0` to `foss/2021b` toochain ([PR #15216](https://github.com/easybuilders/easybuild-easyconfigs/pull/15216))
+        * disable building of documentation for DBus 1.13.18 ([PR #15010](https://github.com/easybuilders/easybuild-easyconfigs/pull/15010))
 * to merge/fix/tackle soon 
     * **framework**
       * *reported bugs / bug fixes*
         * ...
       * *enhancements*
-        * ...
+        * allow searching for sources/patches in alternative location by specifying 'alt_location' in source/patch spec ([PR #3994](https://github.com/easybuilders/easybuild-framework/pull/3994))
       * *changes*
-        * ...
+        * change 'eb' command to import easybuild.framework to check if EasyBuild framework is available ([PR #3998](https://github.com/easybuilders/easybuild-framework/pull/3998))
     * **easyblocks**
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
+        * imkl pkgconfig files don't work (but can be fixed!) ([issue #2700](https://github.com/easybuilders/easybuild-easyblocks/issues/2700))
+        * `PythonPackage` code for make_module_extra looks suspicious ([issue #2708](https://github.com/easybuilders/easybuild-easyblocks/issues/2708))
+        * remove system-compiled binutils dirs from $LDFLAGS in binutils easyblock ([PR #2712](https://github.com/easybuilders/easybuild-easyblocks/pull/2712))
       * enhancements
+        * reduce the number of command line args for CMake configure ([PR #2514](https://github.com/easybuilders/easybuild-easyblocks/pull/2514))
         * enhance Clang easyblock to add support for building with AMDGPU offload ([PR #2684](https://github.com/easybuilders/easybuild-easyblocks/pull/2684))
+        * update make_module_* methods in OpenMPI easyblock to handle special cases for OpenMPI-CUDA ([PR #2710](https://github.com/easybuilders/easybuild-easyblocks/pull/2710))
       * *updates*
-        * ...
+        * update sanity check in OpenMPI easyblock to support OpenMPI v5.0.0 ([PR #2709](https://github.com/easybuilders/easybuild-easyblocks/pull/2709))
       * new software
         * ...
       * *changes*
-        * ...
+        * don't use gold linker by default for GCC >= 11.3 ([PR #2711](https://github.com/easybuilders/easybuild-easyblocks/pull/2711))
     * **easyconfigs**
+      * **now over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
       * bug fixes
-        * ...
+        * fix installation with setuptools>=61 by explicitly declaring there are no Python packages ([PR #15206](https://github.com/easybuilders/easybuild-easyconfigs/pull/15206))
+        * add missing BLIS backend for FlexiBLAS-3.0.4-GCC-10.3.0 ([PR #15347](https://github.com/easybuilders/easybuild-easyconfigs/pull/15347))
+        * update source URL for isl in GCCcore easyconfigs ([PR #15320](https://github.com/easybuilders/easybuild-easyconfigs/pull/15320))
+        * add hwloc dependency to recent tbb easyconfigs ([PR #15294](https://github.com/easybuilders/easybuild-easyconfigs/pull/15294))
+        * fix RepeatMasker-4.1.2-p1 easyconfig by moving the database configure step to be after installation ([PR #15280](https://github.com/easybuilders/easybuild-easyconfigs/pull/15280))
       * enhancements
         * ...
       * *new software*
@@ -99,12 +117,14 @@ Alphabetical list of attendees (XXX):
           * failing `jax` tests on A100?
         * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
         * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
+        * GCC 11.3.0 ([PR #15311](https://github.com/easybuilders/easybuild-easyconfigs/pull/15311))
       * changes
         * ...
 
 ### 2022a update of common toolchain
 
 * GCC 10.3 as base (see [PR #15311](https://github.com/easybuilders/easybuild-easyconfigs/pull/15311))
+  * with `ld.bfd` as default linker (rather than `ld.gold`, which is no longer actively maintained)
 * `foss/2022a`:
   * ...
 * `intel/2022a`:
