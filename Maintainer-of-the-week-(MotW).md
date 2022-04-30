@@ -6,20 +6,20 @@
 
 * May'22
   * 2-5 May
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 9-13 May
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Alex (*proposal*)
   * 16-20 May
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * 23-27 May
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Mikael (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 30 May - 3 June
     * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _everything else_: Alan (*proposal*)
 
 ## Goals
 
