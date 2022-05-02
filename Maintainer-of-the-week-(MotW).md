@@ -6,14 +6,14 @@
 
 * May'22
   * 2-5 May
-    * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Bart (*OK*)
   * 9-13 May
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Alex (*proposal*)
   * 16-20 May
-    * _easyconfigs_: Caspar (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Åke (*OK*)
   * 23-27 May
     * _easyconfigs_: Mikael (*proposal*)
     * _everything else_: Simon (*proposal*)
