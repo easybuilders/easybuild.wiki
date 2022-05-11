@@ -7,6 +7,18 @@ Notes on the **197th** EasyBuild conference call, Wednesday 11 May 2022 (15:00 U
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Davide Vanzo (Microsoft)
+* Kurt
+* Simon
+* Lars
+* Fotis
+* Adam
+* Jurij
+* Bart
+* Sebastien Moetti
+* Sebastian Achilles
+* Jasper Grimm
+
 
 
 * Simon Branford (Univ. of Birmingham, UK)
@@ -158,6 +170,8 @@ Alphabetical list of attendees (XXX):
       * OpenBLAS v0.3.20 (vs 0.3.18 in `foss/2021b`)
       * BLIS v0.9.0 (vs 0.8.1 in `foss/2021b`)
   * FFTW: 3.3.10 (same as in `foss/2021b`)
+    * split up in "serial" FFTW and FFTW.MPI
+    * requires small change in framework
   * ScaLAPACK: 2.2.0 (update from 2.1.0 vs `foss/2021b`)
 * `intel/2022a`
   * GCC 11.3.0 as base
@@ -175,4 +189,10 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Bart has been looking into the OpenMPI + CUDA mess
+  * alternative approach to Åke's [PR #14919](https://github.com/easybuilders/easybuild-easyconfigs/pull/14919)
+  * could use CUDA as a build dependency to OpenMPI, but then we "break" the policy to only have FOSS in `foss` toolchain
+  * alternative can be to include a small CUDA header file to build OpenMPI GPU-aware
+  * also fixes the problematic case reported by Caspar (cfr. [issue #14801](https://github.com/easybuilders/easybuild-easyconfigs/issues/14801))
+  * some performance measurements were also done, shows that this approach introduces very little overhead
+  * PR by Bart coming up soon...
