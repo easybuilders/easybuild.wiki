@@ -194,5 +194,5 @@ Alphabetical list of attendees (XXX):
   * could use CUDA as a build dependency to OpenMPI, but then we "break" the policy to only have FOSS in `foss` toolchain
   * alternative can be to include a small CUDA header file to build OpenMPI GPU-aware
   * also fixes the problematic case reported by Caspar (cfr. [issue #14801](https://github.com/easybuilders/easybuild-easyconfigs/issues/14801))
-  * some performance measurements were also done, shows that this approach introduces very little overhead
+  * some performance measurements were also done, shows that this approach introduces very little overhead; an overhead of max 10% is visible on very small messages (<1K) on MPI_Alltoall for 64 cores on shared memory but not on small point-to-point messages or MPI_Allreduce for example. We are not aware of real-world problematic overheads.
   * PR by Bart coming up soon...
