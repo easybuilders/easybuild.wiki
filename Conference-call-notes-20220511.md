@@ -4,33 +4,20 @@ Notes on the **197th** EasyBuild conference call, Wednesday 11 May 2022 (15:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (12):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Davide Vanzo (Microsoft)
-* Kurt
-* Simon
-* Lars
-* Fotis
-* Adam
-* Jurij
-* Bart
-* Sebastien Moetti
-* Sebastian Achilles
-* Jasper Grimm
-
-
-
+* Sebastian Achilles (JSC, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
+* Fotis Georgatos (EPFL, Switzerland)
 * Jasper Grimm (University of York, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Diana Iusan (Uppsala Univ., Sweden)
-* Tjerje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
-* Pavlin Mitev (Uppsala Univ., Sweden)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sebastien Moretti (SIB, Switzerland)
 * Jurij Pečar (EMBL, Germany)
-* Jörg Saßmannshausen (Imperial College London, UK)
+* Bart Oldeman (ComputeCanada)
+* Davide Vanzo (Microsoft)
+* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
