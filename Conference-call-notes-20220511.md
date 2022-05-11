@@ -45,6 +45,7 @@ Alphabetical list of attendees (XXX):
     * **easyblocks**
       * *bug fixes*
         * remove system-compiled binutils dirs from $LDFLAGS in binutils easyblock ([PR #2712](https://github.com/easybuilders/easybuild-easyblocks/pull/2712))
+        * fix for FreeSurfer easyblock: define `$FREESURFER` needed by recon_al ([PR #2717](https://github.com/easybuilders/easybuild-easyblocks/pull/2717))
       * *enhancements*
         * ...
       * *updates*
@@ -57,18 +58,30 @@ Alphabetical list of attendees (XXX):
       * new software
         * ...
     * **easyconfigs**
-      * ~XXX easyconfig PRs merged since last conf call
+      * over 100 easyconfig PRs merged since last conf call
       * *bug fixes*
         * update source URL for isl in GCCcore easyconfigs ([PR #15320](https://github.com/easybuilders/easybuild-easyconfigs/pull/15320))
+        * add missing parallel + prokka dependencies for prokka 1.14.5 ([PR #15360](https://github.com/easybuilders/easybuild-easyconfigs/pull/15360), [PR #15381](https://github.com/easybuilders/easybuild-easyconfigs/pull/15381))
+        * add missing dependencies for libheif (libpng, libjpeg-turbo) + switch to configuring build with CMake so libde265 dependency is picked up ([PR #15408](https://github.com/easybuilders/easybuild-easyconfigs/pull/15408))
       * *enhancements*
         * also build BLIS backend for FlexiBLAS v3.0.4 with GCC/10.3.0 ([PR #15347](https://github.com/easybuilders/easybuild-easyconfigs/pull/15347))
+        * use redist `source_urls` for cuDNN > 7.5 ([PR #15411](https://github.com/easybuilders/easybuild-easyconfigs/pull/15411))
+        * add `download_instructions` to Java 1.8 > 200 ([PR #15412](https://github.com/easybuilders/easybuild-easyconfigs/pull/15412))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
-        * ...
+        * GCC 11.3.0 ([PR #15311](https://github.com/easybuilders/easybuild-easyconfigs/pull/15311)) + GCC 12.1.0 ([PR #15470](https://github.com/easybuilders/easybuild-easyconfigs/pull/15470))
+        * intel-compilers v2022.1.0 ([PR #15483](https://github.com/easybuilders/easybuild-easyconfigs/pull/15483))
+        * impi v2021.6.0 ([PR #15453](https://github.com/easybuilders/easybuild-easyconfigs/pull/15453))
+        * imkl v2022.1.0 ([PR #15484](https://github.com/easybuilders/easybuild-easyconfigs/pull/15484))
+        * FlexiBLAS v3.1.3 with `GCC/11.3.0` ([PR #15399](https://github.com/easybuilders/easybuild-easyconfigs/pull/15399))
+        * Python v3.10.4 with `GCC/11.3.0` (([PR #15404](https://github.com/easybuilders/easybuild-easyconfigs/pull/15404))
+        * R v4.2.0 with `foss/2021b` ([PR #15356](https://github.com/easybuilders/easybuild-easyconfigs/pull/15356))
+        * R-bundle-Bioconductor v3.15 ([PR #15444](https://github.com/easybuilders/easybuild-easyconfigs/pull/15444))
+        * ReFrame v3.11.0 ([PR #15368](https://github.com/easybuilders/easybuild-easyconfigs/pull/15368))
       * changes
-        * ...
+        * tweak find command used in preconfigopts in easyconfig for pkg-config v0.29.2 with system toolchain to avoid descending into other filesystems ([PR #15313](https://github.com/easybuilders/easybuild-easyconfigs/pull/15313))
     * **framework**
       * *reported bugs / bug fixes*
         * ...
@@ -78,16 +91,20 @@ Alphabetical list of attendees (XXX):
           * copies `ctest_log_parser.py` from Spack, contains patterns and filters that an be used to recognize error messages
         * update `prepare_rpath_wrappers` to enable wrapper shipping with a module (WIP) [PR #4003](https://github.com/easybuilders/easybuild-framework/pull/4003)
           * see also companion PR for `GCC` easyblock ([PR #2638](https://github.com/easybuilders/easybuild-easyblocks/pull/2638))
+        * tarball update when working with cloned repositories ([issue #4002](https://github.com/easybuilders/easybuild-framework/issues/4002))
+        * crash when using string value for 'sources' in extension ([issue #4004](https://github.com/easybuilders/easybuild-framework/issues/4004))
+        * `testoutput` option is ignored ([issue #4007](https://github.com/easybuilders/easybuild-framework/issues/4007))
       * *changes*
         * ...
     * **easyblocks**
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
-        * fix for FreeSurfer easyblock: define `$FREESURFER` needed by recon_al ([PR #2717](https://github.com/easybuilders/easybuild-easyblocks/pull/2717))
         * make Amber easyblock aware of FlexiBLAS ([PR #2720](https://github.com/easybuilders/easybuild-easyblocks/pull/2720))
+        * ScaLAPACK header files no longer installed in `include/` ([PR #2715](https://github.com/easybuilders/easybuild-easyblocks/issues/2715))
       * enhancements
         * enhance Clang easyblock to add support for building with AMDGPU offload ([PR #2684](https://github.com/easybuilders/easybuild-easyblocks/pull/2684))
         * enhance Clang easyblock to support also installing Python bindings ([PR #2721](https://github.com/easybuilders/easybuild-easyblocks/pull/2721))
+        * filter out unsupported compute capabilities from environment when loading CUDA? ([PR #2714](https://github.com/easybuilders/easybuild-easyblocks/issues/2714))
       * *updates*
         * update sanity check in OpenMPI easyblock to support OpenMPI v5.0.0 ([PR #2709](https://github.com/easybuilders/easybuild-easyblocks/pull/2709))
       * new software
@@ -119,7 +136,6 @@ Alphabetical list of attendees (XXX):
         * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
         * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
           * call for testing by others, and keep an eye on result of test suite...
-        * GCC 11.3.0 ([PR #15311](https://github.com/easybuilders/easybuild-easyconfigs/pull/15311))
       * changes
         * ...
 
