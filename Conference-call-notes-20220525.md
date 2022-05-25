@@ -145,6 +145,8 @@ Alphabetical list of attendees (11):
 * Python 3.10.4 ([PR #15390](https://github.com/easybuilders/easybuild-easyconfigs/pull/15390))
 * software to test on top of candidate versions for `foss/2022a` and `intel/2022a`:
   * SciPy-bundle, CP2K, OpenFOAM, ...
+  * SciPy-bundle v2022.05 w/ Python 3.10.4 w/ `intel/2022.05` ([PR #15523](https://github.com/easybuilders/easybuild-easyconfigs/pull/15523))
+   * Jasper: relatively easy update, no problems with latest numpy/scipy/pandas on top of Python 3.10
 
 ### Q&A
 
