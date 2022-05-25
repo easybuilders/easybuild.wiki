@@ -4,21 +4,20 @@ Notes on the **198th** EasyBuild conference call, Wednesday 25 May 2022 (08:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (11):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Sebastian Achilles (JSC, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* Fotis Georgatos (EPFL, Switzerland)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
 * Sebastien Moretti (SIB, Switzerland)
 * Jurij Pečar (EMBL, Germany)
-* Bart Oldeman (ComputeCanada)
-* Davide Vanzo (Microsoft)
-* Lars Viklund (Umeå University, Sweden)
+* Åke Sandgren (Umeå University, Sweden)
+
 
 #### Agenda
 
@@ -78,7 +77,7 @@ Alphabetical list of attendees (XXX):
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
       * enhancements
         * reduce the number of command line args for CMake configure ([PR #2514](https://github.com/easybuilders/easybuild-easyblocks/pull/2514))
-        * enhance SuperLU easyblock to support building on top of FlexiBLAS ([PR #](https://github.com/easybuilders/easybuild-easyblocks/pull/2722))
+        * enhance SuperLU easyblock to support building on top of FlexiBLAS ([PR #2722](https://github.com/easybuilders/easybuild-easyblocks/pull/2722))
       * *updates*
         * update LAMMPS easyblock for LAMMPS/29Oct20 ([PR #2213](https://github.com/easybuilders/easybuild-easyblocks/pull/2213))
         * update sanity check in OpenMPI easyblock to support OpenMPI v5.0.0 ([PR #2709](https://github.com/easybuilders/easybuild-easyblocks/pull/2709))
@@ -149,4 +148,18 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* EasyBuild/EESSI @ Biohackathon (https://biohackathon-europe.org)
+  * see https://hackmd.io/YH0X1TW2Tfqzm7UsTuW3oQ
+* EasyBuild @ ISC'22
+  * EasyBuild tutorial on Sunday
+  * presentations on EESSI at ISC exhibit (Microsoft)
+  * organise social event (group dinner?)
+  * what should we ask from vendors?
+  * should create `#isc22` channel in Slack to make it easy to sync with people attending at ISC'22
+* Jörg: working on FreeFEM, triggered PR for SuperLU easyblock
+  * cfr. [PR #15537](https://github.com/easybuilders/easybuild-easyconfigs/pull/15537)
+  * working on providing easyconfig files for stuff that's being downloaded
+  * how far should we go?
+    * should we try to provide all optional dependencies?
+  * (long) test step: in easyconfig or not?
+    * should we move some of those tests to ReFrame?
