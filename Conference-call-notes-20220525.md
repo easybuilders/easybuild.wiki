@@ -43,7 +43,7 @@ Alphabetical list of attendees (XXX):
       * *bug fixes*
         * ...
       * *enhancements*
-        * ...
+        * enhance Clang easyblock to add support for building with AMDGPU offload ([PR #2684](https://github.com/easybuilders/easybuild-easyblocks/pull/2684))
       * *updates*
         *  update ABAQUS easyblock for ABAQUS 2022 ([PR #2716](https://github.com/easybuilders/easybuild-easyblocks/pull/2716))
       * *changes*
@@ -51,16 +51,16 @@ Alphabetical list of attendees (XXX):
       * new software
         * ...
     * **easyconfigs**
-      * over XXX easyconfig PRs merged since last conf call
       * *bug fixes*
-        * ...
+        * fix installation with setuptools>=61 by explicitly declaring there are no Python packages ([PR #15206](https://github.com/easybuilders/easybuild-easyconfigs/pull/15206))
+        * disable use of `-ftree-vectorize` for OpenFOAM v2112 with foss/2021b ([PR #15495](https://github.com/easybuilders/easybuild-easyconfigs/pull/15495))
       * *enhancements*
-        * ...
+        * update Arrow to use EasyBuild-provided versions of some dependencies and enable all compression codecs ([PR #15512](https://github.com/easybuilders/easybuild-easyconfigs/pull/15512))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
-        * ...
+        * CUDA 11.7.0 ([PR #15490](https://github.com/easybuilders/easybuild-easyconfigs/pull/15490))
       * changes
         * ...
     * **framework**
@@ -68,34 +68,31 @@ Alphabetical list of attendees (XXX):
         * ...
       * *enhancements*
         * add `Generation` module naming scheme ([PR #3547](https://github.com/easybuilders/easybuild-framework/pull/3547))
-        * improve error finding (draft [PR #4001](https://github.com/easybuilders/easybuild-framework/pull/4001))
-          * copies `ctest_log_parser.py` from Spack, contains patterns and filters that an be used to recognize error messages
         * update `prepare_rpath_wrappers` to enable wrapper shipping with a module (WIP) [PR #4003](https://github.com/easybuilders/easybuild-framework/pull/4003)
           * see also companion PR for `GCC` easyblock ([PR #2638](https://github.com/easybuilders/easybuild-easyblocks/pull/2638))
-        * time to switch to icx/icpx for Intel C/C++ compilers #4009  ([issue #4009](https://github.com/easybuilders/easybuild-framework/issues/4009))
+        * time to switch to icx/icpx for Intel C/C++ compilers ([issue #4009](https://github.com/easybuilders/easybuild-framework/issues/4009))
       * *changes*
         * ...
     * **easyblocks**
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
-        * make Amber easyblock aware of FlexiBLAS ([PR #2720](https://github.com/easybuilders/easybuild-easyblocks/pull/2720))
-        * ScaLAPACK header files no longer installed in `include/` ([PR #2715](https://github.com/easybuilders/easybuild-easyblocks/issues/2715))
       * enhancements
-        * enhance Clang easyblock to add support for building with AMDGPU offload ([PR #2684](https://github.com/easybuilders/easybuild-easyblocks/pull/2684))
-        * enhance Clang easyblock to support also installing Python bindings ([PR #2721](https://github.com/easybuilders/easybuild-easyblocks/pull/2721))
-        * filter out unsupported compute capabilities from environment when loading CUDA? ([PR #2714](https://github.com/easybuilders/easybuild-easyblocks/issues/2714))
+        * reduce the number of command line args for CMake configure ([PR #2514](https://github.com/easybuilders/easybuild-easyblocks/pull/2514))
+        * enhance SuperLU easyblock to support building on top of FlexiBLAS ([PR #](https://github.com/easybuilders/easybuild-easyblocks/pull/2722))
       * *updates*
+        * update LAMMPS easyblock for LAMMPS/29Oct20 ([PR #2213](https://github.com/easybuilders/easybuild-easyblocks/pull/2213))
         * update sanity check in OpenMPI easyblock to support OpenMPI v5.0.0 ([PR #2709](https://github.com/easybuilders/easybuild-easyblocks/pull/2709))
+        * update TensorFlow easyblock for version 2.8.0 ([PR #2723](https://github.com/easybuilders/easybuild-easyblocks/pull/2723))
       * new software
         * ...
       * *changes*
         * ...
     * **easyconfigs**
-      * **now over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
+      * **still over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
       * bug fixes
-        * fix installation with setuptools>=61 by explicitly declaring there are no Python packages ([PR #15206](https://github.com/easybuilders/easybuild-easyconfigs/pull/15206))
         * add hwloc dependency to recent tbb easyconfigs ([PR #15294](https://github.com/easybuilders/easybuild-easyconfigs/pull/15294))
         * fix RepeatMasker-4.1.2-p1 easyconfig by moving the database configure step to be after installation ([PR #15280](https://github.com/easybuilders/easybuild-easyconfigs/pull/15280))
+        * OpenMPI 4.1.1: patch and build --with-cuda=internal ([PR #15528](https://github.com/easybuilders/easybuild-easyconfigs/pull/15528))
       * enhancements
         * ...
       * *new software*
@@ -114,7 +111,7 @@ Alphabetical list of attendees (XXX):
           * Sam: easy way out, just use older `jax` version that is still supported
         * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
         * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
-          * call for testing by others, and keep an eye on result of test suite...
+        * SciPy-bundle v2022.05 w/ Python 3.10.4 w/ `intel/2022.05` ([PR #15523](https://github.com/easybuilders/easybuild-easyconfigs/pull/15523))
       * changes
         * ...
 
@@ -127,16 +124,16 @@ Alphabetical list of attendees (XXX):
 * `foss/2022a`:
   * GCC 11.3.0 (vs 11.2.0 in `foss/2021b`)
   * latest OpenMPI 4.x: v4.1.4 ([PR #15426](https://github.com/easybuilders/easybuild-easyconfigs/pull/15426))
-    * not going for OpenMPI 5.0.0, too big of a change
-    * **awaiting final release of OpenMPI v4.1.4**
     * (vs 4.1.1 in `foss/2021b`)
-    * on top of UCX-1.12.1 (~[PR #15451](https://github.com/easybuilders/easybuild-easyconfigs/pull/15451)) + PMIx v4.1.2 + libfabric v1.15.0 ([PR #15456](https://github.com/easybuilders/easybuild-easyconfigs/pull/15456))
+    * not going for OpenMPI 5.0.0, too big of a change
+    * **(still) awaiting final release of OpenMPI v4.1.4**
+    * on top of UCX-1.12.1 (~[PR #15451](https://github.com/easybuilders/easybuild-easyconfigs/pull/15451)~) + PMIx v4.1.2 + libfabric v1.15.0 ([PR #15456](https://github.com/easybuilders/easybuild-easyconfigs/pull/15456))
   * latest FlexiBLAS/OpenBLAS(/BLIS) (see [PR #15399](https://github.com/easybuilders/easybuild-easyconfigs/pull/15399))
     * FlexiBLAS v3.1.3 (vs 3.0.4 in `foss/2021b`)
       * with OpenBLAS + BLIS backends
       * OpenBLAS v0.3.20 (vs 0.3.18 in `foss/2021b`)
       * BLIS v0.9.0 (vs 0.8.1 in `foss/2021b`)
-  * FFTW: 3.3.10 (same as in `foss/2021b`)
+  * FFTW: 3.3.10 (same as in `foss/2021b`) ([PR #15406](https://github.com/easybuilders/easybuild-easyconfigs/pull/15406))
     * split up in "serial" FFTW and FFTW.MPI
     * requires small change in framework
   * ScaLAPACK: 2.2.0 (update from 2.1.0 vs `foss/2021b`)
@@ -146,20 +143,10 @@ Alphabetical list of attendees (XXX):
   * impi 2021.6.0 ([PR #15453](https://github.com/easybuilders/easybuild-easyconfigs/pull/15453))
   * imkl 2022.1.0 ([PR #15484](https://github.com/easybuilders/easybuild-easyconfigs/pull/15484))
   * candidate version for `intel/2022a`: `intel/2022.05` ([PR #15485](https://github.com/easybuilders/easybuild-easyconfigs/pull/15485))
-* other software versions
-  * Perl 5.34.1
-  * Python 3.10.4
-  * LLVM 14.0.3
-  * Mesa 22.0.3
+* Python 3.10.4 ([PR #15390](https://github.com/easybuilders/easybuild-easyconfigs/pull/15390))
 * software to test on top of candidate versions for `foss/2022a` and `intel/2022a`:
   * SciPy-bundle, CP2K, OpenFOAM, ...
 
 ### Q&A
 
-* Bart has been looking into the OpenMPI + CUDA mess
-  * alternative approach to Åke's [PR #14919](https://github.com/easybuilders/easybuild-easyconfigs/pull/14919)
-  * could use CUDA as a build dependency to OpenMPI, but then we "break" the policy to only have FOSS in `foss` toolchain
-  * alternative can be to include a small CUDA header file to build OpenMPI GPU-aware
-  * also fixes the problematic case reported by Caspar (cfr. [issue #14801](https://github.com/easybuilders/easybuild-easyconfigs/issues/14801))
-  * some performance measurements were also done, shows that this approach introduces very little overhead; an overhead of max 10% is visible on very small messages (<1K) on MPI_Alltoall for 64 cores on shared memory but not on small point-to-point messages or MPI_Allreduce for example. We are not aware of real-world problematic overheads.
-  * PR by Bart coming up soon...
+* ...
