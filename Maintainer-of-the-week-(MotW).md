@@ -15,7 +15,7 @@
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Åke (*proposal*)
   * 27 June - 1 July
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*proposal*)
 
 ## Goals
