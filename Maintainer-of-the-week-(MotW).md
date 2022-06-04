@@ -6,10 +6,10 @@
 
 * June'22
   * 6-10 June
-    * _easyconfigs_: Sebastian (*proposal*)
+    * _easyconfigs_: Sebastian (*OK*)
     * _everything else_: Miguel (*OK*)
   * 13-17 June
-    * _easyconfigs_: Simon (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
     * _everything else_: Bart (*proposal*)
   * 20-24 June
     * _easyconfigs_: Adam (*proposal*)
