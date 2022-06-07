@@ -13,7 +13,7 @@
     * _everything else_: Bart (*proposal*)
   * 20-24 June
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * 27 June - 1 July
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*proposal*)
