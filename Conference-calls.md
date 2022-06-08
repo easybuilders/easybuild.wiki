@@ -32,6 +32,11 @@ EasyBuild conference calls are planned **every other Wednesday**.
 **(note: subject to change)**
 
 * Wed 22 June 2022 (08:00 UTC, 10:00 CEST)
+* Wed 6 July 2022 (15:00 UTC, 17:00 CEST)
+* Wed 20 July 2022 (08:00 UTC, 10:00 CEST)
+* Wed 3 Aug 2022 (15:00 UTC, 17:00 CEST)
+* Wed 17 Aug 2022 (08:00 UTC, 10:00 CEST)
+* Wed 31 Aug 2022 (15:00 UTC, 17:00 CEST)
 
 ### Notes
 
