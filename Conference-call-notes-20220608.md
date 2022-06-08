@@ -4,9 +4,26 @@ Notes on the **199th** EasyBuild conference call, Wednesday 8 June 2022 (15:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (13):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Alexandre Strube
+* Kurt Lust
+* Mikael Öhman
+* Bart Oldeman
+* Davide Vanzo
+* Jasper Grimm
+* Jurij Pečar
+* Jörg Saßmannshausen
+* Sebastian Achilles
+* Terje Kvernes
+* Thomas Hayward-Schneider
+* Em Dragowsky
+* Lars Viklund
+* Jordi
+* Sam Moors
+* Sebastien Moretti
+
 
 
 * Simon Branford (Univ. of Birmingham, UK)
@@ -39,6 +56,7 @@ Alphabetical list of attendees (XXX):
         * fix '`eb --show-system-info`' on Apple M1 system ([PR #4015](https://github.com/easybuilders/easybuild-framework/pull/4015))
       * *enhancements*
         * set `$FFT(W)_LIB_DIR` to imkl-FFTW's lib path in build environment if `usempi` toolchain option is enabled ([PR #4011](https://github.com/easybuilders/easybuild-framework/pull/4011))
+          * should 
         * add support for `FFTW.MPI` toolchain component (`$FFT*DIR` variables) ([PR #4012](https://github.com/easybuilders/easybuild-framework/pull/4012))
         * add support for customizing EasyBuild command used in jobs via `--job-eb-cmd` ([PR #4016](https://github.com/easybuilders/easybuild-framework/pull/4016))
       * *changes*
@@ -70,6 +88,9 @@ Alphabetical list of attendees (XXX):
         * add hwloc dependency to recent tbb easyconfigs ([PR #15294](https://github.com/easybuilders/easybuild-easyconfigs/pull/15294))
         * OpenMPI 4.1.1: patch and build `--with-cuda=internal` ([PR #15528](https://github.com/easybuilders/easybuild-easyconfigs/pull/15528) + [PR #15589](https://github.com/easybuilders/easybuild-easyconfigs/pull/15589))
           * fixes segfaults when using CUDA buffers ([issue #14801](https://github.com/easybuilders/easybuild-easyconfigs/issues/14801))
+          * should `UCX-CUDA` re-enable the OpenMPI warning if `libcuda.so.1` (provided with GPU driver) is missing
+          * performance-related patch is being pushed upstream by Bart, cfr. https://github.com/open-mpi/ompi/pull/10364
+          * Bart is planning to also propose inclusion of small `cuda.h` upstream
         * add missing dependencies + switch to non-static build for Arriba v2.1.0 ([PR #15623](https://github.com/easybuilders/easybuild-easyconfigs/pull/15623))
         * add alternative checksums for class, nnet, spatial extensions in R v4.2.0 easyconfig ([PR #15619](https://github.com/easybuilders/easybuild-easyconfigs/pull/15619))
         * also build shared library + fix $PYTHONPATH for gmsh 4.9.0 ([PR #15579](https://github.com/easybuilders/easybuild-easyconfigs/pull/15579))
@@ -151,9 +172,9 @@ Alphabetical list of attendees (XXX):
   * see (`2022a` project](https://github.com/easybuilders/easybuild-easyconfigs/projects/4) in easyconfigs repo
 * candidates for `2022a` toolchains included with EasyBuild v4.5.5:
   * `foss/2022.05` (see [PR #15561](https://github.com/easybuilders/easybuild-easyconfigs/pull/15561))
-     * GCC 11.3.0 (latest 11.x) + binutils 2.28
+     * GCC 11.3.0 (latest 11.x) + binutils 2.38
        * with `ld.bfd` as default linker (rather than `ld.gold`, which is no longer actively maintained)
-     * OpenMPI 4.1.4 + UCX 1.12.1 + PMIx 4.1.2 + libfabric 1.15.0
+     * OpenMPI 4.1.4 + UCX 1.12.1 + PMIx 4.1.2 + libfabric 1.15.1
      * FlexiBLAS 3.2.0 + OpenBLAS 0.3.20 + BLIS 0.9.0
      * FFTW 3.3.10
      * ScaLAPACK 2.2.0
@@ -166,7 +187,23 @@ Alphabetical list of attendees (XXX):
   * HPL (`foss/2022.05` in [PR #15561](https://github.com/easybuilders/easybuild-easyconfigs/pull/15561))
   * SciPy-bundle with Python 3.10.4 (`foss/2022.05` in [PR #15563](https://github.com/easybuilders/easybuild-easyconfigs/pull/15563), `intel/2022.05` in [PR #15523](https://github.com/easybuilders/easybuild-easyconfigs/pull/15523))
 * TODO: test more software on top of candidate toolchains, incl. CP2K, OpenFOAM, TensorFlow, PyTorch, ...
+  * also test stuff with CUDA combined with this toolchain (TensorFlow, PyTorch)
 
 ### Q&A
 
-* ...
+* problematic tests suite for PyTorch, TensorFlow, AlphaFold
+  * should we still be running the tests by default?
+    * probably yes, even though they can take a lot of time
+  * looking into allowing a handful of tests to fail
+    * for PyTorch: allow max. of 10 "failed!" lines in output of test suite
+    * similar approach for TensorFlow makes sense
+* PETSc [PR #15519](https://github.com/easybuilders/easybuild-easyconfigs/pull/15519): should we have all those dependencies included?
+  * we usually try to provide "fat" installations by default
+  * should be using existing `PETSc` easyblock though...
+* Sebastian: should MutlilevelEstimators [PR #15630](https://github.com/easybuilders/easybuild-easyconfigs/pull/15630) use a proper easyblock for installing Julia packages?
+  * JSC has an easyblock to install Julia packages "properly"
+  * related (Mikael): should we get back to building Julia from source?
+    * (Bart) that's being done at ComputeCanada, but you need to be very careful, and make sure you pick up their patches dependencies
+    * probably not worth the effort in terms of performance of the installation (since Julia does lots of JiT compilation)
+  * we should also hide the CPU arch versionsuffix in Julia easyconfigs using same approach as we use for Java (multi-source easyconfig based on CPU arch)
+  * note that the easyconfig in the MutlilevelEstimators PR doesn't have any source files specified, so the sources are just pulled in during the installation... (which we should definitely avoid)
