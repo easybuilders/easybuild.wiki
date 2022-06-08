@@ -4,39 +4,25 @@ Notes on the **199th** EasyBuild conference call, Wednesday 8 June 2022 (15:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (13):
+Alphabetical list of attendees (17):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Alexandre Strube
-* Kurt Lust
-* Mikael Öhman
-* Bart Oldeman
-* Davide Vanzo
-* Jasper Grimm
-* Jurij Pečar
-* Jörg Saßmannshausen
-* Sebastian Achilles
-* Terje Kvernes
-* Thomas Hayward-Schneider
-* Em Dragowsky
-* Lars Viklund
-* Jordi
-* Sam Moors
-* Sebastien Moretti
-
-
-
-* Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
+* Jordi Camps (CNAG-CRG)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Jasper Grimm (University of York, UK)
-* Adam Huffman (Big Data Institute, Oxford, UK)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
-* Jörg Saßmannshausen (Imperial College London, UK)
-* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada)
 * Jurij Pečar (EMBL, Germany)
-* Åke Sandgren (Umeå University, Sweden)
-
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Alexandre Strube (Jülich Supercomputing Centre, Germany)
+* Davide Vanzo (Microsoft Azure)
+* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
