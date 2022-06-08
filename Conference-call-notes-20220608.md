@@ -174,6 +174,7 @@ Alphabetical list of attendees (17):
   * SciPy-bundle with Python 3.10.4 (`foss/2022.05` in [PR #15563](https://github.com/easybuilders/easybuild-easyconfigs/pull/15563), `intel/2022.05` in [PR #15523](https://github.com/easybuilders/easybuild-easyconfigs/pull/15523))
 * TODO: test more software on top of candidate toolchains, incl. CP2K, OpenFOAM, TensorFlow, PyTorch, ...
   * also test stuff with CUDA combined with this toolchain (TensorFlow, PyTorch)
+    * useful info: https://gist.github.com/ax3l/9489132 + https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
 ### Q&A
 
