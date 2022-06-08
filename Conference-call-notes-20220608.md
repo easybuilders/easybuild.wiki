@@ -1,0 +1,156 @@
+(back to [[Conference calls]])
+
+Notes on the **199th** EasyBuild conference call, Wednesday 8 June 2022 (15:00 UTC)
+
+#### Attendees
+
+Alphabetical list of attendees (XXX):
+
+* Kenneth Hoste (HPC-UGent, Belgium)
+
+
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jasper Grimm (University of York, UK)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
+* Sebastien Moretti (SIB, Switzerland)
+* Jurij Pečar (EMBL, Germany)
+* Åke Sandgren (Umeå University, Sweden)
+
+
+#### Agenda
+
+* overview of recent developments
+* progress on 2022a update of common toolchains
+* Q&A
+
+### Recent developments
+
+* release timeline
+  * latest release: EasyBuild v4.5.5 (8 June 2022)
+  * ETA next release: ASAP
+* recent changes
+    * **framework**
+      * *bug fixes*
+        * correctly identify Apple Silicon M1 as Arm 64-bit by also considering `arm64` next to `aarch64` ([PR #4014](https://github.com/easybuilders/easybuild-framework/pull/4014))
+        * fix '`eb --show-system-info`' on Apple M1 system ([PR #4015](https://github.com/easybuilders/easybuild-framework/pull/4015))
+      * *enhancements*
+        * set `$FFT(W)_LIB_DIR` to imkl-FFTW's lib path in build environment if `usempi` toolchain option is enabled ([PR #4011](https://github.com/easybuilders/easybuild-framework/pull/4011))
+        * add support for `FFTW.MPI` toolchain component (`$FFT*DIR` variables) ([PR #4012](https://github.com/easybuilders/easybuild-framework/pull/4012))
+        * add support for customizing EasyBuild command used in jobs via `--job-eb-cmd` ([PR #4016](https://github.com/easybuilders/easybuild-framework/pull/4016))
+      * *changes*
+        * ...
+    * **easyblocks**
+      * *bug fixes*
+        *  also symlink `cert.pem` in from-source OpenSSL installation (if it exists) ([PR #2735](https://github.com/easybuilders/easybuild-easyblocks/pull/2735))
+      * *enhancements*
+        * enhance SuperLU easyblock to support building on top of FlexiBLAS and be compatible with SuperLU v5.3([PR #2722](https://github.com/easybuilders/easybuild-easyblocks/pull/2722))
+        * add support to `ConfigureMake` for tweaking (first part of) test command via '`test_cmd`' ([PR #2726](https://github.com/easybuilders/easybuild-easyblocks/pull/2726) + [PR #2737](https://github.com/easybuilders/easybuild-easyblocks/pull/2737))
+        * enhance Clang easyblock to support also installing Python bindings ([PR #2721](https://github.com/easybuilders/easybuild-easyblocks/pull/2721) + [PR #2725](https://github.com/easybuilders/easybuild-easyblocks/pull/2725))
+        * modify FFTW's sanity check step to allow checking only for MPI parts of FFTW installation ([PR #2724](https://github.com/easybuilders/easybuild-easyblocks/pull/2724))
+        * add sanity check command to OpenSSL wrapper easyblock to verify that system certificates are available to OpenSSL ([PR #2735](https://github.com/easybuilders/easybuild-easyblocks/pull/2735))
+        * ignore exit code of pkg-config command in OpenSSL wrapper easyblock, since with pkgconf they exit with a non-zero exit code if the OS package is not installed ([PR #2736](https://github.com/easybuilders/easybuild-easyblocks/pull/2736))
+      * *updates*
+        * update NEURON easyblock to use CMakeMake for recent versions ([PR #2304](https://github.com/easybuilders/easybuild-easyblocks/pull/2304))
+        * update sanity check in OpenMPI easyblock to support OpenMPI v5.0.0 ([PR #2709](https://github.com/easybuilders/easybuild-easyblocks/pull/2709))
+        * update ABAQUS easyblock for ABAQUS 2022 ([PR #2716](https://github.com/easybuilders/easybuild-easyblocks/pull/2716))
+        * update TensorFlow easyblock for version 2.8.0 ([PR #2723](https://github.com/easybuilders/easybuild-easyblocks/pull/2723))
+      * *changes*
+        * ...
+      * new software
+        * add custom easyblock for `FFTW.MPI` ([PR #2724](https://github.com/easybuilders/easybuild-easyblocks/pull/2724))
+    * **easyconfigs**
+      * *bug fixes*
+        * fix RepeatMasker-4.1.2-p1 easyconfig by moving the database configure step to be after installation ([PR #15280](https://github.com/easybuilders/easybuild-easyconfigs/pull/15280))
+        * add hwloc dependency to recent tbb easyconfigs ([PR #15294](https://github.com/easybuilders/easybuild-easyconfigs/pull/15294))
+        * OpenMPI 4.1.1: patch and build `--with-cuda=internal` ([PR #15528](https://github.com/easybuilders/easybuild-easyconfigs/pull/15528))
+          * fixes segfaults when using CUDA buffers ([issue #14801](https://github.com/easybuilders/easybuild-easyconfigs/issues/14801))
+      * *enhancements*
+        * ...
+      * *(noteworthy) new software*
+        * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
+        * ...
+      * *noteworthy software updates*
+        * ...
+      * changes
+        * ...
+    * **framework**
+      * *reported bugs / bug fixes*
+        * make sure that ARCH constant has 'aarch64' (rather than 'arm64') as value on macOS ARM ([PR #4018](https://github.com/easybuilders/easybuild-framework/pull/4018))
+        * tweak eb wrapper script to correctly handle errors when python command fails to run ([PR #4019](https://github.com/easybuilders/easybuild-framework/pull/4019))
+        * easyblock PR patches never applied when running in dry run mode ([issue #4017](https://github.com/easybuilders/easybuild-framework/issues/4017))
+      * *enhancements*
+        * add `Generation` module naming scheme ([PR #3547](https://github.com/easybuilders/easybuild-framework/pull/3547))
+        * update `prepare_rpath_wrappers` to enable wrapper shipping with a module (WIP) [PR #4003](https://github.com/easybuilders/easybuild-framework/pull/4003)
+          * relevant for EESSI project
+          * see also companion PR for `GCC` easyblock ([PR #2638](https://github.com/easybuilders/easybuild-easyblocks/pull/2638))
+        * time to switch to icx/icpx for Intel C/C++ compilers ([issue #4009](https://github.com/easybuilders/easybuild-framework/issues/4009))
+          * we should look into adding support for additional toolchain options to control which C/C++/Fortran compiler is used?
+        * add support for easystack file that contains easyconfig filenames ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
+        * warn when building CUDA-enabled software if libcuda is not present ([issue #4022](https://github.com/easybuilders/easybuild-framework/issues/4022))
+      * *changes*
+        * ...
+    * **easyblocks**
+      * bug reports/fixes
+        * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
+      * enhancements
+        * ...
+      * *updates*
+        * update LAMMPS easyblock for LAMMPS/29Oct20 ([PR #2213](https://github.com/easybuilders/easybuild-easyblocks/pull/2213))
+      * new software
+        * ...
+      * *changes*
+        * ...
+    * **easyconfigs**
+      * **still over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
+      * bug fixes
+        * ...
+      * enhancements
+        * ...
+      * *new software*
+        * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
+        * MPItrampoline-based toolchain (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
+        * VisIt ([PR #15109](https://github.com/easybuilders/easybuild-easyconfigs/pull/15109))
+      * *noteworthy software updates*
+        * RoseTTAFold v1.0.0 ([PR #13795](https://github.com/easybuilders/easybuild-easyconfigs/pull/13795))
+        * TensorFlow v2.7.1 (WIP) ([PR #14990](https://github.com/easybuilders/easybuild-easyconfigs/pull/14990))
+          * failing tests are for new features of TensorFlow
+          * ignore these failing tests for now, report upstream
+        * hipSYCL v0.9.2 ([PR #15074](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074))
+        * Qt6 ([PR #15096](https://github.com/easybuilders/easybuild-easyconfigs/pull/15096))
+        * AlphaFold v2.2.0 ([PR #15129](https://github.com/easybuilders/easybuild-easyconfigs/pull/15129))
+          * failing `jax` tests on A100?
+          * Sam: easy way out, just use older `jax` version that is still supported
+        * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
+        * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
+      * changes
+        * ...
+
+### 2022a update of common toolchains
+
+* ~55 PRs merged already for easyconfigs in this generation
+  * see (`2022a` project](https://github.com/easybuilders/easybuild-easyconfigs/projects/4) in easyconfigs repo
+* candidates for `2022a` toolchains included with EasyBuild v4.5.5:
+  * `foss/2022.05` (see [PR #15561](https://github.com/easybuilders/easybuild-easyconfigs/pull/15561))
+     * GCC 11.3.0 (latest 11.x) + binutils 2.28
+       * with `ld.bfd` as default linker (rather than `ld.gold`, which is no longer actively maintained)
+     * OpenMPI 4.1.4 + UCX 1.12.1 + PMIx 4.1.2 + libfabric 1.15.0
+     * FlexiBLAS 3.2.0 + OpenBLAS 0.3.20 + BLIS 0.9.0
+     * FFTW 3.3.10
+     * ScaLAPACK 2.2.0
+  * `intel/2022.05` (see [PR #15485](https://github.com/easybuilders/easybuild-easyconfigs/pull/15485))
+     * GCCcore 11.3.0 + binutils 2.38 as base
+     * intel-compilers 2022.1.0 (latest)
+     * impi 2021.6.0 (latest)
+     * imkl 2022.1.0 (latest)
+* "major apps" with `2022.05` candidate toolchains:
+  * HPL (`foss/2022.05` in [PR #15561](https://github.com/easybuilders/easybuild-easyconfigs/pull/15561))
+  * SciPy-bundle with Python 3.10.4 (`foss/2022.05` in [PR #15563](https://github.com/easybuilders/easybuild-easyconfigs/pull/15563), `intel/2022.05` in [PR #15523](https://github.com/easybuilders/easybuild-easyconfigs/pull/15523))
+* TODO: test more software on top of candidate toolchains, incl. CP2K, OpenFOAM, TensorFlow, PyTorch, ...
+
+### Q&A
+
+* ...
