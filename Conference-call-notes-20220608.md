@@ -48,9 +48,11 @@ Alphabetical list of attendees (XXX):
         *  also symlink `cert.pem` in from-source OpenSSL installation (if it exists) ([PR #2735](https://github.com/easybuilders/easybuild-easyblocks/pull/2735))
       * *enhancements*
         * enhance SuperLU easyblock to support building on top of FlexiBLAS and be compatible with SuperLU v5.3([PR #2722](https://github.com/easybuilders/easybuild-easyblocks/pull/2722))
-        * add support to `ConfigureMake` for tweaking (first part of) test command via '`test_cmd`' ([PR #2726](https://github.com/easybuilders/easybuild-easyblocks/pull/2726) + [PR #2737](https://github.com/easybuilders/easybuild-easyblocks/pull/2737))
         * enhance Clang easyblock to support also installing Python bindings ([PR #2721](https://github.com/easybuilders/easybuild-easyblocks/pull/2721) + [PR #2725](https://github.com/easybuilders/easybuild-easyblocks/pull/2725))
         * modify FFTW's sanity check step to allow checking only for MPI parts of FFTW installation ([PR #2724](https://github.com/easybuilders/easybuild-easyblocks/pull/2724))
+        * add support to `ConfigureMake` for tweaking (first part of) test command via '`test_cmd`' ([PR #2726](https://github.com/easybuilders/easybuild-easyblocks/pull/2726) + [PR #2737](https://github.com/easybuilders/easybuild-easyblocks/pull/2737))
+        * enhance MrBayes easyblock with custom sanity check command ([PR #2727](https://github.com/easybuilders/easybuild-easyblocks/pull/2727))
+        * update `cudnnarch` string templates used to compose source tarball names from cuDNN 8.3.3 onwards ([PR #2728](https://github.com/easybuilders/easybuild-easyblocks/pull/2728))
         * add sanity check command to OpenSSL wrapper easyblock to verify that system certificates are available to OpenSSL ([PR #2735](https://github.com/easybuilders/easybuild-easyblocks/pull/2735))
         * ignore exit code of pkg-config command in OpenSSL wrapper easyblock, since with pkgconf they exit with a non-zero exit code if the OS package is not installed ([PR #2736](https://github.com/easybuilders/easybuild-easyblocks/pull/2736))
       * *updates*
@@ -66,17 +68,25 @@ Alphabetical list of attendees (XXX):
       * *bug fixes*
         * fix RepeatMasker-4.1.2-p1 easyconfig by moving the database configure step to be after installation ([PR #15280](https://github.com/easybuilders/easybuild-easyconfigs/pull/15280))
         * add hwloc dependency to recent tbb easyconfigs ([PR #15294](https://github.com/easybuilders/easybuild-easyconfigs/pull/15294))
-        * OpenMPI 4.1.1: patch and build `--with-cuda=internal` ([PR #15528](https://github.com/easybuilders/easybuild-easyconfigs/pull/15528))
+        * OpenMPI 4.1.1: patch and build `--with-cuda=internal` ([PR #15528](https://github.com/easybuilders/easybuild-easyconfigs/pull/15528) + [PR #15589](https://github.com/easybuilders/easybuild-easyconfigs/pull/15589))
           * fixes segfaults when using CUDA buffers ([issue #14801](https://github.com/easybuilders/easybuild-easyconfigs/issues/14801))
+        * add missing dependencies + switch to non-static build for Arriba v2.1.0 ([PR #15623](https://github.com/easybuilders/easybuild-easyconfigs/pull/15623))
+        * add alternative checksums for class, nnet, spatial extensions in R v4.2.0 easyconfig ([PR #15619](https://github.com/easybuilders/easybuild-easyconfigs/pull/15619))
+        * also build shared library + fix $PYTHONPATH for gmsh 4.9.0 ([PR #15579](https://github.com/easybuilders/easybuild-easyconfigs/pull/15579))
+        * fix download of thrift 0.12.0 for Arrow 0.16.0 ([PR #15597](https://github.com/easybuilders/easybuild-easyconfigs/pull/15597))
       * *enhancements*
-        * ...
+        * allow external tools to be located elsewhere for ETE ([PR #15578](https://github.com/easybuilders/easybuild-easyconfigs/pull/15578))
+        * add additional sanity check commands for IQ-TREE v2.2.1 ([PR #15596](https://github.com/easybuilders/easybuild-easyconfigs/pull/15596))
+        * add `csh` -> `tcsh` symlink in recent tcsh easyconfigs ([PR #15571](https://github.com/easybuilders/easybuild-easyconfigs/pull/15571))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
-        * ...
+        * mold v1.2.1 ([PR #15620](https://github.com/easybuilders/easybuild-easyconfigs/pull/15620))
+        * SuperLU v5.3.0 ([PR #15520](https://github.com/easybuilders/easybuild-easyconfigs/pull/15520))
       * changes
-        * ...
+        * switch from `pkg-config` to `pkgconf` as build dependency for OpenSSL wrapper easyconfigs ([PR #15616](https://github.com/easybuilders/easybuild-easyconfigs/pull/15616))
+        * install `sklearn` meta-package with scikit-learn v1.0.1 ([PR #15613](https://github.com/easybuilders/easybuild-easyconfigs/pull/15613))
     * **framework**
       * *reported bugs / bug fixes*
         * make sure that ARCH constant has 'aarch64' (rather than 'arm64') as value on macOS ARM ([PR #4018](https://github.com/easybuilders/easybuild-framework/pull/4018))
@@ -90,14 +100,18 @@ Alphabetical list of attendees (XXX):
         * time to switch to icx/icpx for Intel C/C++ compilers ([issue #4009](https://github.com/easybuilders/easybuild-framework/issues/4009))
           * we should look into adding support for additional toolchain options to control which C/C++/Fortran compiler is used?
         * add support for easystack file that contains easyconfig filenames ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
-        * warn when building CUDA-enabled software if libcuda is not present ([issue #4022](https://github.com/easybuilders/easybuild-framework/issues/4022))
       * *changes*
         * ...
     * **easyblocks**
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
+        * make Amber easyblock aware of FlexiBLAS ([PR #2720](https://github.com/easybuilders/easybuild-easyblocks/pull/2720))
+        * Bundle easyblock ignores `make_module_req_guess()` from components ([issue #2733](https://github.com/easybuilders/easybuild-easyblocks/issues/2733))
       * enhancements
-        * ...
+        * enable building of shared library for Libint 2.7+ ([PR #2738](https://github.com/easybuilders/easybuild-easyblocks/pull/2738))
+        * don't allow an easyblock that overrides `run_all_steps()` to be used in a bundle ([PR #2732](https://github.com/easybuilders/easybuild-easyblocks/pull/2732))
+          * context:  GROMACS does not play nice as a component ([PR #2731](https://github.com/easybuilders/easybuild-easyblocks/issues/2731))
+        * warn when building CUDA-enabled software if libcuda is not present ([issue #4022](https://github.com/easybuilders/easybuild-framework/issues/4022))
       * *updates*
         * update LAMMPS easyblock for LAMMPS/29Oct20 ([PR #2213](https://github.com/easybuilders/easybuild-easyblocks/pull/2213))
       * new software
@@ -107,9 +121,11 @@ Alphabetical list of attendees (XXX):
     * **easyconfigs**
       * **still over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
       * bug fixes
-        * ...
+        * pygmo tries to install stuff in Python install directory ([PR #15631](https://github.com/easybuilders/easybuild-easyconfigs/issues/15631))
+          * **should EasyBuild configuration on** `generoso` **be changed to use read-only installation directories to help catch this?**
+        * switch to Rust 1.60.0 build dependency for bamtofastq, since build of fails with Rust 1.52.1 (E0658) ([PR #15636](https://github.com/easybuilders/easybuild-easyconfigs/pull/15636))
       * enhancements
-        * ...
+        * support offline installation of Rust (see also [issue #13548](https://github.com/easybuilders/easybuild-easyconfigs/issues/13548))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * MPItrampoline-based toolchain (WIP) ([PR #14607](https://github.com/easybuilders/easybuild-easyconfigs/pull/14607))
@@ -127,7 +143,7 @@ Alphabetical list of attendees (XXX):
         * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
         * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
       * changes
-        * ...
+        * suggestion: always use PythonBundle instead of PythonPackage ([issue #15639](https://github.com/easybuilders/easybuild-easyconfigs/issues/15639))
 
 ### 2022a update of common toolchains
 
