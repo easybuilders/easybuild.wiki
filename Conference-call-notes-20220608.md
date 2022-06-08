@@ -188,6 +188,7 @@ Alphabetical list of attendees (17):
   * should be using existing `PETSc` easyblock though...
 * Sebastian: should MutlilevelEstimators [PR #15630](https://github.com/easybuilders/easybuild-easyconfigs/pull/15630) use a proper easyblock for installing Julia packages?
   * JSC has an easyblock to install Julia packages "properly"
+    * starting point: https://github.com/easybuilders/JSC/blob/2022/Golden_Repo/j/Julia/Julia-1.7.1-gomkl-2021b.eb
   * related (Mikael): should we get back to building Julia from source?
     * (Bart) that's being done at ComputeCanada, but you need to be very careful, and make sure you pick up their patches dependencies
     * probably not worth the effort in terms of performance of the installation (since Julia does lots of JiT compilation)
