@@ -5,9 +5,6 @@
 ## Planning
 
 * June'22
-  * 6-10 June
-    * _easyconfigs_: Sebastian (*OK*)
-    * _everything else_: Miguel (*OK*)
   * 13-17 June
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Bart (*OK*)
@@ -17,6 +14,36 @@
   * 27 June - 1 July
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*OK*)
+
+* July'22
+  * 4-8 July
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 11-15 July
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 18-22 July
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 25-29 July
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+* Aug'22
+  * 1-5 Aug
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 8-12 Aug
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 15-19 Aug
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 22-26 Aug
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 29 Aug - 2 Sept
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 ## Goals
 
@@ -659,3 +686,8 @@ Most recently updated issues/PRs:
   * 30 May - 3 June
     * _easyconfigs_: ??? (*proposal*)
     * _everything else_: Alan (*proposal*)
+
+* June'22
+  * 6-10 June
+    * _easyconfigs_: Sebastian (*OK*)
+    * _everything else_: Miguel (*OK*)
