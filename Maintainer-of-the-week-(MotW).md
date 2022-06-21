@@ -6,7 +6,7 @@
 
 * June'22
   * 20-24 June
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
   * 27 June - 1 July
     * _easyconfigs_: Sam (*OK*)
