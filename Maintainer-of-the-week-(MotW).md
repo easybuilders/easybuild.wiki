@@ -5,9 +5,6 @@
 ## Planning
 
 * June'22
-  * 13-17 June
-    * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Bart (*OK*)
   * 20-24 June
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Åke (*OK*)
@@ -691,3 +688,6 @@ Most recently updated issues/PRs:
   * 6-10 June
     * _easyconfigs_: Sebastian (*OK*)
     * _everything else_: Miguel (*OK*)
+  * 13-17 June
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Bart (*OK*)
