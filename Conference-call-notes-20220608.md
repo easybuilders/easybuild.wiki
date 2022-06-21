@@ -34,7 +34,7 @@ Alphabetical list of attendees (17):
 
 * release timeline
   * latest release: EasyBuild v4.5.5 (8 June 2022)
-  * ETA next release: ASAP
+  * ETA next release: early July
 * recent changes
     * **framework**
       * *bug fixes*
