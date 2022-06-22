@@ -137,8 +137,8 @@ Alphabetical list of attendees (XXX):
       * *noteworthy software updates*
         * RoseTTAFold v1.0.0 ([PR #13795](https://github.com/easybuilders/easybuild-easyconfigs/pull/13795))
         * TensorFlow v2.7.1 (WIP) ([PR #14990](https://github.com/easybuilders/easybuild-easyconfigs/pull/14990))
-          * failing tests are for new features of TensorFlow
-          * ignore these failing tests for now, report upstream
+          * PR should be ready to go now, final test reports coming in...
+          * existing failing test reports were due to flukes?
         * hipSYCL v0.9.2 ([PR #15074](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074))
         * Qt6 ([PR #15096](https://github.com/easybuilders/easybuild-easyconfigs/pull/15096))
         * AlphaFold v2.2.0 ([PR #15129](https://github.com/easybuilders/easybuild-easyconfigs/pull/15129))
