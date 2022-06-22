@@ -43,7 +43,7 @@ Alphabetical list of attendees (XXX):
         * make sure that ARCH constant has 'aarch64' (rather than 'arm64') as value on macOS ARM ([PR #4018](https://github.com/easybuilders/easybuild-framework/pull/4018))
         * tweak `is_patch_for` function to make it more robust ([PR #4028](https://github.com/easybuilders/easybuild-framework/pull/4028))
       * *enhancements*
-        * allow searching for sources/patches in alternative location by specifying 'alt_location' in source/patch spec ([PR #3994](https://github.com/easybuilders/easybuild-framework/pull/3994))
+        * allow searching for sources/patches in alternative location by specifying '`alt_location`' in source/patch spec ([PR #3994](https://github.com/easybuilders/easybuild-framework/pull/3994))
       * *changes*
         * show URLs used for download attempts in trace output ([PR #4026](https://github.com/easybuilders/easybuild-framework/pull/4026))
         * update Lmod used to run tests to version 8.7.4 ([PR #4027](https://github.com/easybuilders/easybuild-framework/pull/4027))
