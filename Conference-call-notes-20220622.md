@@ -1,30 +1,21 @@
 (back to [[Conference calls]])
 
-Notes on the **200th** EasyBuild conference call, Wednesday 22 June 2022 (08:00 UTC)
+Notes on the **200th** 🎉 EasyBuild conference call, Wednesday 22 June 2022 (08:00 UTC)
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (10):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-
-* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
 * Jordi Camps (CNAG-CRG)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Jasper Grimm (University of York, UK)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
-* Terje Kvernes (University of Oslo, Norway)
-* Kurt Lust (Univ. of Antwerpen, Belgium + LUMI User Support Team)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Robert Mijakovic (LuxProvide, Luxembourg)
 * Sebastien Moretti (SIB, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
-* Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Alexandre Strube (Jülich Supercomputing Centre, Germany)
-* Davide Vanzo (Microsoft Azure)
-* Lars Viklund (Umeå University, Sweden)
+* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
@@ -67,16 +58,17 @@ Alphabetical list of attendees (XXX):
         * add missing Python dependency for HPDBSCAN to fix unresolved `%(pyshortver)s` template ([PR #15694](https://github.com/easybuilders/easybuild-easyconfigs/pull/15694))
         * add patch for Mmg v5.6.0 to remove library CI tests that point to external sources ([PR #15691](https://github.com/easybuilders/easybuild-easyconfigs/pull/15691))
         * correct configopts in deal.II v9.1.1 easyconfig ([PR #15692](https://github.com/easybuilders/easybuild-easyconfigs/pull/15692))
+          * we can/should enhance the tests to catch this?
         * add sysroot patch to Rust 1.60.0 (GCCcore/11.3.0) ([PR #15593](https://github.com/easybuilders/easybuild-easyconfigs/pull/15593))
         * avoid that pygmo v2.18.0 installs stuff in Python installation directory ([PR #15657](https://github.com/easybuilders/easybuild-easyconfigs/pull/15657))
       * *enhancements*
         * add custom sanity check paths to pygmo easyconfigs ([PR #15657](https://github.com/easybuilders/easybuild-easyconfigs/pull/15657))
+          * bot should use read-only install dirs
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * mold v1.3.0 ([PR #15708](https://github.com/easybuilders/easybuild-easyconfigs/pull/15708))
         * `gfbf/2022.05` toolchain ([PR #15653](https://github.com/easybuilders/easybuild-easyconfigs/pull/15653))
       * *noteworthy software updates*
-        * ...
+        * mold v1.3.0 ([PR #15708](https://github.com/easybuilders/easybuild-easyconfigs/pull/15708))
       * changes
         * ...
     * **framework**
@@ -102,14 +94,13 @@ Alphabetical list of attendees (XXX):
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
         * make Amber easyblock aware of FlexiBLAS ([PR #2720](https://github.com/easybuilders/easybuild-easyblocks/pull/2720))
-        * don't allow an easyblock that overrides `run_all_steps()` to be used in a bundle ([PR #2732](https://github.com/easybuilders/easybuild-easyblocks/pull/2732))
-          * see also [issue #2733](https://github.com/easybuilders/easybuild-easyblocks/issues/2733): `Bundle` easyblock ignores `make_module_req_guess()` from components
         * `PythonPackage` is not compatible with `--sanity-check-only` ([issue #2745](https://github.com/easybuilders/easybuild-easyblocks/issues/2745))
         * installing LAMMPS prompts that the CPU architecture is unknown on AMD Milan ([issue #2751](https://github.com/easybuilders/easybuild-easyblocks/issues/2751))
         * can we improve support for 8 byte integers in linear algebra libraries? ([issue #737](https://github.com/easybuilders/easybuild/issues/737))
            * related to building GAMESS on top of a toolchain that includes OpenBLAS
+           * we can install OpenBLAS with both 4-byte and 8-byte integers, with different library names
+           * and we can also enhance ScaLAPACK accordingly
       * enhancements
-        * enable building of shared library for Libint 2.7+ ([PR #2738](https://github.com/easybuilders/easybuild-easyblocks/pull/2738))
         * don't allow an easyblock that overrides `run_all_steps()` to be used in a bundle ([PR #2732](https://github.com/easybuilders/easybuild-easyblocks/pull/2732))
           * context: GROMACS does not play nice as a component ([PR #2731](https://github.com/easybuilders/easybuild-easyblocks/issues/2731))
         * improve PLUMED detection in GROMACS easyblock ([PR #2749](https://github.com/easybuilders/easybuild-easyblocks/pull/2749))
@@ -124,8 +115,6 @@ Alphabetical list of attendees (XXX):
     * **easyconfigs**
       * **over 650 open easyconfig PRs, we're way overdue a significant cleanup round...**
       * bug fixes
-        * pygmo tries to install stuff in Python install directory ([PR #15631](https://github.com/easybuilders/easybuild-easyconfigs/issues/15631))
-          * **should EasyBuild configuration on** `generoso` **be changed to use read-only installation directories to help catch this?**
         * switch to Rust 1.60.0 build dependency for bamtofastq, since build of fails with Rust 1.52.1 (E0658) ([PR #15636](https://github.com/easybuilders/easybuild-easyconfigs/pull/15636))
       * enhancements
         * add patch for GCCcore 11.3.0 to support using -fuse-ld=mold ([PR #15715](https://github.com/easybuilders/easybuild-easyconfigs/pull/15715))
@@ -136,7 +125,7 @@ Alphabetical list of attendees (XXX):
         * VisIt ([PR #15109](https://github.com/easybuilders/easybuild-easyconfigs/pull/15109))
       * *noteworthy software updates*
         * RoseTTAFold v1.0.0 ([PR #13795](https://github.com/easybuilders/easybuild-easyconfigs/pull/13795))
-        * TensorFlow v2.7.1 (WIP) ([PR #14990](https://github.com/easybuilders/easybuild-easyconfigs/pull/14990))
+        * TensorFlow v2.7.1 ([PR #14990](https://github.com/easybuilders/easybuild-easyconfigs/pull/14990))
           * PR should be ready to go now, final test reports coming in...
           * existing failing test reports were due to flukes?
         * hipSYCL v0.9.2 ([PR #15074](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074))
