@@ -62,13 +62,19 @@ Alphabetical list of attendees (XXX):
       * new software
         * add custom easyblock for STAR-CCM+ ([PR #1613](https://github.com/easybuilders/easybuild-easyblocks/pull/1613))
     * **easyconfigs**
+      * *~70 easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * add missing Python dependency for HPDBSCAN to fix unresolved `%(pyshortver)s` template ([PR #15694](https://github.com/easybuilders/easybuild-easyconfigs/pull/15694))
+        * add patch for Mmg v5.6.0 to remove library CI tests that point to external sources ([PR #15691](https://github.com/easybuilders/easybuild-easyconfigs/pull/15691))
+        * correct configopts in deal.II v9.1.1 easyconfig ([PR #15692](https://github.com/easybuilders/easybuild-easyconfigs/pull/15692))
+        * add sysroot patch to Rust 1.60.0 (GCCcore/11.3.0) ([PR #15593](https://github.com/easybuilders/easybuild-easyconfigs/pull/15593))
+        * avoid that pygmo v2.18.0 installs stuff in Python installation directory ([PR #15657](https://github.com/easybuilders/easybuild-easyconfigs/pull/15657))
       * *enhancements*
-        * ...
+        * add custom sanity check paths to pygmo easyconfigs ([PR #15657](https://github.com/easybuilders/easybuild-easyconfigs/pull/15657))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * ...
+        * mold v1.3.0 ([PR #15708](https://github.com/easybuilders/easybuild-easyconfigs/pull/15708))
+        * `gfbf/2022.05` toolchain ([PR #15653](https://github.com/easybuilders/easybuild-easyconfigs/pull/15653))
       * *noteworthy software updates*
         * ...
       * changes
@@ -85,6 +91,7 @@ Alphabetical list of attendees (XXX):
         * add support for easystack file that contains easyconfig filenames ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
           * WIP, requires a bit more love based on PR review
         * add toolchain option to customize linker command that compiler should use + use correct compiler options for using mold with GCC (WIP) ([PR #4025](https://github.com/easybuilders/easybuild-framework/pull/4025))
+          * need to figure out why using `-fuse-ld=mold` with Intel compilers doesn't result in using `mold` as linker...
         * add support for setting environment variables via 'pushenv' with modextravars ([PR #4030](https://github.com/easybuilders/easybuild-framework/pull/4030))
         * add support for OneAPI compilers using toolchain option 'oneapi' ([PR #4031](https://github.com/easybuilders/easybuild-framework/pull/4031))
           * see also [issue #4009](https://github.com/easybuilders/easybuild-framework/issues/4009)
@@ -114,12 +121,13 @@ Alphabetical list of attendees (XXX):
       * *changes*
         * ...
     * **easyconfigs**
-      * **still over 600 open easyconfig PRs, we're way overdue a significant cleanup round...**
+      * **over 650 open easyconfig PRs, we're way overdue a significant cleanup round...**
       * bug fixes
         * pygmo tries to install stuff in Python install directory ([PR #15631](https://github.com/easybuilders/easybuild-easyconfigs/issues/15631))
           * **should EasyBuild configuration on** `generoso` **be changed to use read-only installation directories to help catch this?**
         * switch to Rust 1.60.0 build dependency for bamtofastq, since build of fails with Rust 1.52.1 (E0658) ([PR #15636](https://github.com/easybuilders/easybuild-easyconfigs/pull/15636))
       * enhancements
+        * add patch for GCCcore 11.3.0 to support using -fuse-ld=mold ([PR #15715](https://github.com/easybuilders/easybuild-easyconfigs/pull/15715))
         * support offline installation of Rust (see also [issue #13548](https://github.com/easybuilders/easybuild-easyconfigs/issues/13548))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
@@ -133,12 +141,14 @@ Alphabetical list of attendees (XXX):
         * hipSYCL v0.9.2 ([PR #15074](https://github.com/easybuilders/easybuild-easyconfigs/pull/15074))
         * Qt6 ([PR #15096](https://github.com/easybuilders/easybuild-easyconfigs/pull/15096))
         * AlphaFold v2.2.0 ([PR #15129](https://github.com/easybuilders/easybuild-easyconfigs/pull/15129))
-          * failing `jax` tests on A100?
-          * Sam: easy way out, just use older `jax` version that is still supported
+          * should be updated to AlphaFold v2.2.2
+          * blocked by jax 0.3.9 ([PR #15420](https://github.com/easybuilders/easybuild-easyconfigs/pull/15420), should be ready to merge)
         * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
+          * blocked by enhanced PyTorch easyblock ([PR #2742](https://github.com/easybuilders/easybuild-easyblocks/pull/2742))
         * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
       * changes
-        * suggestion: always use PythonBundle instead of PythonPackage ([issue #15639](https://github.com/easybuilders/easybuild-easyconfigs/issues/15639))
+        * in-place update to netCDF v4.9.0 with `gompi/2022.05` ([PR #15677](https://github.com/easybuilders/easybuild-easyconfigs/pull/15677))
+        * suggestion: always use `PythonBundle` instead of `PythonPackage` ([issue #15639](https://github.com/easybuilders/easybuild-easyconfigs/issues/15639))
 
 ### 2022a update of common toolchains
 
@@ -163,6 +173,7 @@ Alphabetical list of attendees (XXX):
 * TODO: test more software on top of candidate toolchains, incl. CP2K, OpenFOAM, TensorFlow, PyTorch, ...
   * also test stuff with CUDA combined with this toolchain (TensorFlow, PyTorch)
     * useful info w.r.t. compatibility: https://gist.github.com/ax3l/9489132 + https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
+  * fix build of netCDF v4.9.0 ([PR #15677](https://github.com/easybuilders/easybuild-easyconfigs/pull/15677))
 
 ### Q&A
 
