@@ -83,6 +83,7 @@ Alphabetical list of attendees (XXX):
       * *reported bugs / bug fixes*
         * tweak eb wrapper script to correctly handle errors when python command fails to run ([PR #4019](https://github.com/easybuilders/easybuild-framework/pull/4019))
         * easyblock PR patches never applied when running in dry run mode ([issue #4017](https://github.com/easybuilders/easybuild-framework/issues/4017))
+          * probably need to force `apply_patch` in dry run mode somewhere...
       * *enhancements*
         * add `Generation` module naming scheme ([PR #3547](https://github.com/easybuilders/easybuild-framework/pull/3547))
         * update `prepare_rpath_wrappers` to enable wrapper shipping with a module (WIP) [PR #4003](https://github.com/easybuilders/easybuild-framework/pull/4003)
