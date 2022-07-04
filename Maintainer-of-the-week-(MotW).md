@@ -4,43 +4,35 @@
 
 ## Planning
 
-* June'22
-  * 20-24 June
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Åke (*OK*)
-  * 27 June - 1 July
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Alan (*OK*)
-
 * July'22
   * 4-8 July
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Bart (*OK*)
   * 11-15 July
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Alex (*proposal*)
+    * _everything else_: Alan (*proposal*)
   * 18-22 July
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 25-29 July
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Alan (*proposal*)
 * Aug'22
   * 1-5 Aug
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 8-12 Aug
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sebastian (*proposal*)
+    * _everything else_: Caspar (*proposal*)
   * 15-19 Aug
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 22-26 Aug
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Jasper (*proposal*)
   * 29 Aug - 2 Sept
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Åke (*proposal*)
+    * _everything else_: Bart (*proposal*)
 
 ## Goals
 
@@ -691,3 +683,9 @@ Most recently updated issues/PRs:
   * 13-17 June
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Bart (*OK*)
+  * 20-24 June
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Åke (*OK*)
+  * 27 June - 1 July
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alan (*OK*)
