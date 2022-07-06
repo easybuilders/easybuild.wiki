@@ -23,7 +23,7 @@
     * _everything else_: Bart (*OK*)
   * 8-12 Aug
     * _easyconfigs_: Sebastian (*OK*)
-    * _everything else_: Caspar (*proposal*)
+    * _everything else_: Caspar (*OK*)
   * 15-19 Aug
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Simon (*OK*)
