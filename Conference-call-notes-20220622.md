@@ -71,6 +71,7 @@ Alphabetical list of attendees (10):
         * mold v1.3.0 ([PR #15708](https://github.com/easybuilders/easybuild-easyconfigs/pull/15708))
       * changes
         * ...
+* to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
         * tweak eb wrapper script to correctly handle errors when python command fails to run ([PR #4019](https://github.com/easybuilders/easybuild-framework/pull/4019))
