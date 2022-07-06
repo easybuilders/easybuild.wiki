@@ -12,7 +12,7 @@
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Alan (*proposal*)
   * 18-22 July
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Simon (*OK*)
   * 25-29 July
     * _easyconfigs_: Adam (*proposal*)
@@ -25,7 +25,7 @@
     * _easyconfigs_: Sebastian (*OK*)
     * _everything else_: Caspar (*proposal*)
   * 15-19 Aug
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Simon (*OK*)
   * 22-26 Aug
     * _easyconfigs_: Adam (*proposal*)
