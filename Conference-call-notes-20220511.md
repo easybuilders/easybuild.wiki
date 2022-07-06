@@ -81,6 +81,7 @@ Alphabetical list of attendees (12):
         * ReFrame v3.11.0 ([PR #15368](https://github.com/easybuilders/easybuild-easyconfigs/pull/15368))
       * changes
         * tweak find command used in preconfigopts in easyconfig for pkg-config v0.29.2 with system toolchain to avoid descending into other filesystems ([PR #15313](https://github.com/easybuilders/easybuild-easyconfigs/pull/15313))
+* to merge/fix/tackle soon 
     * **framework**
       * *reported bugs / bug fixes*
         * ...
