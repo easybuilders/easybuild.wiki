@@ -62,6 +62,7 @@ Alphabetical list of attendees (11):
         * CUDA 11.7.0 ([PR #15490](https://github.com/easybuilders/easybuild-easyconfigs/pull/15490))
       * changes
         * ...
+* to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
         * ...
