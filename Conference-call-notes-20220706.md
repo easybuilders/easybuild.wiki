@@ -51,7 +51,7 @@ Alphabetical list of attendees (XXX):
         * enhance Bazel easyblock to avoid writing to `$HOME` in sanity check ([PR #2756](https://github.com/easybuilders/easybuild-easyblocks/pull/2756))
         * disable altivec when building FFTW versions < 3.4 with single-precision with GCC on POWER ([PR #2758](https://github.com/easybuilders/easybuild-easyblocks/pull/2758))
       * *updates*
-        * ...
+        * add Abseil system dependency for TensorFlow 2.9+ ([PR #2757](https://github.com/easybuilders/easybuild-easyblocks/pull/2757))
       * *changes*
         * ...
       * new software
@@ -91,7 +91,7 @@ Alphabetical list of attendees (XXX):
           * would be really nice to get this merged so it can be included with EasyBuild v4.6.0 release
         * add support for iterative build of OpenBLAS with 64-bit integers ([PR #2753](https://github.com/easybuilders/easybuild-easyblocks/pull/2753))
       * *updates*
-        * add Abseil system dependency for TensorFlow 2.9+ ([PR #2757](https://github.com/easybuilders/easybuild-easyblocks/pull/2757))
+        * ...
       * new software
         * ...
       * *changes*
