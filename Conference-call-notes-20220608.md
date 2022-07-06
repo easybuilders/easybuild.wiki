@@ -94,6 +94,7 @@ Alphabetical list of attendees (17):
       * changes
         * switch from `pkg-config` to `pkgconf` as build dependency for OpenSSL wrapper easyconfigs ([PR #15616](https://github.com/easybuilders/easybuild-easyconfigs/pull/15616))
         * install `sklearn` meta-package with scikit-learn v1.0.1 ([PR #15613](https://github.com/easybuilders/easybuild-easyconfigs/pull/15613))
+* to merge/fix/tackle soon
     * **framework**
       * *reported bugs / bug fixes*
         * make sure that ARCH constant has 'aarch64' (rather than 'arm64') as value on macOS ARM ([PR #4018](https://github.com/easybuilders/easybuild-framework/pull/4018))
