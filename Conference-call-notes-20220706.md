@@ -7,11 +7,19 @@ Notes on the **201st** EasyBuild conference call, Wednesday 6 July 2022 (15:00 U
 Alphabetical list of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-
-* Bart Oldeman (Digital Research Alliance of Canada)
-* Simon Branford (Univ. of Birmingham, UK)
-* Jordi Camps (CNAG-CRG)
+* Mikael
 * Jasper Grimm (University of York, UK)
+* Kurt Lust
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Davide Vanzo (Microsoft Azure)
+* Jure
+* Sebastian
+* Simon Branford (Univ. of Birmingham, UK)
+
+
+
+
+* Jordi Camps (CNAG-CRG)
 * Jorge Guerra (Universidad Politécnica de Madrid, Spain)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Robert Mijakovic (LuxProvide, Luxembourg)
@@ -36,6 +44,10 @@ Alphabetical list of attendees (XXX):
       * *enhancements*
         * add support for setting environment variables via '`pushenv`' with modextravars ([PR #4030](https://github.com/easybuilders/easybuild-framework/pull/4030))
         * add support for OneAPI compilers using toolchain option '`oneapi`' ([PR #4031](https://github.com/easybuilders/easybuild-framework/pull/4031) + [PR #4032](https://github.com/easybuilders/easybuild-framework/pull/4032))
+          * makes EasyBuild set `$CC` to `icx` instead of `icc`
+          * `-ftz` is only supported for recent Intel compilers (2022.x), but it only produces a warning
+          * Fortran oneAPI compiler is less mature than C/C++, which is a good motivation to also have more fine-grained toolchain options like `oneapi_c`, `oneapi_cxx`, `oneapi_fortran`
+          * there may be places where we have we have `icc`/`icpc`/`ifort` hardcoded
         * make `check_linked_shared_libs` more robust by taking into account that '`ldd`' may fail ([PR #4033](https://github.com/easybuilders/easybuild-framework/pull/4033))
         * fall back to sequential extension install if parallel install is not implemented ([PR #4034](https://github.com/easybuilders/easybuild-framework/pull/4034))
         * add support for using template values in name/version of extensions ([PR #4036](https://github.com/easybuilders/easybuild-framework/pull/4036))
@@ -116,4 +128,9 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Mikael: anyone up for taking over the HEASoft [PR#12835](https://github.com/easybuilders/easybuild-easyconfigs/pull/12835)
+* Bart: logic in Meson w.r.t. stripping out internal RPATHs to locations in build directory
+  * was discussed with Caspar
+  * cfr. https://github.com/mesonbuild/meson/issues/6541
+  * was supposed to be fixed in Meson 0.55, but some corner cases still exist in Meson 0.56
+  * patch is available, but need to check whether it works...
