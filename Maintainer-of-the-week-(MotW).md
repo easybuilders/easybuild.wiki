@@ -15,7 +15,7 @@
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Simon (*OK*)
   * 25-29 July
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*OK*)
 * Aug'22
   * 1-5 Aug
@@ -28,7 +28,7 @@
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Simon (*OK*)
   * 22-26 Aug
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Jasper (*OK*)
   * 29 Aug - 2 Sept
     * _easyconfigs_: Åke (*OK*)
