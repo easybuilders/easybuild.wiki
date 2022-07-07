@@ -25,7 +25,6 @@ Alphabetical list of attendees (XXX):
 * Robert Mijakovic (LuxProvide, Luxembourg)
 * Sebastien Moretti (SIB, Switzerland)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
