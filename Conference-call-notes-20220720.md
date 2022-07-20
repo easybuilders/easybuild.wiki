@@ -43,15 +43,19 @@ Alphabetical list of attendees (XXX):
         * use build enviroment from EB and add missing dependency on zlib to minimap2 ([PR #15859](https://github.com/easybuilders/easybuild-easyconfigs/pull/15859))
         * add missing dependencies and execute tests on Trycycler v0.5.2 ([PR #15864](https://github.com/easybuilders/easybuild-easyconfigs/pull/15864))
         * explicitly enable HDF5 from kallisto v0.46.2 onwards ([PR #15843](https://github.com/easybuilders/easybuild-easyconfigs/pull/15843))
+        * add Autotools build dependency to R 4.2.0 w/ foss 2021b ([PR #15822](https://github.com/easybuilders/easybuild-easyconfigs/pull/15822))
       * *enhancements*
-        * ...
+        * add patch for GCCcore 11.3.0 to support using -fuse-ld=mold ([PR #15715](https://github.com/easybuilders/easybuild-easyconfigs/pull/15715))
+        * Fix BLIS build on PPC #15826 
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
         * R v4.2.1 with `foss/2022a` ([PR #15767](https://github.com/easybuilders/easybuild-easyconfigs/pull/15767))
+        * PyTorch v1.11.0 w/ Python 3.9.5 w/ CUDA 11.3.1 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
       * changes
-        * ...
+        * disable flaky GPU test for TensorFlow 2.6.0 ([PR #15824](https://github.com/easybuilders/easybuild-easyconfigs/pull/15824))
+* ...
     * **framework**
       * *reported bugs / bug fixes*
         * ...
@@ -76,15 +80,12 @@ Alphabetical list of attendees (XXX):
       * bug fixes
         * ...
       * enhancements
-        * add patch for GCCcore 11.3.0 to support using -fuse-ld=mold ([PR #15715](https://github.com/easybuilders/easybuild-easyconfigs/pull/15715))
         * support offline installation of Rust (see also [issue #13548](https://github.com/easybuilders/easybuild-easyconfigs/issues/13548))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * ...
       * *noteworthy software updates*
-        * CP2K v9.1 with `foss/2021a` ([PR #15146](https://github.com/easybuilders/easybuild-easyconfigs/pull/15146)) and `intel/2021a` ([PR #15147](https://github.com/easybuilders/easybuild-easyconfigs/pull/15147))
-        * PyTorch v1.11.0 ([PR #15137](https://github.com/easybuilders/easybuild-easyconfigs/pull/15137))
-          * blocked by enhanced PyTorch easyblock ([PR #2742](https://github.com/easybuilders/easybuild-easyblocks/pull/2742))
+        * ...
       * changes
         * suggestion: always use `PythonBundle` instead of `PythonPackage` ([issue #15639](https://github.com/easybuilders/easybuild-easyconfigs/issues/15639))
 
