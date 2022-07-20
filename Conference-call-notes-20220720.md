@@ -12,7 +12,7 @@ Alphabetical list of attendees (XXX):
 * Thomas Hayward-Schneider (IPP)
 * Jurij Pečar (EMBL, Germany)
 * Sebastien Moretti (SIB, Switzerland)
-* 
+* Lev Lafayette (University of Melbourne, Australia)
 
 #### Agenda
 
