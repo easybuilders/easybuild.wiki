@@ -1,12 +1,18 @@
 (back to [[Conference calls]])
 
-Notes on the **202nd** EasyBuild conference call, Wednesday 20 July 2022 (18:00 UTC)
+Notes on the **202nd** EasyBuild conference call, Wednesday 20 July 2022 (8:00 UTC)
 
 #### Attendees
 
 Alphabetical list of attendees (XXX):
 
-* ...
+* Simon Branford (Univ. of Birmingham, UK)
+* Alan O'Cais (CECAM)
+* Martin Errenst (?)
+* Thomas Hayward-Schneider (IPP)
+* Jurij Pečar (EMBL, Germany)
+* Sebastien Moretti (SIB, Switzerland)
+* 
 
 #### Agenda
 
@@ -91,4 +97,7 @@ Alphabetical list of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Slack limits
+  * 90 days
+* OpenSource project moving off GitHub
+  * both are items to think about
