@@ -4,7 +4,7 @@ Notes on the **202nd** EasyBuild conference call, Wednesday 20 July 2022 (8:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (7):
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alan O'Cais (CECAM)
