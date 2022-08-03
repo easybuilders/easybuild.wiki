@@ -129,6 +129,7 @@ Alphabetical list of attendees (11):
 ### Q&A
 
 * Jörg: LAMMPS PR is blocked by yaff still requiring HDF5 1.10, cfr. [PR #15869](https://github.com/easybuilders/easybuild-easyconfigs/pull/15869)
+  * worth checking whether yaff can be ported easily to HDF5 1.12 (and reaching out to the developers)?
 * Mikael: use of SYSTEM in `dependencies` in [PR #15900](https://github.com/easybuilders/easybuild-easyconfigs/pull/15900), see also [issue #15901](https://github.com/easybuilders/easybuild-easyconfigs/issues/15901)
   * is a change in framework needed to avoid having to implement the workaround in the easyconfigs test suite?
 * Is the new Slack policy (90-day retention of messages) going to be a problem for us?
