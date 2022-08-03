@@ -4,27 +4,17 @@ Notes on the **201st** EasyBuild conference call, Wednesday 6 July 2022 (15:00 U
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (9):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Mikael
-* Jasper Grimm (University of York, UK)
-* Kurt Lust
-* Bart Oldeman (Digital Research Alliance of Canada)
-* Davide Vanzo (Microsoft Azure)
-* Jure
-* Sebastian
+* Sebastian Achilles (JSC, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-
-
-
-
-* Jordi Camps (CNAG-CRG)
-* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Robert Mijakovic (LuxProvide, Luxembourg)
-* Sebastien Moretti (SIB, Switzerland)
-* Jörg Saßmannshausen (Imperial College London, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Jasper Grimm (University of York, UK)
+* Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Jurij Pečar (EMBL, Germany)
+* Davide Vanzo (Microsoft Azure)
 
 #### Agenda
 
