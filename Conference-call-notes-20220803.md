@@ -4,20 +4,20 @@ Notes on the **203rd** EasyBuild conference call, Wednesday 3 August 2022 (15:00
 
 #### Attendees
 
-Alphabetical list of attendees (XXX):
+Alphabetical list of attendees (11):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-
-
-
-* Sebastian Achilles (JSC, Germany)
-* Simon Branford (Univ. of Birmingham, UK)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Jasper Grimm (University of York, UK)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Terje Kvernes (University of Oslo, Norway)
 * Kurt Lust (Univ. of Antwerp, Belgium + LUMI User Support Team)
+* Sebastien Moretti (SIB, Switzerland)
+* Alexandre Strube (Jülich Supercomputing Centre, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (Digital Research Alliance of Canada)
-* Jurij Pečar (EMBL, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
 * Davide Vanzo (Microsoft Azure)
+* Caspar Van Leeuwen (SURFsara, Netherlands)
+
 
 #### Agenda
 
@@ -26,7 +26,7 @@ Alphabetical list of attendees (XXX):
 
 ### Recent developments
 
-* `sources.easybuild.io` was down for a while
+* https://sources.easybuild.io was down for a while
   * from 23 July'22 until 2 Aug'22
   * fallout:
     * no more automatic fallback source URL for failing downloads in EasyBuild
@@ -72,7 +72,7 @@ Alphabetical list of attendees (XXX):
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
       * *noteworthy software updates*
-        * LAMMPS v23Jun2022 ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/15876) + ([PR #15877](https://github.com/easybuilders/easybuild-easyconfigs/pull/15877))
+        * LAMMPS v23Jun2022 ([PR #15876](https://github.com/easybuilders/easybuild-easyconfigs/pull/15876) + ([PR #15877](https://github.com/easybuilders/easybuild-easyconfigs/pull/15877))
       * changes
         * ...
     * **framework**
@@ -122,9 +122,23 @@ Alphabetical list of attendees (XXX):
       * *noteworthy software updates*
         * OpenFOAM v2206 ([PR #15938](https://github.com/easybuilders/easybuild-easyconfigs/pull/15938))
         * PyTorch v1.12.0 ([PR #15924](https://github.com/easybuilders/easybuild-easyconfigs/pull/15924))
+          * maybe a patch could be added for https://github.com/pytorch/pytorch/pull/81691
       * changes
         * suggestion: always use `PythonBundle` instead of `PythonPackage` ([issue #15639](https://github.com/easybuilders/easybuild-easyconfigs/issues/15639))
 
 ### Q&A
 
-* ...
+* Jörg: LAMMPS PR is blocked by yaff still requiring HDF5 1.10, cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/15869
+* Mikael: use of SYSTEM in `dependencies` in PR #15900, see also issue #15901
+* Is the new Slack policy (90-day retention of messages) going to be a problem for us?
+  * Is academic pricing (or special pricing for FOSS) worth looking into?
+  * Should we consider alternatives?
+    * Matrix (via Element.io)?
+    * Mattermost (self-hosted)
+    * Discord
+    * IRC (back to the stone age)
+* Terje: question regarding Mesa drivers being built
+  * DRI drivers are not being built? Would be useful for workstations using the Mesa installation
+  * Is there a reason to not build them?
+    * Bart: may be too close to the hardware => belongs in the OS?
+  * Bart: workaround could be to use OS DRI drivers via an `export` command
