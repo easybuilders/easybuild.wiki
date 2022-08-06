@@ -4,19 +4,6 @@
 
 ## Planning
 
-* July'22
-  * 4-8 July
-    * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Bart (*OK*)
-  * 11-15 July
-    * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Alan (*OK*)
-  * 18-22 July
-    * _easyconfigs_: Bob (*OK*)
-    * _everything else_: Simon (*OK*)
-  * 25-29 July
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alan (*OK*)
 * Aug'22
   * 1-5 Aug
     * _easyconfigs_: Jasper (*OK*)
@@ -688,4 +675,18 @@ Most recently updated issues/PRs:
     * _everything else_: Åke (*OK*)
   * 27 June - 1 July
     * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alan (*OK*)
+
+* July'22
+  * 4-8 July
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Bart (*OK*)
+  * 11-15 July
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Alan (*OK*)
+  * 18-22 July
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Simon (*OK*)
+  * 25-29 July
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*OK*)
