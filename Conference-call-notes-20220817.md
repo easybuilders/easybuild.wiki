@@ -9,7 +9,7 @@ Alphabetical list of attendees (11):
 
 #### Agenda
 
-* overview of recent developments + outlook to next release
+* overview of recent developments
 * Q&A
 
 ### Recent developments
