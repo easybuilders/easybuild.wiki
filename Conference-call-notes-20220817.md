@@ -102,5 +102,9 @@ Kurt Lust
         * ...
 
 ### Q&A
-
+* Should we use Java suffix? [issue #16038](https://github.com/easybuilders/easybuild-easyconfigs/issues/16038)
+  * Maybe for System toolchains, yes, and for others no? We can discuss in the issue
+  * Which versions should we use? Java 13-16, don't use it for anything, support is dropped upstream. Java 17 might still problematic on Power, unsure. Might be resolved in the Eclipse version. Let's see if we can go for this in the next toolchain.
+  * What about using e.g. multideps for Java, for software where the version of Java is _not_ critical? (e.g. in [PR #16034](https://github.com/easybuilders/easybuild-easyconfigs/pull/16034))
+    * Might be good if we just add sanity check, then people can easily duplicate the EC and change Java version
 ...
