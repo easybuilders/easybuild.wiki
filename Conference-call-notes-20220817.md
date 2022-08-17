@@ -4,9 +4,15 @@ Notes on the **204th** EasyBuild conference call, Wednesday 17 August 2022 (8:00
 
 #### Attendees
 
-Alphabetical list of attendees (3):
+Alphabetical list of attendees (12):
 Jorg Sassmannshausen
 Kurt Lust
+Mikael Ohman
+Thomas Hayward-Schneider
+Alexander Grund
+Jasper Grimm
+Simon Branford
+Caspar van Leeuwen
 
 #### Agenda
 
@@ -68,6 +74,7 @@ Kurt Lust
       * *reported bugs / bug fixes*
         * How to support the use of `ifx` in intel toolchains, specifically with `mpiifort` ([issue #4056](https://github.com/easybuilders/easybuild-framework/issues/4056))
         * EasyBuild seems to rebuild dependency when `--wait-on-lock-limit` and `--wait-on-lock-interval` is used, even though dependency has been build when lock is released ([PR #4059](https://github.com/easybuilders/easybuild-framework/issues/4059))
+          * Probably, the main of the 2nd process (waiting on the dep) has passed the point where the decision to skip a dep is made. Maybe we can do the `wait-on-lock` earlier? Order should probably be: build dependency list, check if it's there, or if there is a lock, then wait. Might not be easy to fix.
         * EasyBuild 4.6.0 not building on beegfs due to hard-link usage. Furthermore, source [here](https://files.pythonhosted.org/packages/e8/e4/16246c2e65b477eca58a9c3e55a86822d9e1846cd38eef0d316e09f2888e/easybuild-framework-4.6.0.tar.gz) seems to contain the hardlinks, but [this](https://github.com/easybuilders/easybuild-framework/archive/refs/tags/easybuild-framework-v4.6.0.tar.gz) does not.
       * *enhancements*
         * add support for easystack file that contains easyconfig filenames + implement parsing of configuration options ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
@@ -104,7 +111,15 @@ Kurt Lust
 ### Q&A
 * Should we use Java suffix? [issue #16038](https://github.com/easybuilders/easybuild-easyconfigs/issues/16038)
   * Maybe for System toolchains, yes, and for others no? We can discuss in the issue
-  * Which versions should we use? Java 13-16, don't use it for anything, support is dropped upstream. Java 17 might still problematic on Power, unsure. Might be resolved in the Eclipse version. Let's see if we can go for this in the next toolchain.
+  * Which versions should we use? Java 13-16, don't use it for anything, support is dropped upstream. Java 17 seems to work with the Eclipse version. Let's see if we can go for this in the next toolchain.
   * What about using e.g. multideps for Java, for software where the version of Java is _not_ critical? (e.g. in [PR #16034](https://github.com/easybuilders/easybuild-easyconfigs/pull/16034))
     * Might be good if we just add sanity check, then people can easily duplicate the EC and change Java version
+
+* yaff has problems with HDF5 1.12, Jorg contacted the devs, but hasn't heard back from them. ([PR #15854](https://github.com/easybuilders/easybuild-easyconfigs/pull/15854))
+  * There's a [compatibility option](https://portal.hdfgroup.org/display/HDF5/Migrating+from+HDF5+1.10+to+HDF5+1.12) that _might_ help.
+  * It might also be that the issue is actually in `h5py`?
+
+* netCDF test suite, there are tests that are failing on Generoso with Intel, other user has seen it fail with foss. It's running some parallel I/O tests.
+  * What filesystem does Generoso mount?
+  * Maybe we should comment out the parallel tests, which are actually more like benchmarks. Michael wil make a PR for this.
 ...
