@@ -61,6 +61,7 @@ Kurt Lust
         * ...
       * *noteworthy software updates*
         * UCC-CUDA, adds CUDA support to UCC ([PR #15956](https://github.com/easybuilders/easybuild-easyconfigs/pull/15956))
+        * Update to Java, it now picks up the Eclipse version, "Using the Adoptium Eclipse Temurin builds, recommended by https://whichjdk.com/#distributions" ([PR #16001](https://github.com/easybuilders/easybuild-easyconfigs/pull/16001))
       * changes
         * ...
     * **framework**
