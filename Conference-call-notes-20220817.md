@@ -4,7 +4,7 @@ Notes on the **204th** EasyBuild conference call, Wednesday 17 August 2022 (8:00
 
 #### Attendees
 
-List of attendees (12):
+List of attendees (8):
 * Jorg Sassmannshausen
 * Kurt Lust
 * Mikael Ohman
