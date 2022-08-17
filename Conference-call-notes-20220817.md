@@ -4,15 +4,15 @@ Notes on the **204th** EasyBuild conference call, Wednesday 17 August 2022 (8:00
 
 #### Attendees
 
-Alphabetical list of attendees (12):
-Jorg Sassmannshausen
-Kurt Lust
-Mikael Ohman
-Thomas Hayward-Schneider
-Alexander Grund
-Jasper Grimm
-Simon Branford
-Caspar van Leeuwen
+List of attendees (12):
+* Jorg Sassmannshausen
+* Kurt Lust
+* Mikael Ohman
+* Thomas Hayward-Schneider
+* Alexander Grund
+* Jasper Grimm
+* Simon Branford
+* Caspar van Leeuwen
 
 #### Agenda
 
