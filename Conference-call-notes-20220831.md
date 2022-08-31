@@ -4,18 +4,25 @@ Notes on the **205th** EasyBuild conference call, Wednesday 31 August 2022 (15:0
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (15):
 
-* Kenneth Hoste (HPC-UGent)
+* Simon Branford (Univ. of Birmingham, UK)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
+* Jasper Grimm (University of York, UK)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Sam Moors (Vrije Universiteit Brussel, Belgium 
+* Abhishek Mukherjee (New Jersey Institute of Technology, US)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Alexandre Strube (JSC, Germany)
+* Sebastien Moretti (SIB, Switzerland)
+* Davide Vanzo (Microsoft Azure)
+* Matthew West (University of Exeter, UK)
 
-* Jorg Sassmannshausen
-* Kurt Lust
-* Mikael Ohman
-* Thomas Hayward-Schneider
-* Alexander Grund
-* Jasper Grimm
-* Simon Branford
-* Caspar van Leeuwen
+
 
 #### Agenda
 
@@ -66,6 +73,7 @@ List of attendees (XXX):
       * *bug fixes*
         * use correct Matlab Runtime Compiler (v8.4) for FreeSurfer v7.1.1 ([PR #13375](https://github.com/easybuilders/easybuild-easyconfigs/pull/13375))
         * add libffi and elfutils as dependency for Clang v11.0.1 + v12.0.1 ([PR #15935](https://github.com/easybuilders/easybuild-easyconfigs/pull/15935))
+          * should also be fixed for other Clang easyconfigs
         * add patch to fix broken test on POWER for numpy in SciPy-bundle 2022.05 ([PR #15968](https://github.com/easybuilders/easybuild-easyconfigs/pull/15968))
         * refactor checksum test for extensions to use collect_exts_file_info ([PR #15973](https://github.com/easybuilders/easybuild-easyconfigs/pull/15973))
         * exclude failing test in TensorFlow 2.4.1 ([PR #16042](https://github.com/easybuilders/easybuild-easyconfigs/pull/16042))
@@ -133,16 +141,25 @@ List of attendees (XXX):
         * simplify AlphaFold foss/2021a easyconfigs by using a fleshed out patched OpenMM dependency ([PR #15981](https://github.com/easybuilders/easybuild-easyconfigs/pull/15981))
         * use OpenJDK for Java 8 ([PR #16062](https://github.com/easybuilders/easybuild-easyconfigs/pull/16062))
         * drop HDF5 from 1.13.1 to 1.12.2 ([PR #16153](https://github.com/easybuilders/easybuild-easyconfigs/pull/16153))
-        * inconsistent use of versionsuffix for Java ([PR #16038](https://github.com/easybuilders/easybuild-easyconfigs/issues/16038))
+        * inconsistent use of versionsuffix for Java ([issue #16038](https://github.com/easybuilders/easybuild-easyconfigs/issues/16038))
 
 ### How to communicate that some software packages have been replaced going forward (pkg-config, GTK+, ...)
 
 * make easyconfigs test suite complain in PRs
 * also add comment in easyconfigs?
+* README in easyconfigs directory for that software
+* also in documentation? (and refer to that from everywhere)
+* other cases: util-linux, texinfo (makeinfo), numpy/scipy/pandas now in SciPy-bundle, ...
 
 ### NVHPC toolchains
 
 * cfr. https://github.com/easybuilders/easybuild-easyconfigs/issues/16066
+* Add CUDA as versionsuffix to NVHPC easyconfigs, to make it clear which CUDA is being used
+* drop `nvompic` in favor of `nvompi` + `CUDA` (similar to recent `foss` + CUDA)
+* should current `NVHPC` be renamed (to `nv-compilers`) so we can use `nvhpc` as toolchain name for a *full* toolchain?
+* or use `nvoff` as full toolchain name?
+  * `nv` for NVHPC, `o` for `OpenMPI`, `ff` for FlexiBLAS + FFTW
+* should `NVHPC` that is used in a toolchain be named `nv-compilers`, while also keeping `NVHPC` modules stand-alone?
 
 ### Backwards-incompatible changes being considered for EasyBuild v5.0
 
