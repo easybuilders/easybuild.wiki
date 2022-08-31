@@ -21,7 +21,7 @@
     * _everything else_: Simon (*proposal*)
   * 26-30 Sept
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Alan (*proposal*)
 
 ## Goals
 
