@@ -5,26 +5,23 @@
 ## Planning
 
 * Aug'22
-  * 22-26 Aug
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Jasper (*OK*)
   * 29 Aug - 2 Sept
     * _easyconfigs_: Åke (*OK*)
     * _everything else_: Bart (*OK*)
 
 * Sept'22
   * 5-9 Sept
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Kenneth (*proposal*)
   * 12-16 Sept
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 19-23 Sept
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 26-30 Sept
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Bart (*proposal*)
 
 ## Goals
 
@@ -706,3 +703,6 @@ Most recently updated issues/PRs:
   * 15-19 Aug
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Simon (*OK*)
+  * 22-26 Aug
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Jasper (*OK*)
