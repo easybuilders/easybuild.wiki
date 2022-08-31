@@ -22,16 +22,18 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 17 Aug 2022 (08:00 UTC, 10:00 CEST)
+* Wed 31 Aug 2022 (15:00 UTC, 17:00 CEST)
 * topics:
-  * update on recent developments
+  * overview of recent developments + outlook to next EasyBuild release
+  * how to communicate that some software packages have been replaced going forward (pkg-config, GTK+, ...)
+  * NVHPC toolchains
+  * backwards-incompatible changes being considered for EasyBuild v5.0
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
- 
-* Wed 31 Aug 2022 (15:00 UTC, 17:00 CEST)
+
 * Wed 14 Sept 2022 (08:00 UTC, 10:00 CEST)
 * Wed 28 Sept 2022 (15:00 UTC, 17:00 CEST)
 * Wed 12 Oct 2022 (08:00 UTC, 10:00 CEST)
