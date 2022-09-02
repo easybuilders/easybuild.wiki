@@ -12,7 +12,7 @@
 * Sept'22
   * 5-9 Sept
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Kenneth (*proposal*)
+    * _everything else_: Kenneth (*OK*)
   * 12-16 Sept
     * _easyconfigs_: Miguel (*proposal*)
     * _everything else_: Bart (*OK*)
