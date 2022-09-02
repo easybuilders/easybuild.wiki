@@ -15,10 +15,10 @@
     * _everything else_: Kenneth (*proposal*)
   * 12-16 Sept
     * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * 19-23 Sept
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Simon (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Simon (*OK*)
   * 26-30 Sept
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Alan (*OK*)
