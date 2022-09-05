@@ -4,11 +4,6 @@
 
 ## Planning
 
-* Aug'22
-  * 29 Aug - 2 Sept
-    * _easyconfigs_: Åke (*OK*)
-    * _everything else_: Bart (*OK*)
-
 * Sept'22
   * 5-9 Sept
     * _easyconfigs_: Adam (*proposal*)
@@ -706,3 +701,6 @@ Most recently updated issues/PRs:
   * 22-26 Aug
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Jasper (*OK*)
+  * 29 Aug - 2 Sept
+    * _easyconfigs_: Åke (*OK*)
+    * _everything else_: Bart (*OK*)
