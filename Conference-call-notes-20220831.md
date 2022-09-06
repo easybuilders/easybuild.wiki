@@ -14,7 +14,7 @@ List of attendees (15):
 * Sam Moors (Vrije Universiteit Brussel, Belgium 
 * Abhishek Mukherjee (New Jersey Institute of Technology, US)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada
+* Bart Oldeman (Digital Research Alliance of Canada)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
 * Alexandre Strube (JSC, Germany)
