@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 14 Sept 2022 (08:00 UTC, 10:00 CEST)
+* Wed 28 Sept 2022 (15:00 UTC, 17:00 CEST)
 * topics:
   * overview of recent developments
   * Q&A
@@ -31,12 +31,15 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 28 Sept 2022 (15:00 UTC, 17:00 CEST)
 * Wed 12 Oct 2022 (08:00 UTC, 10:00 CEST)
+* Wed 26 Oct 2022 (15:00 UTC, 17:00 CEST)
+* Wed 9 Nov 2022 (08:00 UTC, 10:00 CEST)
+* Wed 23 Nov 2022 (15:00 UTC, 17:00 CEST)
 
 ### Notes
 
 Notes on previous conference calls are available here:
+
  * [[Conference call notes 20220831]]
  * [[Conference call notes 20220817]]
  * [[Conference call notes 20220803]]
