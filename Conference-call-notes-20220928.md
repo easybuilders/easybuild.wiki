@@ -48,6 +48,7 @@ List of attendees (15):
         * ensure we call `EasyBlock.patch_step` for `postinstallpatches` ([PR #4063](https://github.com/easybuilders/easybuild-framework/pull/4063))
         * fix leaked stty handle ([PR #4066](https://github.com/easybuilders/easybuild-framework/pull/4066))
         * fix type-checking of patches to allow dict values ([PR #4070](https://github.com/easybuilders/easybuild-framework/pull/4070))
+        * fix top level Makefile for AmberTools 20/21 ([PR #16150](https://github.com/easybuilders/easybuild-easyconfigs/pull/16150), [PR #16151](https://github.com/easybuilders/easybuild-easyconfigs/pull/16151), [PR #16152](https://github.com/easybuilders/easybuild-easyconfigs/pull/16152))
       * *enhancements*
         * run `python` in the same process as `eb` wrapper script by using `exec` ([PR #4048](https://github.com/easybuilders/easybuild-framework/pull/4048)
         * update CI workflows to use Ubuntu 20.04 (since Ubuntu 18.04 is deprecated) ([PR #4064](https://github.com/easybuilders/easybuild-framework/pull/4064))
@@ -74,6 +75,7 @@ List of attendees (15):
       * *bug fixes*
         * add libffi and elfutils as dependency for Clang v11.0.1 + v12.0.1 ([PR #15935](https://github.com/easybuilders/easybuild-easyconfigs/pull/15935))
           * should also be fixed for other Clang easyconfigs
+        * remove modextrapaths to add top-level install directory to $PATH for InterProScan v5.55-88.0 (now done by default by Binary easyblock) ([PR #16167](https://github.com/easybuilders/easybuild-easyconfigs/pull/16167))
         * ...
       * *enhancements*
         * use `det_cmake_version` function to determine `CMake` version in `CMakeMake` generic easyblock ([PR 2772](https://github.com/easybuilders/easybuild-easyblocks/pull/2772))
@@ -112,8 +114,6 @@ List of attendees (15):
       * **close to 700 open easyconfig PRs...**
       * bug fixes
         * fix OpenBLAS 0.3.15 patch to correctly set the CPU core type for Tiger Lake ([PR #15845](https://github.com/easybuilders/easybuild-easyconfigs/pull/15845))
-        * fix top level Makefile for AmberTools 20/21 ([PR #16150](https://github.com/easybuilders/easybuild-easyconfigs/pull/16150), [PR #16151](https://github.com/easybuilders/easybuild-easyconfigs/pull/16151), [PR #16152](https://github.com/easybuilders/easybuild-easyconfigs/pull/16152))
-        * remove modextrapaths to add top-level install directory to $PATH for InterProScan v5.55-88.0 (now done by default by Binary easyblock) ([PR #16167](https://github.com/easybuilders/easybuild-easyconfigs/pull/16167))
         * make sure that InterProScan installation directory is writable before creating symlink to data in InterProScan_data easyconfig ([PR #16169](https://github.com/easybuilders/easybuild-easyconfigs/pull/16169))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
