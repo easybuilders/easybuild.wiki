@@ -51,45 +51,31 @@ List of attendees (15):
         * ...
     * **easyblocks**
       * *bug fixes*
-        * use `lib*` in `post_install` step of `FFTW.MPI` easyblock to fix paths not being found on Linux distros favouring `lib64` (like Suse/SLES) ([PR #2771](https://github.com/easybuilders/easybuild-easyblocks/pull/2771))
-        * tweak Amber(Tools) easyblock to run tests from top-level directory ([PR #2781](https://github.com/easybuilders/easybuild-easyblocks/pull/2781))
-      * *enhancements*
-        * make Amber(Tools) easyblock aware of FlexiBLAS ([PR #2720](https://github.com/easybuilders/easybuild-easyblocks/pull/2720))
-        * make `$LD_LIBRARY_PATH` detection more robust for LAMMPS ([PR #2765](https://github.com/easybuilders/easybuild-easyblocks/pull/2765))
-        * enhance NVHPC easyblock to avoid superfluous warning ([PR #2767](https://github.com/easybuilders/easybuild-easyblocks/pull/2767))
-        * set `$NVHPC_CUDA_HOME` for NVHPC 22.7+ ([PR #2776](https://github.com/easybuilders/easybuild-easyblocks/pull/2776))
-      * *updates*
+        * Fix non-cuda builds of suitesparse [PR #2790](https://github.com/easybuilders/easybuild-easyblocks/pull/2790)
         * ...
+      * *updates*
+        * Add python support to EMSF [PR R2789](https://github.com/easybuilders/easybuild-easyblocks/pull/2789)
       * *changes*
-        * update CI workflows to use Ubuntu 20.04 (since Ubuntu 18.04 is deprecated) ([PR #2779](https://github.com/easybuilders/easybuild-easyblocks/pull/2779))
+        * ...
       * new software
         * ...
     * **easyconfigs**
-      * *~75 easyconfig PRs were merged since last conf call*
+      * *Probably a whole bunch of merge easyconfigs since last conf call*
       * *bug fixes*
-        * use correct Matlab Runtime Compiler (v8.4) for FreeSurfer v7.1.1 ([PR #13375](https://github.com/easybuilders/easybuild-easyconfigs/pull/13375))
         * add libffi and elfutils as dependency for Clang v11.0.1 + v12.0.1 ([PR #15935](https://github.com/easybuilders/easybuild-easyconfigs/pull/15935))
           * should also be fixed for other Clang easyconfigs
-        * add patch to fix broken test on POWER for numpy in SciPy-bundle 2022.05 ([PR #15968](https://github.com/easybuilders/easybuild-easyconfigs/pull/15968))
-        * refactor checksum test for extensions to use collect_exts_file_info ([PR #15973](https://github.com/easybuilders/easybuild-easyconfigs/pull/15973))
-        * exclude failing test in TensorFlow 2.4.1 ([PR #16042](https://github.com/easybuilders/easybuild-easyconfigs/pull/16042))
-        * skip NASA performance test in netCDF v4.9.0 ([PR #16050](https://github.com/easybuilders/easybuild-easyconfigs/pull/16050))
-        * add missing BCFtools dependency for recent medaka versions ([PR #16107](https://github.com/easybuilders/easybuild-easyconfigs/pull/16107))
-        * disable remote server tests for netCDF 4.9.0 ([PR #16158](https://github.com/easybuilders/easybuild-easyconfigs/pull/16158))
-        * add GTK2 as dependency for Ghostscript v9.56.1 ([PR #16112](https://github.com/easybuilders/easybuild-easyconfigs/pull/16112))
-
+        * ...
       * *enhancements*
-        * add pigz dependency for cutadapt v3.4 + v3.5 ([PR #16056](https://github.com/easybuilders/easybuild-easyconfigs/pull/16056))
+        * ...
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * OpenFold v1.0 ([PR #15971](https://github.com/easybuilders/easybuild-easyconfigs/pull/15971))
+        * ...
       * *noteworthy software updates*
-        * LAMMPS v23Jun2022 with CUDA support ([PR #15900](https://github.com/easybuilders/easybuild-easyconfigs/pull/15900))
+        * ...
       * changes
-        * speed up OpenMPI 4.1.4 configure by not running "autogen.pl --force", but only running required Autotools commands ([PR #15957](https://github.com/easybuilders/easybuild-easyconfigs/pull/15957))
-        * replace `sed` commands by upstreamed patches for BLIS built with intel-compilers toolchain ([PR #15958](https://github.com/easybuilders/easybuild-easyconfigs/pull/15958))
-        * make check for toolchain value in dependency spec in easyconfigs test suite aware that dumped easyconfig uses SYSTEM constant ([PR #16126](https://github.com/easybuilders/easybuild-easyconfigs/pull/16126))
-        * update CI workflows to use Ubuntu 20.04 (since Ubuntu 18.04 is deprecated) ([PR #16070](https://github.com/easybuilders/easybuild-easyconfigs/pull/16070))
+        * ...
+        * 
+* work in progress
     * **framework**
       * *reported bugs / bug fixes*
         * ensure we call `EasyBlock.patch_step` for `postinstallpatches` ([PR #4063](https://github.com/easybuilders/easybuild-framework/pull/4063))
