@@ -90,7 +90,7 @@ List of attendees (15):
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
-        * ...
+        * * issues with -xHOST/-march=native on AMD [issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793)
       * *enhancements*
         * add support for easystack file that contains easyconfig filenames + implement parsing of configuration options ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
         * adding support for the use of `--from-pr` _and other options) in easystack files  ([WIP PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
