@@ -57,6 +57,7 @@ List of attendees (15):
     * **easyblocks**
       * *bug fixes*
         * Fix non-cuda builds of suitesparse [PR #2790](https://github.com/easybuilders/easybuild-easyblocks/pull/2790)
+        * don't enable building of `ld.gold` when installing binutils on a RISC-V system + don't configure GCC to use gold as default linker on a RISC-V system ([PR #2780](https://github.com/easybuilders/easybuild-easyblocks/pull/2780))
         * ...
       * *updates*
         * Add python support to EMSF [PR R2789](https://github.com/easybuilders/easybuild-easyblocks/pull/2789)
@@ -71,7 +72,7 @@ List of attendees (15):
           * should also be fixed for other Clang easyconfigs
         * ...
       * *enhancements*
-        * ...
+        * use `det_cmake_version` function to determine `CMake` version in `CMakeMake` generic easyblock ([PR 2772](https://github.com/easybuilders/easybuild-easyblocks/pull/2772))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
@@ -94,10 +95,9 @@ List of attendees (15):
         * fix `run_cmd` error handling ([PR #4067](https://github.com/easybuilders/easybuild-framework/pull/4067))
     * **easyblocks**
       * bug reports/fixes
-        * don't enable building of `ld.gold` when installing binutils on a RISC-V system + don't configure GCC to use gold as default linker on a RISC-V system ([PR #2780](https://github.com/easybuilders/easybuild-easyblocks/pull/2780))
+        * ...
       * enhancements
         * ...
-        * use `det_cmake_version` function to determine `CMake` version in `CMakeMake` generic easyblock ([PR 2772](https://github.com/easybuilders/easybuild-easyblocks/pull/2772))
       * *updates*
         * ...
       * new software
