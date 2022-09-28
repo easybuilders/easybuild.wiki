@@ -78,8 +78,10 @@ List of attendees (15):
       * *noteworthy software updates*
         * ...
       * changes
+        * simplify AlphaFold foss/2021a easyconfigs by using a fleshed out patched OpenMM dependency ([PR #15981](https://github.com/easybuilders/easybuild-easyconfigs/pull/15981))
+        * use OpenJDK for Java 8 ([PR #16062](https://github.com/easybuilders/easybuild-easyconfigs/pull/16062))
+        * drop HDF5 from 1.13.1 to 1.12.2 ([PR #16153](https://github.com/easybuilders/easybuild-easyconfigs/pull/16153))
         * ...
-        * 
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
@@ -120,9 +122,6 @@ List of attendees (15):
         * CP2K v9.1 & v2022.1 for foss 2022a ([PR #16007](https://github.com/easybuilders/easybuild-easyconfigs/pull/16007))
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008))
       * changes
-        * simplify AlphaFold foss/2021a easyconfigs by using a fleshed out patched OpenMM dependency ([PR #15981](https://github.com/easybuilders/easybuild-easyconfigs/pull/15981))
-        * use OpenJDK for Java 8 ([PR #16062](https://github.com/easybuilders/easybuild-easyconfigs/pull/16062))
-        * drop HDF5 from 1.13.1 to 1.12.2 ([PR #16153](https://github.com/easybuilders/easybuild-easyconfigs/pull/16153))
         * inconsistent use of versionsuffix for Java ([issue #16038](https://github.com/easybuilders/easybuild-easyconfigs/issues/16038))
 
 ### Should we start requiring use of SYSTEM instead of "True" in system level deps?
