@@ -58,6 +58,10 @@ List of attendees (15):
       * *bug fixes*
         * Fix non-cuda builds of suitesparse [PR #2790](https://github.com/easybuilders/easybuild-easyblocks/pull/2790)
         * don't enable building of `ld.gold` when installing binutils on a RISC-V system + don't configure GCC to use gold as default linker on a RISC-V system ([PR #2780](https://github.com/easybuilders/easybuild-easyblocks/pull/2780))
+        * add and fix patches for PyTorch 1.9.0 on POWER ([PR #15919](https://github.com/easybuilders/easybuild-easyconfigs/pull/15919))
+        * use versioned syms in system level ncurses ([PR #16064](https://github.com/easybuilders/easybuild-easyconfigs/pull/16064))
+        * fix checksum for Stacks v2.62 (due to silent re-release without version bump) ([PR #16134](https://github.com/easybuilders/easybuild-easyconfigs/pull/16134))
+        * fix libsanitzer for glibc 2.36 to build GCCcore 11.3.0 ([PR #16145](https://github.com/easybuilders/easybuild-easyconfigs/pull/16145))
         * ...
       * *updates*
         * Add python support to EMSF [PR R2789](https://github.com/easybuilders/easybuild-easyblocks/pull/2789)
@@ -108,10 +112,6 @@ List of attendees (15):
       * **close to 700 open easyconfig PRs...**
       * bug fixes
         * fix OpenBLAS 0.3.15 patch to correctly set the CPU core type for Tiger Lake ([PR #15845](https://github.com/easybuilders/easybuild-easyconfigs/pull/15845))
-        * add and fix patches for PyTorch 1.9.0 on POWER ([PR #15919](https://github.com/easybuilders/easybuild-easyconfigs/pull/15919))
-        * use versioned syms in system level ncurses ([PR #16064](https://github.com/easybuilders/easybuild-easyconfigs/pull/16064))
-        * fix checksum for Stacks v2.62 (due to silent re-release without version bump) ([PR #16134](https://github.com/easybuilders/easybuild-easyconfigs/pull/16134))
-        * fix libsanitzer for glibc 2.36 to build GCCcore 11.3.0 ([PR #16145](https://github.com/easybuilders/easybuild-easyconfigs/pull/16145))
         * fix top level Makefile for AmberTools 20/21 ([PR #16150](https://github.com/easybuilders/easybuild-easyconfigs/pull/16150), [PR #16151](https://github.com/easybuilders/easybuild-easyconfigs/pull/16151), [PR #16152](https://github.com/easybuilders/easybuild-easyconfigs/pull/16152))
         * remove modextrapaths to add top-level install directory to $PATH for InterProScan v5.55-88.0 (now done by default by Binary easyblock) ([PR #16167](https://github.com/easybuilders/easybuild-easyconfigs/pull/16167))
         * make sure that InterProScan installation directory is writable before creating symlink to data in InterProScan_data easyconfig ([PR #16169](https://github.com/easybuilders/easybuild-easyconfigs/pull/16169))
