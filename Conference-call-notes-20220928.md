@@ -45,8 +45,13 @@ List of attendees (15):
       * *bug fixes*
         * Checksum checking [PR #4076](https://github.com/easybuilders/easybuild-framework/pull/4076)
         * Various fixes to scripts
+        * ensure we call `EasyBlock.patch_step` for `postinstallpatches` ([PR #4063](https://github.com/easybuilders/easybuild-framework/pull/4063))
+        * fix leaked stty handle ([PR #4066](https://github.com/easybuilders/easybuild-framework/pull/4066))
+        * fix type-checking of patches to allow dict values ([PR #4070](https://github.com/easybuilders/easybuild-framework/pull/4070))
       * *enhancements*
-        * ...
+        * run `python` in the same process as `eb` wrapper script by using `exec` ([PR #4048](https://github.com/easybuilders/easybuild-framework/pull/4048)
+        * update CI workflows to use Ubuntu 20.04 (since Ubuntu 18.04 is deprecated) ([PR #4064](https://github.com/easybuilders/easybuild-framework/pull/4064))
+          * breaks container tests because `yum` can no longer be installed easily in Ubuntu 20.04 via `apt`...
       * *changes*
         * ...
     * **easyblocks**
@@ -78,18 +83,13 @@ List of attendees (15):
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
-        * ensure we call `EasyBlock.patch_step` for `postinstallpatches` ([PR #4063](https://github.com/easybuilders/easybuild-framework/pull/4063))
-        * fix leaked stty handle ([PR #4066](https://github.com/easybuilders/easybuild-framework/pull/4066))
-        * fix type-checking of patches to allow dict values ([PR #4070](https://github.com/easybuilders/easybuild-framework/pull/4070))
+        * ...
       * *enhancements*
         * add support for easystack file that contains easyconfig filenames + implement parsing of configuration options ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
         * adding support for the use of `--from-pr` _and other options) in easystack files  ([WIP PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
       * *changes*
         * print potential errors after running a command only once ([PR #4065](https://github.com/easybuilders/easybuild-framework/pull/4065))
         * fix `run_cmd` error handling ([PR #4067](https://github.com/easybuilders/easybuild-framework/pull/4067))
-        * run `python` in the same process as `eb` wrapper script by using `exec` ([PR #4048](https://github.com/easybuilders/easybuild-framework/pull/4048)
-        * update CI workflows to use Ubuntu 20.04 (since Ubuntu 18.04 is deprecated) ([PR #4064](https://github.com/easybuilders/easybuild-framework/pull/4064))
-          * breaks container tests because `yum` can no longer be installed easily in Ubuntu 20.04 via `apt`...
     * **easyblocks**
       * bug reports/fixes
         * don't enable building of `ld.gold` when installing binutils on a RISC-V system + don't configure GCC to use gold as default linker on a RISC-V system ([PR #2780](https://github.com/easybuilders/easybuild-easyblocks/pull/2780))
