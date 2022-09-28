@@ -71,7 +71,7 @@ List of attendees (15):
         * fix libsanitzer for glibc 2.36 to build GCCcore 11.3.0 ([PR #16145](https://github.com/easybuilders/easybuild-easyconfigs/pull/16145))
         * ...
       * *updates*
-        * Add python support to EMSF [PR R2789](https://github.com/easybuilders/easybuild-easyblocks/pull/2789)
+        * Add python support to ESM [PR R2789](https://github.com/easybuilders/easybuild-easyblocks/pull/2789)
       * *changes*
         * ...
       * new software
