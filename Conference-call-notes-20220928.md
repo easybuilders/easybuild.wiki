@@ -121,6 +121,7 @@ List of attendees (15):
       * bug fixes
         * fix OpenBLAS 0.3.15 patch to correctly set the CPU core type for Tiger Lake ([PR #15845](https://github.com/easybuilders/easybuild-easyconfigs/pull/15845))
         * make sure that InterProScan installation directory is writable before creating symlink to data in InterProScan_data easyconfig ([PR #16169](https://github.com/easybuilders/easybuild-easyconfigs/pull/16169))
+        * versioned syms for ncurses non-SYSTEM level [PR #16270](https://github.com/easybuilders/easybuild-easyconfigs/pull/16270)
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * ...
