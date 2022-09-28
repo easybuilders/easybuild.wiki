@@ -4,31 +4,22 @@ Notes on the **206th** EasyBuild conference call, Wednesday 28 September 2022 (1
 
 #### Attendees
 
-List of attendees (15):
+List of attendees (14):
 
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (Digital Research Alliance of Canada)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Kurt
+* Kurt List (UAntwerpen & LUST)
 * Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Sam Moors (Vrije Universiteit Brussel, Belgium 
 * Sebastien Moretti (SIB, Switzerland)
 * Jasper Grimm (University of York, UK)
 * Adam
-* Alan
+* Alan O'Cais (CECAM)
 * Sebastian Achilles
 * Casper
-
-* Simon Branford (Univ. of Birmingham, UK)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Abhishek Mukherjee (New Jersey Institute of Technology, US)
-* Åke Sandgren (Umeå University, Sweden)
-* Alexandre Strube (JSC, Germany)
 * Davide Vanzo (Microsoft Azure)
-* Matthew West (University of Exeter, UK)
-
-
+* Alexander Grund
 
 #### Agenda
 
@@ -142,6 +133,8 @@ List of attendees (15):
 * README in easyconfigs directory for that software
 * also in documentation? (and refer to that from everywhere)
 * other cases: util-linux, texinfo (makeinfo), numpy/scipy/pandas now in SciPy-bundle, ...
+* Add info into `--check-contrib`?
+* PR's are welcome to get this started.
 
 ### NVHPC toolchains
 
@@ -152,6 +145,7 @@ List of attendees (15):
 * or use `nvoff` as full toolchain name?
   * `nv` for NVHPC, `o` for `OpenMPI`, `ff` for FlexiBLAS + FFTW
 * should `NVHPC` that is used in a toolchain be named `nv-compilers`, while also keeping `NVHPC` modules stand-alone?
+* Bart has worked on getting all the remaining toolchain stuff built. Libtool was a pain. Work is in progress.
 
 ### Backwards-incompatible changes being considered for EasyBuild v5.0
 
@@ -159,4 +153,4 @@ List of attendees (15):
 
 ### Q&A
 
-* ...
+* Jörg wanted feedback on progress on https://github.com/easybuilders/easybuild-easyblocks/pull/2791 and got some.
