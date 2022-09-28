@@ -6,19 +6,25 @@ Notes on the **206th** EasyBuild conference call, Wednesday 28 September 2022 (1
 
 List of attendees (15):
 
-* Simon Branford (Univ. of Birmingham, UK)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
-* Jasper Grimm (University of York, UK)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Sam Moors (Vrije Universiteit Brussel, Belgium 
-* Abhishek Mukherjee (New Jersey Institute of Technology, US)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (Digital Research Alliance of Canada)
 * Jörg Saßmannshausen (Imperial College London, UK)
+* Kurt
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Sam Moors (Vrije Universiteit Brussel, Belgium 
+* Sebastien Moretti (SIB, Switzerland)
+* Jasper Grimm (University of York, UK)
+* Adam
+* Alan
+* Sebastian Achilles
+* Casper
+
+* Simon Branford (Univ. of Birmingham, UK)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Abhishek Mukherjee (New Jersey Institute of Technology, US)
 * Åke Sandgren (Umeå University, Sweden)
 * Alexandre Strube (JSC, Germany)
-* Sebastien Moretti (SIB, Switzerland)
 * Davide Vanzo (Microsoft Azure)
 * Matthew West (University of Exeter, UK)
 
