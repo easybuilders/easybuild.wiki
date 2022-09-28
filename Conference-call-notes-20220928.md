@@ -29,6 +29,7 @@ List of attendees (15):
 * overview of recent developments + outlook to next EasyBuild release
 * how to communicate that some software packages have been replaced going forward (pkg-config, GTK+, ...)
 * NVHPC toolchains
+* FFmpeg and GLEW dep conflicts
 * backwards-incompatible changes being considered for EasyBuild v5.0
 * Q&A
 
@@ -38,21 +39,16 @@ List of attendees (15):
   * latest release: EasyBuild v4.6.0 (8 July 2022)
   * ETA next release (EasyBuild v4.6.1): ASAP
 * progress on problems with older Intel MPI versions on RHEL 8.6 (see [issue #15651](https://github.com/easybuilders/easybuild-easyconfigs/issues/15651))
-   * kernel patch to fix the hangs is being worked into upcoming RHEL 8.6 kernel release
+   * Should be fixed with updating to `kernel-4.18.0-372.26.1.el8_6.x86_64.rpm`
 * recent changes
     * **framework**
       * *bug fixes*
-        * ...
+        * Checksum checking [PR #4076](https://github.com/easybuilders/easybuild-framework/pull/4076)
+        * Various fixes to scripts
       * *enhancements*
         * ...
       * *changes*
-        * use `SYSTEM` constant for dependency that uses system toolchain in dumped easyconfig [PR #4069](https://github.com/easybuilders/easybuild-framework/pull/4069)
-          * just so we can use `SYTEM` to indicate that a dependency should resolved with system toolchain without easyconfigs test suite complaining:
-            ```python
-            dependencies = [
-                ('Java', 11, '', SYSTEM),
-            ]
-            ```
+        * ...
     * **easyblocks**
       * *bug fixes*
         * use `lib*` in `post_install` step of `FFTW.MPI` easyblock to fix paths not being found on Linux distros favouring `lib64` (like Suse/SLES) ([PR #2771](https://github.com/easybuilders/easybuild-easyblocks/pull/2771))
@@ -142,6 +138,10 @@ List of attendees (15):
         * use OpenJDK for Java 8 ([PR #16062](https://github.com/easybuilders/easybuild-easyconfigs/pull/16062))
         * drop HDF5 from 1.13.1 to 1.12.2 ([PR #16153](https://github.com/easybuilders/easybuild-easyconfigs/pull/16153))
         * inconsistent use of versionsuffix for Java ([issue #16038](https://github.com/easybuilders/easybuild-easyconfigs/issues/16038))
+
+### Should we start requiring use of SYSTEM instead of "True" in system level deps?
+
+* SYSTEM variable has been usable for some time, just the CI tests that were not happy with it. Should we now start enforcing it?
 
 ### How to communicate that some software packages have been replaced going forward (pkg-config, GTK+, ...)
 
