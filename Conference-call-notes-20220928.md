@@ -11,15 +11,15 @@ List of attendees (14):
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Kurt List (UAntwerpen & LUST)
 * Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Sam Moors (Vrije Universiteit Brussel, Belgium 
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
 * Jasper Grimm (University of York, UK)
-* Adam
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Alan O'Cais (CECAM)
-* Sebastian Achilles
-* Casper
+* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
+* Caspar van Leeuwen (SURFsara, Netherlands)
 * Davide Vanzo (Microsoft Azure)
-* Alexander Grund
+* Alexander Grund (TU Dresden, Germany)
 
 #### Agenda
 
