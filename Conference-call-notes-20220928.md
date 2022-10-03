@@ -9,7 +9,7 @@ List of attendees (14):
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (Digital Research Alliance of Canada)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Kurt List (UAntwerpen & LUST)
+* Kurt Lust (UAntwerpen & LUST)
 * Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
