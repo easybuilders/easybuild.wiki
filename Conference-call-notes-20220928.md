@@ -33,8 +33,8 @@ List of attendees (14):
 ### Recent developments
 
 * release timeline
-  * latest release: EasyBuild v4.6.0 (8 July 2022)
-  * ETA next release (EasyBuild v4.6.1): ASAP
+  * latest release: EasyBuild v4.6.1 (12 Sept 2022)
+  * ETA next release (EasyBuild v4.6.2?): by end of Oct?
 * progress on problems with older Intel MPI versions on RHEL 8.6 (see [issue #15651](https://github.com/easybuilders/easybuild-easyconfigs/issues/15651))
    * Should be fixed with updating to `kernel-4.18.0-372.26.1.el8_6.x86_64.rpm`
 * recent changes
@@ -45,7 +45,6 @@ List of attendees (14):
         * ensure we call `EasyBlock.patch_step` for `postinstallpatches` ([PR #4063](https://github.com/easybuilders/easybuild-framework/pull/4063))
         * fix leaked stty handle ([PR #4066](https://github.com/easybuilders/easybuild-framework/pull/4066))
         * fix type-checking of patches to allow dict values ([PR #4070](https://github.com/easybuilders/easybuild-framework/pull/4070))
-        * fix top level Makefile for AmberTools 20/21 ([PR #16150](https://github.com/easybuilders/easybuild-easyconfigs/pull/16150), [PR #16151](https://github.com/easybuilders/easybuild-easyconfigs/pull/16151), [PR #16152](https://github.com/easybuilders/easybuild-easyconfigs/pull/16152))
       * *enhancements*
         * run `python` in the same process as `eb` wrapper script by using `exec` ([PR #4048](https://github.com/easybuilders/easybuild-framework/pull/4048)
         * update CI workflows to use Ubuntu 20.04 (since Ubuntu 18.04 is deprecated) ([PR #4064](https://github.com/easybuilders/easybuild-framework/pull/4064))
@@ -54,13 +53,15 @@ List of attendees (14):
         * ...
     * **easyblocks**
       * *bug fixes*
-        * Fix non-cuda builds of suitesparse [PR #2790](https://github.com/easybuilders/easybuild-easyblocks/pull/2790)
+        * Fix non-cuda builds of SuiteSparse [PR #2790](https://github.com/easybuilders/easybuild-easyblocks/pull/2790)
         * don't enable building of `ld.gold` when installing binutils on a RISC-V system + don't configure GCC to use gold as default linker on a RISC-V system ([PR #2780](https://github.com/easybuilders/easybuild-easyblocks/pull/2780))
         * add and fix patches for PyTorch 1.9.0 on POWER ([PR #15919](https://github.com/easybuilders/easybuild-easyconfigs/pull/15919))
         * use versioned syms in system level ncurses ([PR #16064](https://github.com/easybuilders/easybuild-easyconfigs/pull/16064))
         * fix checksum for Stacks v2.62 (due to silent re-release without version bump) ([PR #16134](https://github.com/easybuilders/easybuild-easyconfigs/pull/16134))
         * fix libsanitzer for glibc 2.36 to build GCCcore 11.3.0 ([PR #16145](https://github.com/easybuilders/easybuild-easyconfigs/pull/16145))
         * ...
+      * *enhancements*
+        * use `det_cmake_version` function to determine `CMake` version in `CMakeMake` generic easyblock ([PR 2772](https://github.com/easybuilders/easybuild-easyblocks/pull/2772))
       * *updates*
         * Add python support to ESM [PR R2789](https://github.com/easybuilders/easybuild-easyblocks/pull/2789)
       * *changes*
@@ -73,9 +74,9 @@ List of attendees (14):
         * add libffi and elfutils as dependency for Clang v11.0.1 + v12.0.1 ([PR #15935](https://github.com/easybuilders/easybuild-easyconfigs/pull/15935))
           * should also be fixed for other Clang easyconfigs
         * remove modextrapaths to add top-level install directory to $PATH for InterProScan v5.55-88.0 (now done by default by Binary easyblock) ([PR #16167](https://github.com/easybuilders/easybuild-easyconfigs/pull/16167))
-        * ...
+        * fix top level Makefile for AmberTools 20/21 ([PR #16150](https://github.com/easybuilders/easybuild-easyconfigs/pull/16150), [PR #16151](https://github.com/easybuilders/easybuild-easyconfigs/pull/16151), [PR #16152](https://github.com/easybuilders/easybuild-easyconfigs/pull/16152))
       * *enhancements*
-        * use `det_cmake_version` function to determine `CMake` version in `CMakeMake` generic easyblock ([PR 2772](https://github.com/easybuilders/easybuild-easyblocks/pull/2772))
+        * ...
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * ...
@@ -89,7 +90,7 @@ List of attendees (14):
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
-        * * issues with -xHOST/-march=native on AMD [issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793)
+        * issues with -xHOST/-march=native on AMD [issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793)
       * *enhancements*
         * add support for easystack file that contains easyconfig filenames + implement parsing of configuration options ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
         * adding support for the use of `--from-pr` _and other options) in easystack files  ([WIP PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
