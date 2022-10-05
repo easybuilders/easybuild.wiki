@@ -17,7 +17,7 @@ List of attendees (14):
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Alan O'Cais (CECAM)
 * Sebastian Achilles (Jülich Supercomputing Centre, Germany)
-* Caspar van Leeuwen (SURFsara, Netherlands)
+* Caspar van Leeuwen (SURF, Netherlands)
 * Davide Vanzo (Microsoft Azure)
 * Alexander Grund (TU Dresden, Germany)
 
