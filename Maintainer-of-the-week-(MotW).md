@@ -6,17 +6,17 @@
 
 * Oct'22
   * 3-7 Oct
-    * _easyconfigs_: ??? (*proposal*)
+    * _easyconfigs_: Kenneth (*OK*)
     * _everything else_: Bart (*OK*)
   * 10-14 Oct
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Alex (*proposal*)
   * 17-21 Oct
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Alan (*proposal*)
   * 24-28 Oct
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Åke (*proposal*)
 
 ## Goals
 
