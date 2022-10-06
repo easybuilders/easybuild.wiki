@@ -9,14 +9,14 @@
     * _easyconfigs_: Kenneth (*OK*)
     * _everything else_: Bart (*OK*)
   * 10-14 Oct
-    * _easyconfigs_: Caspar (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Alex (*OK*)
   * 17-21 Oct
-    * _easyconfigs_: Jasper (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Alan (*OK*)
   * 24-28 Oct
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Åke (*OK*)
 
 ## Goals
 
