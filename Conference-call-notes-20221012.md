@@ -4,24 +4,19 @@ Notes on the **207th** EasyBuild conference call, Wednesday 12 October 2022 (08:
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (11):
 
-* Kenneth Hoste (HPC-UGent)
-
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
-* Jörg Saßmannshausen (Imperial College London, UK)
-* Kurt Lust (UAntwerpen & LUST)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Sebastien Moretti (SIB, Switzerland)
+* Simon Branford (Univ. of Birmingham, UK)
 * Jasper Grimm (University of York, UK)
+* Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Alan O'Cais (CECAM)
-* Sebastian Achilles (Jülich Supercomputing Centre, Germany)
+* Kurt Lust (UAntwerpen & LUST)
+* Sebastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Jurij Pečar (EMBL, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
 * Caspar van Leeuwen (SURF, Netherlands)
-* Davide Vanzo (Microsoft Azure)
-* Alexander Grund (TU Dresden, Germany)
 
 #### Agenda
 
@@ -91,6 +86,7 @@ List of attendees (XXX):
         * ...
       * changes
         * update easyconfigs to use SYSTEM template constant instead of True in dependencies ([PR #16386](https://github.com/easybuilders/easybuild-easyconfigs/pull/16386))
+          * enhancement for test suite to avoid that `True` is introduced in PRs ([PR #16384](https://github.com/easybuilders/easybuild-easyconfigs/pull/16384))
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
@@ -122,6 +118,11 @@ List of attendees (XXX):
       * **still over 700 open easyconfig PRs...**
       * bug fixes/reports
         * LAPACK tests are failing with OpenBLAS-0.3.20 and GCC-11.3.0 ([issue #16380](https://github.com/easybuilders/easybuild-easyconfigs/issues/16380))
+          * OpenBLAS easyblock should be enhanced so the test step fails if any serious problems are found
+          * `OpenBLAS-0.3.20-GCCcore-11.3.0.eb` should be changed to *disable* use of `-ftree-vectorize`
+          * are more changes required short-term?
+          * should we stop trying to control the compiler options used for OpenBLAS?
+            * even that would not be enough, see auto-enabling of vectorization by GCC 12 (https://www.phoronix.com/news/GCC-12-Auto-Vec-O2)
         * FlexiBLAS cause core dump (simple test example) ([issue #16387](https://github.com/easybuilders/easybuild-easyconfigs/issues/16387))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
@@ -134,8 +135,11 @@ List of attendees (XXX):
 
 ### Failing LAPACK tests with OpenBLAS-0.3.20 and GCC-11.3.0
 
-* see ([issue #16380](https://github.com/easybuilders/easybuild-easyconfigs/issues/16380)
+* see ([issue #16380](https://github.com/easybuilders/easybuild-easyconfigs/issues/16380))
 
 ### Q&A
 
-* ...
+* Åke: would be nice to get Amber easyconfig PRs merged for next EasyBuild release
+* Jörg: any updates on i8 support for OpenBLAS
+  * see WIP PR by Jasper: https://github.com/easybuilders/easybuild-easyblocks/pull/2753
+  * could be useful for GAMESS-US (Åke: which requires ScaLAPACK with 64-bit integers, or maybe that's another software package), see also https://github.com/easybuilders/easybuild-easyblocks/pull/2791, but also other software
