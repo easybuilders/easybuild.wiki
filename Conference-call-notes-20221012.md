@@ -102,7 +102,6 @@ List of attendees (XXX):
         * add support for `--sources-url` to fetch sources from additional URLs ([PR #4079](https://github.com/easybuilders/easybuild-framework/pull/4079))
         * we should set `$CUDAARCHS` environment variable (plus additional `cuda_cc_` template) ([issue #4086](https://github.com/easybuilders/easybuild-framework/issues/4086))
       * *changes*
-        * print potential errors after running a command only once ([PR #4065](https://github.com/easybuilders/easybuild-framework/pull/4065))
         * replaced distutils LooseVersion with packaging.version.parse ([PR #4074](https://github.com/easybuilders/easybuild-framework/pull/4074))
           * alternative to [PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794) which "vendors" `LooseVersion` into EasyBuild (and avoids introducing a dependency on a Python package outside of the Python standard library)
           * this change should only be done for EasyBuild v5.0 (in a dedicated `5.x` branch)?
