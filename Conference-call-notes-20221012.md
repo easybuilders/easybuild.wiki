@@ -123,6 +123,7 @@ List of attendees (11):
           * are more changes required short-term?
           * should we stop trying to control the compiler options used for OpenBLAS?
             * even that would not be enough, see auto-enabling of vectorization by GCC 12 (https://www.phoronix.com/news/GCC-12-Auto-Vec-O2)
+          * we should also revist the ignored scipy failing tests (cfr. [issue #2237](https://github.com/easybuilders/easybuild-easyblocks/issues/2237))
         * FlexiBLAS cause core dump (simple test example) ([issue #16387](https://github.com/easybuilders/easybuild-easyconfigs/issues/16387))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
