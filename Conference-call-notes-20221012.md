@@ -141,6 +141,7 @@ List of attendees (11):
 ### Q&A
 
 * Åke: would be nice to get Amber easyconfig PRs merged for next EasyBuild release
+  * see [PR #16166](https://github.com/easybuilders/easybuild-easyconfigs/pull/16166) + [PR #16343](https://github.com/easybuilders/easybuild-easyconfigs/pull/16343)
 * Jörg: any updates on i8 support for OpenBLAS
   * see WIP PR by Jasper: https://github.com/easybuilders/easybuild-easyblocks/pull/2753
   * could be useful for GAMESS-US (Åke: which requires ScaLAPACK with 64-bit integers, or maybe that's another software package), see also https://github.com/easybuilders/easybuild-easyblocks/pull/2791, but also other software
