@@ -20,12 +20,15 @@ This process is important to **ensure stability of the `develop` branches, and h
 4. Compare to similar EasyConfig files
    * `eb --review-pr <#PR>` (see [here](https://docs.easybuild.io/en/latest/Integration_with_GitHub.html?highlight=review-pr#reviewing-easyconfig-pull-requests-review-pr))
    * Check that (only) relevant parts were changed compared to previous EasyConfigs. E.g. for version update: version and (if a newer toolchain was used) versions of toolchain & dependencies.
-5. Test the PR
+5. Check dependencies (optional)
+   * You can check if the dependency list matches with what is written in the documentation
+   * You can check with `ldd` on the libraries/binaries that are installed to see if they don't link to (unexpected) system libraries, in order to spot missing dependencies
+6. Test the PR
    * `eb --from-pr <#PR> --rebuild --robot --upload-test-report` (see [here](https://docs.easybuild.io/en/latest/Integration_with_GitHub.html?highlight=review#uploading-test-reports-upload-test-report))
    * Ask boegelbot to test: `@boegelbot please test @generoso` (optional: pass `CORE_CNT=XX` or `EB_ARGS=--<some_eb_option>`)
    * Test on a local system. Preferably with different OS and CPU than Generoso.
    * Mostly, 2 tests (Generoso and local system) are ok. For key software (e.g. toolchain components or very commonly used software such as `GROMACS`, `TensorFlow`, `OpenFOAM` etc) or if you potentially expect issues on other types of systems (CPU/OS), more tests may be warranted.
-6. Merge the PR
+7. Merge the PR
    * `eb --merge-pr <#PR>`
    * Automatically checks target branch (develop), CI (should pass), last test report (should be succesful), review status (no pending reviews, at least one approved review), milestone (is it set?)
    * Check if relevant labels are set (update of existing EasyConfig/bugfix? New version? Etc)
