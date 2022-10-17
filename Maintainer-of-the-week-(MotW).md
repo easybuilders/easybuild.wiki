@@ -5,9 +5,6 @@
 ## Planning
 
 * Oct'22
-  * 10-14 Oct
-    * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Alex (*OK*)
   * 17-21 Oct
     * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Alan (*OK*)
@@ -720,3 +717,6 @@ Most recently updated issues/PRs:
   * 3-7 Oct
     * _easyconfigs_: Kenneth (*OK*)
     * _everything else_: Bart (*OK*)
+  * 10-14 Oct
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Alex (*OK*)
