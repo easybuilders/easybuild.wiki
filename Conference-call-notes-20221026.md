@@ -23,7 +23,8 @@ List of attendees (XXX):
 #### Agenda
 
 * overview of recent developments + outlook to next EasyBuild release
-* failing LAPACK tests with OpenBLAS-0.3.20 and GCC-11.3.0 ([issue #16380](https://github.com/easybuilders/easybuild-easyconfigs/issues/16380))
+* impact of vectorizer fixes for GCC + OpenBLAS
+* call for help: porting EasyBuild docs to MarkDown
 * Q&A
 
 ### Recent developments
@@ -109,6 +110,19 @@ List of attendees (XXX):
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008))
       * changes
         * ...
+
+### Impact of vectorizer fixes for GCC + OpenBLAS
+
+* all details in [issue #16380](https://github.com/easybuilders/easybuild-easyconfigs/issues/16380)
+* relevant PRs:
+  * OpenBLAS easyblock: [PR #2801](https://github.com/easybuilders/easybuild-easyblocks/pull/2801)
+  * GCC 11.x + 12.x easyconfigs: [PR #16411](https://github.com/easybuilders/easybuild-easyconfigs/pull/16411)
+  * OpenBLAS easyconfigs: [PR #16406](https://github.com/easybuilders/easybuild-easyconfigs/pull/16406)
+
+
+### Call for help: porting EasyBuild docs to MarkDown
+
+* See https://github.com/easybuilders/easybuild-docs
 
 ### Q&A
 
