@@ -35,11 +35,12 @@ List of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * ...
+        * fix trying to generate RPATH wrappers for Clang ([PR #4088](https://github.com/easybuilders/easybuild-framework/pull/4088))
+        * first look for patch in alt_location when it is specified ([PR #4093](https://github.com/easybuilders/easybuild-framework/pull/4093))
       * *enhancements*
-        * ...
+        * add support for easystack file that contains easyconfig filenames + implement parsing of configuration options ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
       * *changes*
-        * ...
+        * use SYSTEM template constant in dependencies instead of True in framework tests ([PR #4094](https://github.com/easybuilders/easybuild-framework/pull/4094))
     * **easyblocks**
       * *bug fixes*
         * ...
@@ -67,17 +68,17 @@ List of attendees (XXX):
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
-        * `NameError: name 'Group' is not defined` (because Rich version installed is too old) ([PR #4045](https://github.com/easybuilders/easybuild-framework/issues/4045))
-        * fix trying to generate RPATH wrappers for Clang ([PR #4088](https://github.com/easybuilders/easybuild-framework/pull/4088))
+        * also use `EasyConfig` instances cache in `process_easyconfig` when `build_specs` is empty dict ([PR #4107](https://github.com/easybuilders/easybuild-framework/pull/4107))
+        * fix build options that should have empty list as default value ([PR #4108](https://github.com/easybuilders/easybuild-framework/pull/4108))
+        * catch easyconfig parsing failure so we can generate and post a test report ([PR #4109](https://github.com/easybuilders/easybuild-framework/pull/4109))
+        * add explicit return when no checksums match those specified in a tuple ([PR #4112](https://github.com/easybuilders/easybuild-framework/pull/4112))
       * *enhancements*
-        * add support for easystack file that contains easyconfig filenames + implement parsing of configuration options ([PR #4021](https://github.com/easybuilders/easybuild-framework/pull/4021))
-        * adding support for the use of `--from-pr` _and other options) in easystack files  ([WIP PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
-        * add support for `--sources-url` to fetch sources from additional URLs ([PR #4079](https://github.com/easybuilders/easybuild-framework/pull/4079))
-        * we should set `$CUDAARCHS` environment variable (plus additional `cuda_cc_` template) ([issue #4086](https://github.com/easybuilders/easybuild-framework/issues/4086))
+        * add `easybuild.tools.LooseVersion` (since `distutils` is deprecated in Python 3.10) ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
+        * take into account custom configuration options specified in easystack file + drop support for easystack files using 'software' top-level key ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
+          * docs update ([PR #832](https://github.com/easybuilders/easybuild/pull/832))
+        * implementation of `--try-dependency` and `--try-builddependency` ([PR #4097](https://github.com/easybuilders/easybuild-framework/pull/4097))
       * *changes*
-        * replaced distutils `LooseVersion` with packaging.version.parse ([PR #4074](https://github.com/easybuilders/easybuild-framework/pull/4074))
-          * alternative to [PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794) which "vendors" `LooseVersion` into EasyBuild (and avoids introducing a dependency on a Python package outside of the Python standard library)
-          * this change should only be done for EasyBuild v5.0 (in a dedicated `5.x` branch)?
+        * ...
     * **easyblocks**
       * bug reports/fixes
         * fix installing of Clang with RPATH linking [WIP] ([PR #2799](https://github.com/easybuilders/easybuild-easyblocks/pull/2799))
