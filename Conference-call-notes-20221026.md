@@ -4,21 +4,19 @@ Notes on the **208th** EasyBuild conference call, Wednesday 26 October 2022 (15:
 
 #### Attendees
 
-List of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent)
-
+List of attendees (11):
 
 * Simon Branford (Univ. of Birmingham, UK)
-* Jasper Grimm (University of York, UK)
-* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kenneth Hoste (HPC-UGent)
 * Kurt Lust (UAntwerpen & LUST)
-* Sebastien Moretti (SIB, Switzerland)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
-* Caspar van Leeuwen (SURF, Netherlands)
+* Alexander Strube (JSC, Germany)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Lars Viklund (Umeå University, Sweden)
+* Jordi Camps (CNAG-CRG, Spain)
 
 #### Agenda
 
@@ -108,6 +106,13 @@ List of attendees (XXX):
       * *updates*
         * update PETSc easyblock for newer versions ([PR #2796](https://github.com/easybuilders/easybuild-easyblocks/pull/2796))
         * add generic JuliaPackage easyblock ([PR #2816](https://github.com/easybuilders/easybuild-easyblocks/pull/2816))
+          * started from scratch by Alex, CSCS/JSC's JuliaPackage easyblock has site-specific stuff
+          * can install Julia package from local tarball or Git repo
+          * Julia prefers using Git repos
+          * see for example https://github.com/easybuilders/easybuild-easyconfigs/pull/16494
+          * we should also look again at building Julia from source (cfr. what JSC and ComputeCanada are doing)
+            * see https://github.com/ComputeCanada/easybuild-easyconfigs/blob/computecanada-main/easybuild/easyconfigs/j/Julia/Julia-1.8.1-GCCcore-9.3.0.eb
+            * see https://github.com/easybuilders/JSC/blob/2022/Golden_Repo/j/Julia/Julia-1.7.1-gomkl-2021b.eb
       * new software
         * ...
       * *changes*
@@ -135,6 +140,12 @@ List of attendees (XXX):
   * OpenBLAS easyblock: [PR #2801](https://github.com/easybuilders/easybuild-easyblocks/pull/2801)
   * GCC 11.x + 12.x easyconfigs: [PR #16411](https://github.com/easybuilders/easybuild-easyconfigs/pull/16411)
   * OpenBLAS easyconfigs: [PR #16406](https://github.com/easybuilders/easybuild-easyconfigs/pull/16406)
+* we're currently allow max. 150 LAPACK tests to fail due to numerical errors in recent OpenBLAS easyconfigs
+  * without fix for GCC, over 4,000 tests failed
+  * we may be able to lower this further with additional effort
+  * LAPACK test suite is seeing slightly different eigenvalues when calculating with and without eigenvectors
+  * two C files could be compiled without FMA
+* should rebuild GCCcore, OpenBLAS, FlexiBLAS
 
 ### Call for help: porting EasyBuild docs to MarkDown
 
@@ -142,4 +153,14 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* how to handle source tarball with Python files which require additional Python packages?
+  * use `Tarball`, see recent `Spark` easyconfigs
+* should things like `torchdata` and `torchvision` be installed as extensions in the `PyTorch`
+  * probably yes, anything under the `pytorch` organisation makes sense to add as extension to `PyTorch`
+  * is Pillow (dep of PyTorch) vs Pillow-SIMD (dep of torchvision) a problem?
+    * not really, can just use the Pillow dep of PyTorch
+  * Pillow-SIMD should never be a direct dep for anything?
+   * especially since it doesn't work on aarch64?
+* Mikael: anyone looking into NVHPC toolchain?
+  * Bart wrote up the necessary changes?
+  * see https://github.com/easybuilders/easybuild-easyconfigs/issues/16066
