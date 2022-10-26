@@ -61,18 +61,31 @@ List of attendees (XXX):
         * custom easyblock for CUDA compatibility libraries ([PR #2764](https://github.com/easybuilders/easybuild-easyblocks/pull/2764))
         * custom easyblock for mamba ([PR #2808](https://github.com/easybuilders/easybuild-easyblocks/pull/2808))
     * **easyconfigs**
-      * *~XXX easyconfig PRs were merged since last conf call*
+      * *~80 easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * add patches for Ambertools 21 to Amber 20.11 to work with new Amber easyblock ([PR #16343](https://github.com/easybuilders/easybuild-easyconfigs/pull/16343))
+        * fix using provided Qhull and freetype dependencies for matplotlib 3.5.2 by creating `mplsetup.cfg` rather than `setup.cfg` ([PR #16396](https://github.com/easybuilders/easybuild-easyconfigs/pull/16396))
+        * add patch to GCC 11.x + 12.x to fix vectorizer bug ([PR #16411](https://github.com/easybuilders/easybuild-easyconfigs/pull/16411))
+        * fix checksum for GULP 6.1 ([PR #16423](https://github.com/easybuilders/easybuild-easyconfigs/pull/16423))
+          * Jörg reached out to GULP developer w.r.t. in-place updates of GULP source tarballs
+          * developer understood the problem, and has switched to semantic versioning (v6.1.0, v6.1.1, etc.)
+        * add patch to detect available cores and remove unneeded deps for Unicycler 0.5.0 ([PR #16407](https://github.com/easybuilders/easybuild-easyconfigs/pull/16407))
+        * add bzip2 and libxml2 as dependencies for netCDF 4.9.0 ([PR #16450](https://github.com/easybuilders/easybuild-easyconfigs/pull/16450))
       * *enhancements*
-        * ...
+        * enable running of LAPACK tests for recent OpenBLAS easyconfigs + add patch to fix failing LAPACK tests due to use of -ftree-vectorize ([PR #16406](https://github.com/easybuilders/easybuild-easyconfigs/pull/16406))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * ...
+        * AMAPVox ([PR #16438](https://github.com/easybuilders/easybuild-easyconfigs/pull/16438))
+        * CDBtools ([PR #16436](https://github.com/easybuilders/easybuild-easyconfigs/pull/16436))
+        * CUDAcompat ([PR #15892](https://github.com/easybuilders/easybuild-easyconfigs/pull/15892))
+        * Mamba ([PR #16432](https://github.com/easybuilders/easybuild-easyconfigs/pull/16432))
+        * PyMOL ([PR #16394](https://github.com/easybuilders/easybuild-easyconfigs/pull/16394))
+        * TELEMAC-MASCARET ([PR #16274](https://github.com/easybuilders/easybuild-easyconfigs/pull/16274))
       * *noteworthy software updates*
-        * ...
+        * `intel/2022.09` ([PR #16435](https://github.com/easybuilders/easybuild-easyconfigs/pull/16435))
+           * on top of `GCCcore/12.2.0`, candidate for `intel/2022b`
       * changes
-        * ...
+        * deprecate use of True in favour of SYSTEM for system-toolchain dependencies in easyconfigs using a recent toolchain version (>2019b) ([PR #16384](https://github.com/easybuilders/easybuild-easyconfigs/pull/16384))
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
@@ -118,6 +131,7 @@ List of attendees (XXX):
       * *noteworthy software updates*
         * CP2K v9.1 & v2022.1 for foss 2022a ([PR #16007](https://github.com/easybuilders/easybuild-easyconfigs/pull/16007))
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008))
+        * PyTorch v1.12.1 ([PR #16453](https://github.com/easybuilders/easybuild-easyconfigs/pull/16453))
       * changes
         * ...
 
