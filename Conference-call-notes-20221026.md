@@ -48,13 +48,13 @@ List of attendees (XXX):
         * use `python -m pip` instead of `pip` in `PythonPackage` easyblock ([PR #2807](https://github.com/easybuilders/easybuild-easyblocks/pull/2807))
         * enhance `EasyBuildMeta` easyblock: auto-enable installing with `pip` + fix `setup.py` of easyconfigs package so installation with setuptools >= 61.0 works ([PR #2805](https://github.com/easybuilders/easybuild-easyblocks/pull/2805))
       * *enhancements*
-        *  enhance TensorFlow easyblock to take into account provided OpenSSL dependency ([PR #2575](https://github.com/easybuilders/easybuild-easyblocks/pull/2575))
+        * enhance TensorFlow easyblock to take into account provided OpenSSL dependency ([PR #2575](https://github.com/easybuilders/easybuild-easyblocks/pull/2575))
         * enhance OpenBLAS easyblock to support running LAPACK test suite + checking how many tests fail ([PR #2801](https://github.com/easybuilders/easybuild-easyblocks/pull/2801))
         * accept both None and empty value for optarch to let OpenCV detect host CPU ([PR #2804](https://github.com/easybuilders/easybuild-easyblocks/pull/2804))
         * make numexpr easyblock aware of toolchain with GCC + imkl ([PR #2810](https://github.com/easybuilders/easybuild-easyblocks/pull/2810))
         * add sanity check commands for netCDF ([PR #2811](https://github.com/easybuilders/easybuild-easyblocks/pull/2811))
       * *updates*
-        * ...
+        * update Xmipp easyblock: versions >= 3.20.07 use noAsk option to configure ([PR #2809](https://github.com/easybuilders/easybuild-easyblocks/pull/2809))
       * *changes*
         * ...
       * new software
@@ -107,7 +107,7 @@ List of attendees (XXX):
         * add support for CP2K QM/MM in GROMACS easyblock ([PR #2750](https://github.com/easybuilders/easybuild-easyblocks/pull/2750))
       * *updates*
         * update PETSc easyblock for newer versions ([PR #2796](https://github.com/easybuilders/easybuild-easyblocks/pull/2796))
-        * update Xmipp easyblock: versions >= 3.20.07 use noAsk option to configure ([PR #2809](https://github.com/easybuilders/easybuild-easyblocks/pull/2809))
+        * add generic JuliaPackage easyblock ([PR #2816](https://github.com/easybuilders/easybuild-easyblocks/pull/2816))
       * new software
         * ...
       * *changes*
