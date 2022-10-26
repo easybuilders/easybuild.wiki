@@ -22,24 +22,26 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 26 Oct 2022 (15:00 UTC, 17:00 CEST)
+* Wed 9 Nov 2022 (09:00 UTC, 10:00 CET)
 * topics:
   * overview of recent developments
-  * impact of vectorizer fixes for GCC + OpenBLAS
-  * call for help: porting EasyBuild docs to MarkDown
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed 9 Nov 2022 (09:00 UTC, 10:00 CET)
 * Wed 23 Nov 2022 (16:00 UTC, 17:00 CET)
+* Wed 7 Dec 2022 (09:00 UTC, 10:00 CET)
+* Wed 21 Dec 2022 (16:00 UTC, 17:00 CET)
+* Wed 4 Jan 2023 (09:00 UTC, 10:00 CET)
+* Wed 18 Dec 2023 (16:00 UTC, 17:00 CET)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20221026]]
  * [[Conference call notes 20221012]]
  * [[Conference call notes 20220928]]
  * [[Conference call notes 20220831]]
