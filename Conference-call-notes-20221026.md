@@ -71,14 +71,12 @@ List of attendees (XXX):
           * developer understood the problem, and has switched to semantic versioning (v6.1.0, v6.1.1, etc.)
         * add patch to detect available cores and remove unneeded deps for Unicycler 0.5.0 ([PR #16407](https://github.com/easybuilders/easybuild-easyconfigs/pull/16407))
         * add bzip2 and libxml2 as dependencies for netCDF 4.9.0 ([PR #16450](https://github.com/easybuilders/easybuild-easyconfigs/pull/16450))
+        * fix installation of Python 2.7.18 with GCCcore/11.2.0 (was broken due to 0.0.0 version for some extensions) ([PR #16485](https://github.com/easybuilders/easybuild-easyconfigs/pull/16485))
       * *enhancements*
         * enable running of LAPACK tests for recent OpenBLAS easyconfigs + add patch to fix failing LAPACK tests due to use of -ftree-vectorize ([PR #16406](https://github.com/easybuilders/easybuild-easyconfigs/pull/16406))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * AMAPVox ([PR #16438](https://github.com/easybuilders/easybuild-easyconfigs/pull/16438))
-        * CDBtools ([PR #16436](https://github.com/easybuilders/easybuild-easyconfigs/pull/16436))
         * CUDAcompat ([PR #15892](https://github.com/easybuilders/easybuild-easyconfigs/pull/15892))
-        * Mamba ([PR #16432](https://github.com/easybuilders/easybuild-easyconfigs/pull/16432))
         * PyMOL ([PR #16394](https://github.com/easybuilders/easybuild-easyconfigs/pull/16394))
         * TELEMAC-MASCARET ([PR #16274](https://github.com/easybuilders/easybuild-easyconfigs/pull/16274))
       * *noteworthy software updates*
@@ -117,23 +115,18 @@ List of attendees (XXX):
     * **easyconfigs**
       * **still over 700 open easyconfig PRs...**
       * bug fixes/reports
-        * LAPACK tests are failing with OpenBLAS-0.3.20 and GCC-11.3.0 ([issue #16380](https://github.com/easybuilders/easybuild-easyconfigs/issues/16380))
-          * OpenBLAS easyblock should be enhanced so the test step fails if any serious problems are found
-          * `OpenBLAS-0.3.20-GCCcore-11.3.0.eb` should be changed to *disable* use of `-ftree-vectorize`
-          * are more changes required short-term?
-          * should we stop trying to control the compiler options used for OpenBLAS?
-            * even that would not be enough, see auto-enabling of vectorization by GCC 12 (https://www.phoronix.com/news/GCC-12-Auto-Vec-O2)
-          * we should also revist the ignored scipy failing tests (cfr. [issue #2237](https://github.com/easybuilders/easybuild-easyblocks/issues/2237))
         * FlexiBLAS cause core dump (simple test example) ([issue #16387](https://github.com/easybuilders/easybuild-easyconfigs/issues/16387))
+        * add patch for M4 1.4.18 to fix glibc v2.34 SIGSTKSZ compatibility ([PR #16486](https://github.com/easybuilders/easybuild-easyconfigs/pull/16486))
+        * work around installation problem for extensions in Python 2.7.16 easyconfig due to missing build-backend spec in pyproject.toml ([PR #16490](https://github.com/easybuilders/easybuild-easyconfigs/pull/16490))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
-        * ...
+        * CellProfiler ([PR #16489](https://github.com/easybuilders/easybuild-easyconfigs/pull/16489))
       * *noteworthy software updates*
         * CP2K v9.1 & v2022.1 for foss 2022a ([PR #16007](https://github.com/easybuilders/easybuild-easyconfigs/pull/16007))
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008))
         * PyTorch v1.12.1 ([PR #16453](https://github.com/easybuilders/easybuild-easyconfigs/pull/16453))
       * changes
-        * ...
+        * make HDF5 thread safe ([issue #16444](https://github.com/easybuilders/easybuild-easyconfigs/issues/16444))
 
 ### Impact of vectorizer fixes for GCC + OpenBLAS
 
@@ -142,7 +135,6 @@ List of attendees (XXX):
   * OpenBLAS easyblock: [PR #2801](https://github.com/easybuilders/easybuild-easyblocks/pull/2801)
   * GCC 11.x + 12.x easyconfigs: [PR #16411](https://github.com/easybuilders/easybuild-easyconfigs/pull/16411)
   * OpenBLAS easyconfigs: [PR #16406](https://github.com/easybuilders/easybuild-easyconfigs/pull/16406)
-
 
 ### Call for help: porting EasyBuild docs to MarkDown
 
