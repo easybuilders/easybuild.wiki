@@ -43,15 +43,23 @@ List of attendees (XXX):
         * use SYSTEM template constant in dependencies instead of True in framework tests ([PR #4094](https://github.com/easybuilders/easybuild-framework/pull/4094))
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * correctly count errors/failures in PyTorch test summary ([PR #2803](https://github.com/easybuilders/easybuild-easyblocks/pull/2803))
+          * fix for incorrect regex used in [PR #2794](https://github.com/easybuilders/easybuild-easyblocks/pull/2794)
+        * use `python -m pip` instead of `pip` in `PythonPackage` easyblock ([PR #2807](https://github.com/easybuilders/easybuild-easyblocks/pull/2807))
+        * enhance `EasyBuildMeta` easyblock: auto-enable installing with `pip` + fix `setup.py` of easyconfigs package so installation with setuptools >= 61.0 works ([PR #2805](https://github.com/easybuilders/easybuild-easyblocks/pull/2805))
       * *enhancements*
-        * ...
+        *  enhance TensorFlow easyblock to take into account provided OpenSSL dependency ([PR #2575](https://github.com/easybuilders/easybuild-easyblocks/pull/2575))
+        * enhance OpenBLAS easyblock to support running LAPACK test suite + checking how many tests fail ([PR #2801](https://github.com/easybuilders/easybuild-easyblocks/pull/2801))
+        * accept both None and empty value for optarch to let OpenCV detect host CPU ([PR #2804](https://github.com/easybuilders/easybuild-easyblocks/pull/2804))
+        * make numexpr easyblock aware of toolchain with GCC + imkl ([PR #2810](https://github.com/easybuilders/easybuild-easyblocks/pull/2810))
+        * add sanity check commands for netCDF ([PR #2811](https://github.com/easybuilders/easybuild-easyblocks/pull/2811))
       * *updates*
         * ...
       * *changes*
         * ...
       * new software
-        * ...
+        * custom easyblock for CUDA compatibility libraries ([PR #2764](https://github.com/easybuilders/easybuild-easyblocks/pull/2764))
+        * custom easyblock for mamba ([PR #2808](https://github.com/easybuilders/easybuild-easyblocks/pull/2808))
     * **easyconfigs**
       * *~XXX easyconfig PRs were merged since last conf call*
       * *bug fixes*
@@ -81,17 +89,18 @@ List of attendees (XXX):
         * ...
     * **easyblocks**
       * bug reports/fixes
-        * fix installing of Clang with RPATH linking [WIP] ([PR #2799](https://github.com/easybuilders/easybuild-easyblocks/pull/2799))
+        * fix installing of Clang with RPATH linking ([PR #2799](https://github.com/easybuilders/easybuild-easyblocks/pull/2799))
+        * create `$XDG_CACHE_HOME` for PyTorch tests ([PR #2806](https://github.com/easybuilders/easybuild-easyblocks/pull/2806))
+        * using `SystemCompiler` easyblock for wrapper around system GCC fails if an Intel license is not defined ([issue #2815](https://github.com/easybuilders/easybuild-easyblocks/issues/2815))
       * enhancements
         * add support for CP2K QM/MM in GROMACS easyblock ([PR #2750](https://github.com/easybuilders/easybuild-easyblocks/pull/2750))
-        * enhance psmpi easyblock to activate CUDA support when it is a dependency + make check for static libs in MPICH easyblock optional ([PR #2787](https://github.com/easybuilders/easybuild-easyblocks/pull/2787))
       * *updates*
-        * update GAMESS-US easyblock for newer versions ([PR #2791](https://github.com/easybuilders/easybuild-easyblocks/pull/2791))
         * update PETSc easyblock for newer versions ([PR #2796](https://github.com/easybuilders/easybuild-easyblocks/pull/2796))
+        * update Xmipp easyblock: versions >= 3.20.07 use noAsk option to configure ([PR #2809](https://github.com/easybuilders/easybuild-easyblocks/pull/2809))
       * new software
-        * add easyblock for CUDA compatibility libraries ([PR #2764](https://github.com/easybuilders/easybuild-easyblocks/pull/2764))
+        * ...
       * *changes*
-        * make the check for `mpirun` optional in OpenMPI easyblock ([PR #2788](https://github.com/easybuilders/easybuild-easyblocks/pull/2788))
+        * ...
     * **easyconfigs**
       * **still over 700 open easyconfig PRs...**
       * bug fixes/reports
