@@ -10,20 +10,20 @@
     * _everything else_: Åke (*OK*)
 * Nov'22
   * 31 Oct - Nov 4
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Alan (*OK*)
   * Nov 7-11
-    * _easyconfigs_: Lars (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Lars (*OK*)
+    * _everything else_: Bart (*OK*)
   * Nov 14-18
-    * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Åke (*OK*)
   * Nov 21-25
-    * _easyconfigs_: Lars (*proposal*)
-    * _everything else_: Simon (*proposal*)
+    * _easyconfigs_: Lars (*OK*)
+    * _everything else_: Simon (*OK*)
   * Nov 28 - Dec 2
     * _easyconfigs_: Jasper (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
 
 
 ## Goals
