@@ -25,6 +25,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed 9 Nov 2022 (09:00 UTC, 10:00 CET)
 * topics:
   * overview of recent developments
+  * update on porting of EasyBuild docs to MarkDown (see https://github.com/easybuilders/easybuild-docs)
+  * 2022b common toolchains
   * Q&A
 
 #### Future EasyBuild conference calls
