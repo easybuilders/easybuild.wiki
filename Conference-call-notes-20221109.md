@@ -48,7 +48,7 @@ List of attendees (XXX):
         * fix installing of Clang with RPATH linking ([PR #2799](https://github.com/easybuilders/easybuild-easyblocks/pull/2799))
         * add `include/opencv4` to `$CPATH` for OpenCV versions >= 4.0 ([PR #2818](https://github.com/easybuilders/easybuild-easyblocks/pull/2818))
       * *enhancements*
-        * ...
+        * add fix_shebang to install_step of PythonPackage easyblock so that we can fix shebangs when installing extensions ([PR #2680](https://github.com/easybuilders/easybuild-easyblocks/pull/2680))
       * *updates*
         * update PETSc easyblock for newer versions ([PR #2796](https://github.com/easybuilders/easybuild-easyblocks/pull/2796))
       * *changes*
