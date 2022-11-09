@@ -7,17 +7,23 @@ Notes on the **209th** EasyBuild conference call, Wednesday 9 November 2022 (09:
 List of attendees (XXX):
 
 * Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Kenneth Hoste (HPC-UGent)
-
-
-
 * Kurt Lust (UAntwerpen & LUST)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
+* Minas Trattou
+* Ade Fewings (Univ. @ NW Wales, UK)
+* Thomas
+* Jurij
+* Jasper Grimm
+
+
+
+
+
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Åke Sandgren (Umeå University, Sweden)
 * Alexander Strube (JSC, Germany)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Bart Oldeman (Digital Research Alliance of Canada)
 * Lars Viklund (Umeå University, Sweden)
 * Jordi Camps (CNAG-CRG, Spain)
 
@@ -38,7 +44,7 @@ List of attendees (XXX):
       * *bug fixes*
         * also use `EasyConfig` instances cache in `process_easyconfig` when `build_specs` is empty dict ([PR #4107](https://github.com/easybuilders/easybuild-framework/pull/4107))
         * tweak findPythonDeps.py to use canonical package names ([PR #4118](https://github.com/easybuilders/easybuild-framework/pull/4118))
-        * add `-fdefault-double-8` to `r8` toolchain compiler option for GCC (to be consistent with Intel) ([PR #4121]())
+        * add `-fdefault-double-8` to `r8` toolchain compiler option for GCC (to be consistent with Intel) ([PR #4121](https://github.com/easybuilders/easybuild-framework/pull/4121))
       * *enhancements*
         * ...
       * *changes*
@@ -118,6 +124,7 @@ List of attendees (XXX):
 
 * See https://github.com/easybuilders/easybuild-docs (preview @ https://easybuilders.github.io/easybuild-docs)
 * WIP [framework PR #4117](https://github.com/easybuilders/easybuild-framework/pull/4117) to add support for `--output-format=md` (used for auto-generated documentation)
+* still need to find a good way to handle the API documentatin
 
 ### 2022b common toolchains
 
@@ -134,10 +141,13 @@ List of attendees (XXX):
   * Intel C/C++/Fortran compilers 2022.2.0 (classic + oneAPI) *(current latest)*
   * Intel MPI 2021.7.0 *(current latest)*
   * Intel MKL 2022.2.0 *(current latest)*
+  * we should enable the use of oneAPI C/C++ compilers by default for this Intel compilers versions
+    * 
 * key software
   * Perl 5.36.0 (done, see [PR #16204](https://github.com/easybuilders/easybuild-easyconfigs/pull/16204))
   * Python 3.10.8 (not 3.11.0)
 
 ### Q&A
 
-* ...
+* Is there an overview of changes planned for EasyBuild v5.0?
+  * see https://github.com/easybuilders/easybuild/wiki/Breaking-changes-being-considered-for-EasyBuild-v5.0
