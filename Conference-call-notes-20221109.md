@@ -37,88 +37,87 @@ List of attendees (XXX):
     * **framework**
       * *bug fixes*
         * also use `EasyConfig` instances cache in `process_easyconfig` when `build_specs` is empty dict ([PR #4107](https://github.com/easybuilders/easybuild-framework/pull/4107))
+        * tweak findPythonDeps.py to use canonical package names ([PR #4118](https://github.com/easybuilders/easybuild-framework/pull/4118))
+        * add `-fdefault-double-8` to `r8` toolchain compiler option for GCC (to be consistent with Intel) ([PR #4121]())
       * *enhancements*
         * ...
       * *changes*
         * ...
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * fix installing of Clang with RPATH linking ([PR #2799](https://github.com/easybuilders/easybuild-easyblocks/pull/2799))
+        * add `include/opencv4` to `$CPATH` for OpenCV versions >= 4.0 ([PR #2818](https://github.com/easybuilders/easybuild-easyblocks/pull/2818))
       * *enhancements*
         * ...
       * *updates*
-        * ...
+        * update PETSc easyblock for newer versions ([PR #2796](https://github.com/easybuilders/easybuild-easyblocks/pull/2796))
       * *changes*
-        * ...
+        * update HDF5 easyblock to use `--enable-threadsafe` configure option to make C API thread safe ([PR #2824](https://github.com/easybuilders/easybuild-easyblocks/pull/2824))
       * new software
         * ...
     * **easyconfigs**
-      * *~XXX easyconfig PRs were merged since last conf call*
+      * *~75 easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * define `$JUPYTER_PATH` via `modextrapaths` rather than `modextravars` for IRkernel 1.x ([PR #15776](https://github.com/easybuilders/easybuild-easyconfigs/pull/15776))
+        * add patch for M4 1.4.18 to fix glibc v2.34 SIGSTKSZ compatibility ([PR #16486](https://github.com/easybuilders/easybuild-easyconfigs/pull/16486))
+        * work around installation problem for extensions in Python 2.7.16 easyconfig due to missing build-backend spec in pyproject.toml ([PR #16490](https://github.com/easybuilders/easybuild-easyconfigs/pull/16490))
+        * add patch for recent OpenBLAS versions to disable FMA in [cz]cal and fix crash in zdot ([PR #16510](https://github.com/easybuilders/easybuild-easyconfigs/pull/16510))
+          * fixes segfault reported in [issue #16387](https://github.com/easybuilders/easybuild-easyconfigs/issues/16387)
+        * fix libsanitzer for glibc 2.36 to build GCCcore 10.x and 11.x ([PR #16502](https://github.com/easybuilders/easybuild-easyconfigs/pull/16502))
       * *enhancements*
         * ...
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * ...
+        * support for several new bioinformatics tools as part of BioHackathon this week
+          * see https://github.com/easybuilders/easybuild-easyconfigs/issues?q=label%3ABioHack2022+is%3Amerged+
       * *noteworthy software updates*
-        * ...
+        * PETSc v3.17.4 ([PR #16354](https://github.com/easybuilders/easybuild-easyconfigs/pull/16354))
       * changes
         * ...
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
-        * fix build options that should have empty list as default value ([PR #4108](https://github.com/easybuilders/easybuild-framework/pull/4108))
-        * catch easyconfig parsing failure so we can generate and post a test report ([PR #4109](https://github.com/easybuilders/easybuild-framework/pull/4109))
-        * add explicit return when no checksums match those specified in a tuple ([PR #4112](https://github.com/easybuilders/easybuild-framework/pull/4112))
+        * `sanity_check_rpath` should not check for `libcuda.so.1` ([PR #4095](https://github.com/easybuilders/easybuild-framework/issues/4095))
       * *enhancements*
         * add `easybuild.tools.LooseVersion` (since `distutils` is deprecated in Python 3.10) ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
         * take into account custom configuration options specified in easystack file + drop support for easystack files using 'software' top-level key ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
           * docs update ([PR #832](https://github.com/easybuilders/easybuild/pull/832))
-        * implementation of `--try-dependency` and `--try-builddependency` ([PR #4097](https://github.com/easybuilders/easybuild-framework/pull/4097))
+        * add support for `--filter-rpath-sanity-libs` to skip RPATH sanity check for designated libraries ([PR #4119](https://github.com/easybuilders/easybuild-framework/pull/4119))
       * *changes*
-        * ...
+        * also run unit tests with Python 3.11 (WIP) ([PR #4092](https://github.com/easybuilders/easybuild-framework/pull/4092))
     * **easyblocks**
       * bug reports/fixes
-        * fix installing of Clang with RPATH linking ([PR #2799](https://github.com/easybuilders/easybuild-easyblocks/pull/2799))
-        * create `$XDG_CACHE_HOME` for PyTorch tests ([PR #2806](https://github.com/easybuilders/easybuild-easyblocks/pull/2806))
-        * using `SystemCompiler` easyblock for wrapper around system GCC fails if an Intel license is not defined ([issue #2815](https://github.com/easybuilders/easybuild-easyblocks/issues/2815))
+        * use `gfortran` for `-g77` option when installing NVHPC ([PR #2819](https://github.com/easybuilders/easybuild-easyblocks/pull/2819))
+        * remove `-openmp` build option for MRtrix v3.x ([PR #2822](https://github.com/easybuilders/easybuild-easyblocks/pull/2822))
       * enhancements
-        * add support for CP2K QM/MM in GROMACS easyblock ([PR #2750](https://github.com/easybuilders/easybuild-easyblocks/pull/2750))
+        * add extra option for disabling LAPACK in ESMF ([PR #2821](https://github.com/easybuilders/easybuild-easyblocks/pull/2821))
       * *updates*
-        * update PETSc easyblock for newer versions ([PR #2796](https://github.com/easybuilders/easybuild-easyblocks/pull/2796))
-        * add generic JuliaPackage easyblock ([PR #2816](https://github.com/easybuilders/easybuild-easyblocks/pull/2816))
-          * started from scratch by Alex, CSCS/JSC's JuliaPackage easyblock has site-specific stuff
-          * can install Julia package from local tarball or Git repo
-          * Julia prefers using Git repos
-          * see for example https://github.com/easybuilders/easybuild-easyconfigs/pull/16494
-          * we should also look again at building Julia from source (cfr. what JSC and ComputeCanada are doing)
-            * see https://github.com/ComputeCanada/easybuild-easyconfigs/blob/computecanada-main/easybuild/easyconfigs/j/Julia/Julia-1.8.1-GCCcore-9.3.0.eb
-            * see https://github.com/easybuilders/JSC/blob/2022/Golden_Repo/j/Julia/Julia-1.7.1-gomkl-2021b.eb
-      * new software
         * ...
+      * new software
+        * add generic `JuliaPackage` easyblock ([PR #2816](https://github.com/easybuilders/easybuild-easyblocks/pull/2816))
+          * used for:
+            * `IJulia` ([PR #16494](https://github.com/easybuilders/easybuild-easyconfigs/pull/16494))
+            * `MultilevelEstimators` ([PR #15630](https://github.com/easybuilders/easybuild-easyconfigs/pull/15630))
       * *changes*
         * ...
     * **easyconfigs**
       * **still over 700 open easyconfig PRs...**
       * bug fixes/reports
-        * FlexiBLAS cause core dump (simple test example) ([issue #16387](https://github.com/easybuilders/easybuild-easyconfigs/issues/16387))
-        * add patch for M4 1.4.18 to fix glibc v2.34 SIGSTKSZ compatibility ([PR #16486](https://github.com/easybuilders/easybuild-easyconfigs/pull/16486))
-        * work around installation problem for extensions in Python 2.7.16 easyconfig due to missing build-backend spec in pyproject.toml ([PR #16490](https://github.com/easybuilders/easybuild-easyconfigs/pull/16490))
+        * ...
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
-        * CellProfiler ([PR #16489](https://github.com/easybuilders/easybuild-easyconfigs/pull/16489))
+        * ...
       * *noteworthy software updates*
         * CP2K v9.1 & v2022.1 for foss 2022a ([PR #16007](https://github.com/easybuilders/easybuild-easyconfigs/pull/16007))
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008))
         * PyTorch v1.12.1 ([PR #16453](https://github.com/easybuilders/easybuild-easyconfigs/pull/16453))
       * changes
-        * make HDF5 thread safe ([issue #16444](https://github.com/easybuilders/easybuild-easyconfigs/issues/16444))
+        * ...
 
 ### Update on porting of EasyBuild docs to MarkDown
 
 * See https://github.com/easybuilders/easybuild-docs (preview @ https://easybuilders.github.io/easybuild-docs)
-* WIP [framework PR #4117](https://github.com/easybuilders/easybuild-framework/pull/4117) to add support for MarkDown output format for auto-generated documentation
+* WIP [framework PR #4117](https://github.com/easybuilders/easybuild-framework/pull/4117) to add support for `--output-format=md` (used for auto-generated documentation)
 
 ### 2022b common toolchains
 
