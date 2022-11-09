@@ -4,14 +4,7 @@
 
 ## Planning
 
-* Oct'22
-  * 24-28 Oct
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Åke (*OK*)
 * Nov'22
-  * 31 Oct - Nov 4
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alan (*OK*)
   * Nov 7-11
     * _easyconfigs_: Lars (*OK*)
     * _everything else_: Bart (*OK*)
@@ -736,4 +729,13 @@ Most recently updated issues/PRs:
     * _everything else_: Alex (*OK*)
   * 17-21 Oct
     * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Alan (*OK*)
+  * 24-28 Oct
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Åke (*OK*)
+
+
+* Nov'22
+  * 31 Oct - Nov 4
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alan (*OK*)
