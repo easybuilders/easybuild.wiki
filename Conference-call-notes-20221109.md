@@ -16,6 +16,8 @@ List of attendees (XXX):
 * Thomas
 * Jurij
 * Jasper Grimm
+* Sam
+* Adam
 
 
 
@@ -142,12 +144,21 @@ List of attendees (XXX):
   * Intel MPI 2021.7.0 *(current latest)*
   * Intel MKL 2022.2.0 *(current latest)*
   * we should enable the use of oneAPI C/C++ compilers by default for this Intel compilers versions
-    * 
+    * this will require separate toolchain options to enable C/C++ oneAPI compilers and Fortran oneAPI compilers
 * key software
   * Perl 5.36.0 (done, see [PR #16204](https://github.com/easybuilders/easybuild-easyconfigs/pull/16204))
   * Python 3.10.8 (not 3.11.0)
 
 ### Q&A
 
-* Is there an overview of changes planned for EasyBuild v5.0?
+* Alex: Is there an overview of changes planned for EasyBuild v5.0?
   * see https://github.com/easybuilders/easybuild/wiki/Breaking-changes-being-considered-for-EasyBuild-v5.0
+* Alex: Should we consider moving all bundles to use components rather than extensions?
+  * currently we can only install bundles of components from scratch (while installed extensions can be skipped)
+  * there's also integration of extensions into Lmod (so they can be searched via "module spider")
+  * extensions have non-obvious limitations (like `modextravars` not being picked up)
+  * best way to support this would be to implement "native" support for a bundle of components in EasyBuild framework?
+* Kurt: should implement support for `short_description` to determine what goes into `whatis` line in module name
+* Jörg: problem with software that is downloading stuff in particular folders
+  * SU2: https://github.com/su2code/SU2
+  * will probably require patching to `meson.build`
