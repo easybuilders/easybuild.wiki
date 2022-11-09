@@ -4,30 +4,20 @@ Notes on the **209th** EasyBuild conference call, Wednesday 9 November 2022 (09:
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (12):
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Ade Fewings (Supercomputing Wales, UK)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen & LUST)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Minas Trattou
-* Ade Fewings (Univ. @ NW Wales, UK)
-* Thomas
-* Jurij
-* Jasper Grimm
-* Sam
-* Adam
-
-
-
-
-
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Åke Sandgren (Umeå University, Sweden)
-* Alexander Strube (JSC, Germany)
-* Lars Viklund (Umeå University, Sweden)
-* Jordi Camps (CNAG-CRG, Spain)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Minas Trattou (Cyprus Institute)
 
 #### Agenda
 
