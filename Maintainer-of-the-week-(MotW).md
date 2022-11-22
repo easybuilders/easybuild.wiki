@@ -11,7 +11,32 @@
   * Nov 28 - Dec 2
     * _easyconfigs_: Jasper (*proposal*)
     * _everything else_: Bart (*OK*)
-
+* Dec'22
+  * 5-9 Dec'22
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 12-16 Dec'22
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 19-23 Dec'22
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 26-30 Dec'22
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+* Jan'23
+  * 2-6 Jan'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 9-13 Jan'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 16-20 Jan'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 23-27 Jan'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 ## Goals
 
