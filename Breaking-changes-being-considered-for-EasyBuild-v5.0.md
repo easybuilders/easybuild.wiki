@@ -17,6 +17,7 @@ Breaking changes being considered for EasyBuild v5.0
 - enable installing extensions in parallel by default
 - make `Bundle` a central concept in framework (instead of a special generic easyblock) (cfr. [issue #3403](https://github.com/easybuilders/easybuild-framework/issues/3403))
 - rename `run` method used to install extensions to something better ([issue #4113](https://github.com/easybuilders/easybuild-framework/issues/4113))
+- don't run sanity check commands from installation directory ([issue #4044](https://github.com/easybuilders/easybuild-framework/issues/4044))
 
 ## Easyblocks
 
