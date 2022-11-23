@@ -32,11 +32,13 @@ List of attendees (XXX):
 
 * release timeline
   * latest release: EasyBuild v4.6.2 (21 Oct 2022)
-  * ETA next release (EasyBuild v4.6.3?): by end of Nov?
+  * ETA next release (EasyBuild v4.7.0): by mid Dec'22
 * recent changes
     * **framework**
       * *bug fixes*
-        * add explicit return when no checksums match those specified in a tuple ([PR #4112](https://github.com/easybuilders/easybuild-framework/pull/4112))
+        * fix build options that should have empty list as default value ([PR #4108](https://github.com/easybuilders/easybuild-framework/pull/4108))
+        * catch easyconfig parsing failure so we can generate and post a test report ([PR #4109](https://github.com/easybuilders/easybuild-framework/pull/4109))
+        * add explicit `return` when no checksums match those specified in a tuple ([PR #4112](https://github.com/easybuilders/easybuild-framework/pull/4112))
       * *enhancements*
         * add support for checksums specified in external `checksums.json` file ([PR #3749](https://github.com/easybuilders/easybuild-framework/pull/3749))
         * take into account custom configuration options specified in easystack file ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
@@ -46,22 +48,34 @@ List of attendees (XXX):
       * *bug fixes*
         * ...
       * *enhancements*
-        * ...
+        * add extra option in ESMF easyblock for disabling LAPACK ([PR #2821](https://github.com/easybuilders/easybuild-easyblocks/pull/2821))
       * *updates*
-        * ...
+        * update Clang easyblock to add support for new directory structure in Clang versions >= 14 ([PR #2800](https://github.com/easybuilders/easybuild-easyblocks/pull/2800))
+        * update Xmipp easyblock to handle effects of CUDA at SYSTEM level and newer CUDA version requirements for stdc++ ([PR #](https://github.com/easybuilders/easybuild-easyblocks/pull/2831))
       * *changes*
         * ...
       * new software
-        * ...
+        * add generic `JuliaPackage` easyblock ([PR #2816](https://github.com/easybuilders/easybuild-easyblocks/pull/2816))
+          * used for:
+            * `IJulia` ([PR #16494](https://github.com/easybuilders/easybuild-easyconfigs/pull/16494))
+            * `MultilevelEstimators` ([PR #15630](https://github.com/easybuilders/easybuild-easyconfigs/pull/15630))
     * **easyconfigs**
-      * *~XXX easyconfig PRs were merged since last conf call*
+      * *~100 easyconfig PRs were merged since last conf call*
+        * [26 PRs merged PRs related to BioHackathon](https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+label%3ABioHack2022)
       * *bug fixes*
-        * ...
+        * define `$GTKDOCIZE` as `'echo'` before generating configure script for recent HarfBuzz versions ([PR #16570](https://github.com/easybuilders/easybuild-easyconfigs/pull/16570))
+        * use '`cpan.metacpan.org`' rather than '`www.cpan.org`' in extension source_urls for recent Perl easyconfigs ([PR #16611](https://github.com/easybuilders/easybuild-easyconfigs/pull/16611))
+        * avoid that zlib + htslib are downloaded and built during installation of MetaBAT ([PR #16624](https://github.com/easybuilders/easybuild-easyconfigs/pull/16624))
+        * add patch to fix installation of MetaBAT 2.15 on non-x86_64 systems ([PR #16633](https://github.com/easybuilders/easybuild-easyconfigs/pull/16633))
+        * add missing pyWannier90 dependency for mcu + enhance sanity check ([PR #16667](https://github.com/easybuilders/easybuild-easyconfigs/pull/16667))
+        * fix checksum for dlllogger extension in OpenFold v1.0.0 ([PR #16694](https://github.com/easybuilders/easybuild-easyconfigs/pull/16694))
+        * stick to older PyQt-builder in easyconfig for PyQt5 5.15.5, so that 'pip check' passes ([PR #16703](https://github.com/easybuilders/easybuild-easyconfigs/pull/16703))
+        * build `nodejs` with OpenSSL and ICU provided as proper dependencies ([PR #16529](https://github.com/easybuilders/easybuild-easyconfigs/pull/16529))
       * *enhancements*
         * ...
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * ...
+        * OmegaFold ([PR #16698](https://github.com/easybuilders/easybuild-easyconfigs/pull/16698))
       * *noteworthy software updates*
         * ...
       * changes
@@ -70,8 +84,6 @@ List of attendees (XXX):
     * **framework**
       * *reported bugs / bug fixes*
         * `sanity_check_rpath` should not check for `libcuda.so.1` ([PR #4095](https://github.com/easybuilders/easybuild-framework/issues/4095))
-        * fix build options that should have empty list as default value ([PR #4108](https://github.com/easybuilders/easybuild-framework/pull/4108))
-        * catch easyconfig parsing failure so we can generate and post a test report ([PR #4109](https://github.com/easybuilders/easybuild-framework/pull/4109))
       * *enhancements*
         * add `easybuild.tools.LooseVersion` (since `distutils` is deprecated in Python 3.10) ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
         * add support for AOCC compiler + AMD FFTW library and definitions for amd, aocc, aompi toolchains ([PR #4058](https://github.com/easybuilders/easybuild-framework/pull/4058))
@@ -83,23 +95,23 @@ List of attendees (XXX):
         * also run unit tests with Python 3.11 (WIP) ([PR #4092](https://github.com/easybuilders/easybuild-framework/pull/4092))
     * **easyblocks**
       * bug reports/fixes
-        * use `gfortran` for `-g77` option when installing NVHPC ([PR #2819](https://github.com/easybuilders/easybuild-easyblocks/pull/2819))
-        * remove `-openmp` build option for MRtrix v3.x ([PR #2822](https://github.com/easybuilders/easybuild-easyblocks/pull/2822))
+        * create `$XDG_CACHE_HOME` for PyTorch tests ([PR #2806](https://github.com/easybuilders/easybuild-easyblocks/pull/2806))
+        * load module early during PythonPackage's sanity check step via sanity_check_load_module ([PR #2828](https://github.com/easybuilders/easybuild-easyblocks/pull/2828))
+          * to fix `--sanity-check-only` not working for software installed with `PythonPackage` (see [issue #2745](https://github.com/easybuilders/easybuild-easyblocks/issues/2745))
+        * tweak version regex in OpenSSL easyblock for compatiblity with Arch Linux ([PR #2829](https://github.com/easybuilders/easybuild-easyblocks/pull/2829))
       * enhancements
-        * add extra option for disabling LAPACK in ESMF ([PR #2821](https://github.com/easybuilders/easybuild-easyblocks/pull/2821))
+        * refusing to build binutils when the system version is newer ([issue #2817](https://github.com/easybuilders/easybuild-easyblocks/issues/2817))
       * *updates*
-        * ...
+        * update version of `config.guess` used by `ConfigureMake` ([PR #2826](https://github.com/easybuilders/easybuild-easyblocks/issues/2826))
+        * update LLVM easyblock to put '`cmake`' symlink in place so separate CMake modules requires for LLVM 15+ can be found ([PR #2832](https://github.com/easybuilders/easybuild-easyblocks/pull/2832))
       * new software
-        * add generic `JuliaPackage` easyblock ([PR #2816](https://github.com/easybuilders/easybuild-easyblocks/pull/2816))
-          * used for:
-            * `IJulia` ([PR #16494](https://github.com/easybuilders/easybuild-easyconfigs/pull/16494))
-            * `MultilevelEstimators` ([PR #15630](https://github.com/easybuilders/easybuild-easyconfigs/pull/15630))
+        * add generic `JuliaBundle` easyblock ([PR #2830](https://github.com/easybuilders/easybuild-easyblocks/pull/2830))
       * *changes*
         * ...
     * **easyconfigs**
       * **still over 700 open easyconfig PRs...**
       * bug fixes/reports
-        * ...
+        * fix source_urls for colossalai ([PR #16693](https://github.com/easybuilders/easybuild-easyconfigs/pull/16693))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * ...
@@ -108,13 +120,14 @@ List of attendees (XXX):
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008))
         * PyTorch v1.12.1 ([PR #16453](https://github.com/easybuilders/easybuild-easyconfigs/pull/16453))
       * changes
-        * ...
+        *  switch IJulia and MultilevelEstimators to JuliaBundle easyblock ([PR #16665](https://github.com/easybuilders/easybuild-easyconfigs/pull/16665))
+        * rename hyperopt to Hyperopt ([PR #16697](https://github.com/easybuilders/easybuild-easyconfigs/pull/16697))
 
 ### Update on porting of EasyBuild docs to MarkDown
 
 * See https://github.com/easybuilders/easybuild-docs (preview @ https://easybuilders.github.io/easybuild-docs)
 * WIP [framework PR #4117](https://github.com/easybuilders/easybuild-framework/pull/4117) to add support for `--output-format=md` (used for auto-generated documentation)
-* still need to find a good way to handle the API documentatin
+* still need to find a good way to handle the API documentation
 
 ### 2022b common toolchains
 
@@ -137,6 +150,7 @@ List of attendees (XXX):
 * key software
   * Perl 5.36.0 (done, see [PR #16204](https://github.com/easybuilders/easybuild-easyconfigs/pull/16204))
   * Python 3.10.8 (done, see [PR #16632](https://github.com/easybuilders/easybuild-easyconfigs/pull/16632))
+  * X11 v20221110 (done, see [PR #16664](https://github.com/easybuilders/easybuild-easyconfigs/pull/16664))
 
 ### Q&A
 
