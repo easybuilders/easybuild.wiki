@@ -7,6 +7,25 @@ Notes on the **210th** EasyBuild conference call, Wednesday 923 November 2022 (1
 List of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent)
+* Mikael
+* John Dey
+* Sebastian
+* Em Dragowsky
+* Maxime
+* Jordi C
+* Thomas
+* Alan
+* Sebastien
+* Fotis
+* Simon
+* Alex
+* Jasper
+* Adam
+* Bart
+* Lars
+* Umashankar
+* Caspar
+
 
 
 * Simon Branford (Univ. of Birmingham, UK)
@@ -41,6 +60,12 @@ List of attendees (XXX):
         * add explicit `return` when no checksums match those specified in a tuple ([PR #4112](https://github.com/easybuilders/easybuild-framework/pull/4112))
       * *enhancements*
         * add support for checksums specified in external `checksums.json` file ([PR #3749](https://github.com/easybuilders/easybuild-framework/pull/3749))
+          * should we adopt the use of this in the central easyconfigs repo?
+          * complications:
+             * dealing with merge conflicts in easyconfig PRs...
+             * `--new-pr` and/or `--merge-pr` would need to be made a bit more intelligent
+             * Bart: there's some analogy with Gentoo manifest files here
+          * `--new-pr` should also have support for including a `checksums.json` into a PR
         * take into account custom configuration options specified in easystack file ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
       * *changes*
         * drop support for easystack files using '`software`' top-level key ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
@@ -59,9 +84,12 @@ List of attendees (XXX):
           * used for:
             * `IJulia` ([PR #16494](https://github.com/easybuilders/easybuild-easyconfigs/pull/16494))
             * `MultilevelEstimators` ([PR #15630](https://github.com/easybuilders/easybuild-easyconfigs/pull/15630))
+          * from-source Julia build is still to be done...
+            * cfr. Bart's old [PR #11522]()
     * **easyconfigs**
       * *~100 easyconfig PRs were merged since last conf call*
         * [26 PRs merged PRs related to BioHackathon](https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+label%3ABioHack2022)
+          * target was to get specific pipeline to work: https://github.com/easybuilders/easybuild-easyconfigs/pull/16613/files
       * *bug fixes*
         * define `$GTKDOCIZE` as `'echo'` before generating configure script for recent HarfBuzz versions ([PR #16570](https://github.com/easybuilders/easybuild-easyconfigs/pull/16570))
         * use '`cpan.metacpan.org`' rather than '`www.cpan.org`' in extension source_urls for recent Perl easyconfigs ([PR #16611](https://github.com/easybuilders/easybuild-easyconfigs/pull/16611))
@@ -126,6 +154,9 @@ List of attendees (XXX):
 ### Update on porting of EasyBuild docs to MarkDown
 
 * See https://github.com/easybuilders/easybuild-docs (preview @ https://easybuilders.github.io/easybuild-docs)
+* status
+  * pages that should be porting are mostly done
+  * almost boils down to auto-generated pages + API part
 * WIP [framework PR #4117](https://github.com/easybuilders/easybuild-framework/pull/4117) to add support for `--output-format=md` (used for auto-generated documentation)
 * still need to find a good way to handle the API documentation
 
@@ -154,4 +185,4 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Mikael: working on framework PR for NVHPC-based full toolchain (incl. FlexiBLAS + OpenMPI)
