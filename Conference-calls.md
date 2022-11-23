@@ -36,7 +36,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed 7 Dec 2022 (09:00 UTC, 10:00 CET)
 * Wed 21 Dec 2022 (16:00 UTC, 17:00 CET)
 * Wed 4 Jan 2023 (09:00 UTC, 10:00 CET)
-* Wed 18 Dec 2023 (16:00 UTC, 17:00 CET)
+* Wed 18 Jan 2023 (16:00 UTC, 17:00 CET)
 
 ### Notes
 
