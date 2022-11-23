@@ -15,6 +15,8 @@ Breaking changes being considered for EasyBuild v5.0
     - `run` + `run_qa` (vs `run_cmd` + `run_cmd_qa`)
 - deprecate use of `True` in `dependencies` to use system toolchain => use `SYSTEM` instead
 - enable installing extensions in parallel by default
+- make `Bundle` a central concept in framework (instead of a special generic easyblock) (cfr. [issue #3403](https://github.com/easybuilders/easybuild-framework/issues/3403))
+- rename `run` method used to install extensions to something better ([issue #4113](https://github.com/easybuilders/easybuild-framework/issues/4113))
 
 ## Easyblocks
 
