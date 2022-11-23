@@ -6,11 +6,13 @@ Notes on the **210th** EasyBuild conference call, Wednesday 923 November 2022 (1
 
 List of attendees (XXX):
 
+* Kenneth Hoste (HPC-UGent)
+
+
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Ade Fewings (Supercomputing Wales, UK)
 * Jasper Grimm (University of York, UK)
-* Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen & LUST)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
@@ -34,11 +36,12 @@ List of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * ...
+        * add explicit return when no checksums match those specified in a tuple ([PR #4112](https://github.com/easybuilders/easybuild-framework/pull/4112))
       * *enhancements*
-        * ...
+        * add support for checksums specified in external `checksums.json` file ([PR #3749](https://github.com/easybuilders/easybuild-framework/pull/3749))
+        * take into account custom configuration options specified in easystack file ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
       * *changes*
-        * ...
+        * drop support for easystack files using '`software`' top-level key ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
     * **easyblocks**
       * *bug fixes*
         * ...
@@ -67,11 +70,15 @@ List of attendees (XXX):
     * **framework**
       * *reported bugs / bug fixes*
         * `sanity_check_rpath` should not check for `libcuda.so.1` ([PR #4095](https://github.com/easybuilders/easybuild-framework/issues/4095))
+        * fix build options that should have empty list as default value ([PR #4108](https://github.com/easybuilders/easybuild-framework/pull/4108))
+        * catch easyconfig parsing failure so we can generate and post a test report ([PR #4109](https://github.com/easybuilders/easybuild-framework/pull/4109))
       * *enhancements*
         * add `easybuild.tools.LooseVersion` (since `distutils` is deprecated in Python 3.10) ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
-        * take into account custom configuration options specified in easystack file + drop support for easystack files using 'software' top-level key ([PR #4057](https://github.com/easybuilders/easybuild-framework/pull/4057))
-          * docs update ([PR #832](https://github.com/easybuilders/easybuild/pull/832))
+        * add support for AOCC compiler + AMD FFTW library and definitions for amd, aocc, aompi toolchains ([PR #4058](https://github.com/easybuilders/easybuild-framework/pull/4058))
+        * add Arch Linux compatibility for OS dependency resolution ([PR #4116](https://github.com/easybuilders/easybuild-framework/pull/4116))
         * add support for `--filter-rpath-sanity-libs` to skip RPATH sanity check for designated libraries ([PR #4119](https://github.com/easybuilders/easybuild-framework/pull/4119))
+        * add `sanity_check_load_module` method to `EasyBlock` to provide control over when module is loaded during sanity check step ([PR #4125](https://github.com/easybuilders/easybuild-framework/pull/4125))
+        * verify that the compilers supposed to be used actually work ([issue #4124](https://github.com/easybuilders/easybuild-framework/issues/4124))
       * *changes*
         * also run unit tests with Python 3.11 (WIP) ([PR #4092](https://github.com/easybuilders/easybuild-framework/pull/4092))
     * **easyblocks**
