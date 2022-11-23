@@ -4,41 +4,27 @@ Notes on the **210th** EasyBuild conference call, Wednesday 923 November 2022 (1
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (19):
 
-* Kenneth Hoste (HPC-UGent)
-* Mikael
-* John Dey
-* Sebastian
-* Em Dragowsky
-* Maxime
-* Jordi C
-* Thomas
-* Alan
-* Sebastien
-* Fotis
-* Simon
-* Alex
-* Jasper
-* Adam
-* Bart
-* Lars
-* Umashankar
-* Caspar
-
-
-
+* Sebastian Achilles (J ülich Supercomputing Centre, Germany)
+* Maxime Boissonneault (Digital Research Alliance of Canada)
 * Simon Branford (Univ. of Birmingham, UK)
+* Jordi Camps (CNAG-CRG, Spain)
+* John Dey (Fred Hutch, Seattle, US)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Ade Fewings (Supercomputing Wales, UK)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
+* Fotis Georgatos (EPFL, Switzerland)
 * Jasper Grimm (University of York, UK)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Kurt Lust (UAntwerpen & LUST)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Jurij Pečar (EMBL, Germany)
-* Jörg Saßmannshausen (Imperial College London, UK)
 * Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Minas Trattou (Cyprus Institute)
+* Kenneth Hoste (HPC-UGent)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Sebastien Moretti (SIB, Switzerland)
+* Alan O'Cais (CECAM, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Umashankar Sivakumar (AMD)
+* Caspar van Leeuwen (SURF, Netherlands)
+* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
