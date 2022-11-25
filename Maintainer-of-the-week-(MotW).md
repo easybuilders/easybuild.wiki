@@ -9,7 +9,7 @@
     * _easyconfigs_: Lars (*OK*)
     * _everything else_: Simon (*OK*)
   * Nov 28 - Dec 2
-    * _easyconfigs_: Jasper (*proposal*)
+    * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Bart (*OK*)
 * Dec'22
   * 5-9 Dec'22
