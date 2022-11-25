@@ -13,8 +13,8 @@
     * _everything else_: Bart (*OK*)
 * Dec'22
   * 5-9 Dec'22
-    * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Simon (*proposal*)
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Simon (*OK*)
   * 12-16 Dec'22
     * _easyconfigs_: Sebastian (*OK*)
     * _everything else_: Bart (*proposal*)
@@ -26,14 +26,14 @@
     * _everything else_: Miguel (*OK*)
 * Jan'23
   * 2-6 Jan'23
-    * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Simon (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Simon (*OK*)
   * 9-13 Jan'23
     * _easyconfigs_: Jasper (*proposal*)
     * _everything else_: Bart (*proposal*)
   * 16-20 Jan'23
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _everything else_: Alex (*OK*)
   * 23-27 Jan'23
     * _easyconfigs_: Jasper (*proposal*)
     * _everything else_: Alan (*proposal*)
