@@ -17,7 +17,7 @@
     * _everything else_: Simon (*OK*)
   * 12-16 Dec'22
     * _easyconfigs_: Sebastian (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * 19-23 Dec'22
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*OK*)
@@ -30,7 +30,7 @@
     * _everything else_: Simon (*OK*)
   * 9-13 Jan'23
     * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * 16-20 Jan'23
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alex (*OK*)
