@@ -16,14 +16,14 @@
     * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Simon (*proposal*)
   * 12-16 Dec'22
-    * _easyconfigs_: Sebastian (*proposal*)
+    * _easyconfigs_: Sebastian (*OK*)
     * _everything else_: Bart (*proposal*)
   * 19-23 Dec'22
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Alan (*proposal*)
   * 26-30 Dec'22
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
 * Jan'23
   * 2-6 Jan'23
     * _easyconfigs_: Bob (*proposal*)
