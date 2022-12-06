@@ -116,7 +116,7 @@ List of attendees (19):
       * enhancements
         * refusing to build binutils when the system version is newer ([issue #2817](https://github.com/easybuilders/easybuild-easyblocks/issues/2817))
       * *updates*
-        * update version of `config.guess` used by `ConfigureMake` ([PR #2826](https://github.com/easybuilders/easybuild-easyblocks/issues/2826))
+        * update version of `config.guess` used by `ConfigureMake` ([issue #2826](https://github.com/easybuilders/easybuild-easyblocks/issues/2826))
         * update LLVM easyblock to put '`cmake`' symlink in place so separate CMake modules requires for LLVM 15+ can be found ([PR #2832](https://github.com/easybuilders/easybuild-easyblocks/pull/2832))
       * new software
         * add generic `JuliaBundle` easyblock ([PR #2830](https://github.com/easybuilders/easybuild-easyblocks/pull/2830))
