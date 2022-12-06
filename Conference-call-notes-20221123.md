@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **210th** EasyBuild conference call, Wednesday 923 November 2022 (16:00 UTC)
+Notes on the **210th** EasyBuild conference call, Wednesday 23 November 2022 (16:00 UTC)
 
 #### Attendees
 
