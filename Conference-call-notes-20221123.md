@@ -71,7 +71,7 @@ List of attendees (19):
             * `IJulia` ([PR #16494](https://github.com/easybuilders/easybuild-easyconfigs/pull/16494))
             * `MultilevelEstimators` ([PR #15630](https://github.com/easybuilders/easybuild-easyconfigs/pull/15630))
           * from-source Julia build is still to be done...
-            * cfr. Bart's old [PR #11522]()
+            * cfr. Bart's old [PR #11522](https://github.com/easybuilders/easybuild-easyconfigs/pull/11522)
     * **easyconfigs**
       * *~100 easyconfig PRs were merged since last conf call*
         * [26 PRs merged PRs related to BioHackathon](https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+label%3ABioHack2022)
