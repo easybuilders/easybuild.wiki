@@ -54,9 +54,13 @@ List of attendees (XXX):
     * **easyblocks**
       * *bug fixes*
         * create `$XDG_CACHE_HOME` for PyTorch tests ([PR #2806](https://github.com/easybuilders/easybuild-easyblocks/pull/2806))
+        * fix counting of failures in PyTorch tests ([PR #2834](https://github.com/easybuilders/easybuild-easyblocks/pull/2834))
+        * fix Python 2.7 compatibility of PyTorch easyblock ([PR #2840](https://github.com/easybuilders/easybuild-easyblocks/pull/2840))
       * *enhancements*
-        * ...
+        * automatically cancel Github Action workflow runs for outdated commits ([PR #2835](https://github.com/easybuilders/easybuild-easyblocks/pull/2835))
+        * use fixed names for bazel/wrapper subdirectories used when building TensorFlow, to make debugging easier ([PR #2841](https://github.com/easybuilders/easybuild-easyblocks/pull/2841))
       * *updates*
+        * update Xmipp easyblock to handle effects of CUDA at SYSTEM level and newer CUDA version requirements for stdc++ ([PR #2831](https://github.com/easybuilders/easybuild-easyblocks/pull/2831))
         * update LLVM easyblock to put '`cmake`' symlink in place so separate CMake modules requires for LLVM 15+ can be found ([PR #2832](https://github.com/easybuilders/easybuild-easyblocks/pull/2832))
       * *changes*
         * ...
