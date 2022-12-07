@@ -67,18 +67,26 @@ List of attendees (XXX):
       * new software
         * add generic `JuliaBundle` easyblock ([PR #2830](https://github.com/easybuilders/easybuild-easyblocks/pull/2830))
     * **easyconfigs**
-      * *~XXX easyconfig PRs were merged since last conf call*
+      * *~75 easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * add patches to fix PyTorch 1.10.0 build on POWER ([PR #15904](https://github.com/easybuilders/easybuild-easyconfigs/pull/15904))
+        * make sure that Python dependency is actually used for VTK 9.0.1 ([PR #16741](https://github.com/easybuilders/easybuild-easyconfigs/pull/16741))
+        * fix source_urls for colossalai 0.1.8 (no longer available via PyPI, only via GitHub repo) ([PR #16693](https://github.com/easybuilders/easybuild-easyconfigs/pull/16693))
       * *enhancements*
-        * ...
+        * install subtree support for recent git versions ([PR #16784](https://github.com/easybuilders/easybuild-easyconfigs/pull/16784) + [PR #16785](https://github.com/easybuilders/easybuild-easyconfigs/pull/16785))
+        * add libmad dependency to SoX v14.4.2 ([PR #16758](https://github.com/easybuilders/easybuild-easyconfigs/pull/16758))
+        * automatically cancel Github Action workflow runs for outdated commits ([PR #16754](https://github.com/easybuilders/easybuild-easyconfigs/pull/16754))
       * *(noteworthy) new software*
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
-        * ...
+        * `Alfred` ([PR #16780](https://github.com/easybuilders/easybuild-easyconfigs/pull/16780))
+        * `NVSHMEM` ([PR #14832](https://github.com/easybuilders/easybuild-easyconfigs/pull/14832))
+        * `scvi-tools` ([PR #16457](https://github.com/easybuilders/easybuild-easyconfigs/pull/16457) + [PR #16458](https://github.com/easybuilders/easybuild-easyconfigs/pull/16458))
       * *noteworthy software updates*
-        * PyTorch v1.12.1 ([PR #16453](https://github.com/easybuilders/easybuild-easyconfigs/pull/16453))
+        * TensorFlow v2.8.4 ([PR #16779](https://github.com/easybuilders/easybuild-easyconfigs/pull/16779))
+        * PyTorch v1.12.1 ([PR #16453](https://github.com/easybuilders/easybuild-easyconfigs/pull/16453) + [PR #16484](https://github.com/easybuilders/easybuild-easyconfigs/pull/16484))
       * changes
         * switch IJulia and MultilevelEstimators to JuliaBundle easyblock ([PR #16665](https://github.com/easybuilders/easybuild-easyconfigs/pull/16665))
+        * only give read permissions in GitHub Actions workflows ([PR #16263](https://github.com/easybuilders/easybuild-easyconfigs/pull/16263/files))
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
@@ -92,13 +100,15 @@ List of attendees (XXX):
       * *changes*
         * also run unit tests with Python 3.11 (WIP) ([PR #4092](https://github.com/easybuilders/easybuild-framework/pull/4092))
         * auto-enable use of oneAPI C/C++ compilers for intel-compilers >= 2022.2.0 ([PR #4135](https://github.com/easybuilders/easybuild-framework/pull/4135))
+        * deprecate support for running EasyBuild with Python 2 ([PR #4136](https://github.com/easybuilders/easybuild-framework/pull/4136))
     * **easyblocks**
       * bug reports/fixes
         * load module early during `PythonPackage`'s sanity check step via `sanity_check_load_module` ([PR #2828](https://github.com/easybuilders/easybuild-easyblocks/pull/2828))
           * to fix `--sanity-check-only` not working for software installed with `PythonPackage` (see [issue #2745](https://github.com/easybuilders/easybuild-easyblocks/issues/2745))
       * enhancements
+        * set `$TEMPDIRPATH` for testsuite in the BerkeleyGW easyblock, to avoid polluting `/tmp` ([PR #2836](https://github.com/easybuilders/easybuild-easyblocks/pull/2836))
         * allow use of `test_cmd` without `runtest` for `ConfigureMake` ([PR #2837](https://github.com/easybuilders/easybuild-easyblocks/pull/2837))
-        * enhance CMakeMake easyblock to run ctest command if runtest is True ([PR #2838](https://github.com/easybuilders/easybuild-easyblocks/pull/2838))
+        * enhance `CMakeMake` easyblock to run `ctest` command if `runtest` is `True` ([PR #2838](https://github.com/easybuilders/easybuild-easyblocks/pull/2838))
       * *updates*
         * ...
       * new software
