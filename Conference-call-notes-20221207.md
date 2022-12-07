@@ -4,28 +4,18 @@ Notes on the **211th** EasyBuild conference call, Wednesday 7 December 2022 (09:
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (10):
 
-* Kenneth Hoste (HPC-UGent)
-
-* Sebastian Achilles (J ülich Supercomputing Centre, Germany)
-* Maxime Boissonneault (Digital Research Alliance of Canada)
 * Simon Branford (Univ. of Birmingham, UK)
-* Jordi Camps (CNAG-CRG, Spain)
-* John Dey (Fred Hutch, Seattle, US)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
-* Fotis Georgatos (EPFL, Switzerland)
-* Jasper Grimm (University of York, UK)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kenneth Hoste (HPC-UGent)
+* Alain van Hoof (TU Eindhoven, Netherlands)
+* Åke Sandgren (Umeå University, Sweden) 
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Jurij Pečar (EMBL, Germany)
+* Abdoul Wahid Mainassara (LuxProvide, Luxembourg)
 * Sebastien Moretti (SIB, Switzerland)
-* Alan O'Cais (CECAM, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
-* Umashankar Sivakumar (AMD)
-* Caspar van Leeuwen (SURF, Netherlands)
-* Lars Viklund (Umeå University, Sweden)
+* Jasper Grimm (University of York, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 
 #### Agenda
 
@@ -162,7 +152,15 @@ List of attendees (XXX):
   * Qt5 v5.15.7 with `GCCcore/12.2.0` ([PR #16810](https://github.com/easybuilders/easybuild-easyconfigs/pull/16810))
     * PRs for required dependencies are still missing
     * What do we do with JasPer? Use v4.0.0? Use latest v3.x?
+      * need to keep an eye on grib (for WRF), ...
+* mpi4py should be split off from SciPy-bundle
 
 ### Q&A
 
-* ...
+* Jörg: support for IPUs in EasyBuild
+   * we can set up a meeting to discuss how support for IPUs can be implemented in EasyBuild
+* software pulling in lots of dependencies automatically
+   * like PSI4, FreeFem++
+   * how to deal with this...
+   * getting control over dependencies is better for multiple reasons (testing, offline installation, ...)
+   * it's often also worthwhile to check what other packages are doing: https://salsa.debian.org/science-team/freefempp/-/tree/master/debian
