@@ -118,13 +118,14 @@ List of attendees (XXX):
     * **easyconfigs**
       * **still over 700 open easyconfig PRs...**
       * bug fixes/reports
-        * fix source_urls for colossalai ([PR #16693](https://github.com/easybuilders/easybuild-easyconfigs/pull/16693))
+        * skip remaining PyTorch 1.12.1 test timeout ([PR #16793](https://github.com/easybuilders/easybuild-easyconfigs/pull/16793))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * ...
       * *noteworthy software updates*
         * CP2K v9.1 & v2022.1 for foss 2022a ([PR #16007](https://github.com/easybuilders/easybuild-easyconfigs/pull/16007))
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008))
+        * Qt5 v5.15.7 with `GCCcore/12.2.0` ([PR #16810](https://github.com/easybuilders/easybuild-easyconfigs/pull/16810))
       * changes
         * rename hyperopt to Hyperopt ([PR #16697](https://github.com/easybuilders/easybuild-easyconfigs/pull/16697))
 
@@ -158,6 +159,9 @@ List of attendees (XXX):
   * Perl 5.36.0 (done, see [PR #16204](https://github.com/easybuilders/easybuild-easyconfigs/pull/16204))
   * Python 3.10.8 (done, see [PR #16632](https://github.com/easybuilders/easybuild-easyconfigs/pull/16632))
   * X11 v20221110 (done, see [PR #16664](https://github.com/easybuilders/easybuild-easyconfigs/pull/16664))
+  * Qt5 v5.15.7 with `GCCcore/12.2.0` ([PR #16810](https://github.com/easybuilders/easybuild-easyconfigs/pull/16810))
+    * PRs for required dependencies are still missing
+    * What do we do with JasPer? Use v4.0.0? Use latest v3.x?
 
 ### Q&A
 
