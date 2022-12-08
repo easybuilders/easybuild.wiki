@@ -4,18 +4,20 @@ Notes on the **211th** EasyBuild conference call, Wednesday 7 December 2022 (09:
 
 #### Attendees
 
-List of attendees (10):
+List of attendees (11):
 
 * Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent)
 * Alain van Hoof (TU Eindhoven, Netherlands)
+* Lev Lafayette (Univ. of Melbourne, Australia)
+* Sebastien Moretti (SIB, Switzerland)
+* Jurij Pečar (EMBL, Germany)
 * Åke Sandgren (Umeå University, Sweden) 
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Jurij Pečar (EMBL, Germany)
 * Abdoul Wahid Mainassara (LuxProvide, Luxembourg)
-* Sebastien Moretti (SIB, Switzerland)
-* Jasper Grimm (University of York, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+
 
 #### Agenda
 
