@@ -4,20 +4,15 @@ Notes on the **212th** EasyBuild conference call, Wednesday 21 December 2022 (16
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (7):
 
 * Kenneth Hoste (HPC-UGent)
-
-* Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Jasper Grimm (University of York, UK)
-* Alain van Hoof (TU Eindhoven, Netherlands)
-* Lev Lafayette (Univ. of Melbourne, Australia)
-* Sebastien Moretti (SIB, Switzerland)
-* Jurij Pečar (EMBL, Germany)
-* Åke Sandgren (Umeå University, Sweden) 
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Åke Sandgren (Umeå University, Sweden)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Abdoul Wahid Mainassara (LuxProvide, Luxembourg)
+* Sebastian Achilles (JSC, Germany)
+* Lars Viklund (Umeå University, Sweden)
 
 
 #### Agenda
@@ -99,6 +94,7 @@ List of attendees (XXX):
         * make iimkl toolchain aware of intel-compilers ([PR #4146](https://github.com/easybuilders/easybuild-framework/pull/4146))
         * add support for `postinstallmsgs` ([PR #4145](https://github.com/easybuilders/easybuild-framework/pull/4145))
         * allow to directly import EasyConfig constants from the module ([PR #4144](https://github.com/easybuilders/easybuild-framework/pull/4144))
+        * https://github.com/easybuilders/easybuild-framework/pull/4146
       * *changes*
         * trim CI test configurations to avoid hitting GitHub rate limits ([PR #4148](https://github.com/easybuilders/easybuild-framework/pull/4148))
     * **easyblocks**
@@ -167,7 +163,7 @@ List of attendees (XXX):
   * auto-enable use of oneAPI C/C++ compilers for intel-compilers >= 2022.2.0 ([PR #4135](https://github.com/easybuilders/easybuild-framework/pull/4135))
     * opt-out for C/C++ possible via `oneapi_c_cxx` toolchain option
     * opt-in for Fortrab possible via `oneapi_fortran` toolchain option
-  * ([PR #4143](https://github.com/easybuilders/easybuild-framework/pull/4143))
+  * add gfbf as subtoolchain of foss  ([PR #4143](https://github.com/easybuilders/easybuild-framework/pull/4143))
   * Perl 5.36.0 w/ `GCCcore/12.2.0` (done, see [PR #16204](https://github.com/easybuilders/easybuild-easyconfigs/pull/16204))
   * Python 3.10.8 w/ `GCCcore/12.2.0` (done, see [PR #16632](https://github.com/easybuilders/easybuild-easyconfigs/pull/16632))
     * `setuptools` was downgraded to 63.4.3 ([PR #16915](https://github.com/easybuilders/easybuild-easyconfigs/pull/16915))
@@ -179,4 +175,8 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* segmentation faults in tests for Nektar v5.2.0 ([PR #16953](https://github.com/easybuilders/easybuild-easyconfigs/pull/16953))
+  * seems like TinyXML is also missing as a dependency (see `generoso` test report)
+* PSI4 PRs by Jörg ([PR #16887](https://github.com/easybuilders/easybuild-easyconfigs/pull/16887) + [PR #16895](https://github.com/easybuilders/easybuild-easyconfigs/pull/16895))
+  * good target for a "merge sprint" session!
+  * probably makes sense to collapse the Libint easyconfig into PSI4 (using `Bundle`), since it's very specific to PSI4 anyway
