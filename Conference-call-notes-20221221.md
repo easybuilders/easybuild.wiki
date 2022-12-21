@@ -118,38 +118,37 @@ List of attendees (XXX):
 
 ### 2022b common toolchains
 
-* proposal for `foss/2022b`
-  * see [`foss/2022.10`](https://github.com/easybuilders/easybuild-easyconfigs/blob/develop/easybuild/easyconfigs/f/foss/foss-2022.10.eb)
-  * GCC 12.2.0 + binutils 2.39 *(current latest)*
-  * UCX 1.13.1 + libfabric 1.16.1 + OpenMPI v4.1.4 *(current latest)* - same as in `foss/2022a`
-  * OpenBLAS 0.3.21 + FlexiBLAS 3.2.1 *(current latest)*
-  * FFTW 3.3.10 *(current latest)* - same as in `foss/2022a`
-  * ScaLAPACK 2.2.0 *(current latest)* - same as in `foss/2022a`
-* proposal for `intel/2022b`:
-  * see [`intel/2022.11`](https://github.com/easybuilders/easybuild-easyconfigs/blob/develop/easybuild/easyconfigs/i/intel/intel-2022.11.eb)
-  * upstream docs: https://software.intel.com/content/www/us/en/develop/articles/oneapi-standalone-components.html
-  * base: GCC 12.2.0 + binutils 2.39 *(current latest)*
-  * Intel C/C++/Fortran compilers 2022.2.1 (classic + oneAPI) *(current latest)*
-  * Intel MPI 2021.7.1 *(current latest)*
-  * Intel MKL 2022.2.1 *(current latest)*
-  * we should enable the use of oneAPI C/C++ compilers by default for this Intel compilers versions
-    * this will require separate toolchain options to enable C/C++ oneAPI compilers and Fortran oneAPI compilers
-* key software
-  * Perl 5.36.0 (done, see [PR #16204](https://github.com/easybuilders/easybuild-easyconfigs/pull/16204))
-  * Python 3.10.8 (done, see [PR #16632](https://github.com/easybuilders/easybuild-easyconfigs/pull/16632))
-  * X11 v20221110 (done, see [PR #16664](https://github.com/easybuilders/easybuild-easyconfigs/pull/16664))
+* no changes compared to candidate toolchains (`foss/2022.10`, `intel/2022.11`)
+* `foss/2022b` ([PR #16961](https://github.com/easybuilders/easybuild-easyconfigs/pull/16961))
+  * GCC 12.2.0 + binutils 2.39
+  * UCX 1.13.1 + libfabric 1.16.1 + OpenMPI v4.1.4
+  * OpenBLAS 0.3.21 + FlexiBLAS 3.2.1
+  * FFTW 3.3.10 *(current latest)*
+  * ScaLAPACK 2.2.0 *(current latest)*
+* `intel/2022b` ([PR #16962](https://github.com/easybuilders/easybuild-easyconfigs/pull/16962))
+  * base: GCC 12.2.0 + binutils 2.39
+  * Intel C/C++/Fortran compilers 2022.2.1 (classic + oneAPI)
+  * Intel MPI 2021.7.1
+  * Intel MKL 2022.2.1
+* limited testing, only trouble with things unrelated to updated toolchain components
+  * excessive long-running tests for netCDF on `generoso` ([PR #16834](https://github.com/easybuilders/easybuild-easyconfigs/pull/16834))
+  * changed install procedure for `scipy` >= v1.9 ([PR #16912](https://github.com/easybuilders/easybuild-easyconfigs/pull/16912))
+    * now using Meson to configure build
+    * correctly specifying BLAS/LAPACK library to use is not straightforward (cfr. [draft easyblocks PR #2848](https://github.com/easybuilders/easybuild-easyblocks/pull/2848))
+* merged PRs
+  * auto-enable use of oneAPI C/C++ compilers for intel-compilers >= 2022.2.0 ([PR #4135](https://github.com/easybuilders/easybuild-framework/pull/4135))
+    * opt-out for C/C++ possible via `oneapi_c_cxx` toolchain option
+    * opt-in for Fortrab possible via `oneapi_fortran` toolchain option
+  * ([PR #4143](https://github.com/easybuilders/easybuild-framework/pull/4143))
+  * Perl 5.36.0 w/ `GCCcore/12.2.0` (done, see [PR #16204](https://github.com/easybuilders/easybuild-easyconfigs/pull/16204))
+  * Python 3.10.8 w/ `GCCcore/12.2.0` (done, see [PR #16632](https://github.com/easybuilders/easybuild-easyconfigs/pull/16632))
+    * `setuptools` was downgraded to 63.4.3 ([PR #16915](https://github.com/easybuilders/easybuild-easyconfigs/pull/16915))
+  * X11 v20221110 w/ `GCCcore/12.2.0` (done, see [PR #16664](https://github.com/easybuilders/easybuild-easyconfigs/pull/16664))
   * Qt5 v5.15.7 with `GCCcore/12.2.0` ([PR #16810](https://github.com/easybuilders/easybuild-easyconfigs/pull/16810))
-    * PRs for required dependencies are still missing
-    * What do we do with JasPer? Use v4.0.0? Use latest v3.x?
-      * need to keep an eye on grib (for WRF), ...
-* mpi4py should be split off from SciPy-bundle
+* PRs to be merged
+  * make iimkl toolchain aware of intel-compilers ([PR #4146](https://github.com/easybuilders/easybuild-framework/pull/4146))
+* mpi4py is being split off from SciPy-bundle (cfr. [PR #16912](https://github.com/easybuilders/easybuild-easyconfigs/pull/16912))
 
 ### Q&A
 
-* Jörg: support for IPUs in EasyBuild
-   * we can set up a meeting to discuss how support for IPUs can be implemented in EasyBuild
-* software pulling in lots of dependencies automatically
-   * like PSI4, FreeFem++
-   * how to deal with this...
-   * getting control over dependencies is better for multiple reasons (testing, offline installation, ...)
-   * it's often also worthwhile to check what other packages are doing: https://salsa.debian.org/science-team/freefempp/-/tree/master/debian
+* ...
