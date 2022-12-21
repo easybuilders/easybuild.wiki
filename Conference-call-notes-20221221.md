@@ -35,16 +35,24 @@ List of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * ...
+        * always start with empty list for banned/requires libraries to avoid that corresponding build option is updated in-place ([PR #4137](https://github.com/easybuilders/easybuild-framework/pull/4137))
+        * fix container tests by using EPEL archive URL for downloading Singularity RPM ([PR #4138](https://github.com/easybuilders/easybuild-framework/pull/4138))
       * *enhancements*
-        * ...
+        * add sanity_check_load_module method to EasyBlock to provide control over when module is loaded during sanity check step ([PR #4125](https://github.com/easybuilders/easybuild-framework/pull/4125))
+        * also run unit tests with Python 3.11 ([PR #4092](https://github.com/easybuilders/easybuild-framework/pull/4092) + add Python 3.11 to classifiers in setup.py ([PR #4141](https://github.com/easybuilders/easybuild-framework/pull/4141))
+        * add `gfbf` as subtoolchain of `foss` ([PR #4143](https://github.com/easybuilders/easybuild-framework/pull/4143))
+          * `gfbf` is short for GCC + FlexiBLAS + FFTW
+          * can be used for software that requires BLAS/LAPACK/FFTW, but doesn't require MPI
+          * example: `SciPy-bundle` (after moving `mpi4py` to a separate easyconfig)
       * *changes*
-        * ...
+        * deprecate support for running EasyBuild with Python 2 ([PR #4136](https://github.com/easybuilders/easybuild-framework/pull/4136))
+        * auto-enable use of oneAPI C/C++ compilers for intel-compilers >= 2022.2.0 ([PR #4135](https://github.com/easybuilders/easybuild-framework/pull/4135))
       * *docs*
         * ...
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * load module early during `PythonPackage`'s sanity check step via `sanity_check_load_module` ([PR #2828](https://github.com/easybuilders/easybuild-easyblocks/pull/2828))
+          * to fix `--sanity-check-only` not working for software installed with `PythonPackage` (see [issue #2745](https://github.com/easybuilders/easybuild-easyblocks/issues/2745))
       * *enhancements*
         * ...
       * *updates*
@@ -69,21 +77,18 @@ List of attendees (XXX):
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
-        * ...
+        * use `-march=x86-64 -mtune=generic` instead of `-xSSE2` when using Intel oneAPI compilers ([PR #4147](https://github.com/easybuilders/easybuild-framework/pull/4147))
+        * partially skip test_det_copy_ec_specs if no GitHub token is available ([PR #4149](https://github.com/easybuilders/easybuild-framework/pull/4149))
       * *enhancements*
         * add `easybuild.tools.LooseVersion` (since `distutils` is deprecated in Python 3.10) ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
         * add support for using `--output-format=md` (MarkDown) ([PR #4117](https://github.com/easybuilders/easybuild-framework/pull/4117))
         * add support for `--filter-rpath-sanity-libs` to skip RPATH sanity check for designated libraries ([PR #4119](https://github.com/easybuilders/easybuild-framework/pull/4119))
-        * add `sanity_check_load_module` method to `EasyBlock` to provide control over when module is loaded during sanity check step ([PR #4125](https://github.com/easybuilders/easybuild-framework/pull/4125))
-        * add `checksums.json` support for Github integration ([PR #4133](https://github.com/easybuilders/easybuild-framework/pull/4133))
+        * make iimkl toolchain aware of intel-compilers ([PR #4146](https://github.com/easybuilders/easybuild-framework/pull/4146))
       * *changes*
-        * also run unit tests with Python 3.11 (WIP) ([PR #4092](https://github.com/easybuilders/easybuild-framework/pull/4092))
-        * auto-enable use of oneAPI C/C++ compilers for intel-compilers >= 2022.2.0 ([PR #4135](https://github.com/easybuilders/easybuild-framework/pull/4135))
-        * deprecate support for running EasyBuild with Python 2 ([PR #4136](https://github.com/easybuilders/easybuild-framework/pull/4136))
+        * trim CI test configurations to avoid hitting GitHub rate limits ([PR #4148](https://github.com/easybuilders/easybuild-framework/pull/4148))
     * **easyblocks**
       * bug reports/fixes
-        * load module early during `PythonPackage`'s sanity check step via `sanity_check_load_module` ([PR #2828](https://github.com/easybuilders/easybuild-easyblocks/pull/2828))
-          * to fix `--sanity-check-only` not working for software installed with `PythonPackage` (see [issue #2745](https://github.com/easybuilders/easybuild-easyblocks/issues/2745))
+        * ...
       * enhancements
         * set `$TEMPDIRPATH` for testsuite in the BerkeleyGW easyblock, to avoid polluting `/tmp` ([PR #2836](https://github.com/easybuilders/easybuild-easyblocks/pull/2836))
         * allow use of `test_cmd` without `runtest` for `ConfigureMake` ([PR #2837](https://github.com/easybuilders/easybuild-easyblocks/pull/2837))
