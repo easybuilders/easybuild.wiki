@@ -22,24 +22,26 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 21 Dec 2022 (16:00 UTC, 17:00 CET)
+* Wed 4 Jan 2023 (09:00 UTC, 10:00 CET)
 * topics:
   * overview of recent developments
-  * update on porting of EasyBuild docs to MarkDown (see https://github.com/easybuilders/easybuild-docs)
-  * 2022b common toolchains
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed 4 Jan 2023 (09:00 UTC, 10:00 CET)
 * Wed 18 Jan 2023 (16:00 UTC, 17:00 CET)
+* Wed 1 Feb 2023 (09:00 UTC, 10:00 CET)
+* Wed 15 Feb 2023 (16:00 UTC, 17:00 CET)
+* Wed 1 Mar 2023 (09:00 UTC, 10:00 CET)
+* Wed 15 Mar 2023 (16:00 UTC, 17:00 CET)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20221221]]
  * [[Conference call notes 20221207]]
  * [[Conference call notes 20221123]]
  * [[Conference call notes 20221109]]
