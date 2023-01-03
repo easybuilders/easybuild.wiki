@@ -24,7 +24,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 * Wed 4 Jan 2023 (09:00 UTC, 10:00 CET)
 * topics:
-  * overview of recent developments
+  * overview of recent developments + outlook to EasyBuild v4.7.0
+  * update on porting of EasyBuild docs to MarkDown
   * Q&A
 
 #### Future EasyBuild conference calls
