@@ -94,7 +94,6 @@ List of attendees (7):
         * make iimkl toolchain aware of intel-compilers ([PR #4146](https://github.com/easybuilders/easybuild-framework/pull/4146))
         * add support for `postinstallmsgs` ([PR #4145](https://github.com/easybuilders/easybuild-framework/pull/4145))
         * allow to directly import EasyConfig constants from the module ([PR #4144](https://github.com/easybuilders/easybuild-framework/pull/4144))
-        * https://github.com/easybuilders/easybuild-framework/pull/4146
       * *changes*
         * trim CI test configurations to avoid hitting GitHub rate limits ([PR #4148](https://github.com/easybuilders/easybuild-framework/pull/4148))
     * **easyblocks**
