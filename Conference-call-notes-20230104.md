@@ -4,18 +4,20 @@ Notes on the **213th** EasyBuild conference call, Wednesday 4 January 2023 (09:0
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (12):
 
-* Kenneth Hoste (HPC-UGent)
-
-
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Åke Sandgren (Umeå University, Sweden)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
-* Jörg Saßmannshausen (Imperial College London, UK)
 * Sebastian Achilles (JSC, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alain van Hoof (TU Eindhoven, Netherlands)
+* Kenneth Hoste (HPC-UGent)
+* Alexander Grund (TU Dresden, Germany)
+* Kurt Lust (UAntwerpen & LUST)
+* Sebastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Jurij Pečar (EMBL, Germany) 
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
 * Lars Viklund (Umeå University, Sweden)
-
 
 #### Agenda
 
@@ -32,9 +34,10 @@ List of attendees (XXX):
     * **framework**
       * *bug fixes*
         * use `-march=x86-64 -mtune=generic` instead of `-xSSE2` when using Intel oneAPI compilers ([PR #4147](https://github.com/easybuilders/easybuild-framework/pull/4147))
-        * partially skip test_det_copy_ec_specs if no GitHub token is available ([PR #4149](https://github.com/easybuilders/easybuild-framework/pull/4149))
+        * partially skip `test_det_copy_ec_specs` if no GitHub token is available ([PR #4149](https://github.com/easybuilders/easybuild-framework/pull/4149))
       * *enhancements*
         * add `easybuild.tools.LooseVersion` (since `distutils` is deprecated in Python 3.10) ([PR #3794](https://github.com/easybuilders/easybuild-framework/pull/3794))
+          * see also [issue #3963](https://github.com/easybuilders/easybuild-framework/issues/3963)
         * add support for `--filter-rpath-sanity-libs` to skip RPATH sanity check for designated libraries ([PR #4119](https://github.com/easybuilders/easybuild-framework/pull/4119))
         * add support for `postinstallmsgs` ([PR #4145](https://github.com/easybuilders/easybuild-framework/pull/4145))
         * make `iimkl` toolchain aware of intel-compilers ([PR #4146](https://github.com/easybuilders/easybuild-framework/pull/4146))
@@ -134,4 +137,11 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* simint ([PR #16886](https://github.com/easybuilders/easybuild-easyconfigs/pull/16886))
+* NVHPC toolchain should be ready to go ([PR #16724](https://github.com/easybuilders/easybuild-easyconfigs/pull/16724))
+   * still need to add `nvofbf` toolchain definition to framework;
+* recent versions of Intel MPI and Slurm and PMIx
+  * Intel MPI's hydra is reporting that it's ignoring PMI stuff when`$I_MPI_PMI_LIBRARY` is set, when using `srun`;
+  * seems like unsetting `$I_MPI_PMI_LIBRARY` works fine, although it disagrees with the documentation (cfr. https://slurm.schedmd.com/mpi_guide.html#intel_mpi);
+* should we consider switching to `iomkl` as common toolchain, instead of `intel`
+  * Sebastian: at JSC, recent software is now installed on top of Parastation MPI, and users can switch to Intel MPI (without rebuilding);
