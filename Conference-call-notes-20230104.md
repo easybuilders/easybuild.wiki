@@ -138,6 +138,8 @@ List of attendees (12):
 ### Q&A
 
 * simint ([PR #16886](https://github.com/easybuilders/easybuild-easyconfigs/pull/16886))
+  * problematic tests: long-running, several seemingly fail with precision errors
+  * but test command always has zero exit code...
 * NVHPC toolchain should be ready to go ([PR #16724](https://github.com/easybuilders/easybuild-easyconfigs/pull/16724))
    * still need to add `nvofbf` toolchain definition to framework;
 * recent versions of Intel MPI and Slurm and PMIx
