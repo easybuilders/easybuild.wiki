@@ -4,20 +4,20 @@ Notes on the **214th** EasyBuild conference call, Wednesday 18 January 2023 (16:
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (12):
 
-* Kenneth Hoste (HPC-UGent)
 * Sebastian Achilles (JSC, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
-* Alain van Hoof (TU Eindhoven, Netherlands)
+* Jasper Grimm (University of York, UK)
 * Alexander Grund (TU Dresden, Germany)
+* Kenneth Hoste (HPC-UGent)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen & LUST)
 * Sebastien Moretti (SIB, Switzerland)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada)
 * Jurij Pečar (EMBL, Germany) 
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
@@ -77,6 +77,8 @@ List of attendees (XXX):
         * add alternative checksum for UCX 1.13.1 after source tarball was changed in-place (without actual code changes) ([PR #17077](https://github.com/easybuilders/easybuild-easyconfigs/pull/17077))
         * explictely download qe-gipaw source tarball from qe-gipaw GitHub repository in QuantumESPRESSO 7.1 easyconfigs ([PR #17129](https://github.com/easybuilders/easybuild-easyconfigs/pull/17129))
         * add patch for GCCcore 11.1.0 + 11.2.0 to fix AVX2 bug ([PR #17135](https://github.com/easybuilders/easybuild-easyconfigs/pull/17135))
+            * very difficult to check whether software installations built with GCCcore/11.2.0 are affected by this
+            * reinstalling software built on top rebuilt compiler may be neccessary, although it only affects software using a particular instruction - could affect BLAS, OpenMPI, etc.
         * fix source URL for p7zip v17.x, moved to p7zip-project repo ([#17144](https://github.com/easybuilders/easybuild-easyconfigs/pull/17144))
       * *enhancements*
         * added extensions to R 4.2.1 ([PR #17125](https://github.com/easybuilders/easybuild-easyconfigs/pull/17125)) and R-bundle-Bioconductor 3.15 ([PR #17126](https://github.com/easybuilders/easybuild-easyconfigs/pull/17126))
@@ -84,9 +86,13 @@ List of attendees (XXX):
         * see also overview at https://github.com/easybuilders/easybuild-easyconfigs/issues?q=is%3Amerged+label%3Anew
         * UCX-ROCm ([PR #17033](https://github.com/easybuilders/easybuild-easyconfigs/pull/17033))
         * `nvofbf/2022.07` toolchain, incl. NVHPC v22.7, FFTW v3.3.10, FlexiBLAS 3.0.4, OpenBLAS v0.3.20, ... ([PR #16724](https://github.com/easybuilders/easybuild-easyconfigs/pull/16724))
+            * use case is mostly VASP
+            * still some issues with BLIS (which doesn't seem to support getting built with NVHPC currently), not included as a FlexiBLAS backend in this toolchain, can be fixed if there's a need
+            * can't use gfortran in this toolchain, because FlexiBLAS gets built with Intel ABI (calling conventions)
       * *noteworthy software updates*
         * ReFrame v4.0.1 ([PR #17116](https://github.com/easybuilders/easybuild-easyconfigs/pull/17116))
         * numba v0.56.4 ([PR #16814](https://github.com/easybuilders/easybuild-easyconfigs/pull/16814) + [PR #17148](https://github.com/easybuilders/easybuild-easyconfigs/pull/17148))
+            * do we really need a numba easyconfig with CUDA included?
       * changes
         * ...
 * work in progress
@@ -96,6 +102,7 @@ List of attendees (XXX):
         * improve error when checksum dict has no entry for a file ([PR #4150](https://github.com/easybuilders/easybuild-framework/pull/4150))
         * fix to_checksums with None values in dicts and recursion ([PR #4159](https://github.com/easybuilders/easybuild-framework/pull/4159))
         * fix the checksum type check ([PR #4164](https://github.com/easybuilders/easybuild-framework/pull/4164))
+            * see also [docs PR #853](https://github.com/easybuilders/easybuild/pull/853)
         * fix use of locate in check_os_dependency ([PR #4166](https://github.com/easybuilders/easybuild-framework/pull/4166))
         * use better test assertions by replacing use of assertFalse/assertTrue ([PR #4170](https://github.com/easybuilders/easybuild-framework/pull/4170))
       * *enhancements*
@@ -106,6 +113,7 @@ List of attendees (XXX):
     * **easyblocks**
       * bug reports/fixes
         * fix finding of failed tests in output of PyTorch test step ([PR #2859](https://github.com/easybuilders/easybuild-easyblocks/pull/2859))
+            * Alexander has been pushing back lots of fixes to PyTorch, see https://github.com/pytorch/pytorch/issues/created_by/Flamefire + https://github.com/pytorch/pytorch/pulls/Flamefire
         * imkl easyblock is not compatible with --sanity-check-only for imkl-FFTW ([issue #2860](https://github.com/easybuilders/easybuild-easyblocks/issues/2860))
       * enhancements
         * allow use of `test_cmd` without `runtest` for `ConfigureMake` ([PR #2837](https://github.com/easybuilders/easybuild-easyblocks/pull/2837))
@@ -167,4 +175,46 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Mikael: iomkl vs iofbf (+ iifbf?)
+    * MKL or FlexiBLAS for BLAS/LAPACK
+    * iofbf would imply losing compatibility with intel w.r.t. subtoolchains (compiler+BLAS/LAPACK only)
+    * build systems need to be aware of FlexiBLAS
+    * ComputeCanada has been using iofbf (but toolchains are not exposed to end users)
+        * FlexiBLAS defaults to BLIS on AMD systems, MKL on Intel systems
+        * in-house framework patch to link to -lflexiblas-intel when using Intel compilers
+    * should we consider using FlexiBLAS also in intel toolchain, with MKL as default backend?
+        * could be problematic for software that uses symbols from other parts of MKL (outside of BLAS/LAPACK)
+    * another aspect is 64-bit integer support
+        * FlexiBLAS does have support for this (but we may not be using it currently)
+    * would support for listing multiple toolchains in a single easyconfig help?
+        * we would still need to test with all these toolchains
+        * we currently don't run tests with using different FlexiBLAS backend (like BLIS)
+* Mikael: anyone have experience/in-depth knowledge with EGL?
+    * JSC has some experts there, we should check if they're open to give an EasyBuild Tech Talk on this topic?
+    * VirtuaGL implemented support for EGL, big help for rendering on headless nodes
+    * supports leveraging GPUs for using rendering buffer without having a screen
+    * hardware vs software rendering
+    * see also Mikael's repo @ https://github.com/Micket/gears
+* Which CUDA to use for 2022b?
+    * CUDA 12.x is the first one to support H100 (?)
+    * some trouble emerged with UCC and CUDA 12.0.0
+* Mikael: reluctant to port over CuPy patch to newer versions
+    * see https://github.com/easybuilders/easybuild-easyconfigs/blob/develop/easybuild/easyconfigs/c/CuPy/CuPy-8.5.0_sanitycheck_fix.patch
+    * CuPy easyconfig copies libcuda stubs in postinstallcmds, and patches cupy/__init__.py to remove those stubs and edit itself - yikes!
+        * see https://github.com/easybuilders/easybuild-easyconfigs/blob/develop/easybuild/easyconfigs/c/CuPy/CuPy-8.5.0-fosscuda-2020b.eb
+    * do we need a way to easily detect whether or not libcuda is provided by the OS?
+        * some (boolean) constant set by framework (`OS_LIBCUDA_FOUND`, `GPU_AVAILABLE`, ...)
+          ```python
+          if OS_LIBCUDA:
+              # run tests...
+          ```
+        * examples for CuPy easyconfig:
+          ```python
+          # skip import test for cupy if OS doesn't have libcuda.so
+          if not OS_LIBCUDA:
+              modulename = False
+          sanity_check_commands = ["LD_PRELOAD=$EBROOTCUDA/lib/stubs/libcuda.so python -c 'import cupy'"]
+          if not GPU_AVAILABLE:
+              print_warning = "not running tests, no GPU available"
+              ...
+          ```
