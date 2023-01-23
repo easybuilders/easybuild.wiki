@@ -5,26 +5,35 @@
 ## Planning
 
 * Jan'23
+  * 2-6 Jan'23
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Simon (*OK*)
+  * 9-13 Jan'23
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Bart (*OK*)
+  * 16-20 Jan'23
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Alex (*OK*)
   * 23-27 Jan'23
     * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Alan (*OK*)
 
 * Feb'23
   * 30 Jan'23 - 3 Feb'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Simon (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 6-10 Feb'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Alex (*proposal*)
   * 13-17 Feb'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 20-24 Feb'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Jasper (*proposal*)
   * 27 Feb'23 - 3 Mar'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Sam (*proposal*)
 
 ## Goals
 
