@@ -27,7 +27,7 @@
     * _everything else_: Alex (*OK*)
   * 13-17 Feb'23
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Åke (*OK*)
   * 20-24 Feb'23
     * _easyconfigs_: Bob (*proposal*)
     * _everything else_: Jasper (*OK*)
