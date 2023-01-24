@@ -20,20 +20,20 @@
 
 * Feb'23
   * 30 Jan'23 - 3 Feb'23
-    * _easyconfigs_: Simon (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
     * _everything else_: Bart (*proposal*)
   * 6-10 Feb'23
     * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _everything else_: Alex (*OK*)
   * 13-17 Feb'23
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Åke (*proposal*)
   * 20-24 Feb'23
     * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Jasper (*proposal*)
+    * _everything else_: Jasper (*OK*)
   * 27 Feb'23 - 3 Mar'23
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Sam (*proposal*)
+    * _everything else_: Sam (*OK*)
 
 ## Goals
 
