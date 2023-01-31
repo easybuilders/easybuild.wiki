@@ -36,8 +36,12 @@ List of attendees (XXX):
     * **framework**
       * *bug fixes*
         * use better test assertions by replacing use of assertFalse/assertTrue ([PR #4170](https://github.com/easybuilders/easybuild-framework/pull/4170))
+        * avoid GC3Pie deprecation warning ([PR #4185](https://github.com/easybuilders/easybuild-framework/pull/4185))
+        * correctly restore `sys.path` in tests ([PR #4186](https://github.com/easybuilders/easybuild-framework/pull/4186))
+        * suppress output of `--skip-test-step` test ([PR #4187](https://github.com/easybuilders/easybuild-framework/pull/4187))
+        * fix flaky `test_search_file` due to accidental matches for .*C++ search pattern ([PR #4190](https://github.com/easybuilders/easybuild-framework/pull/4190))
       * *enhancements*
-        * ...
+        * enforce absolute paths as start dir of extensions ([PR #4196](https://github.com/easybuilders/easybuild-framework/pull/4196))
       * *changes*
         * ...
       * *docs*
@@ -60,6 +64,7 @@ List of attendees (XXX):
         * add patch to make ncbi-vdb 3.0.0 compatible with HDF5 1.12.2 ([PR #17140](https://github.com/easybuilders/easybuild-easyconfigs/pull/17140))
       * *enhancements*
         * add sanity check command to OpenMolcas v22.10 ([PR #17128](https://github.com/easybuilders/easybuild-easyconfigs/pull/17128))
+        * add `Set::Object` and `Heap::Fibonacci` extensions to Perl 5.32.1 ([PR #17151](https://github.com/easybuilders/easybuild-easyconfigs/pull/17151))
       * *(noteworthy) new software*
         * ...
       * *noteworthy software updates*
