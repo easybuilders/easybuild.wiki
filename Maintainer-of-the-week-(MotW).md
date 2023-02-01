@@ -4,20 +4,6 @@
 
 ## Planning
 
-* Jan'23
-  * 2-6 Jan'23
-    * _easyconfigs_: Bob (*OK*)
-    * _everything else_: Simon (*OK*)
-  * 9-13 Jan'23
-    * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Bart (*OK*)
-  * 16-20 Jan'23
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alex (*OK*)
-  * 23-27 Jan'23
-    * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Alan (*OK*)
-
 * Feb'23
   * 30 Jan'23 - 3 Feb'23
     * _easyconfigs_: Simon (*OK*)
@@ -792,3 +778,6 @@ Most recently updated issues/PRs:
   * 16-20 Jan'23
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alex (*OK*)
+  * 23-27 Jan'23
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Alan (*OK*)
