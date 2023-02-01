@@ -35,11 +35,13 @@ List of attendees (XXX):
 * recent changes
     * **framework**
       * *bug fixes*
-        * use better test assertions by replacing use of assertFalse/assertTrue ([PR #4170](https://github.com/easybuilders/easybuild-framework/pull/4170))
+        * fix use of locate in check_os_dependency ([PR #4166](https://github.com/easybuilders/easybuild-framework/pull/4166))
+        * use better test assertions by replacing use of `assertFalse`/`assertTrue` ([PR #4170](https://github.com/easybuilders/easybuild-framework/pull/4170))
         * avoid GC3Pie deprecation warning ([PR #4185](https://github.com/easybuilders/easybuild-framework/pull/4185))
         * correctly restore `sys.path` in tests ([PR #4186](https://github.com/easybuilders/easybuild-framework/pull/4186))
         * suppress output of `--skip-test-step` test ([PR #4187](https://github.com/easybuilders/easybuild-framework/pull/4187))
         * fix flaky `test_search_file` due to accidental matches for .*C++ search pattern ([PR #4190](https://github.com/easybuilders/easybuild-framework/pull/4190))
+        * print warning when non-existing `start_dir` is specified for extension ([PR #4201](https://github.com/easybuilders/easybuild-framework/pull/4201))
       * *enhancements*
         * enforce absolute paths as start dir of extensions ([PR #4196](https://github.com/easybuilders/easybuild-framework/pull/4196))
       * *changes*
@@ -75,14 +77,23 @@ List of attendees (XXX):
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
-        * Python packages are being installed to `local/lib/python*/dist-packages` due to tweaks to sysconfig.py in OS ([issue #4128](https://github.com/easybuilders/easybuild-framework/issues/4128))
-        * improve error when checksum dict has no entry for a file ([PR #4150](https://github.com/easybuilders/easybuild-framework/pull/4150))
-        * fix to_checksums with None values in dicts and recursion ([PR #4159](https://github.com/easybuilders/easybuild-framework/pull/4159))
-        * fix the checksum type check ([PR #4164](https://github.com/easybuilders/easybuild-framework/pull/4164))
-            * see also [docs PR #853](https://github.com/easybuilders/easybuild/pull/853)
-        * fix use of locate in `check_os_dependency` ([PR #4166](https://github.com/easybuilders/easybuild-framework/pull/4166))
+        * Python packages are being installed to `local/lib/python*/dist-packages` due to tweaks to `sysconfig.py` in OS ([issue #4128](https://github.com/easybuilders/easybuild-framework/issues/4128))
+        * check type of `versionsuffix` value in `det_full_ec_version`, and raise useful error message if it's not a string ([PR #4184](https://github.com/easybuilders/easybuild-framework/pull/4184))
+        * use skip markers and `skipTest` in tests ([PR #4188](https://github.com/easybuilders/easybuild-framework/pull/4188))
+        * reduce number of CI jobs by testing for Lua and Tcl module syntax in a single CI job ([PR #4192](https://github.com/easybuilders/easybuild-framework/pull/4192))
+        * dependencies of first build are still loaded for all next builds with an easystack file ([issue #4194](https://github.com/easybuilders/easybuild-framework/issues/4194))
+        * using multiple PRs in `--from-pr` gives symlink error when combined with `--copy-ec` ([issue #4197](https://github.com/easybuilders/easybuild-framework/issues/4197))
       * *enhancements*
+        * fixes/enhancements w.r.t. checksums ([PR #4159](https://github.com/easybuilders/easybuild-framework/pull/4159), [PR #4150](https://github.com/easybuilders/easybuild-framework/pull/4150), [PR #4164](https://github.com/easybuilders/easybuild-framework/pull/4164))
         * allow to directly import `EasyConfig` constants from the module ([PR #4144](https://github.com/easybuilders/easybuild-framework/pull/4144))
+        * providing `OS_LIBCUDA_FOUND` and `GPU_AVAILABLE` type constants to easyconfigs for convenient checking ([issue #4183](https://github.com/easybuilders/easybuild-framework/issues/4183))
+        * make `--search` aware of extensions ([issue #4189](https://github.com/easybuilders/easybuild-framework/issues/4189))
+        * add pre/post extension hook (triggered before/after individual extension installations) ([PR #4193](https://github.com/easybuilders/easybuild-framework/pull/4193), fixes [issue #4191](https://github.com/easybuilders/easybuild-framework/issues/4191))
+          * adding `pre_extension_hook` is confusing w.r.t. existing `pre_extensions_hook`
+          * better naming?
+            * `pre_install_extension_hook`?
+            * `pre_single_extension_hook`?
+            * other suggestions?
         * enhance documentation of checksums easyconfig parameter ([docs PR #853](https://github.com/easybuilders/easybuild-docs/pull/104))
       * *changes*
         * ...
@@ -129,8 +140,12 @@ List of attendees (XXX):
 
 ### Source tarballs provided by GitHub will change 
 
-* see https://github.blog/changelog/2023-01-30-git-archive-checksums-may-change/ + https://github.com/orgs/community/discussions/45830
-* ...
+* see (old and re-opened) [easyconfigs issue #5151](https://github.com/easybuilders/easybuild-easyconfigs/issues/5151)
+* see also https://github.blog/changelog/2023-01-30-git-archive-checksums-may-change/ + https://github.com/orgs/community/discussions/45830
+* workaround could be to start using NAR hashes: a checksum on the *contents* of the source tarball (see [framework issue #4200](https://github.com/easybuilders/easybuild-framework/issues/4200))
+  * big caveat here: we would need to unpack tarballs in order to compute checksum, which implies being vulnerable to zip bombs, etc.
+  * so doesn't seem like a good idea
+* only other option is to add alternative SHA256 checksums for (generated) source tarballs we download from GitHub...
 
 ### Q&A
 
