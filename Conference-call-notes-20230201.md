@@ -7,9 +7,18 @@ Notes on the **215th** EasyBuild conference call, Wednesday 1 February 2023 (09:
 List of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent)
+* Simon Branford (Univ. of Birmingham, UK)
+* Adam
+* Kurt
+* Sébastien
+* Jasper
+* Jakub Kropacek (IT4Innovations)
+* Jure
+* Alex
+* Mikael
+* Åke
 
 * Sebastian Achilles (JSC, Germany)
-* Simon Branford (Univ. of Birmingham, UK)
 * Jasper Grimm (University of York, UK)
 * Alexander Grund (TU Dresden, Germany)
 * Adam Huffman (Big Data Institute, Oxford, UK)
@@ -87,6 +96,7 @@ List of attendees (XXX):
         * use proper source tarball instead of cloning GitHub repository for wxWidgets v3.2.1 ([PR #17167](https://github.com/easybuilders/easybuild-easyconfigs/pull/17167))
         * stick to older PyQt-builder in easyconfig for PyQt5 5.15.5, so that 'pip check' passes ([PR #16703](https://github.com/easybuilders/easybuild-easyconfigs/pull/16703))
         * HDF5 has a FORTRAN api so must be at compiler level ([PR #17221](https://github.com/easybuilders/easybuild-easyconfigs/pull/17221))
+          * should we add a check in EasyBuild framework that produces a warning (or opt-in installation failure) if `.mod` files are being found in the installation directory and `GCCcore`;
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
@@ -165,8 +175,13 @@ List of attendees (XXX):
 * workaround could be to start using NAR hashes: a checksum on the *contents* of the source tarball (see [framework issue #4200](https://github.com/easybuilders/easybuild-framework/issues/4200))
   * big caveat here: we would need to unpack tarballs in order to compute checksum, which implies being vulnerable to zip bombs, etc.
   * so doesn't seem like a good idea
+  * this also requires 
 * only other option is to add alternative SHA256 checksums for (generated) source tarballs we download from GitHub...
 
 ### Q&A
 
-* ...
+* Mikael: UCC 1.1.0 (used as dep for OpenMPI in 4.1.4 in foss/2022b) is not compatible with CUDA 12
+   * can we patch UCC 1.1.0 in UCC-CUDA to make it compatible with CUDA 12?
+    * maybe with https://github.com/openucx/ucc/pull/700 ?
+   * other option is in-place update of UCC in OpenMPI 4.1.4
+    * but there's no new UCC release yet (expected April 2023)
