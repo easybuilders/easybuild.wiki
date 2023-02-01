@@ -4,29 +4,19 @@ Notes on the **215th** EasyBuild conference call, Wednesday 1 February 2023 (09:
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (11):
 
-* Kenneth Hoste (HPC-UGent)
 * Simon Branford (Univ. of Birmingham, UK)
-* Adam
-* Kurt
-* Sébastien
-* Jasper
-* Jakub Kropacek (IT4Innovations)
-* Jure
-* Alex
-* Mikael
-* Åke
-
-* Sebastian Achilles (JSC, Germany)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium) 
 * Jasper Grimm (University of York, UK)
-* Alexander Grund (TU Dresden, Germany)
+* Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen & LUST)
 * Sebastien Moretti (SIB, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
+* Jakub Kropáček (IT4Innovations, Czech Republic)
 * Jurij Pečar (EMBL, Germany) 
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
