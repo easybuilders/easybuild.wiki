@@ -135,7 +135,7 @@ List of attendees (XXX):
         * add pmix patch to iomkl OpenMPI 4.1.1 ([PR #17240](https://github.com/easybuilders/easybuild-easyconfigs/pull/17240))
         * source tarball for XZ 5.2.7 no longer available ([issue #17157](https://github.com/easybuilders/easybuild-easyconfigs/issues/17162))
       * enhancements
-        * add Set::Object extension to Perl 5.32.1 ([PR #17151](https://github.com/easybuilders/easybuild-easyconfigs/pull/17151))
+        * ...
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
         * Finder ([PR #16910](https://github.com/easybuilders/easybuild-easyconfigs/pull/16910))
