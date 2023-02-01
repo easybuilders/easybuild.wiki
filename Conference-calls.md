@@ -25,6 +25,9 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed 1 Feb 2023 (09:00 UTC, 10:00 CET)
 * topics:
   * overview of recent developments
+  * update on porting of EasyBuild docs to MarkDown (done!)
+  * source tarballs provided by GitHub will change
+    * see https://github.blog/changelog/2023-01-30-git-archive-checksums-may-change/ + https://github.com/orgs/community/discussions/45830
   * Q&A
 
 #### Future EasyBuild conference calls
