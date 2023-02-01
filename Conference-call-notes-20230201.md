@@ -43,6 +43,7 @@ List of attendees (XXX):
         * fix flaky `test_search_file` due to accidental matches for .*C++ search pattern ([PR #4190](https://github.com/easybuilders/easybuild-framework/pull/4190))
         * print warning when non-existing `start_dir` is specified for extension ([PR #4201](https://github.com/easybuilders/easybuild-framework/pull/4201))
       * *enhancements*
+        * add testinstall custom easyconfig parameter to PythonPackage easyblock ([PR #2872](https://github.com/easybuilders/easybuild-easyblocks/pull/2872))
         * enforce absolute paths as start dir of extensions ([PR #4196](https://github.com/easybuilders/easybuild-framework/pull/4196))
       * *changes*
         * ...
@@ -62,20 +63,30 @@ List of attendees (XXX):
       * new software
         * ...
     * **easyconfigs**
-      * *~XXX easyconfig PRs were merged since last conf call*
+      * *~75 easyconfig PRs were merged since last conf call*
       * *bug fixes*
         * add patches for Qt5 5.15.5 to fix compilation failures in abseil and breakpad with glibc 2.34 ([PR #17165](https://github.com/easybuilders/easybuild-easyconfigs/pull/17165))
         * add patch to make ncbi-vdb 3.0.0 compatible with HDF5 1.12.2 ([PR #17140](https://github.com/easybuilders/easybuild-easyconfigs/pull/17140))
+        * add patches for Qt5 5.15.5 to fix compilation failures in abseil and breakpad with glibc 2.34 ([PR #17165](https://github.com/easybuilders/easybuild-easyconfigs/pull/17165))
+        * fix typo in PMIx-4.1.0 for EBROOTLIBFABRIC ([PR #17204](https://github.com/easybuilders/easybuild-easyconfigs/pull/17204))
+        * remove dependency on Pillow from scikit-bio v0.5.7 ([PR #17178](https://github.com/easybuilders/easybuild-easyconfigs/pull/17178))
       * *enhancements*
         * add sanity check command to OpenMolcas v22.10 ([PR #17128](https://github.com/easybuilders/easybuild-easyconfigs/pull/17128))
         * add `Set::Object` and `Heap::Fibonacci` extensions to Perl 5.32.1 ([PR #17151](https://github.com/easybuilders/easybuild-easyconfigs/pull/17151))
+        * add additional extensions to Python 3.10.8 (required for scipy test suite) ([PR #17159](https://github.com/easybuilders/easybuild-easyconfigs/pull/17159))
+        * add SDL2 dependency for FFmpeg 5.0.1 to build ffplay ([PR #17213](https://github.com/easybuilders/easybuild-easyconfigs/pull/17213))
+        * enhance OpenFold 1.0.1 for standalone usage ([PR #17206](https://github.com/easybuilders/easybuild-easyconfigs/pull/17206))
       * *(noteworthy) new software*
-        * ...
+        * finder ([PR #16910](https://github.com/easybuilders/easybuild-easyconfigs/pull/16910))
+        * dorado ([PR #17195](https://github.com/easybuilders/easybuild-easyconfigs/pull/17195))
       * *noteworthy software updates*
         * PySCF 2.1.1 ([PR #16862](https://github.com/easybuilders/easybuild-easyconfigs/pull/16862))
         * `iomkl/2021b` ([PR #17147](https://github.com/easybuilders/easybuild-easyconfigs/pull/17147))
+        * `intel/2022.12` ([PR #17176](https://github.com/easybuilders/easybuild-easyconfigs/pull/17176))
       * changes
-        * ...
+        * use proper source tarball instead of cloning GitHub repository for wxWidgets v3.2.1 ([PR #17167](https://github.com/easybuilders/easybuild-easyconfigs/pull/17167))
+        * stick to older PyQt-builder in easyconfig for PyQt5 5.15.5, so that 'pip check' passes ([PR #16703](https://github.com/easybuilders/easybuild-easyconfigs/pull/16703))
+        * HDF5 has a FORTRAN api so must be at compiler level ([PR #17221](https://github.com/easybuilders/easybuild-easyconfigs/pull/17221))
 * work in progress
     * **framework**
       * *reported bugs / bug fixes*
@@ -119,6 +130,10 @@ List of attendees (XXX):
       * **still close to 800 open easyconfig PRs...**
       * bug fixes/reports
         * fix patch for TensorFlow 2.5+ on ARM ([PR #17101](https://github.com/easybuilders/easybuild-easyconfigs/pull/17101))
+        * ELPA repos changed address ([issue #17162](https://github.com/easybuilders/easybuild-easyconfigs/issues/17162))
+        * in-place update of R extension spatial-7.3-14.tar.gz ([issue #17233](https://github.com/easybuilders/easybuild-easyconfigs/issues/17233))
+        * add pmix patch to iomkl OpenMPI 4.1.1 ([PR #17240](https://github.com/easybuilders/easybuild-easyconfigs/pull/17240))
+        * source tarball for XZ 5.2.7 no longer available ([issue #17157](https://github.com/easybuilders/easybuild-easyconfigs/issues/17162))
       * enhancements
         * add Set::Object extension to Perl 5.32.1 ([PR #17151](https://github.com/easybuilders/easybuild-easyconfigs/pull/17151))
       * *new software*
