@@ -50,13 +50,15 @@ List of attendees (XXX):
         * ...
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * check that `sanity_check_module_loaded` attribute exists before querying it in `PythonPackage` easyblock ([PR #2865](https://github.com/easybuilders/easybuild-easyblocks/pull/2865))
+        * fix checking of CUDA/ROCR-Runtime dependencies for Clang to determine default build targets ([PR #2873](https://github.com/easybuilders/easybuild-easyblocks/pull/2873))
       * *enhancements*
         * make NAMD easyblock aware of (pre)testopts ([PR #2856](https://github.com/easybuilders/easybuild-easyblocks/pull/2856))
       * *updates*
         * ...
       * *changes*
-        * ...
+        * use start dir of extension to install R packages ([PR #2867](https://github.com/easybuilders/easybuild-easyblocks/pull/2867))
+          * required because of [framework PR #4196](https://github.com/easybuilders/easybuild-framework/pull/4196)
       * new software
         * ...
     * **easyconfigs**
@@ -100,12 +102,15 @@ List of attendees (XXX):
     * **easyblocks**
       * bug reports/fixes
         * fix finding of failed tests in output of PyTorch test step ([PR #2859](https://github.com/easybuilders/easybuild-easyblocks/pull/2859))
+        * fix `JULIA_DEPOT_PATH` in installation of multiple `JuliaPackage` extensions ([PR #2869](https://github.com/easybuilders/easybuild-easyblocks/pull/2869))
       * enhancements
         * allow use of `test_cmd` without `runtest` for `ConfigureMake` ([PR #2837](https://github.com/easybuilders/easybuild-easyblocks/pull/2837))
         * enhance `CMakeMake` easyblock to run `ctest` command if `runtest` is `True` ([PR #2838](https://github.com/easybuilders/easybuild-easyblocks/pull/2838))
+        * modified the logic to find the PyQt5 sipdir in more places ([PR #2868](https://github.com/easybuilders/easybuild-easyblocks/pull/2868))
       * *updates*
         * update `scipy` easyblock for scipy >= 1.9 to correctly configure BLAS/LAPACK library to use via Meson ([PR #2862](https://github.com/easybuilders/easybuild-easyblocks/pull/2862))
         * fix TensorFlow easyblock for new versions of Bazel & TensorFlow ([PR #2854](https://github.com/easybuilders/easybuild-easyblocks/pull/2854))
+        * update IPP easyblock to support versions >= 2021.2 ([PR #2672](https://github.com/easybuilders/easybuild-easyblocks/pull/2672))
       * new software
         * ...
       * *changes*
