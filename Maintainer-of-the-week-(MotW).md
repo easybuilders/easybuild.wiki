@@ -12,13 +12,13 @@
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Alex (*OK*)
   * 13-17 Feb'23
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Åke (*OK*)
   * 20-24 Feb'23
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Jasper (*OK*)
   * 27 Feb'23 - 3 Mar'23
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Sam (*OK*)
 
 ## Goals
