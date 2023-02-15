@@ -133,7 +133,7 @@ List of attendees (11):
         * ELPA repos changed address ([issue #17162](https://github.com/easybuilders/easybuild-easyconfigs/issues/17162))
         * in-place update of R extension spatial-7.3-14.tar.gz ([issue #17233](https://github.com/easybuilders/easybuild-easyconfigs/issues/17233))
         * add pmix patch to iomkl OpenMPI 4.1.1 ([PR #17240](https://github.com/easybuilders/easybuild-easyconfigs/pull/17240))
-        * source tarball for XZ 5.2.7 no longer available ([issue #17157](https://github.com/easybuilders/easybuild-easyconfigs/issues/17162))
+        * source tarball for XZ 5.2.7 no longer available ([issue #17157](https://github.com/easybuilders/easybuild-easyconfigs/issues/17157))
       * enhancements
         * ...
       * *new software*
