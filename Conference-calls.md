@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 15 Feb 2023 (16:00 UTC, 17:00 CET)
+* Wed 1 Mar 2023 (09:00 UTC, 10:00 CET)
 * topics:
   * overview of recent developments
   * Q&A
@@ -31,13 +31,16 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 1 Mar 2023 (09:00 UTC, 10:00 CET)
 * Wed 15 Mar 2023 (16:00 UTC, 17:00 CET)
+* Wed 29 Mar 2023 (09:00 UTC, 10:00 CET)
+* Wed 12 Apr 2023 (16:00 UTC, 17:00 CET)
+* Wed 26 Apr 2023 (09:00 UTC, 10:00 CET) - will most likely be cancelled since it's during [EUM'23](https://easybuild.io/eum23/)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20230215]]
  * [[Conference call notes 20230201]]
  * [[Conference call notes 20230118]]
  * [[Conference call notes 20230104]]
