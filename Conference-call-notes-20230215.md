@@ -4,7 +4,7 @@ Notes on the **216th** EasyBuild conference call, Wednesday 15 February 2023 (16
 
 #### Attendees
 
-List of attendees (17):
+List of attendees (18):
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
@@ -12,6 +12,7 @@ List of attendees (17):
 * Frank Everdij (TU Delft, Netherlands)
 * Jasper Grimm (University of York, UK)
 * Jorge Guerra (Universidad Politécnica de Madrid, Spain)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
 * Thomas Hoffman (EMBL Heidelberg, Germany)
 * Kenneth Hoste (HPC-UGent)
 * Adam Huffman (Big Data Institute, Oxford, UK)
