@@ -66,6 +66,7 @@
     - should include stuff like "is this change covered by the tests" + "docs update"
     - also on scope for review (code style, logging, ...)
     - see https://github.com/easybuilders/easybuild/wiki/Review-process-for-contributions
+        - this should be moved to the docs, so contributors can easily refer to it (and we can find it more easily)
     - should we limit scope of review to what's being changed in PR?
         - example: new easyblock that works for what it's intended, but maybe not for all possible combinations of easyconfig parameters
         - could also ask to split up huge PRs into smaller ones to actually make progress
@@ -143,5 +144,3 @@
 - (Alex) Update checklist/guidelines for reviewers
 - (NAME) Write templates for new issues/PRs
 - (Åke) review survey
-- (NAME) ACTION
-
