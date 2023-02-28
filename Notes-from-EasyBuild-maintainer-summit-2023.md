@@ -132,15 +132,3 @@
 - CI security needs a good review
 
 - add label to flag PRs that are not being updated, so maintainer can take matters into their own hands
-
-## Part II - Wed 1 Mar 2023
-
-- ...
-
-## Actions
-
-- (Kenneth) Training on framework
-- (NAME) Prepare issues for yearly documentation update
-- (Alex) Update checklist/guidelines for reviewers
-- (NAME) Write templates for new issues/PRs
-- (Åke) review survey
