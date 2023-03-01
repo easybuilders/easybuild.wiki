@@ -138,7 +138,7 @@ List of attendees (XXX):
           * requires netCDF ([PR #16834](https://github.com/easybuilders/easybuild-easyconfigs/pull/16834))
          * AlphaFold 2.3.0 ([PR #16874](https://github.com/easybuilders/easybuild-easyconfigs/pull/16874))
       * changes
-        * in-place update of DB dependency to 18.1.40 in Perl 5.30.2 easyconfig (because sources for DB 18.1.32 are no longer available) ([PR #17319](https://github.com/easybuilders/easybuild-easyconfigs/pull/17319))
+        * ...
 
 
 ### Q&A
