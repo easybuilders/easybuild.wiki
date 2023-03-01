@@ -4,27 +4,31 @@ Notes on the **217th** EasyBuild conference call, Wednesday 1 March 2023 (09:00 
 
 #### Attendees
 
-List of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent)
+List of attendees (21):
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Frank Everdij (TU Delft, Netherlands)
+* André Gemünd (Fraunhofer SCAI, Germany)
 * Jasper Grimm (University of York, UK)
 * Jorge Guerra (Universidad Politécnica de Madrid, Spain)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
+* Sven Hansen (RWTH, Germany)
 * Thomas Hoffman (EMBL Heidelberg, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
+* Jan-Patrick Lehr (AMD)
+* Jakub Kropáček (IT4Innovations, Czech Republic)
+* Emily Loomeijer (TU Eindhoven, Netherlands)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Sebastien Moretti (SIB, Switzerland)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Alan O'Cais (CECAM)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
 * Jurij Pečar (EMBL, Germany) 
-* Alexandre Strube (JSC, Germany)
-* Alain van Hoof (TU Eindhoven, Netherlands) 
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Alain van Hoof (TU Eindhoven, Netherlands)
+* Robin Verschoren (UAntwerpen, Belgium)
+
+
 
 #### Agenda
 
@@ -45,7 +49,7 @@ List of attendees (XXX):
       * *bug fixes*
         * ...
       * *enhancements*
-          * add option to make sanity_check_paths arch dependent ([PR #3845](https://github.com/easybuilders/easybuild-framework/pull/3845))
+          * add option to make `sanity_check_paths` arch dependent ([PR #3845](https://github.com/easybuilders/easybuild-framework/pull/3845))
           * add pre/post extension hook (triggered before/after individual extension installations) ([PR #4193](https://github.com/easybuilders/easybuild-framework/pull/4193))
           * add support for `%(start_dir)s` easyconfig template ([PR #4073](https://github.com/easybuilders/easybuild-framework/pull/4073)) 
           * add support to silence deprecation warning for easyconfigs and toolchains ([PR #4207](https://github.com/easybuilders/easybuild-framework/pull/4207)) 
@@ -63,7 +67,6 @@ List of attendees (XXX):
         * use -x option for "go install" in GoPackage generic easyblock ([PR #2878](https://github.com/easybuilders/easybuild-easyblocks/pull/2878))
         * allow disabling pybind11 tests with `runtest = False` ([PR #2892](https://github.com/easybuilders/easybuild-easyblocks/pull/2892))
         * call parent `post_install_step` in `EasyBuildMeta` easyblock (so postinstallcmds are taken into account) ([PR #2893](https://github.com/easybuilders/easybuild-easyblocks/pull/2893))
-        * How to handle Rust/cargo packages (or how to add a cargo easyblock) ([issue #2899](https://github.com/easybuilders/easybuild-easyblocks/issues/2899))
       * *updates*
         * update scipy easyblock for scipy >= 1.9.0 to use meson/ninja ([PR #2862](https://github.com/easybuilders/easybuild-easyblocks/pull/2862))
         * relax glob pattern to find Mathematica install script ([PR #2896](https://github.com/easybuilders/easybuild-easyblocks/pull/2896))
@@ -113,7 +116,9 @@ List of attendees (XXX):
         * fix CMake `configopts` when iterating (multiple builds) ([PR #2885](https://github.com/easybuilders/easybuild-easyblocks/pull/2885))
         * fix check configure option in FlexiBLAS easyblock ([PR #2886](https://github.com/easybuilders/easybuild-easyblocks/pull/2886))
       * enhancements
-        * modified the logic to find the PyQt5 sipdir in more places ([PR #2868](https://github.com/easybuilders/easybuild-easyblocks/pull/2868))
+        * modify logic in QScintilla easyblock to find the PyQt5 sipdir in more places ([PR #2868](https://github.com/easybuilders/easybuild-easyblocks/pull/2868))
+        * How to handle Rust/cargo packages (or how to add a cargo easyblock) ([issue #2899](https://github.com/easybuilders/easybuild-easyblocks/issues/2899))
+            * easyconfigs installed Rust software also break over time, cfr. [PR #15636](https://github.com/easybuilders/easybuild-easyconfigs/pull/15636)
       * *updates*
         * fix TensorFlow easyblock for new versions of Bazel & TensorFlow ([PR #2854](https://github.com/easybuilders/easybuild-easyblocks/pull/2854))
         * update ESMF easyblock for versions >= 8.4, due to changed structure and naming of their Python bindings ([PR #2875](https://github.com/easybuilders/easybuild-easyblocks/pull/2875))
@@ -140,7 +145,20 @@ List of attendees (XXX):
       * changes
         * ...
 
-
 ### Q&A
 
-* ...
+* dealing with dependencies when installing binaries from a tarball using system toolchain
+    * see Seaview ([PR #17385](https://github.com/easybuilders/easybuild-easyconfigs/pull/17385))
+        * long list of OS dependencies, figuring out what these are is a big effort
+        * if building from source is possible (with reasonable effort), we should
+    * see also [issue #17438](https://github.com/easybuilders/easybuild-easyconfigs/issues/17438)
+    * @ BEAR: often just installing stuff like ANSYS/Blender with system toolchain + installing necessary OS dependencies
+    * use `postinstallmsgs` to warn about assuming that all necessary OS deps are required (for MATLAB for example)
+* PETSc
+    * see PR that adds a "fat" version of PETSc ([PR #15519](https://github.com/easybuilders/easybuild-easyconfigs/pull/15519))
+    * doesn't include Trilinos yet
+        * Trilinos is a problematic case by itself because our easyblock tries to enable too much
+        * should we change tactics in the Trilinos easyblock to aim for a minimal install by default?
+        * Simon abondened Trilinos [PR #15517](https://github.com/easybuilders/easybuild-easyconfigs/pull/15517)
+        * easyblock shouldn't auto-enable all possible features based on provided dependencies, but make everything opt-in?
+    * we haven't seen complaints about missing capabilities in PETSc, so why do the effort to make the PETSc installation fatter?
