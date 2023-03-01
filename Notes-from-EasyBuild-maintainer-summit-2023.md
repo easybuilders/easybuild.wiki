@@ -132,3 +132,80 @@
 - CI security needs a good review
 
 - add label to flag PRs that are not being updated, so maintainer can take matters into their own hands
+
+## Part II - Wed 1 Mar 2023
+
+- attending: Adam, Åke, Alan, Alex, Bart, Caspar, Jasper, Kenneth, Lars, Mikael, Pablo, Sam, Sebastian, Simon
+
+### EasyBuild v5.0
+
+- use of f-strings in easyconfigs?
+    - sure, why not
+    - check in CI for new easyconfigs?
+- load dependencies before unpacking?
+    - perhaps introduce new step and e.g. unpack_dependencies?
+- other feature ideas
+    - being able to express "load PerlBase or Perl", install PerlBase if Perl is not available
+- drop lmod 6/7 support
+    - Ubuntu 20.04 is still on lmod6.6
+- should also allow a list of values for import check
+- software license spec
+    - https://spdx.org/licenses
+    - maybe only required going forward
+    - github uses licensee (https://github.com/licensee/licensee)
+- more inspiration for new run cmd
+    - plumbum
+- support a way of uploading EasyBuild logs for failing installations
+- make EasyBuild logs easier to navigate
+    - could be "backwards-incompatible"
+    - https://docs.easybuild.io/log-files
+        - not found when using "logging" in search box, annoying...
+    - Sam - implemented custom syntax highlighting for Vim
+- libaries.io
+    - supports licensing?
+    - supports dependencies? Could perhaps be used to determine order to install python packages in parallel?
+- Python / R are becoming too fat
+    - Python + R should be "bare"
+    - separate easyconfig for PyPI packages bundle + CRAN packages bundle
+    - yet keep setuptools+pip in Python easyconfig
+        - keep Cython or not?
+- also run --module-only + --sanity-check-only in test reports
+    - to make sure that easyblocks are compatible with these options
+    - these shouldn't block easyconfig PRs though, since fix needs to be in easyblock
+    - this should also go in checklist for easyblock PRs
+- support for resuming interrupted builds
+    - "checkpointing" entire build dir could be expensive
+    - easyblocks would need to be implemented more carefully to support this
+    - bwrap could be useful here (https://github.com/containers/bubblewrap)
+    - declare in easyblock whether resuming an interrupted build is supported by it
+- Alex: feedback on more static easyconfigs
+    - pull out metadata to a separate file (homepage, descr, checksums, etc.)
+    - could also include list of contributors to the support of this software
+    - only have stuff that actually affects the build in the easyconfig file
+    - going beyond https://github.com/easybuilders/easybuild-framework/pull/3749
+    - there's currently no motivation for coming up with a better description
+        - having a single place where description is would make that easier
+    - for PRs that add an easyconfig file for new software, a bot could make a commit/PR to pull apart the metadata into a separate file
+- native support for "bundle of components" should be implemented via extensions
+    - any type of installation should be possible as extension
+        - is "extensions" then still the right term?
+        - should we get rid of the whole easyblock vs extension difference?
+    - next step could be to have more checking on extensions (conflicting versions, etc.)
+    - there should be a way to declare a conflict on component vs a particular module (like OpenSSL)
+        - a way to declare conflicts in module file: `conflicts_with = [...]`
+- make review-pr smarter (for diff reported by bot)
+    - no need to let it report changes in checksums, comments, ...
+    - different implementation of review-pr that just compares easyconfig parameter values (that really matter)
+
+### Easyconfig PRs
+
+- automatically label PRs that haven't seen any activity for N months
+    - section in docs with reasons to close old PRs
+
+## Actions
+
+- (Kenneth) Training on framework
+- (NAME) Prepare issues for yearly documentation update
+- (Alex) Update checklist/guidelines for reviewers
+- (NAME) Write templates for new issues/PRs
+- (Åke+Adam) review survey
