@@ -120,7 +120,7 @@ List of attendees (18):
         * fix TensorFlow easyblock for new versions of Bazel & TensorFlow ([PR #2854](https://github.com/easybuilders/easybuild-easyblocks/pull/2854))
         * update ESMF easyblock for versions >= 8.4, due to changed structure and naming of their Python bindings ([PR #2875](https://github.com/easybuilders/easybuild-easyblocks/pull/2875))
       * new software
-        * scHiCExplorer ([PR #17334](https://github.com/easybuilders/easybuild-easyconfigs/pull/17334))
+        * ...
       * *changes*
         * add deprecation notice to `RPackage` extensions with relative paths in `start_dir` ([PR #2879](https://github.com/easybuilders/easybuild-easyblocks/pull/2879))
     * **easyconfigs**
@@ -134,6 +134,7 @@ List of attendees (18):
         * combine errors of extension patch check into a single failure ([PR #17286](https://github.com/easybuilders/easybuild-easyconfigs/pull/17286))
       * *new software*
         * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
+        * scHiCExplorer ([PR #17334](https://github.com/easybuilders/easybuild-easyconfigs/pull/17334))
       * *noteworthy software updates*
         * CP2K v9.1 & v2022.1 for foss 2022a ([PR #16007](https://github.com/easybuilders/easybuild-easyconfigs/pull/16007))
         * TensorFlow 2.9.1 ([PR #16008](https://github.com/easybuilders/easybuild-easyconfigs/pull/16008)) + v2.11.0 ([PR #17241](https://github.com/easybuilders/easybuild-easyconfigs/pull/17241))
