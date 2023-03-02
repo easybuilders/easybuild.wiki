@@ -11,17 +11,17 @@
 
 * Mar'23
   * 6-10 Mar'23
-    * _easyconfigs_: Jasper (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Alex (*OK*)
   * 13-17 Mar'23
-    * _easyconfigs_: Caspar (*proposal*)
+    * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Bart (*proposal*)
   * 20-24 Mar'23
-    * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Åke (*OK*)
   * 27-31 Mar'23
-    * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Alan (*OK*)
 
 ## Goals
 
