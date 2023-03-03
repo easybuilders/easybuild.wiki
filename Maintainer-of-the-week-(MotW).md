@@ -15,7 +15,7 @@
     * _everything else_: Alex (*OK*)
   * 13-17 Mar'23
     * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Bart (*proposal*)
+    * _everything else_: Bart (*OK*)
   * 20-24 Mar'23
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Åke (*OK*)
