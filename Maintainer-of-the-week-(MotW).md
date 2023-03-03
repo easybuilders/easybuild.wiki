@@ -23,6 +23,20 @@
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Alan (*OK*)
 
+* Apr'23
+  * 3-7 Apr'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 10-14 Apr'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 17-21 Apr'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 24-28 Apr'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+
 ## Goals
 
 * MotW aims to spend ~1h each (working) day looking at incoming questions/problems/contributions
