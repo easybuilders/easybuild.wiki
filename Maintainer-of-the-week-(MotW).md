@@ -4,11 +4,6 @@
 
 ## Planning
 
-* Feb'23
-  * 27 Feb'23 - 3 Mar'23
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Sam (*OK*)
-
 * Mar'23
   * 6-10 Mar'23
     * _easyconfigs_: Jasper (*OK*)
@@ -811,3 +806,6 @@ Most recently updated issues/PRs:
   * 20-24 Feb'23
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Jasper (*OK*)
+  * 27 Feb'23 - 3 Mar'23
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Sam (*OK*)
