@@ -87,7 +87,7 @@ List of attendees (21):
       * *(noteworthy) new software*
         * ...
       * *noteworthy software updates*
-        * SciPy-bundle v2023.02 w/ `gfbf/2022b` (for `foss/2022b`) ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/16912))
+        * SciPy-bundle v2023.02 w/ `gfbf/2022b` (for `foss/2022b`) ([PR #16912](https://github.com/easybuilders/easybuild-easyconfigs/pull/16912))
         * OpenMPI v4.1.5 ([PR #17428](https://github.com/easybuilders/easybuild-easyconfigs/pull/17428))
         * HDF5 1.14.0 ([PR #17107](https://github.com/easybuilders/easybuild-easyconfigs/pull/17107))
       * changes
