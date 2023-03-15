@@ -103,7 +103,7 @@ List of attendees (XXX):
         * Python packages are being installed to `local/lib/python*/dist-packages` due to tweaks to `sysconfig.py` in OS ([issue #4128](https://github.com/easybuilders/easybuild-framework/issues/4128))
         * fix typo in condition guarding installation of GitHub token in CI workflow to run unit tests ([PR #4216](https://github.com/easybuilders/easybuild-framework/pull/4216))
             * to fix *tests that require GitHub token are always skipped in CI due to silly typo in GitHub Actions workflow* ([issue #4214](https://github.com/easybuilders/easybuild-framework/issues/4214))
-            * work-in-progress because using ``$GITHUB_TOKEN` that is provided by default doesn't seem to be working...
+            * work-in-progress because using `$GITHUB_TOKEN` that is provided by default doesn't seem to be working...
         * EasyBuild just prints the name and version when trying to install the latest version (because `$EASYBUILD_VERSION` is defined) ([issue #4224](https://github.com/easybuilders/easybuild-framework/issues/4224))
       * *enhancements*
         * fixes/enhancements w.r.t. checksums ([PR #4159](https://github.com/easybuilders/easybuild-framework/pull/4159), [PR #4150](https://github.com/easybuilders/easybuild-framework/pull/4150), [PR #4164](https://github.com/easybuilders/easybuild-framework/pull/4164))
