@@ -6,13 +6,26 @@ Notes on the **218th** EasyBuild conference call, Wednesday 15 March 2023 (16:00
 
 List of attendees (XXX):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jasper Grimm (University of York, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Åke Sandgren (Umeå University, Sweden)
+* Sam
+* Jörg
+* Lars
+* Jure
+* Kurt
+* Bart
+* Pedro
+* Sebastien
+* Abhishek Mukherjee
+
+
+
 * Frank Everdij (TU Delft, Netherlands)
 * André Gemünd (Fraunhofer SCAI, Germany)
-* Jasper Grimm (University of York, UK)
 * Jorge Guerra (Universidad Politécnica de Madrid, Spain)
 * Sven Hansen (RWTH, Germany)
 * Thomas Hoffman (EMBL Heidelberg, Germany)
@@ -22,10 +35,8 @@ List of attendees (XXX):
 * Emily Loomeijer (TU Eindhoven, Netherlands)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Sebastien Moretti (SIB, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Jurij Pečar (EMBL, Germany) 
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
 * Alain van Hoof (TU Eindhoven, Netherlands)
 * Robin Verschoren (UAntwerpen, Belgium)
 
@@ -70,6 +81,7 @@ List of attendees (XXX):
         * add sanity check command for scipy using '`pip list`' ([PR #2903 ](https://github.com/easybuilders/easybuild-easyblocks/pull/2903))
       * *updates*
         * update Trilinos easyblock to support Trilinos v13.x ([PR #2900](https://github.com/easybuilders/easybuild-easyblocks/pull/2900))
+            * makes build of Trilinos a lot less painful by allowing to easy opt-out of building cross-product of all possible configuration options
       * *changes*
         * ...
       * new software
@@ -78,6 +90,7 @@ List of attendees (XXX):
       * *~75 easyconfig PRs were merged since last conf call*
       * *bug fixes*
         * replace `src` include path with installation dir for HDF5 ([PR #17469](https://github.com/easybuilders/easybuild-easyconfigs/pull/17469) + [PR #17488](https://github.com/easybuilders/easybuild-easyconfigs/pull/17488))
+            * required for DIRAC
         * disable Python support for OTF2 v2.2, since we're not including Python 2.x as dependency ([PR #17499](https://github.com/easybuilders/easybuild-easyconfigs/pull/17499))
         * add patch for Qt5 5.12.2 with `GCCcore/11.2.0` to fix template bug ([PR #17464](https://github.com/easybuilders/easybuild-easyconfigs/pull/17464))
         * update homepage and source urls of DFT-D3 ([PR #17528](https://github.com/easybuilders/easybuild-easyconfigs/pull/17528))
@@ -147,4 +160,8 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* support for creating a template easyconfig
+    * see https://github.com/easybuilders/easybuild-easyconfigs/blob/develop/easybuild/easyconfigs/TEMPLATE.eb
+    * see old PR https://github.com/easybuilders/easybuild-framework/pull/2665
+* call for test report in CuPy [PR #17526](https://github.com/easybuilders/easybuild-easyconfigs/pull/17526)
+    * failing tests on A40 GPUs, off by 4 errors?!
