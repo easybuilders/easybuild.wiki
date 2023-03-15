@@ -4,43 +4,23 @@ Notes on the **218th** EasyBuild conference call, Wednesday 15 March 2023 (16:00
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (15):
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Pedro Fernandez (HPCNow!)
 * Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Åke Sandgren (Umeå University, Sweden)
-* Sam
-* Jörg
-* Lars
-* Jure
-* Kurt
-* Bart
-* Pedro
-* Sebastien
-* Abhishek Mukherjee
-
-
-
-* Frank Everdij (TU Delft, Netherlands)
-* André Gemünd (Fraunhofer SCAI, Germany)
-* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
-* Sven Hansen (RWTH, Germany)
-* Thomas Hoffman (EMBL Heidelberg, Germany)
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Jan-Patrick Lehr (AMD)
-* Jakub Kropáček (IT4Innovations, Czech Republic)
-* Emily Loomeijer (TU Eindhoven, Netherlands)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
-* Jurij Pečar (EMBL, Germany) 
+* Abhishek Mukherjee (New Jersey Institute of Technology, US)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Jurij Pečar (EMBL, Germany)
+* Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Alain van Hoof (TU Eindhoven, Netherlands)
-* Robin Verschoren (UAntwerpen, Belgium)
-
-
+* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
@@ -65,8 +45,6 @@ List of attendees (XXX):
       * *enhancements*
         * ...
       * *changes*
-        * ...
-      * *docs*
         * ...
     * **easyblocks**
       * *bug fixes*
@@ -163,5 +141,6 @@ List of attendees (XXX):
 * support for creating a template easyconfig
     * see https://github.com/easybuilders/easybuild-easyconfigs/blob/develop/easybuild/easyconfigs/TEMPLATE.eb
     * see old PR https://github.com/easybuilders/easybuild-framework/pull/2665
-* call for test report in CuPy [PR #17526](https://github.com/easybuilders/easybuild-easyconfigs/pull/17526)
+* call for test reports in CuPy [PR #17526](https://github.com/easybuilders/easybuild-easyconfigs/pull/17526)
     * failing tests on A40 GPUs, off by 4 errors?!
+    * problem observed in tests should be reported upstream, to get feedback?
