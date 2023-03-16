@@ -76,6 +76,15 @@ A couple of noteworthy code style aspects are:
 
 **TODO**: put together a script to help with code style review, e.g. based on PyLint (where applicable).
 
+## Toolchain
+
+There are a few guidelines regarding which toolchain to use when developing EasyConfigs. In general, using lower level toolchains is preferable, since it makes it easier to reuse the software package in various different high level toolchains. E.g. a packaged built with `GCCcore` can be used as dependency in both `foss` and `intel` toolchains. But there are reasons to use higher toolchains:
+
+- Higher level toolchains (e.g. `foss`, `intel`) are needed if your software uses components from those toolchains (e.g. MPI, BLAS, FFTW libraries)
+- Higher level toolchains are needed if dependencies of your software package already use those higher level toolchains
+- `GCC` should be used instead of `GCCcore` if the software contains Fortran-compiled code (reuse of Fortran code compiled with `GCCcore` in `Intel` toolchains would not work, because `gfortran` and `ifort` Fortran modules are not compatible)
+- `GCC` / `iccifort` should be used instead of `GCCcore` if there would be performance benefits when compiling with the `Intel` toolchains (rather than building with `GCCcore` and reusing that in both toolchains)
+
 ### Testing result
 
 Obviously, the contributed functionality or support should work for other people interested in it.
