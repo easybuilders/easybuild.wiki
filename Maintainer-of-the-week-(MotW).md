@@ -20,17 +20,17 @@
 
 * Apr'23
   * 3-7 Apr'23
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Simon (*proposal*)
   * 10-14 Apr'23
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Jasper (*proposal*)
+    * _everything else_: Jasper (*OK*)
   * 17-21 Apr'23
-    * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Bart (*OK*)
   * 24-28 Apr'23
     * _easyconfigs_: Caspar (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _everything else_: Alex (*OK*)
 
 ## Goals
 
