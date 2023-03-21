@@ -2,10 +2,10 @@ This page gives a overview of previous and future EasyBuild releases, along with
 
 ## Next release
 
-Release schedule for **EasyBuild v4.7.1**:
+Release schedule for **EasyBuild v4.7.2**:
 
-* _feature freeze_: Fri 10 Feb 2023
-* _planned release_: Fri 17 Feb 2023
+* _feature freeze_: Fri 14 Apr 2023
+* _planned release_: Fri 21 Apr 2023
 
 ## Release planning
 
@@ -25,6 +25,7 @@ Once the full regression test passes, a release candidate is made available, sho
 
 ## Previous releases
 
+* EasyBuild v4.7.1: 20 Mar 2023
 * EasyBuild v4.7.0: 9 Jan 2023
 * EasyBuild v4.6.2: Oct 21st 2022
 * EasyBuild v4.6.1: Sep 12th 2022
