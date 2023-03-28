@@ -46,7 +46,8 @@ List of attendees (XXX):
         * ...
     * **easyblocks**
       * *bug fixes*
-        * ...
+        * use string '0' to avoid problems when openssl version is not determined ([PR #2914](https://github.com/easybuilders/easybuild-easyblocks/pull/2914))
+          * see also [issue #864 in `easybuild` repo](https://github.com/easybuilders/easybuild/issues/864)
       * *enhancements*
         * enhance Python easyblock to create non-versioned symlink for `python-config` + check for `bin/python` and `bin/python-config` in sanity check ([PR #2904](https://github.com/easybuilders/easybuild-easyblocks/pull/2904))
       * *updates*
@@ -84,15 +85,19 @@ List of attendees (XXX):
         * enhance documentation of checksums easyconfig parameter ([docs PR #853](https://github.com/easybuilders/easybuild-docs/pull/104))
       * *changes*
         * ...
-      * *PRs for EasyBuild 5.0*
+      * *PRs for EasyBuild 5.0* (to `5.0.x` branch)
         * remove support for Python 2 and 3.5 ([PR #4229](https://github.com/easybuilders/easybuild-framework/pull/4229))
     * **easyblocks**
       * bug reports/fixes
         * fix finding of failed tests in output of PyTorch test step ([PR #2859](https://github.com/easybuilders/easybuild-easyblocks/pull/2859))
+        * fix for imkl-FFTW when building with Intel OneAPI compilers and RPATH linking ([PR #2912](https://github.com/easybuilders/easybuild-easyblocks/pull/2912), see also [issue #2910]([2910](https://github.com/easybuilders/easybuild-easyblocks/issues/2910)))
+        * custom RPATH sanity check for Go packages that doesn't actually check for an RPATH section in the binary ([PR #2913](https://github.com/easybuilders/easybuild-easyblocks/pull/2913))
       * enhancements
-        * ...
+        * Fail out if the MATLAB install key is not set ([PR #2905](https://github.com/easybuilders/easybuild-easyblocks/pull/2905))
+        * inform users that gpu package (instead of kokkos) is used for LAMMPS ([PR #2906](https://github.com/easybuilders/easybuild-easyblocks/pull/2906))
       * *updates*
         * update ESMF easyblock for versions >= 8.4, due to changed structure and naming of their Python bindings ([PR #2875](https://github.com/easybuilders/easybuild-easyblocks/pull/2875))
+        * Update IPP easyblock for versions > 2021 ([PR #2909](https://github.com/easybuilders/easybuild-easyblocks/pull/2909))
       * new software
         * custom easyblock for RAxML ([PR #2180](https://github.com/easybuilders/easybuild-easyblocks/pull/2180))
         * new generic easyblock for installing Rust crates with cargo ([PR#2902](https://github.com/easybuilders/easybuild-easyblocks/pull/2902))
