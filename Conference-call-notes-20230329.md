@@ -41,6 +41,7 @@ List of attendees (XXX):
         * ...
       * *enhancements*
         * add support for `modunloadmsg` easyconfig parameter ([PR #4223](https://github.com/easybuilders/easybuild-framework/pull/4223))
+        * add default download timeout ([PR #4226](https://github.com/easybuilders/easybuild-framework/pull/4226))
       * *changes*
         * ...
     * **easyblocks**
@@ -61,7 +62,8 @@ List of attendees (XXX):
       * *enhancements*
         * ...
       * *(noteworthy) new software*
-        * ...
+        * PyTorch-bundle v1.12.1 ([PR #17540](https://github.com/easybuilders/easybuild-easyconfigs/pull/17540))
+          * maybe "PyTorch-extensions" is a better name?
       * *noteworthy software updates*
         * TensorFlow v2.11.0 ([PR #17241](https://github.com/easybuilders/easybuild-easyconfigs/pull/17241))
         * WRF v4.4.1 ([PR #16835](https://github.com/easybuilders/easybuild-easyconfigs/pull/16835))
@@ -76,11 +78,14 @@ List of attendees (XXX):
         * fix typo in condition guarding installation of GitHub token in CI workflow to run unit tests ([PR #4216](https://github.com/easybuilders/easybuild-framework/pull/4216))
             * to fix *tests that require GitHub token are always skipped in CI due to silly typo in GitHub Actions workflow* ([issue #4214](https://github.com/easybuilders/easybuild-framework/issues/4214))
             * work-in-progress because using `$GITHUB_TOKEN` that is provided by default doesn't seem to be working...
+        * fix `--check-github` as gist url now includes username ([PR #4231](https://github.com/easybuilders/easybuild-framework/pull/4231), fixes [issue #4230](https://github.com/easybuilders/easybuild-framework/issues/4230))
       * *enhancements*
         * fixes/enhancements w.r.t. checksums ([PR #4159](https://github.com/easybuilders/easybuild-framework/pull/4159), [PR #4150](https://github.com/easybuilders/easybuild-framework/pull/4150), [PR #4164](https://github.com/easybuilders/easybuild-framework/pull/4164))
         * enhance documentation of checksums easyconfig parameter ([docs PR #853](https://github.com/easybuilders/easybuild-docs/pull/104))
       * *changes*
         * ...
+      * *PRs for EasyBuild 5.0*
+        * remove support for Python 2 and 3.5 ([PR #4229](https://github.com/easybuilders/easybuild-framework/pull/4229))
     * **easyblocks**
       * bug reports/fixes
         * fix finding of failed tests in output of PyTorch test step ([PR #2859](https://github.com/easybuilders/easybuild-easyblocks/pull/2859))
