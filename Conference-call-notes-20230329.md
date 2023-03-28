@@ -1,0 +1,115 @@
+(back to [[Conference calls]])
+
+Notes on the **219th** EasyBuild conference call, Wednesday 29 March 2023 (08:00 UTC)
+
+#### Attendees
+
+List of attendees (XXX):
+
+* Kenneth Hoste (HPC-UGent, Belgium)
+
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Pedro Fernandez (HPCNow!)
+* Jasper Grimm (University of York, UK)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sebastien Moretti (SIB, Switzerland)
+* Abhishek Mukherjee (New Jersey Institute of Technology, US)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Jurij Pečar (EMBL, Germany)
+* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Lars Viklund (Umeå University, Sweden)
+
+#### Agenda
+
+* overview of recent developments
+* Q&A
+
+### Recent developments
+
+* release timeline
+  * latest release: EasyBuild v4.7.1 (20 Mar 2023)
+  * ETA next release (EasyBuild v4.7.2?): mid April 2023
+* recent changes
+    * **docs**
+        * ...
+    * **framework**
+      * *bug fixes*
+        * ...
+      * *enhancements*
+        * add support for `modunloadmsg` easyconfig parameter ([PR #4223](https://github.com/easybuilders/easybuild-framework/pull/4223))
+      * *changes*
+        * ...
+    * **easyblocks**
+      * *bug fixes*
+        * ...
+      * *enhancements*
+        * enhance Python easyblock to create non-versioned symlink for `python-config` + check for `bin/python` and `bin/python-config` in sanity check ([PR #2904](https://github.com/easybuilders/easybuild-easyblocks/pull/2904))
+      * *updates*
+        * fix TensorFlow easyblock for new versions of Bazel & TensorFlow ([PR #2854](https://github.com/easybuilders/easybuild-easyblocks/pull/2854))
+      * *changes*
+        * ...
+      * new software
+        * ...
+    * **easyconfigs**
+      * *~XXX easyconfig PRs were merged since last conf call*
+      * *bug fixes*
+        * ...
+      * *enhancements*
+        * ...
+      * *(noteworthy) new software*
+        * ...
+      * *noteworthy software updates*
+        * TensorFlow v2.11.0 ([PR #17241](https://github.com/easybuilders/easybuild-easyconfigs/pull/17241))
+        * WRF v4.4.1 ([PR #16835](https://github.com/easybuilders/easybuild-easyconfigs/pull/16835))
+      * changes
+        * ...
+* work in progress
+    * **docs**
+        * ...
+    * **framework**
+      * *reported bugs / bug fixes*
+        * Python packages are being installed to `local/lib/python*/dist-packages` due to tweaks to `sysconfig.py` in OS ([issue #4128](https://github.com/easybuilders/easybuild-framework/issues/4128))
+        * fix typo in condition guarding installation of GitHub token in CI workflow to run unit tests ([PR #4216](https://github.com/easybuilders/easybuild-framework/pull/4216))
+            * to fix *tests that require GitHub token are always skipped in CI due to silly typo in GitHub Actions workflow* ([issue #4214](https://github.com/easybuilders/easybuild-framework/issues/4214))
+            * work-in-progress because using `$GITHUB_TOKEN` that is provided by default doesn't seem to be working...
+      * *enhancements*
+        * fixes/enhancements w.r.t. checksums ([PR #4159](https://github.com/easybuilders/easybuild-framework/pull/4159), [PR #4150](https://github.com/easybuilders/easybuild-framework/pull/4150), [PR #4164](https://github.com/easybuilders/easybuild-framework/pull/4164))
+        * enhance documentation of checksums easyconfig parameter ([docs PR #853](https://github.com/easybuilders/easybuild-docs/pull/104))
+      * *changes*
+        * ...
+    * **easyblocks**
+      * bug reports/fixes
+        * fix finding of failed tests in output of PyTorch test step ([PR #2859](https://github.com/easybuilders/easybuild-easyblocks/pull/2859))
+      * enhancements
+        * ...
+      * *updates*
+        * update ESMF easyblock for versions >= 8.4, due to changed structure and naming of their Python bindings ([PR #2875](https://github.com/easybuilders/easybuild-easyblocks/pull/2875))
+      * new software
+        * custom easyblock for RAxML ([PR #2180](https://github.com/easybuilders/easybuild-easyblocks/pull/2180))
+        * new generic easyblock for installing Rust crates with cargo ([PR#2902](https://github.com/easybuilders/easybuild-easyblocks/pull/2902))
+      * *changes*
+        * ...
+    * **easyconfigs**
+      * **still over 800 open easyconfig PRs...**
+      * questions
+        * PyTorch packages collected into single easyconfig, e.g. torchvision as extension? ([PR #17489](https://github.com/easybuilders/easybuild-easyconfigs/issues/17489))
+      * bug fixes/reports
+        * fix configure step for ELSI 2.5.0+ (and add missing foss versions) ([PR #17288](https://github.com/easybuilders/easybuild-easyconfigs/pull/17288))
+        * Julia: user depot not accesible with Pkg.add ([issue #17455](https://github.com/easybuilders/easybuild-easyconfigs/issues/17455))
+      * enhancements
+        * ...
+      * *new software*
+        * see https://github.com/easybuilders/easybuild-easyconfigs/labels/new
+      * *noteworthy software updates*
+        * CP2K v9.1 & v2022.1 for foss 2022a ([PR #16007](https://github.com/easybuilders/easybuild-easyconfigs/pull/16007))
+        * PyTorch 1.13.1 ([PR #17155](https://github.com/easybuilders/easybuild-easyconfigs/pull/17155) + [PR #17156](https://github.com/easybuilders/easybuild-easyconfigs/pull/17156))
+      * changes
+        * ...
+
+### Q&A
+
+* ...
