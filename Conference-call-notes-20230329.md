@@ -57,15 +57,26 @@ List of attendees (XXX):
       * new software
         * ...
     * **easyconfigs**
-      * *~XXX easyconfig PRs were merged since last conf call*
+      * *~50 easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * specify `-DPython_ROOT` configure option for GDAL 3.6.2 to make sure that Python dependency is used ([PR #17560](https://github.com/easybuilders/easybuild-easyconfigs/pull/17560))
+        * fix CodAn bin/* executable permissions for all users ([PR #17607](https://github.com/easybuilders/easybuild-easyconfigs/pull/17607))
+        * upgrade `traitlets`, `ipywidgets`, and `widgetsnbextension` + downgrade `jupyterlab_widgets` extensions in IPython v8.5.0 to fix known issues #17612  ([PR #17612](https://github.com/easybuilders/easybuild-easyconfigs/pull/17612))
       * *enhancements*
-        * ...
+        * add `Devel::Size` extension to recent Perl easyconfigs ([PR #17246](https://github.com/easybuilders/easybuild-easyconfigs/pull/17246))
+        * add missing OpenJPEG dependency for recent GDAL versions ([PR #17599](https://github.com/easybuilders/easybuild-easyconfigs/pull/17599))
       * *(noteworthy) new software*
         * PyTorch-bundle v1.12.1 ([PR #17540](https://github.com/easybuilders/easybuild-easyconfigs/pull/17540))
-          * maybe "PyTorch-extensions" is a better name?
+          * maybe `PyTorch-extensions` is a better name?
+        * CellOracle ([PR #17507](https://github.com/easybuilders/easybuild-easyconfigs/pull/17507))
+        * DensPart ([PR #17473](https://github.com/easybuilders/easybuild-easyconfigs/pull/17473))
+        * DiCE-ML ([PR #17591](https://github.com/easybuilders/easybuild-easyconfigs/pull/17591))
+        * Giotto-Suite ([PR #17207](https://github.com/easybuilders/easybuild-easyconfigs/pull/17207))
+        * M3GNet ([PR #17555](https://github.com/easybuilders/easybuild-easyconfigs/pull/17555))
+        * Raven ([PR #15833](https://github.com/easybuilders/easybuild-easyconfigs/pull/15833))
       * *noteworthy software updates*
+        * ParaView v5.11.0 ([PR #17451](https://github.com/easybuilders/easybuild-easyconfigs/pull/17451))
+        * R v4.2.2 ([PR #17200](https://github.com/easybuilders/easybuild-easyconfigs/pull/17200))
         * TensorFlow v2.11.0 ([PR #17241](https://github.com/easybuilders/easybuild-easyconfigs/pull/17241))
         * WRF v4.4.1 ([PR #16835](https://github.com/easybuilders/easybuild-easyconfigs/pull/16835))
       * changes
@@ -92,6 +103,7 @@ List of attendees (XXX):
         * fix finding of failed tests in output of PyTorch test step ([PR #2859](https://github.com/easybuilders/easybuild-easyblocks/pull/2859))
         * fix for imkl-FFTW when building with Intel OneAPI compilers and RPATH linking ([PR #2912](https://github.com/easybuilders/easybuild-easyblocks/pull/2912), see also [issue #2910]([2910](https://github.com/easybuilders/easybuild-easyblocks/issues/2910)))
         * custom RPATH sanity check for Go packages that doesn't actually check for an RPATH section in the binary ([PR #2913](https://github.com/easybuilders/easybuild-easyblocks/pull/2913))
+        * OpenSSL easyconfig fails to build with various python3 versions ([`easybuild` issue #864](https://github.com/easybuilders/easybuild/issues/864))
       * enhancements
         * Fail out if the MATLAB install key is not set ([PR #2905](https://github.com/easybuilders/easybuild-easyblocks/pull/2905))
         * inform users that gpu package (instead of kokkos) is used for LAMMPS ([PR #2906](https://github.com/easybuilders/easybuild-easyblocks/pull/2906))
@@ -105,11 +117,11 @@ List of attendees (XXX):
         * ...
     * **easyconfigs**
       * **still over 800 open easyconfig PRs...**
-      * questions
-        * PyTorch packages collected into single easyconfig, e.g. torchvision as extension? ([PR #17489](https://github.com/easybuilders/easybuild-easyconfigs/issues/17489))
       * bug fixes/reports
-        * fix configure step for ELSI 2.5.0+ (and add missing foss versions) ([PR #17288](https://github.com/easybuilders/easybuild-easyconfigs/pull/17288))
-        * Julia: user depot not accesible with Pkg.add ([issue #17455](https://github.com/easybuilders/easybuild-easyconfigs/issues/17455))
+        * Julia: user depot not accesible with `Pkg.add` ([issue #17455](https://github.com/easybuilders/easybuild-easyconfigs/issues/17455))
+        * FFTW 3.3.10 iimpi 2022a MPI gets stuck in the testing phase when the tests use more than 1 core ([issue #17581](https://github.com/easybuilders/easybuild-easyconfigs/issues/17581))
+        * sympy test suite fails on `FileNotFoundError` because path to temporary directory has symlinks ([issue #17593](https://github.com/easybuilders/easybuild-easyconfigs/issues/17593))
+        * OpenMPI 4.1.4 fails with missing libfabric ([issue #17605](https://github.com/easybuilders/easybuild-easyconfigs/issues/17605)) 
       * enhancements
         * ...
       * *new software*
