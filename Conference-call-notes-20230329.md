@@ -4,32 +4,18 @@ Notes on the **219th** EasyBuild conference call, Wednesday 29 March 2023 (08:00
 
 #### Attendees
 
-List of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Frank Everdij
-* Kurt Lust
-* Jörg
-* Alain van den Hoof
-* Simon
-* Jurij
-* Simon
-* Åke
-* Alex Domingo
+List of attendees (11):
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Pedro Fernandez (HPCNow!)
-* Jasper Grimm (University of York, UK)
+* Frank Everdij (TU Delft, Netherlands)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
-* Abhishek Mukherjee (New Jersey Institute of Technology, US)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
 * Jurij Pečar (EMBL, Germany)
-* Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Alain van Hoof (TU Eindhoven, Netherlands)
 * Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
@@ -85,6 +71,10 @@ List of attendees (XXX):
         * Giotto-Suite ([PR #17207](https://github.com/easybuilders/easybuild-easyconfigs/pull/17207))
         * M3GNet ([PR #17555](https://github.com/easybuilders/easybuild-easyconfigs/pull/17555))
         * Raven ([PR #15833](https://github.com/easybuilders/easybuild-easyconfigs/pull/15833))
+        * are other sites also seeing explosion in software installation requests?
+            * yes, due to bioinfo + AI
+            * @ LUMI policy is changing so not all requests are tackled by support team anymore
+            * @ BEAR users are encouraged to install Python packages they need in a virtual environmnet on top of centrally provided modules (like PyTorch, TensorFlow, SciPy-bundle, ...)
       * *noteworthy software updates*
         * ParaView v5.11.0 ([PR #17451](https://github.com/easybuilders/easybuild-easyconfigs/pull/17451))
         * R v4.2.2 ([PR #17200](https://github.com/easybuilders/easybuild-easyconfigs/pull/17200))
@@ -148,4 +138,14 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* testing of VASP/FHI-aims easyconfig PRs
+    * do any maintainers have a license that allows for this?
+    * HPC license for VASP is free - doesn't even require having users that pay for VASP
+    * Jörg is in touch with the VASP team to see what would be possible
+    * similar issue with FHI-aims (but license is free for academics)
+* "feature-full" PETSc
+    * see https://github.com/easybuilders/easybuild-easyconfigs/pull/15519
+    * enables many features makes sense, as long as it doesn't cause trouble
+    * tradeoff between keeping installation easy (incl. not having too many dependencies) vs supporting all bells and whistles
+    * should try and assess whether those features are actually useful
+    * maybe we should reach out to PETSc developers to see what makes most sense in terms of "default" configuration for PETSc?
