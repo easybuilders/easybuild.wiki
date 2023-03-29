@@ -7,6 +7,15 @@ Notes on the **219th** EasyBuild conference call, Wednesday 29 March 2023 (08:00
 List of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Frank Everdij
+* Kurt Lust
+* Jörg
+* Alain van den Hoof
+* Simon
+* Jurij
+* Simon
+* Åke
+* Alex Domingo
 
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
@@ -35,7 +44,9 @@ List of attendees (XXX):
   * ETA next release (EasyBuild v4.7.2?): mid April 2023
 * recent changes
     * **docs**
-        * ...
+        * add light theme + support for switching between dark/light theme ([PR #117](https://github.com/easybuilders/easybuild-docs/pull/117))
+        * add temporary invitation to fill out EasyBuild User Survey to landing page ([PR #126](https://github.com/easybuilders/easybuild-docs/pull/126))
+        * updates auto-generated docs + release notes for EasyBuild v4.7.1 ([PR #127](https://github.com/easybuilders/easybuild-docs/pull/127), [PR #128](https://github.com/easybuilders/easybuild-docs/pull/128), [PR #129](https://github.com/easybuilders/easybuild-docs/pull/129))
     * **framework**
       * *bug fixes*
         * ...
@@ -83,7 +94,10 @@ List of attendees (XXX):
         * ...
 * work in progress
     * **docs**
-        * ...
+        * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
+        * review of `Installation` page ([PR #130](https://github.com/easybuilders/easybuild-docs/pull/130))
+        * review of `Configuration` page ([PR #131](https://github.com/easybuilders/easybuild-docs/pull/131))
+        * adding a "`module` cheat sheet" ([PR #132](https://github.com/easybuilders/easybuild-docs/pull/132))
     * **framework**
       * *reported bugs / bug fixes*
         * Python packages are being installed to `local/lib/python*/dist-packages` due to tweaks to `sysconfig.py` in OS ([issue #4128](https://github.com/easybuilders/easybuild-framework/issues/4128))
