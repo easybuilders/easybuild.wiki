@@ -118,7 +118,7 @@ List of attendees (15):
     * **easyconfigs**
       * **still close to 800 open easyconfig PRs...**
       * questions
-        * PyTorch packages collected into single easyconfig, e.g. torchvision as extension? ([PR #17489](https://github.com/easybuilders/easybuild-easyconfigs/issues/17489))
+        * PyTorch packages collected into single easyconfig, e.g. torchvision as extension? ([issue #17489](https://github.com/easybuilders/easybuild-easyconfigs/issues/17489))
       * bug fixes/reports
         * fix configure step for ELSI 2.5.0+ (and add missing foss versions) ([PR #17288](https://github.com/easybuilders/easybuild-easyconfigs/pull/17288))
         * Julia: user depot not accesible with Pkg.add ([issue #17455](https://github.com/easybuilders/easybuild-easyconfigs/issues/17455))
