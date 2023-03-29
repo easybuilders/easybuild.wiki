@@ -149,3 +149,7 @@ List of attendees (11):
     * tradeoff between keeping installation easy (incl. not having too many dependencies) vs supporting all bells and whistles
     * should try and assess whether those features are actually useful
     * maybe we should reach out to PETSc developers to see what makes most sense in terms of "default" configuration for PETSc?
+* EasyBuild User Meeting 2023
+   * **registration closes Sun 2 April 2023!** => https://easybuild.io/eum23/#registration
+   * program is now complete, see https://easybuild.io/eum23/#program
+   * also EasyBuild/EESSI UK workshop that same week, see https://easybuild.io/eb-eessi-uk-workshop-2023-04
