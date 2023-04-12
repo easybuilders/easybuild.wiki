@@ -4,22 +4,20 @@ Notes on the **220th** EasyBuild conference call, Wednesday 12 April 2023 (15:00
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (12):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-
-* Simon Branford (Univ. of Birmingham, UK)
+* Sebastian Achilles (JSC, Germany)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Frank Everdij (TU Delft, Netherlands)
+* Fotis Georgatos (HPE)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Sebastien Moretti (SIB, Switzerland)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Alain van Hoof (TU Eindhoven, Netherlands)
-* Lars Viklund (Umeå University, Sweden)
+* Jasper Grimm (University of York, UK)
 
 #### Agenda
 
@@ -110,6 +108,9 @@ List of attendees (XXX):
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * remove support for Python 2 and 3.5 ([PR #4229](https://github.com/easybuilders/easybuild-framework/pull/4229))
+            * EasyBuild 5.0 will require Python >= 3.6
+            * use of `easybuild.tools.py2vs3` is deprecated
+            * we should create a docs page with detailed overview of (breaking) changes in EasyBuild 5.0, incl. overview of how to avoid relying on `py2vs3`
         * bump version to `5.0.0.dev0` ([PR #4236](https://github.com/easybuilders/easybuild-framework/pull/4236))
     * **easyblocks**
       * bug reports/fixes
@@ -127,7 +128,7 @@ List of attendees (XXX):
     * **easyconfigs**
       * **still over 800 open easyconfig PRs...**
       * bug fixes/reports
-        * dd missing dependencies for funannotate ([PR #17690](https://github.com/easybuilders/easybuild-easyconfigs/pull/17690))
+        * add missing dependencies for funannotate ([PR #17690](https://github.com/easybuilders/easybuild-easyconfigs/pull/17690))
       * enhancements
         * switch bamtofastq to Cargo easyblock ([PR #17595](https://github.com/easybuilders/easybuild-easyconfigs/pull/17595))
         * extend sanity check paths for Raven ([PR #17617](https://github.com/easybuilders/easybuild-easyconfigs/pull/17617))
@@ -143,4 +144,7 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* libcerf Fortran bindings as separate libcerf-Fortran easyconfig?
+    * to avoid having to move gnuplot from GCCcore to GCC
+* PyTorch 1.13.1 PRs ([PR #17155](https://github.com/easybuilders/easybuild-easyconfigs/pull/17155) + [PR #17156](https://github.com/easybuilders/easybuild-easyconfigs/pull/17156))
+    * skip failing tests for now + open issue to follow up, get easyconfig PRs merged
