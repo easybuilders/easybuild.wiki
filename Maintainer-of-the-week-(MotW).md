@@ -4,26 +4,12 @@
 
 ## Planning
 
-* Mar'23
-  * 6-10 Mar'23
-    * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Alex (*OK*)
-  * 13-17 Mar'23
-    * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Bart (*OK*)
-  * 20-24 Mar'23
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Åke (*OK*)
-  * 27-31 Mar'23
-    * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Alan (*OK*)
-
 * Apr'23
   * 3-7 Apr'23
     * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Simon (*proposal*)
+    * _everything else_: Simon (*OK*)
   * 10-14 Apr'23
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Jasper (*OK*)
   * 17-21 Apr'23
     * _easyconfigs_: Bob (*OK*)
@@ -31,6 +17,23 @@
   * 24-28 Apr'23
     * _easyconfigs_: Caspar (*proposal*)
     * _everything else_: Alex (*OK*)
+
+* May'23
+  * 1-5 May'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 8-12 May'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 15-19 May'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 22-26 May'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 29 May'23 - 2 June'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 ## Goals
 
@@ -809,3 +812,17 @@ Most recently updated issues/PRs:
   * 27 Feb'23 - 3 Mar'23
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Sam (*OK*)
+
+* Mar'23
+  * 6-10 Mar'23
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Alex (*OK*)
+  * 13-17 Mar'23
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Bart (*OK*)
+  * 20-24 Mar'23
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Åke (*OK*)
+  * 27-31 Mar'23
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Alan (*OK*)
