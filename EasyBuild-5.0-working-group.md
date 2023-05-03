@@ -5,7 +5,7 @@ Useful links:
 * EUM'23 talk: https://easybuild.io/eum23/#easybuild5
 * GitHub Project: https://github.com/orgs/easybuilders/projects/18
 
-* Sync meeting notes: 
+* Sync meeting notes: https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group
 
 ## Monthly sync meetings
 
