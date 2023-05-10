@@ -4,20 +4,23 @@ Notes on the **221st** EasyBuild conference call, Wednesday 10 May 2023 (15:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (14):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Sebastian Achilles (JSC, Germany)
+* Matvey Debolskiy (NORCE Norwegian Research Centre)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Fotis Georgatos (HPE)
+* Craig Gross (Michigan State University, US)
 * Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Emily Loomeijer (TU Eindhoven, Netherlands)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sebastien Moretti (SIB, Switzerland)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada)
 * Jurij Pečar (EMBL, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Jasper Grimm (University of York, UK)
+* Alexandre Strube (JSC, Germany)
+* Alain van Hoof (TU Eindhoven, Netherlands)
+
 
 #### Agenda
 
@@ -32,6 +35,7 @@ List of attendees (XXX):
   * ETA next release (EasyBuild v4.7.2?): ASAP
 * EasyBuild User Survey
     * results available at https://docs.easybuild.io/user-survey
+    * CentOS 7 is still quite popular, we should take that into account more when testing
 * recent changes
     * **docs**
         * add module cheatsheet + minor tweaks to using-easybuild page ([PR #132](https://github.com/easybuilders/easybuild-docs/pull/132)) - see https://docs.easybuild.io/using-easybuild/#module_cmds_overview
@@ -144,6 +148,10 @@ List of attendees (XXX):
         * add missing dependencies for funannotate ([PR #17690](https://github.com/easybuilders/easybuild-easyconfigs/pull/17690))
         *  Add egg file to OpenCV 4.6.0 python package for pip + pkgconfig file ([PR #17779](https://github.com/easybuilders/easybuild-easyconfigs/pull/17779))
         * OpenMPI's smcuda btl selected on non-GPU nodes? ([issue #17854](https://github.com/easybuilders/easybuild-easyconfigs/issues/17854))
+            * unclear whether this problem is specific to Miguel or not, so others should check if they can reproduce it
+            * could be a side effect of building OpenMPI with --with-cuda=internal, so we should also check with fosscuda/2020b where we don't do this
+            * could be a bug in OpenMPI itself
+            * it's certainly possible to disable smcuda btl at runtime, using an environment variable => we should document in the issue how to do that
       * enhancements
         * switch bamtofastq to Cargo easyblock ([PR #17595](https://github.com/easybuilders/easybuild-easyconfigs/pull/17595))
         * extend sanity check paths for Raven ([PR #17617](https://github.com/easybuilders/easybuild-easyconfigs/pull/17617))
@@ -159,7 +167,11 @@ List of attendees (XXX):
 ### 2023a update of common toolchains
 
 * using GCC 12.3.0 as a base
+* probably also switching to a minimal Perl + Python easyconfigs, and then bundles of extensions on top
+    * see also notes in https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group + https://hackmd.io/K1QhWGfdQWa2ZtlXlWVCCA
+    * focused meeting to settle this discussion will be set up soon
 
 ### Q&A
 
-* ...
+* old texlive easyconfigs are broken because default mirror of repository is too old (based on year)
+    * cfr. [PR #17893](https://github.com/easybuilders/easybuild-easyconfigs/pull/17893)
