@@ -125,7 +125,7 @@ List of attendees (14):
         * Use version suffixes in PR title instead of Python versions when using `--new-pr` ([PR #4253](https://github.com/easybuilders/easybuild-framework/pull/4253))
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * enable `--trace` by default ([PR #4250](https://github.com/easybuilders/easybuild-framework/pull/4250))
-        * implement new `run` function with cleaner API to replace `run_cmd` + `run_cmd_qa` ([PR #4252](https://github.com/easybuilders/easybuild-framework/issues/4252))
+        * implement new `run` function with cleaner API to replace `run_cmd` + `run_cmd_qa` ([issue #4252](https://github.com/easybuilders/easybuild-framework/issues/4252))
     * **easyblocks**
       * bug reports/fixes
         * avoid warnings being treated as errors when installing imkl-FFTW with Intel OneAPI compilers and RPATH linking ([PR #2912](https://github.com/easybuilders/easybuild-easyblocks/pull/2912), see also [issue #2910]([2910](https://github.com/easybuilders/easybuild-easyblocks/issues/2910)))
