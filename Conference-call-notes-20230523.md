@@ -4,9 +4,21 @@ Notes on the **222nd** EasyBuild conference call, Wednesday 23 May 2023 (08:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (13):
 
+* Sebastian Achilles (JSC, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sebastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Lara Peeters (HPC-UGent, Belgium)
+* Åke Sandgren (Umeå University, Sweden)
+* Lars Viklund (Ume å University, Sweden
 
 
 #### Agenda
@@ -106,7 +118,6 @@ List of attendees (XXX):
         * avoid warnings being treated as errors when installing imkl-FFTW with Intel OneAPI compilers and RPATH linking ([PR #2912](https://github.com/easybuilders/easybuild-easyblocks/pull/2912), see also [issue #2910]([2910](https://github.com/easybuilders/easybuild-easyblocks/issues/2910)))
         * update GCC easyblock to ensure that `--sysroot` is passed to linker ([PR #2921](https://github.com/easybuilders/easybuild-easyblocks/pull/2921))
         * fix creation of symlink for libraries in TBB easyblock ([PR #2927](https://github.com/easybuilders/easybuild-easyblocks/pull/2927))
-        * fix exec permission on files in arch bindir for COMSOL ([PR #2932](https://github.com/easybuilders/easybuild-easyblocks/pull/2932))
       * enhancements
         * use proxy in sanity check of EB_OpenSSL_wrapper ([PR #2922](https://github.com/easybuilders/easybuild-easyblocks/pull/2922))
         * add external pio option for ESMF versions greater than 8.4.0 ([PR #2923](https://github.com/easybuilders/easybuild-easyblocks/pull/2923))
@@ -146,7 +157,8 @@ List of attendees (XXX):
     * extensions currently included in `Python` can be moved to a new `Perl-bundle-PyPI` easyconfig?
     * build tools like `poetry`, `hatchling`, etc. should be split off into separate easyconfigs, so they can be included only as build dependency?
 * see also notes in https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group + https://hackmd.io/K1QhWGfdQWa2ZtlXlWVCCA
+* we'll stay away from OpenMPI 5.0 for foss/2023a, and go with latest OpenMPI 4.x
 
 ### Q&A
 
-* ...
+* Åke: looking into Sagemath, large effort
