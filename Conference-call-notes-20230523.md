@@ -35,14 +35,14 @@ List of attendees (XXX):
                   * [PR #17959 (ripunzip)](https://github.com/easybuilders/easybuild-easyconfigs/pull/17959)
                   * [PR #17959 (rustworkx)](https://github.com/easybuilders/easybuild-easyconfigs/pull/17959)
 * recent changes
-    * **docs**
+    * **docs** *(merged PRs)*
         * terminology page review: fix EasyBuild version, remove ancient paragraph ([PR #133](https://github.com/easybuilders/easybuild-docs/pull/133))
         * review of "Backup modules" page ([PR #147](https://github.com/easybuilders/easybuild-docs/pull/147))
         * review & update "Common Toolchains" page + add graph for `foss`/`intel` common toolchains and their subtoolchains ([PR #149](https://github.com/easybuilders/easybuild-docs/pull/149))
             * see https://docs.easybuild.io/common-toolchains/#toolchains_diagram
         * review of "Workflow example" page ([PR #152](https://github.com/easybuilders/easybuild-docs/pull/152))
         * use `"1"` rather than `1` in easystack files, since `1` is treated as a boolean in YAML ([PR #153](https://github.com/easybuilders/easybuild-docs/pull/153))
-    * **framework**
+    * **framework** *(merged PRs)*
       * *bug fixes*
         * ...
       * *enhancements*
@@ -54,7 +54,7 @@ List of attendees (XXX):
         * remove workflow to test bootstrap script ([PR #4255](https://github.com/easybuilders/easybuild-framework/pull/4255))
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
-    * **easyblocks**
+    * **easyblocks** *(merged PRs)*
       * *bug fixes*
         * use custom RPATH sanity check for Go packages that doesn't actually check for an RPATH section in the binary  ([PR #2913](https://github.com/easybuilders/easybuild-easyblocks/pull/2913))
         * force building torchvision with CUDA support if CUDA is included as dependency by setting `$FORCE_CUDA` ([PR #2931](https://github.com/easybuilders/easybuild-easyblocks/pull/2931))
@@ -69,7 +69,7 @@ List of attendees (XXX):
         * add 2 generic easyblocks for installing Rust crates with cargo: `Cargo` and `CargoPythonPackage` ([PR#2902](https://github.com/easybuilders/easybuild-easyblocks/pull/2902))
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
-    * **easyconfigs**
+    * **easyconfigs** *(merged PRs)*
       * *>50 easyconfig PRs were merged since last conf call*
       * *bug fixes*
         * Add egg file to OpenCV 4.6.0 python package for pip + pkgconfig file ([PR #17779](https://github.com/easybuilders/easybuild-easyconfigs/pull/17779))
@@ -86,10 +86,10 @@ List of attendees (XXX):
       * changes
         * ...
 * work in progress
-    * **docs**
+    * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
         * add page with overview of changes in EasyBuild v5.0 ([WIP PR #137](https://github.com/easybuilders/easybuild-docs/pull/137))
-    * **framework**
+    * **framework** *(open PRs + issues)*
       * *reported bugs / bug fixes*
         * Python packages are being installed to `local/lib/python*/dist-packages` due to tweaks to `sysconfig.py` in OS ([issue #4128](https://github.com/easybuilders/easybuild-framework/issues/4128))
         * fix error message when checksums set to `[None]` ([PR #4261](https://github.com/easybuilders/easybuild-framework/pull/4261))
@@ -101,7 +101,7 @@ List of attendees (XXX):
         * Use version suffixes in PR title instead of Python versions when using `--new-pr` ([WIP PR #4253](https://github.com/easybuilders/easybuild-framework/pull/4253))
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
-    * **easyblocks**
+    * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
         * avoid warnings being treated as errors when installing imkl-FFTW with Intel OneAPI compilers and RPATH linking ([PR #2912](https://github.com/easybuilders/easybuild-easyblocks/pull/2912), see also [issue #2910]([2910](https://github.com/easybuilders/easybuild-easyblocks/issues/2910)))
         * update GCC easyblock to ensure that `--sysroot` is passed to linker ([PR #2921](https://github.com/easybuilders/easybuild-easyblocks/pull/2921))
@@ -118,7 +118,7 @@ List of attendees (XXX):
         * custom easyblock for TURBOMOLE ([PR #2930](https://github.com/easybuilders/easybuild-easyblocks/pull/2930))
       * *changes*
         * ...
-    * **easyconfigs**
+    * **easyconfigs** *(open PRs + issues)*
       * **still over 800 open easyconfig PRs...**
       * bug fixes/reports
         * ...
