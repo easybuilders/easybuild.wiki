@@ -8,20 +8,6 @@ List of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
 
-* Matvey Debolskiy (NORCE Norwegian Research Centre)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Craig Gross (Michigan State University, US)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Emily Loomeijer (TU Eindhoven, Netherlands)
-* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Sebastien Moretti (SIB, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
-* Jurij Pečar (EMBL, Germany)
-* Jörg Saßmannshausen (Imperial College London, UK)
-* Alexandre Strube (JSC, Germany)
-* Alain van Hoof (TU Eindhoven, Netherlands)
-
 
 #### Agenda
 
