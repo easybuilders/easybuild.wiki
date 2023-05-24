@@ -71,7 +71,7 @@ List of attendees (XXX):
     * **easyblocks**
       * *bug fixes*
         * use custom RPATH sanity check for Go packages that doesn't actually check for an RPATH section in the binary  ([PR #2913](https://github.com/easybuilders/easybuild-easyblocks/pull/2913))
-        * force building torchvision with CUDA support if CUDA is included as dependency by setting $FORCE_CUDA ([PR #2931](https://github.com/easybuilders/easybuild-easyblocks/pull/2931))
+        * force building torchvision with CUDA support if CUDA is included as dependency by setting `$FORCE_CUDA` ([PR #2931](https://github.com/easybuilders/easybuild-easyblocks/pull/2931))
         * fix exec permission on files in arch bindir for COMSOL ([PR #2932](https://github.com/easybuilders/easybuild-easyblocks/pull/2932))
       * *enhancements*
         * ...
