@@ -4,6 +4,23 @@
 
 ## Planning
 
+* June'23
+  * 5-9 Jun'23
+    * _easyconfigs_: ??? (*planned*)
+    * _everything else_: ??? (*planned*)
+  * 12-16 Jun'23
+    * _easyconfigs_: ??? (*planned*)
+    * _everything else_: ??? (*planned*)
+  * 19-23 Jun'23
+    * _easyconfigs_: ??? (*planned*)
+    * _everything else_: ??? (*planned*)
+  * 26-30 Jun'23
+    * _easyconfigs_: ??? (*planned*)
+    * _everything else_: ??? (*planned*)
+
+* May'23
+  * *(nothing planned)*
+
 * Apr'23
   * 3-7 Apr'23
     * _easyconfigs_: Sam (*OK*)
