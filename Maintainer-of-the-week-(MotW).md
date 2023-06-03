@@ -6,8 +6,8 @@
 
 * June'23
   * 5-9 Jun'23
-    * _easyconfigs_: ??? (*planned*)
-    * _everything else_: ??? (*planned*)
+    * _easyconfigs_: Caspar (*planned*)
+    * _everything else_: Simon (OK)
   * 12-16 Jun'23
     * _easyconfigs_: ??? (*planned*)
     * _everything else_: ??? (*planned*)
