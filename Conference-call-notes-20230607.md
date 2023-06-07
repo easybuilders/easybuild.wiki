@@ -4,24 +4,25 @@ Notes on the **223rd** EasyBuild conference call, Wednesday 7 June 2023 (15:00 U
 
 #### Attendees
 
-List of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
+List of attendees (17):
 
 * Sebastian Achilles (JSC, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
-
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sven Hansen (RWTH, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Terje Kvernes (University of Oslo, Norway)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
+* Alan O'Cais (CECAM, Univ. of Barcelona)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Lara Peeters (HPC-UGent, Belgium)
-* Åke Sandgren (Umeå University, Sweden)
-* Lars Viklund (Ume å University, Sweden
-
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Jurij Pečar (EMBL, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Alexandre Strube (JSC, Germany
+* Caspar van Leeuwen (SURF, Netherlands)
+* Davide Vanzo (Microsoft)
 
 #### Agenda
 
@@ -41,6 +42,7 @@ List of attendees (XXX):
         * updates for EasyBuild v4.7.2 ([PR #160](https://github.com/easybuilders/easybuild-docs/pull/160) + [PR #161](https://github.com/easybuilders/easybuild-docs/pull/161))
         * review of controlling-compiler-optimization-flags page ([PR #162](https://github.com/easybuilders/easybuild-docs/pull/162))
         * switch markdown linter ([PR #165](https://github.com/easybuilders/easybuild-docs/pull/165))
+            * slightly better, less false positives on YAML header
     * **framework** *(merged PRs)*
       * *bug fixes*
         * ...
@@ -77,6 +79,7 @@ List of attendees (XXX):
       * *enhancements*
         * switch bamtofastq to Cargo easyblock ([PR #17595](https://github.com/easybuilders/easybuild-easyconfigs/pull/17595))
         * update easyconfig for Longshot 0.4.5 to use Cargo easyblock ([PR #17666](https://github.com/easybuilders/easybuild-easyconfigs/pull/17666))
+            * there could be an eb option for that
       * *(noteworthy) new software*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Anew
       * *noteworthy software updates*
@@ -112,7 +115,9 @@ List of attendees (XXX):
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
         * improve depot management in `JuliaPackage` ([PR #2935](https://github.com/easybuilders/easybuild-easyblocks/pull/2935))
-        * add check to make sure that easyblocks that derive from `Extension` and customize `sanity_check_step` have a return statement ([WIP PR #2940](https://github.com/easybuilders/easybuild-easyblocks/pull/2940))
+            * see also [issue #17455](https://github.com/easybuilders/easybuild-easyconfigs/issues/17455)
+            * Bart: should check use of `:` in `$JULIA_DEPOT_PATH`
+        * add check to make sure that easyblocks that derive from `Extension` and customize `sanity_check_step` have a `return` statement ([WIP PR #2940](https://github.com/easybuilders/easybuild-easyblocks/pull/2940))
         * improve handling of `optarch` in `Cargo` easyblock ([PR #2947](https://github.com/easybuilders/easybuild-easyblocks/pull/2947))
         * fixes issue in sympy test step when tmpdir is a symlink ([PR #2949](https://github.com/easybuilders/easybuild-easyblocks/pull/2949))
       * enhancements
@@ -159,7 +164,32 @@ List of attendees (XXX):
     * Rust ([PR #18016](https://github.com/easybuilders/easybuild-easyconfigs/pull/18016))
 * see also notes in https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group + https://hackmd.io/K1QhWGfdQWa2ZtlXlWVCCA
 * we'll stay away from OpenMPI 5.0 for foss/2023a, and go with latest OpenMPI 4.x
+* PMIx v4.2.4 release is close (?)
+    * see https://github.com/openpmix/openpmix/issues/2983
+* UCC 1.1.2 release should be out soon
+* problem for candidate for intel/2023a
+    * intel-compilers 2023.1 depends on GCCcore/12.2.0
+* Simon: testing has mostly been done on RHEL8-derivatives
+    * should also test on Ubuntu, CentOS 7, etc.
+* CUDA version for 2023a?
+    * CUDA 12.1 should be compatible with GCC 12.x, so OK
+    * support for sm35 (K40) + sm37 (K80) are being dropped
 
 ### Q&A
 
-* ...
+* Jörg: configure problem with OpenMPI 4.1.4 on system with PBSPro
+    * done via a hook
+        * pre-configure
+            * `self.cfg['configopts'] = self.cfg['configopts'] + '--with-tm=/opt/pbs --enable-ipv6 '`
+        * pre-prepare
+            * `self.cfg['preconfigopts'] = self.cfg['preconfigopts'] + 'LIBS="/lib64/libcrypto.so.1.1.1k $LIBS "'`
+                * can pbs be asked how to link to it (via `pkg-config`?)
+                * should try with `-lpbs -lcrypto`?
+                * shouldn't be linking to `.so.1.1.1k`, but `.so`
+    * libpbs is pulling in the OpenSSL dependency
+    * including `OpenSSL/1.1` as a dependency for OpenMPI *could* help, because it will affect which paths are considered by `pkg-config`
+    * should also test OpenMPI v4.1.5 - https://github.com/easybuilders/easybuild-easyconfigs/pull/18053
+* Jurij: Any plans for ROCm?
+    * Mikael: setup done for UCC/UCX should also be applicable to ROCm
+    * see work done by JSC + LUMI
+    * Sebastian: easyconfig for ROCm for source => https://github.com/easybuilders/JSC/blob/2022/Overlays/jureca_mi200_overlay/r/ROCm/ROCm-5.4.0-gobliflaf-11.2.0-3.2.eb
