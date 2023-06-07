@@ -1,5 +1,3 @@
-# EasyBuild 5.0 working group
-
 Useful links:
 
 * EUM'23 talk: https://easybuild.io/eum23/#easybuild5
