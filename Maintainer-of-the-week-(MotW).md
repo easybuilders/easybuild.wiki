@@ -9,14 +9,14 @@
     * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Simon (OK)
   * 12-16 Jun'23
-    * _easyconfigs_: ??? (*Adam*)
-    * _everything else_: ??? (*Bart*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 19-23 Jun'23
-    * _easyconfigs_: ??? (*Sam*)
-    * _everything else_: ??? (*Alan*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Alan (*proposal*)
   * 26-30 Jun'23
-    * _easyconfigs_: ??? (*Jasper*)
-    * _everything else_: ??? (*Åke*)
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Åke (*proposal*)
 
 * May'23
   * *(nothing planned)*
