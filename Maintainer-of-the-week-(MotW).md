@@ -9,48 +9,16 @@
     * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Simon (OK)
   * 12-16 Jun'23
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Bart (*proposal*)
-  * 19-23 Jun'23
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Alan (*proposal*)
-  * 26-30 Jun'23
-    * _easyconfigs_: Jasper (*proposal*)
-    * _everything else_: Åke (*proposal*)
-
-* May'23
-  * *(nothing planned)*
-
-* Apr'23
-  * 3-7 Apr'23
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Simon (*OK*)
-  * 10-14 Apr'23
     * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Jasper (*OK*)
-  * 17-21 Apr'23
-    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Bart (*OK*)
-  * 24-28 Apr'23
-    * _easyconfigs_: Caspar (*proposal*)
-    * _everything else_: Alex (*OK*)
+  * 19-23 Jun'23
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alan (*OK*)
+  * 26-30 Jun'23
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Åke (*OK*)
 
-* May'23
-  * 1-5 May'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
-  * 8-12 May'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
-  * 15-19 May'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
-  * 22-26 May'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
-  * 29 May'23 - 2 June'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+
 
 ## Goals
 
@@ -843,3 +811,21 @@ Most recently updated issues/PRs:
   * 27-31 Mar'23
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Alan (*OK*)
+
+
+* Apr'23
+  * 3-7 Apr'23
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Simon (*OK*)
+  * 10-14 Apr'23
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Jasper (*OK*)
+  * 17-21 Apr'23
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Bart (*OK*)
+  * 24-28 Apr'23
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Alex (*OK*)
+
+* May'23
+  * *(nothing planned)*
