@@ -33,6 +33,12 @@ List of attendees (XXX):
 
 ### Recent developments
 
+* easyconfigs merge sprint: 21 + 28 June 2023
+    * go through your own old easyconfig PRs, check if they are still relevant
+        * close if not
+        * sync with develop + fix if they are
+    * sync via #merge-sprint channel in Slack
+    * trying to close/merge oldest 100 easyconfig PRs, see https://hackmd.io/l7hOUVEdSDqSiLFjdWvAiQ
 * request for feedback (in context of EasyBuild 5.0 effort)
     * Minimum supported Lmod Version ([issue #871](https://github.com/easybuilders/easybuild/issues/871))
     * Toolchain Support Policy ([issue #872](https://github.com/easybuilders/easybuild/issues/872))
