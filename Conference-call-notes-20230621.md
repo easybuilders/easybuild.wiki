@@ -4,26 +4,17 @@ Notes on the **223rd** EasyBuild conference call, Wednesday 21 June 2023 (08:00 
 
 #### Attendees
 
-List of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
+List of attendees (9):
 
 * Sebastian Achilles (JSC, Germany)
-* Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
-* Sven Hansen (RWTH, Germany)
-* Terje Kvernes (University of Oslo, Norway)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
-* Alan O'Cais (CECAM, Univ. of Barcelona)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
 * Jurij Pečar (EMBL, Germany)
+* Lara Peeters (HPC-UGent, Belgium)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Alexandre Strube (JSC, Germany
-* Caspar van Leeuwen (SURF, Netherlands)
-* Davide Vanzo (Microsoft)
+* Åke Sandgren (Umeå University, Sweden)
 
 #### Agenda
 
@@ -164,8 +155,12 @@ List of attendees (XXX):
     * no 2023 update 2 update of Intel compilers expected before mid July 2023 (source: Kenneth's contact at Intel)
 * CUDA version for 2023a?
     * CUDA 12.1 should be compatible with GCC 12.x, so OK
-    * support for sm35 (K40) + sm37 (K80) are being dropped
+    * support for sm35 (K40) + sm37 (K80) were dropped (since CUDA 11.7)
 
 ### Q&A
 
-* ...
+* OpenSSF Best Practices Badge Program
+  * cfr. https://ideas-productivity.org/events/hpc-best-practices-webinars/#webinar075
+  * https://bestpractices.coreinfrastructure.org/en/criteria
+* go check out Jörg's talk this afternoon! "How to install high-performant software on a High Performance Cluster?"
+  * https://www.eventbrite.co.uk/e/arc-technical-social-wed-jun-21-2023-jorg-samannshausen-tickets-651818144617
