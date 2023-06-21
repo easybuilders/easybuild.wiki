@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **223rd** EasyBuild conference call, Wednesday 21 June 2023 (08:00 UTC)
+Notes on the **224th** EasyBuild conference call, Wednesday 21 June 2023 (08:00 UTC)
 
 #### Attendees
 
