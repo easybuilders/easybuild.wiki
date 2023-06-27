@@ -6,9 +6,6 @@
 
 
 * June'23
-  * 19-23 Jun'23
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Alan (*OK*)
   * 26-30 Jun'23
     * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Åke (*OK*)
@@ -862,3 +859,6 @@ Most recently updated issues/PRs:
   * 12-16 Jun'23
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Bart (*OK*)
+  * 19-23 Jun'23
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Alan (*OK*)
