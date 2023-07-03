@@ -4,12 +4,6 @@
 
 ## Planning
 
-
-* June'23
-  * 26-30 Jun'23
-    * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Åke (*OK*)
-
 * July'23
   * 3-7 Jul'23
     * _easyconfigs_: ??? (*proposal*)
@@ -862,3 +856,6 @@ Most recently updated issues/PRs:
   * 19-23 Jun'23
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: Alan (*OK*)
+  * 26-30 Jun'23
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Åke (*OK*)
