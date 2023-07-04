@@ -12,7 +12,7 @@
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Bart (*OK*)
   * 17-21 Jul'23
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Miguel (*OK*)
   * 24-28 Jul'23
     * _easyconfigs_: Alex (*proposal*)
