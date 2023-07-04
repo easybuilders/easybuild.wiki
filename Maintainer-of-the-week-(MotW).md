@@ -32,7 +32,7 @@
     * _easyconfigs_: Åke (*OK*)
     * _everything else_: Bart (*OK*)
   * 28 Aug - 1 Sep'23
-    * _easyconfigs_: Sam (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
     * _everything else_: Simon (*OK*)
 
 
