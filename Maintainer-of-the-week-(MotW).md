@@ -6,34 +6,34 @@
 
 * July'23
   * 3-7 Jul'23
-    * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Alex (*OK*)
   * 10-14 Jul'23
-    * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Bart (*OK*)
   * 17-21 Jul'23
     * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
   * 24-28 Jul'23
     * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _everything else_: Alan (*OK*)
 
 * Aug'23
   * 31 Jul - 4 Aug'23
     * _easyconfigs_: Caspar (*proposal*)
-    * _everything else_: Miguel (*proposal*)
+    * _everything else_: Miguel (*OK*)
   * 7-11 Aug'23
-    * _easyconfigs_: Simon (*proposal*)
-    * _everything else_: Alan (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Alan (*OK*)
   * 14-18 Aug'23
     * _easyconfigs_: Caspar (*proposal*)
-    * _everything else_: Jasper (*proposal*)
+    * _everything else_: Jasper (*OK*)
   * 21-25 Aug'23
-    * _easyconfigs_: Åke (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Åke (*OK*)
+    * _everything else_: Bart (*OK*)
   * 28 Aug - 1 Sep'23
     * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Simon (*proposal*)
+    * _everything else_: Simon (*OK*)
 
 
 ## Goals
