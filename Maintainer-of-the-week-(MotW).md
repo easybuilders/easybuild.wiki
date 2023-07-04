@@ -20,13 +20,13 @@
 
 * Aug'23
   * 31 Jul - 4 Aug'23
-    * _easyconfigs_: Caspar (*proposal*)
+    * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Miguel (*OK*)
   * 7-11 Aug'23
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Alan (*OK*)
   * 14-18 Aug'23
-    * _easyconfigs_: Caspar (*proposal*)
+    * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Jasper (*OK*)
   * 21-25 Aug'23
     * _easyconfigs_: Åke (*OK*)
