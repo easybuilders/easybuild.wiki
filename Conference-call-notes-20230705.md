@@ -4,26 +4,22 @@ Notes on the **224th** EasyBuild conference call, Wednesday 5 July 2023 (15:00 U
 
 #### Attendees
 
-List of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
+List of attendees (15):
 
 * Sebastian Achilles (JSC, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* John Dey (Fred Hutch, Seattle, US
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Sebastien Moretti (SIB, Switzerland)
-* Jurij Pečar (EMBL, Germany)
-* Lara Peeters (HPC-UGent, Belgium)
-* Jörg Saßmannshausen (Imperial College London, UK)
-* Simon Branford (Univ. of Birmingham, UK)
-* Sven Hansen (RWTH, Germany)
-* Terje Kvernes (University of Oslo, Norway)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Alan O'Cais (CECAM, Univ. of Barcelona)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Bart Oldeman (Digital Research Alliance of Canada)
+* Jörg Saßmannshausen (Imperial College London, UK)
 * Alexandre Strube (JSC, Germany
-* Caspar van Leeuwen (SURF, Netherlands)
 * Davide Vanzo (Microsoft)
 
 #### Agenda
@@ -43,6 +39,7 @@ List of attendees (XXX):
 * request for feedback (in context of EasyBuild 5.0 effort)
     * minimum supported Lmod version ([issue #871](https://github.com/easybuilders/easybuild/issues/871))
         * we will probably start requiring a recent Lmod 8.x version (8.3+) in EasyBuild 5.0 - more feedback still welcome!
+        * Debian stable (12.x) has Lmod 8.x packaged
     * toolchain support policy ([issue #872](https://github.com/easybuilders/easybuild/issues/872))
         * common ground found on this, being carved in stone in [docs PR #200](https://github.com/easybuilders/easybuild-docs/pull/200)
             * 6 most recent (common) toolchain versions supported (easyconfigs actively maintained + accepting PRs)
@@ -159,7 +156,12 @@ List of attendees (XXX):
       * *noteworthy software updates*
         * PyTorch 1.13.1 ([PR #17155](https://github.com/easybuilders/easybuild-easyconfigs/pull/17155) + [PR #17156](https://github.com/easybuilders/easybuild-easyconfigs/pull/17156))
             * Are these good to go?
+                * Probably just missing some patches that were added recently in existing PyTorch easyconfigs
             * Is anyone working on PyTorch 2.x?
+                * Simon has briefly looked into this
+                * CPU version is pretty much a copy of PyTorch 1.13.1
+                * GPU distributed tests were failing, related to NCCL
+                    * BEAR is currently falling back to binary wheel for PyTorch 2.0
       * changes
         * ...
 
