@@ -61,7 +61,7 @@ List of attendees (15):
     * **easyconfigs** *(merged PRs)*
       * ***over 30** easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * use MCR dependency in FreeSurfer 7.3.2 and 7.4.0 ([PR #18303](https://github.com/easybuilders/easybuild-easyconfigs/pull/18303))
       * *(noteworthy) new software*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Anew
         * HOOMD-blue v4.0.1 ([PR #18218](https://github.com/easybuilders/easybuild-easyconfigs/pull/18218))
