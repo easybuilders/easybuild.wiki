@@ -31,7 +31,7 @@ List of attendees (15):
 
 * EasyBuild v4.8.0 is released!
     * 2023a toolchains are here
-    * new PerlBundle easyblock
+    * new PerlBundle and Cargo easyblocks
     * many fixes
 * progress on EasyBuild 5.0
     * see updates in https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group
@@ -40,27 +40,24 @@ List of attendees (15):
         * ...
     * **framework** *(merged PRs)*
       * *bug fixes*
-        * fix regex for extracting glibc version from output of '`ldd --version`' in Gentoo Linux ([PR #4290](https://github.com/easybuilders/easybuild-framework/pull/4290))
-        * allow `versionsuffix` to be set to `None` in `det_full_ec_version` ([PR #4292](https://github.com/easybuilders/easybuild-framework/pull/4292), fixes [issue #4281](https://github.com/easybuilders/easybuild-framework/issues/4281))
+        * ...
       * *enhancements*
-        * use version suffixes in PR title instead of Python versions when using `--new-pr` ([PR #4253](https://github.com/easybuilders/easybuild-framework/pull/4253) + [PR #4286](https://github.com/easybuilders/easybuild-framework/pull/4286))
+        * ...
       * *changes*
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
-        * enable `--trace` by default ([PR #4250](https://github.com/easybuilders/easybuild-framework/pull/4250))
-        * update `check_python_version` for removed Python 2 support ([PR #4270](https://github.com/easybuilders/easybuild-framework/pull/4270))
+        * remove support for 32-bit targets ([PR #4272](https://github.com/easybuilders/easybuild-framework/pull/4272))
     * **easyblocks** *(merged PRs)*
       * *bug fixes*
-        * reset modules loaded by `PythonPackage` to let `ExtensionEasyBlock` handle `multi_deps` correctly ([PR #2951](https://github.com/easybuilders/easybuild-easyblocks/pull/2951))
+        * use checkMCR.sh to determine if we have the correct MCR for FreeSurfer ([PR #2962](https://github.com/easybuilders/easybuild-easyblocks/pull/2962))
       * *enhancements*
-        * add support for `install_cmds` in Binary easyblock ([PR #2953](https://github.com/easybuilders/easybuild-easyblocks/pull/2953))
+        * ...
       * *updates*
         * ...
       * *changes*
         * ...
       * new easyblocks
-        * add `PerlBundle` generic easyblock for installing a bundle of Perl modules ([PR #2945](https://github.com/easybuilders/easybuild-easyblocks/pull/2945))
-        * add custom easyblock for Rust ([PR #2952](https://github.com/easybuilders/easybuild-easyblocks/pull/2952))
+        * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
     * **easyconfigs** *(merged PRs)*
