@@ -30,7 +30,7 @@ List of attendees (15):
 * EasyBuild v4.8.0 is released!
     * 2023a toolchains are here
     * new PerlBundle and Cargo easyblocks
-    * many fixes
+    * many more fixes: see [release notes](https://docs.easybuild.io/release-notes/#release_notes_eb480)
 * progress on EasyBuild 5.0
     * see updates in https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group
 * recent changes
