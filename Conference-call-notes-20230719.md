@@ -74,6 +74,7 @@ List of attendees (15):
         * Horovod w/ PyTorch ([PR #18266](https://github.com/easybuilders/easybuild-easyconfigs/pull/18266))
         * Z3 w/ Python bindings ([PR #18284](https://github.com/easybuilders/easybuild-easyconfigs/pull/18284))
         * HDF-EOS2 v3.0 ([PR #18297](https://github.com/easybuilders/easybuild-easyconfigs/pull/18297))
+        * Lua v5.4.6 ([PR #18312](https://github.com/easybuilders/easybuild-easyconfigs/pull/18312))
       * changes
         * set JULIA_DEPOT_PATH in Julia easyconfigs with default value ([PR #17976](https://github.com/easybuilders/easybuild-easyconfigs/pull/17976))
     * **docs** *(open PRs + issues)*
