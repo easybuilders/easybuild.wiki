@@ -61,31 +61,19 @@ List of attendees (15):
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
     * **easyconfigs** *(merged PRs)*
-      * ***over 250** easyconfig PRs were merged since last conf call!*
+      * ***over 30** easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * add patches to fix TensorFlow 2.7.1 on POWER ([PR #16795](https://github.com/easybuilders/easybuild-easyconfigs/pull/16795))
-        * add pkgconfig as build dependency for nodejs 18.12.1, required for finding ICU dependency ([PR #18007](https://github.com/easybuilders/easybuild-easyconfigs/pull/18007))
-        * add missing pkgconf build dependency for XML-LibXML v2.0208 ([PR #18159](https://github.com/easybuilders/easybuild-easyconfigs/pull/18159))
-        * update homepage for NWChem 7.x ([PR #18184](https://github.com/easybuilders/easybuild-easyconfigs/pull/18184))
-        * update homepage for SUNDIALS 5.x and 6.x ([PR #18186](https://github.com/easybuilders/easybuild-easyconfigs/pull/18186))
-        * add missing source_urls for SimpleITK 2.1.1.2 ([PR #18212](https://github.com/easybuilders/easybuild-easyconfigs/pull/18212))
-        * patch oxDNA/oxpy to use correct pip install prefix ([PR #18214](https://github.com/easybuilders/easybuild-easyconfigs/pull/18214))
-        * update source_urls for Velvet 1.2.10 ([PR #18237](https://github.com/easybuilders/easybuild-easyconfigs/pull/18237))
-        * use patch files for Qt5 v5.17.7 to fix compatiblity with glibc 2.34 ([PR #18230](https://github.com/easybuilders/easybuild-easyconfigs/pull/18230))
-        * fix incorrect version for GMAP-GSNAP 2021-12-17 (was 2021-21-17) ([PR #18231](https://github.com/easybuilders/easybuild-easyconfigs/pull/18231))
-        * fix CUDA build of recent TensorFlow easyconfigs when using compiler symlinks ([PR #18235](https://github.com/easybuilders/easybuild-easyconfigs/pull/18235))
-        * use upstream patch for symbol compatibility in XZ 5.2.5 ([PR #18250](https://github.com/easybuilders/easybuild-easyconfigs/pull/18250))
-      * *enhancements*
-        * add CI check for `-DCMAKE_BUILD_TYPE`, should use `build_type` instead ([PR #14008](https://github.com/easybuilders/easybuild-easyconfigs/pull/14008))
-        * enhance sanity check for recent LibTIFF easyconfigs ([PR #17975](https://github.com/easybuilders/easybuild-easyconfigs/pull/17975))
-        * update JupyterLab v3.5.0 to set `$JUPYTERLAB_SETTINGS_DIR` and `$JUPYTERLAB_WORKSPACES_DIR` on loading of module ([PR #17982](https://github.com/easybuilders/easybuild-easyconfigs/pull/17982))
-        * update easyconfig for Nextflow 23.04.2 to use install_cmds ([PR #18173](https://github.com/easybuilders/easybuild-easyconfigs/pull/18173))
+        * ...
       * *(noteworthy) new software*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Anew
-        * Perl-bundle-CPAN v5.36.1 ([PR #17970](https://github.com/easybuilders/easybuild-easyconfigs/pull/17970))
+        * HOOMD-blue v4.0.1 ([PR #18218](https://github.com/easybuilders/easybuild-easyconfigs/pull/18218))
+        * segment-anything v1.0 ([PR #18290](https://github.com/easybuilders/easybuild-easyconfigs/pull/18290))
+        * HDF-EOS2 v3.0 ([PR #18297] https://github.com/easybuilders/easybuild-easyconfigs/pull/18297))
       * *noteworthy software updates*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
-        * Rust 1.70.0 w/ `GCCcore/12.3.0` ([PR #18016](https://github.com/easybuilders/easybuild-easyconfigs/pull/18016) + [PR #18167](https://github.com/easybuilders/easybuild-easyconfigs/pull/18167))
+        * Horovod w/ TensorFlow ([PR #18265](https://github.com/easybuilders/easybuild-easyconfigs/pull/18265))
+        * Horovod w/ PyTorch ([PR #18266](https://github.com/easybuilders/easybuild-easyconfigs/pull/18266))
+        * Z3 w/ Python bindings ([PR #18284](https://github.com/easybuilders/easybuild-easyconfigs/pull/18284))
       * changes
         * allow multiply dependency variants of ncbi-vdb for SRA-Toolkit per easyconfigs generation, as long as versions match ([PR #18098](https://github.com/easybuilders/easybuild-easyconfigs/pull/18098))
         * use custom easyblock for Rust 1.65.0 ([PR #18174](https://github.com/easybuilders/easybuild-easyconfigs/pull/18174))
