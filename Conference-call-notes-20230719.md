@@ -6,21 +6,18 @@ Notes on the **225th** EasyBuild conference call, Wednesday 19 July 2023 (08:00 
 
 List of attendees (15):
 
-* Sebastian Achilles (JSC, Germany)
-* Simon Branford (Univ. of Birmingham, UK)
-* John Dey (Fred Hutch, Seattle, US
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Jasper Grimm (University of York, UK)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Sebastien Moretti (SIB, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Alexander Grund (ZIH, Dresden, Germany)
+* Jasper Grimm (University of York, UK)
+* Jure Peĉar (EMBL, Heidelberg, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Alexandre Strube (JSC, Germany
-* Davide Vanzo (Microsoft)
+* Jorge Guerra (???)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sebastien Moretti (SIB, Switzerland)
+* Simon Branford (Univ. of Birmingham, UK)
+* Thomas Hoffman (EMBL, Heidelberg, Germany)
 
 #### Agenda
 
