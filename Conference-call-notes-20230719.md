@@ -66,7 +66,7 @@ List of attendees (15):
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Anew
         * HOOMD-blue v4.0.1 ([PR #18218](https://github.com/easybuilders/easybuild-easyconfigs/pull/18218))
         * segment-anything v1.0 ([PR #18290](https://github.com/easybuilders/easybuild-easyconfigs/pull/18290))
-        * HDF-EOS2 v3.0 ([PR #18297] https://github.com/easybuilders/easybuild-easyconfigs/pull/18297))
+        * HDF-EOS2 v3.0 ([PR #18297](https://github.com/easybuilders/easybuild-easyconfigs/pull/18297))
       * *noteworthy software updates*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
         * Horovod w/ TensorFlow ([PR #18265](https://github.com/easybuilders/easybuild-easyconfigs/pull/18265))
