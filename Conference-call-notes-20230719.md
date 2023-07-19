@@ -14,6 +14,7 @@ List of attendees (15):
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Jorge Guerra (???)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Mikael 
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
 * Simon Branford (Univ. of Birmingham, UK)
@@ -93,7 +94,9 @@ List of attendees (15):
       * *updates*
         * ...
       * new easyblocks
-        * ...
+        * new easyblock for cargopythonbundle  ([PR #2964](https://github.com/easybuilders/easybuild-easyblocks/pull/2964))
+            * inherits both PythonBundle and Cargo, but inheritance is not trivial (see linked issue in PR)
+            * useful to have bundles with some extensions depending on `setuptools-rust`
       * *changes*
         * ...
     * **easyconfigs** *(open PRs + issues)*
@@ -104,7 +107,8 @@ List of attendees (15):
       * *new software*
         * ...
       * *noteworthy software updates*
-        * ...
+        * Python-bundle-PyPI v2023.06, hatchling v1.18.0, virtualenv v20.23.1, cryptography, bcrypt ([PR #18208](https://github.com/easybuilders/easybuild-easyconfigs/pull/18208))
+            * [![](https://mermaid.ink/img/pako:eNp9k71ugzAUhV8FeQ4dOjJ0ylIpUmnIUFUsjrkEK8a27OtUBOXdewORYhIIk33Od3-BnglTActYrcyfaLjDZLcudUJP3mFjdLoPulKQ5l3-maTpRyJcZ9EcHLdN9xI8SYeBK9CnZeyNuIajaJTUh9eYNYCue814IY8SSZeqGknLHW_l0Qwd7YfeZ4znmcZqg_nQX-Qsh803Eyuzs48Njta23waPl2fDAwYqa5RPHRFTgPy8H9dzC42bvGVeMh4yj9nm4OvsdS2Hg-0E7dKDW8Ynk8bY_ROZXUds34Py8V1KHVAqP9HO0r7HwlnJfXynqwNeUQWIZS0CDTBJVXxvJE6gn9-HTLSAWPmyoItiw1asBddyWdFP1V-BkmEDLZQso2PF3bFkpb4QxwOaotOCZegCrFiwFUdYS057a1lWc-Xh8g8fVygR?type=png)](https://mermaid.live/edit#pako:eNp9k71ugzAUhV8FeQ4dOjJ0ylIpUmnIUFUsjrkEK8a27OtUBOXdewORYhIIk33Od3-BnglTActYrcyfaLjDZLcudUJP3mFjdLoPulKQ5l3-maTpRyJcZ9EcHLdN9xI8SYeBK9CnZeyNuIajaJTUh9eYNYCue814IY8SSZeqGknLHW_l0Qwd7YfeZ4znmcZqg_nQX-Qsh803Eyuzs48Njta23waPl2fDAwYqa5RPHRFTgPy8H9dzC42bvGVeMh4yj9nm4OvsdS2Hg-0E7dKDW8Ynk8bY_ROZXUds34Py8V1KHVAqP9HO0r7HwlnJfXynqwNeUQWIZS0CDTBJVXxvJE6gn9-HTLSAWPmyoItiw1asBddyWdFP1V-BkmEDLZQso2PF3bFkpb4QxwOaotOCZegCrFiwFUdYS057a1lWc-Xh8g8fVygR)
       * changes
         * ...
 
