@@ -126,3 +126,4 @@ List of attendees (15):
 * Thomas: it is confusing that ColabFold depends on a version of AlphaFold that is not the standard DeepMind version. I merged them in a single easyconfig Bundle
     * Alex: alternatively the module of AlphaFold fork from Colab can be hidden in Lmod
     * Miket: it is useful to have all AlphaFolds with the same name to make them conflict and not be loadable at the same time
+* Thomas: RFDiffusion is missing pieces and dependencies. Will open PR to update existing easyconfig.
