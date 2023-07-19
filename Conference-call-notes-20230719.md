@@ -14,7 +14,7 @@ List of attendees (15):
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Jorge Guerra (???)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Mikael 
+* Mikael Ohman (Goteborg, Sweden)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
 * Simon Branford (Univ. of Birmingham, UK)
