@@ -75,6 +75,7 @@ List of attendees (15):
         * Z3 w/ Python bindings ([PR #18284](https://github.com/easybuilders/easybuild-easyconfigs/pull/18284))
         * HDF-EOS2 v3.0 ([PR #18297](https://github.com/easybuilders/easybuild-easyconfigs/pull/18297))
         * Lua v5.4.6 ([PR #18312](https://github.com/easybuilders/easybuild-easyconfigs/pull/18312))
+        * pygame 2.1.0 + SDL2 ([PR #18252](https://github.com/easybuilders/easybuild-easyconfigs/pull/18252))
       * changes
         * set JULIA_DEPOT_PATH in Julia easyconfigs with default value ([PR #17976](https://github.com/easybuilders/easybuild-easyconfigs/pull/17976))
     * **docs** *(open PRs + issues)*
@@ -104,7 +105,7 @@ List of attendees (15):
         * ...
     * **easyconfigs** *(open PRs + issues)*
       * bug fixes/reports
-        * ...
+        * Julia: user depot not accesible with Pkg.add ([PR #17455](https://github.com/easybuilders/easybuild-easyconfigs/issues/17455))
       * enhancements
         * ...
       * *new software*
