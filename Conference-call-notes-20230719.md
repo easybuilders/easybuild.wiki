@@ -24,31 +24,15 @@ List of attendees (15):
 
 #### Agenda
 
-* overview of recent developments + outlook to next release
-* progress on 2023a update of common toolchains
+* overview of recent developments
 * Q&A
 
 ### Recent developments
 
-* easyconfigs merge sprint: 21 + 28 June 2023
-    * was successful, managed to bring down number open easyconfig PRs from ~850 to ~700
-        * ~90 PRs closed
-        * ~180 PRs merged
-        * => ~270 PRs processed
-    * we should probably have an easyconfigs merge sprint on a regular basis (monthly? every other month?)
-* request for feedback (in context of EasyBuild 5.0 effort)
-    * minimum supported Lmod version ([issue #871](https://github.com/easybuilders/easybuild/issues/871))
-        * we will probably start requiring a recent Lmod 8.x version (8.3+) in EasyBuild 5.0 - more feedback still welcome!
-        * Debian stable (12.x) has Lmod 8.x packaged
-    * toolchain support policy ([issue #872](https://github.com/easybuilders/easybuild/issues/872))
-        * common ground found on this, being carved in stone in [docs PR #200](https://github.com/easybuilders/easybuild-docs/pull/200)
-            * 6 most recent (common) toolchain versions supported (easyconfigs actively maintained + accepting PRs)
-            * next 2 toolchain versions deprecated (PRs are closed, but still included in EasyBuild releases)
-            * easyconfigs using older toolchain versions are archived (=> still there for reference, not supported)
-            * sliding window as new common toolchain versions are defined (twice a year)
-* release timeline
-  * latest release: EasyBuild v4.7.2 (28 May 2023)
-  * ETA next release (EasyBuild v4.7.3?): end of June'23
+* EasyBuild v4.8.0 is released!
+    * 2023a toolchains are here
+    * new PerlBundle easyblock
+    * many fixes
 * progress on EasyBuild 5.0
     * see updates in https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group
 * recent changes
