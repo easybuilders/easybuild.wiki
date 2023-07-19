@@ -117,4 +117,12 @@ List of attendees (15):
 
 ### Q&A
 
-* ...
+* Jorg: installation of ColabFold in empty cluster failed because SWIG was not found. But SWIG is in the list of packages to be built by EasyBuild. Building SWIG manually works and the re-installing ColabFold afterwards works. Might it be that the logic constructing the dependency graph fails for big dependency lists?
+    * Miket: if its a second order dependency, it might be that EB does not know about it.
+    * Jorg: EB lists SWIG as one of the packages to be installed. I'll open an issue about this.
+    * Miket: not clear where the dependency of SWIG comes from
+    * Alexander: OpenMM might been already been installed and then EB will not check its dependencies (which might include SWIG). Easyconfig of OpenMM could also been updated between installations
+    * Miket: seems like SWIG was installed at some point, but then disappeared
+* Thomas: it is confusing that ColabFold depends on a version of AlphaFold that is not the standard DeepMind version. I merged them in a single easyconfig Bundle
+    * Alex: alternatively the module of AlphaFold fork from Colab can be hidden in Lmod
+    * Miket: it is useful to have all AlphaFolds with the same name to make them conflict and not be loadable at the same time
