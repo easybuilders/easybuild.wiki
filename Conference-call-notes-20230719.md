@@ -66,12 +66,13 @@ List of attendees (15):
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Anew
         * HOOMD-blue v4.0.1 ([PR #18218](https://github.com/easybuilders/easybuild-easyconfigs/pull/18218))
         * segment-anything v1.0 ([PR #18290](https://github.com/easybuilders/easybuild-easyconfigs/pull/18290))
-        * HDF-EOS2 v3.0 ([PR #18297](https://github.com/easybuilders/easybuild-easyconfigs/pull/18297))
+        * RFDiffusion, e3nn ([PR #18304](https://github.com/easybuilders/easybuild-easyconfigs/pull/18304))
       * *noteworthy software updates*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
         * Horovod w/ TensorFlow ([PR #18265](https://github.com/easybuilders/easybuild-easyconfigs/pull/18265))
         * Horovod w/ PyTorch ([PR #18266](https://github.com/easybuilders/easybuild-easyconfigs/pull/18266))
         * Z3 w/ Python bindings ([PR #18284](https://github.com/easybuilders/easybuild-easyconfigs/pull/18284))
+        * HDF-EOS2 v3.0 ([PR #18297](https://github.com/easybuilders/easybuild-easyconfigs/pull/18297))
       * changes
         * set JULIA_DEPOT_PATH in Julia easyconfigs with default value ([PR #17976](https://github.com/easybuilders/easybuild-easyconfigs/pull/17976))
     * **docs** *(open PRs + issues)*
