@@ -67,6 +67,7 @@ List of attendees (15):
         * HOOMD-blue v4.0.1 ([PR #18218](https://github.com/easybuilders/easybuild-easyconfigs/pull/18218))
         * segment-anything v1.0 ([PR #18290](https://github.com/easybuilders/easybuild-easyconfigs/pull/18290))
         * RFDiffusion, e3nn ([PR #18304](https://github.com/easybuilders/easybuild-easyconfigs/pull/18304))
+        * ruptures ([PR #18306](https://github.com/easybuilders/easybuild-easyconfigs/pull/18306))
       * *noteworthy software updates*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
         * Horovod w/ TensorFlow ([PR #18265](https://github.com/easybuilders/easybuild-easyconfigs/pull/18265))
