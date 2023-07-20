@@ -127,6 +127,7 @@ List of attendees (15):
     * Miket: not clear where the dependency of SWIG comes from
     * Alexander: OpenMM might been already been installed and then EB will not check its dependencies (which might include SWIG). Easyconfig of OpenMM could also been updated between installations
     * Miket: seems like SWIG was installed at some point, but then disappeared
+    * Jorg: opened issue, see https://github.com/easybuilders/easybuild-easyconfigs/issues/18358
 * Thomas: it is confusing that ColabFold depends on a version of AlphaFold that is not the standard DeepMind version. I merged them in a single easyconfig Bundle
     * Alex: alternatively the module of AlphaFold fork from Colab can be hidden in Lmod
     * Miket: it is useful to have all AlphaFolds with the same name to make them conflict and not be loadable at the same time
