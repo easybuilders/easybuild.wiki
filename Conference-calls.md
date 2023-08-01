@@ -22,8 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 19 July 2023 (08:00 UTC, 10:00 CEST)
-  * hosted by Alex Domingo (VUB, Belgium)
+* Wed 2 Aug 2023 (15:00 UTC, 17:00 CEST)
 * topics:
   * overview of recent developments
   * Q&A
@@ -32,7 +31,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 2 Aug 2023 (15:00 UTC, 17:00 CEST)
 * Wed 16 Aug 2023 (08:00 UTC, 10:00 CEST)
 * Wed 30 Aug 2023 (15:00 UTC, 17:00 CEST)
 
