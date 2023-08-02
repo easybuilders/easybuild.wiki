@@ -110,6 +110,7 @@ List of attendees (15):
         * use custom easyblock for Rust 1.65.0 ([PR #18174](https://github.com/easybuilders/easybuild-easyconfigs/pull/18174))
         * bump OpenSSL 1.1 wrapper fallback to 1.1.1u ([PR #18188](https://github.com/easybuilders/easybuild-easyconfigs/pull/18188))
         * use patch to make ncbi-vdb 2.11.2 compatible with HDF5 1.12.2 ([PR #18236](https://github.com/easybuilders/easybuild-easyconfigs/pull/18236))
+* work in progress
     * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
         * ...
