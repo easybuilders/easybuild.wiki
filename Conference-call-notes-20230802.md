@@ -4,23 +4,17 @@ Notes on the **226th** EasyBuild conference call, Wednesday 2 Aug July 2023 (15:
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (8):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-
-* Adam Huffman (Big Data Institute, Oxford, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Alexander Grund (ZIH, Dresden, Germany)
-* Jasper Grimm (University of York, UK)
-* Jure Peĉar (EMBL, Heidelberg, Germany)
-* Jörg Saßmannshausen (Imperial College London, UK)
-* Jorge Guerra (???)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Mikael Ohman (Goteborg, Sweden)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Sebastien Moretti (SIB, Switzerland)
-* Simon Branford (Univ. of Birmingham, UK)
-* Thomas Hoffman (EMBL, Heidelberg, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Sebastian Achilles (JSC, Germany)
+* Kraig Theriault (Astellas)
+* Xavier Besseron (Univ. of Luxembourg)
+
 
 #### Agenda
 
@@ -31,6 +25,7 @@ List of attendees (XXX):
 
 * progress on EasyBuild 5.0
     * see updates in https://github.com/easybuilders/easybuild/wiki/EasyBuild-5.0-working-group
+    * WIP PR on new `run` function ([PR #](https://github.com/easybuilders/easybuild-framework/pull/4284))
 * recent changes
     * **docs** *(merged PRs)*
         * ...
@@ -66,15 +61,24 @@ List of attendees (XXX):
         * [Score-P 8.0] Fix CUDA issue ([PR #18411](https://github.com/easybuilders/easybuild-easyconfigs/pull/18411))
         * fix CMake configs of Abseil ([PR #18413](https://github.com/easybuilders/easybuild-easyconfigs/pull/18413))
         * fix regression in GCC 12.1 + 12.2 with wrong warnings ([PR #18434](https://github.com/easybuilders/easybuild-easyconfigs/pull/18434))
-        * fix installation of Python bindings for Arrow by adding `--no-build-isolation` to `pip install` command ([PR #18432](https://github.com/easybuilders/easybuild-easyconfigs/pull/18432) + [PR #18348](https://github.com/easybuilders/easybuild-easyconfigs/pull/18348))
+        * fix installation of Python bindings for Arrow by adding `--no-build-isolation` to `pip install` command ([PR #18348](https://github.com/easybuilders/easybuild-easyconfigs/pull/18348) + [PR #18432](https://github.com/easybuilders/easybuild-easyconfigs/pull/18432) + [PR #18348](https://github.com/easybuilders/easybuild-easyconfigs/pull/18348))
       * *enhancements*
         * enable support for libvori in CP2K v9.1 and v2022.1 ([PR #18379](https://github.com/easybuilders/easybuild-easyconfigs/pull/18379))
       * *(noteworthy) new software*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Anew
         * Python-bundle-PyPI v2023.06, hatchling v1.18.0, virtualenv v20.23.1, cryptography, bcrypt ([PR #18208](https://github.com/easybuilders/easybuild-easyconfigs/pull/18208))
+            * see [mermaid graph](https://mermaid.ink/img/pako:eNp9kzFvgzAQhf8K8lw6dGTolKVSpNLQoapYHPsIVoxtmXMqgvLfe4FIMQTCZN_77vz8LHomrASWsUrbP1Fzj8n3pjQJfXmHtTXpPhipIc27_CNJ0_dE-M6hPXju6u4peFIeA9dgTuvYK3E1R1FrZQ7PMWcBffecaYU6KqS60nIkHfe8UUc7ONoP3heExzuNpw3izF-krLetmLm3zsOJ4cVYRu-jtOt3ocXLo9ACBnJkdZt6IqYA6Xk_Jndrjf3fJq8Js8njtCX4GktVqWHhOkExt-DX8clNY-we0GIcsXxvysdnViag0u2kdlbuLS6ctdrHe9p64JJOgLhsRKALTEYVX1uFE-jndzaJAogrnw5MUWzZC2vAN1xJ-t_6K1AyrKGBkmW0lNwfS1aaC3E8oC06I1iGPsALC05yhI3ilFvDsorrFi7_ZbgxJg?type=png)](https://mermaid.live/edit#pako:eNp9kzFvgzAQhf8K8lw6dGTolKVSpNLQoapYHPsIVoxtmXMqgvLfe4FIMQTCZN_77vz8LHomrASWsUrbP1Fzj8n3pjQJfXmHtTXpPhipIc27_CNJ0_dE-M6hPXju6u4peFIeA9dgTuvYK3E1R1FrZQ7PMWcBffecaYU6KqS60nIkHfe8UUc7ONoP3heExzuNpw3izF-krLetmLm3zsOJ4cVYRu-jtOt3ocXLo9ACBnJkdZt6IqYA6Xk_Jndrjf3fJq8Js8njtCX4GktVqWHhOkExt-DX8clNY-we0GIcsXxvysdnViag0u2kdlbuLS6ctdrHe9p64JJOgLhsRKALTEYVX1uFE-jndzaJAogrnw5MUWzZC2vAN1xJ-t_6K1AyrKGBkmW0lNwfS1aaC3E8oC06I1iGPsALC05yhI3ilFvDsorrFi7_ZbgxJg))
+            * change in naming breaks user experience
+                * we should have good documentation on this
+                * where to park this in the EasyBuild docs?
+                    * separate page per toolchain generation?
+                * should also mention `Python-bundle` approach
+            * `Python` should have been named `Python` with `bare` versionsuffix
+            * other option can be to inject a `try_load` statement in the `Python` module file, see https://github.com/easybuilders/JSC/blob/1e929863aaa7fa275363fac566feca239bf38bd1/Custom_Hooks/eb_hooks.py#L518
       * *noteworthy software updates*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
         * GCC 13.2.0 ([PR #18417](https://github.com/easybuilders/easybuild-easyconfigs/pull/18417))
+            * will probably be the base for the `2023b` common toolchain generation
       * changes
         * ...
 * work in progress
@@ -126,4 +130,10 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* Xavier: working on easyconfigs for latest common toolchain (2023a)
+    * rule of thumb: try to not go beyond 10 easyconfigs per pull request
+    * try to bundle easyconfig files that are "related" (provide dependencies on each other)
+    * some scripts that can be useful when creating easyconfigs for new software versions, see https://github.com/easybuilders/easybuild-framework/tree/develop/easybuild/scripts
+* ruamel.yaml requires lz4 (Python bindings) as dependency
+    * lz4 easyconfig only provides C library, how to deal with Python bindings
+    * may make sense to create a python-lz4 easyconfig to provide Python bindings
