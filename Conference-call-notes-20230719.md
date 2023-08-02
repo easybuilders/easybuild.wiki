@@ -78,6 +78,7 @@ List of attendees (15):
         * pygame 2.1.0 + SDL2 ([PR #18252](https://github.com/easybuilders/easybuild-easyconfigs/pull/18252))
       * changes
         * set JULIA_DEPOT_PATH in Julia easyconfigs with default value ([PR #17976](https://github.com/easybuilders/easybuild-easyconfigs/pull/17976))
+* work in progress
     * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
         * ...
