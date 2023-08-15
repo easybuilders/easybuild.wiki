@@ -56,12 +56,17 @@ List of attendees (XXX):
     * **easyblocks** *(merged PRs)*
       * *bug fixes*
         * don't add MATLAB libraries to `$LD_LIBRARY_PATH` ([PR #2981](https://github.com/easybuilders/easybuild-easyblocks/pull/2981), fixes [issue #2965](https://github.com/easybuilders/easybuild-easyblocks/issues/2965))
+        * conditionally add `-Wno-unused-command-line-argument` to `$CFLAGS` to fix error when installing imkl-FFTW with RPATH ([PR #2975](https://github.com/easybuilders/easybuild-easyblocks/pull/2975))
       * *enhancements*
         * ...
       * *updates*
+        * update OpenMPI easyblock to fix sanity check for Clang-based compilers ([PR #2774](https://github.com/easybuilders/easybuild-easyblocks/pull/2774))
+        * update Clang easyblock for versions >= 16 + run tests only for final stage of bootstrap build ([PR #2929](https://github.com/easybuilders/easybuild-easyblocks/pull/2929))
         * update LLVM easyblock for LLVM v16: symlink `third-party` to `third-party-<version>.src` ([PR #2970](https://github.com/easybuilders/easybuild-easyblocks/pull/2970))
-        * update scipy easyblock for scipy >= 1.11.0 ([PR #2971](https://github.com/easybuilders/easybuild-easyblocks/pull/2971))
+        * update scipy easyblock for scipy >= 1.11.0 ([PR #2971](https://github.com/easybuilders/easybuild-easyblocks/pull/2971)) + 
+don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://github.com/easybuilders/easybuild-easyblocks/pull/2980))
         * update sanity check for Mesa >= 22.3 ([PR #2973](https://github.com/easybuilders/easybuild-easyblocks/pull/2973))
+        * update sanity check for OpenFOAM 11 ([PR #2978](https://github.com/easybuilders/easybuild-easyblocks/pull/2978))
       * *changes*
         * ...
       * new easyblocks
@@ -104,11 +109,15 @@ List of attendees (XXX):
           * rename `run` to `run_shell_cmd`
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
-        * MATLAB changes `$LD_LIBRARY_PATH`, breaks Qt apps ([issue #2965](https://github.com/easybuilders/easybuild-easyblocks/issues/2965))
+        * enhance PythonPackage easyblock to deal with posix_local installation scheme used by Python in recent Debian/Ubuntu versions ([PR #2977](https://github.com/easybuilders/easybuild-easyblocks/pull/2977))
       * enhancements
         * improve cpu-arch optimization settings for OpenCV ([PR #2954](https://github.com/easybuilders/easybuild-easyblocks/pull/2954))
+        * add options to `MesonNinja` easyblock to customize `build_cmd`, `install_cmd`, `builddir` ([PR #2963](https://github.com/easybuilders/easybuild-easyblocks/pull/2963))
+        * add support to `PerlModule` easyblock to customize prefix option used in installation command via `prefix_opt` ([PR #2979](https://github.com/easybuilders/easybuild-easyblocks/pull/2979))
       * *updates*
+        * update CP2K easyblock for compatibility with CP2K v2023.1 release (GCC only) + fix GPU support ([PR #2918](https://github.com/easybuilders/easybuild-easyblocks/pull/2918))
         * update MXNet easyblock + don't try to install R extension by default ([PR #2955](https://github.com/easybuilders/easybuild-easyblocks/pull/2955))
+        * update TensorFlow easyblock for v2.13 since LMDB is no longer a dependency ([PR #2982](https://github.com/easybuilders/easybuild-easyblocks/pull/2982))
       * new easyblocks
         * add generic `CargoPythonBundle` easyblock ([PR #2964](https://github.com/easybuilders/easybuild-easyblocks/pull/2964))
       * *changes*
