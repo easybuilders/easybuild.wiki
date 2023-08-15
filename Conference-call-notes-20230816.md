@@ -1,0 +1,132 @@
+(back to [[Conference calls]])
+
+Notes on the **227th** EasyBuild conference call, Wednesday 16 Aug 2023 (08:00 UTC)
+
+#### Attendees
+
+List of attendees (XXX):
+
+* Kenneth Hoste (HPC-UGent, Belgium)
+
+
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Sebastian Achilles (JSC, Germany)
+* Kraig Theriault (Astellas)
+* Xavier Besseron (Univ. of Luxembourg)
+
+
+#### Agenda
+
+* overview of recent developments
+* Q&A
+
+### Recent developments
+
+* recent changes
+    * **docs** *(merged PRs)*
+        * ...
+    * **framework** *(merged PRs)*
+      * *bug fixes*
+        * fix `test_add_and_remove_module_path` by replacing string comparison of paths by checking whether they point to the same path (since symlinks may cause trouble) ([PR #4312](https://github.com/easybuilders/easybuild-framework/pull/4312))
+        * use `sys.executable` to obtain path to `python` command, rather than assuming that python command is available in `$PATH` ([PR #4309](https://github.com/easybuilders/easybuild-framework/pull/4309))
+        * ignore request for external module (meta)data when no modules tool is active ([PR #4308](https://github.com/easybuilders/easybuild-framework/pull/4308))
+        * enhance `Toolchain.get_flag` to handle lists ([PR #4319](https://github.com/easybuilders/easybuild-framework/pull/4319))
+      * *enhancements*
+        * add `build_and_install_loop` hooks to run before and after the install loop for individual easyconfigs ([PR #4304](https://github.com/easybuilders/easybuild-framework/pull/4304))
+        * implement hooks for failure scenarios: `crash_hook`, `cancel_hook`, `fail_hook` ([PR #4315](https://github.com/easybuilders/easybuild-framework/pull/4315))
+          * remove `crash` hook (since it doesn't work) ([PR #4325](https://github.com/easybuilders/easybuild-framework/pull/4325))
+        * add postiter hook to the list of steps so the corresponding hook can be used ([PR #4316](https://github.com/easybuilders/easybuild-framework/pull/4316))
+        * add `build_info_msg` easyconfig parameter to print message during installation of an easyconfig ([PR #4324](https://github.com/easybuilders/easybuild-framework/pull/4324))
+        * add `run_shell_cmd` hook ([PR #4323](https://github.com/easybuilders/easybuild-framework/pull/4323))
+      * *changes*
+        * ...
+      * *EasyBuild 5.0* (to `5.0.x` branch)
+        * initial implementation of `run` function to replace `run_cmd` + `run_cmd_qa` ([PR #4284](https://github.com/easybuilders/easybuild-framework/pull/4284))
+        * copy `load_source` function from `easybuild.tools.py2vs3.py3` to `easybuild.tools.filetools` so it can be used in `easybuild.tools.hooks` ([PR #4306](https://github.com/easybuilders/easybuild-framework/pull/4306))
+        * disable trace output for commands run in `get_source_tarball_from_git` ([PR #4310](https://github.com/easybuilders/easybuild-framework/pull/4310)) 
+        * fix broken github tests in options `test.framework.options` by disabling trace output in `download_repo` and `fetch_files_from_pr` functions ([PR #4311](https://github.com/easybuilders/easybuild-framework/pull/4311))
+        * fix for `test_get_source_tarball_from_git` broken by trace output ([PR #4310](https://github.com/easybuilders/easybuild-framework/pull/4310))
+        * fix broken github tests in options `test.framework.options` by disabling trace output in `download_repo` and `fetch_files_from_pr functions` ([PR #4311](https://github.com/easybuilders/easybuild-framework/pull/4311))
+        * implement `fail_on_error`/`in_dry_run`/`output_file` options + enable caching for run function, and switch from `run_cmd` to `run` function in systemtools ([PR #4314](https://github.com/easybuilders/easybuild-framework/pull/4314))
+        * implement support in `run` function for splitting stdout and stderr output (`split_stderr`) + passing down environment to use, and switch to `run` function for running module commands ([PR #4321](https://github.com/easybuilders/easybuild-framework/pull/4321))
+        * also include command used + working directory in return value of `run` function ([PR #4322](https://github.com/easybuilders/easybuild-framework/pull/4322))
+    * **easyblocks** *(merged PRs)*
+      * *bug fixes*
+        * don't add MATLAB libraries to `$LD_LIBRARY_PATH` ([PR #2981](https://github.com/easybuilders/easybuild-easyblocks/pull/2981), fixes [issue #2965](https://github.com/easybuilders/easybuild-easyblocks/issues/2965))
+      * *enhancements*
+        * ...
+      * *updates*
+        * update LLVM easyblock for LLVM v16: symlink `third-party` to `third-party-<version>.src` ([PR #2970](https://github.com/easybuilders/easybuild-easyblocks/pull/2970))
+        * update scipy easyblock for scipy >= 1.11.0 ([PR #2971](https://github.com/easybuilders/easybuild-easyblocks/pull/2971))
+        * update sanity check for Mesa >= 22.3 ([PR #2973](https://github.com/easybuilders/easybuild-easyblocks/pull/2973))
+      * *changes*
+        * ...
+      * new easyblocks
+        * add custom easyblock for sympy to fix issue in test step when tmpdir is a symlink ([PR #2949](https://github.com/easybuilders/easybuild-easyblocks/pull/2949))
+      * *EasyBuild 5.0* (to `5.0.x` branch)
+        * ...
+    * **easyconfigs** *(merged PRs)*
+      * ***over XXX** easyconfig PRs were merged since last conf call*
+      * *bug fixes*
+        * ...
+      * *enhancements*
+        * ...
+      * *(noteworthy) new software*
+        * ...
+      * *noteworthy software updates*
+        * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
+        * SciPy-bundle with `gfbf/2023a` ([PR #18442](https://github.com/easybuilders/easybuild-easyconfigs/pull/18442))
+      * changes
+        * ...
+* work in progress
+    * **docs** *(open PRs + issues)*
+        * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
+        * ...
+    * **framework** *(open PRs + issues)*
+      * *reported bugs / bug fixes*
+        * improve error when checksum dict has no entry for a file ([PR #4150](https://github.com/easybuilders/easybuild-framework/pull/4150))
+        * fix error message when `checksums` is set to `[None]` ([PR #4261](https://github.com/easybuilders/easybuild-framework/pull/4261))
+        * remove use of Python3 `FileExistsError` in `mkdir` function ([PR #4328](https://github.com/easybuilders/easybuild-framework/pull/4328))
+        * add `usedforsecurity=False` to usage of `md5` for FIPS mode ([PR #4317](https://github.com/easybuilders/easybuild-framework/issues/4317))
+        * avoid hardcoding `/bin/bash` ([PR #4320](https://github.com/easybuilders/easybuild-framework/issues/4320))
+      * *enhancements*
+        * ...
+      * *changes*
+        * ...
+      * *EasyBuild 5.0* (to `5.0.x` branch)
+        * implement support in '`run`' function for running command in different working directory + switch to `run` function in filetools ([PR #4327](https://github.com/easybuilders/easybuild-framework/pull/4327))
+        * work-in-progress (no PRs yet)
+          * improved error reporting by `run` function (now just raises `subprocess.CalledProcessError`)
+          * sync with `develop` after introduction of `run_shell_cmd` hook in `run_cmd`
+          * rename `run` to `run_shell_cmd`
+    * **easyblocks** *(open PRs + issues)*
+      * bug reports/fixes
+        * MATLAB changes `$LD_LIBRARY_PATH`, breaks Qt apps ([issue #2965](https://github.com/easybuilders/easybuild-easyblocks/issues/2965))
+      * enhancements
+        * improve cpu-arch optimization settings for OpenCV ([PR #2954](https://github.com/easybuilders/easybuild-easyblocks/pull/2954))
+      * *updates*
+        * update MXNet easyblock + don't try to install R extension by default ([PR #2955](https://github.com/easybuilders/easybuild-easyblocks/pull/2955))
+      * new easyblocks
+        * add generic `CargoPythonBundle` easyblock ([PR #2964](https://github.com/easybuilders/easybuild-easyblocks/pull/2964))
+      * *changes*
+        * ...
+      * *EasyBuild 5.0* (to `5.0.x` branch)
+        * ...
+    * **easyconfigs** *(open PRs + issues)*
+      * bug fixes/reports
+        * ...
+      * enhancements
+        * ...
+      * *new software*
+        * ...
+      * *noteworthy software updates*
+        * ...
+      * changes
+        * use custom easyblock for sympy to prevent test failures ([PR #18428](https://github.com/easybuilders/easybuild-easyconfigs/pull/18428))
+
+### Q&A
+
+* ...
