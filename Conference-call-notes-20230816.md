@@ -110,14 +110,17 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
         * enhance PythonPackage easyblock to deal with posix_local installation scheme used by Python in recent Debian/Ubuntu versions ([PR #2977](https://github.com/easybuilders/easybuild-easyblocks/pull/2977))
+          * fix for: Python packages are being installed to `local/lib/python*/dist-packages` due to tweaks to `sysconfig.py` in OS (Ubuntu)([issue #2976](https://github.com/easybuilders/easybuild-easyblocks/issues/2976))
       * enhancements
         * improve cpu-arch optimization settings for OpenCV ([PR #2954](https://github.com/easybuilders/easybuild-easyblocks/pull/2954))
         * add options to `MesonNinja` easyblock to customize `build_cmd`, `install_cmd`, `builddir` ([PR #2963](https://github.com/easybuilders/easybuild-easyblocks/pull/2963))
         * add support to `PerlModule` easyblock to customize prefix option used in installation command via `prefix_opt` ([PR #2979](https://github.com/easybuilders/easybuild-easyblocks/pull/2979))
+        * `lld` is missing for Clang < 14.0 even when `build_lld` is enabled ([PR #2974](https://github.com/easybuilders/easybuild-easyblocks/issues/2974))
       * *updates*
         * update CP2K easyblock for compatibility with CP2K v2023.1 release (GCC only) + fix GPU support ([PR #2918](https://github.com/easybuilders/easybuild-easyblocks/pull/2918))
         * update MXNet easyblock + don't try to install R extension by default ([PR #2955](https://github.com/easybuilders/easybuild-easyblocks/pull/2955))
         * update TensorFlow easyblock for v2.13 since LMDB is no longer a dependency ([PR #2982](https://github.com/easybuilders/easybuild-easyblocks/pull/2982))
+        * enhance PyTorch easyblock to print individual failed tests ([PR #2983](https://github.com/easybuilders/easybuild-easyblocks/pull/2983))
       * new easyblocks
         * add generic `CargoPythonBundle` easyblock ([PR #2964](https://github.com/easybuilders/easybuild-easyblocks/pull/2964))
       * *changes*
