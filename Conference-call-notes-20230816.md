@@ -74,9 +74,10 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
     * **easyconfigs** *(merged PRs)*
-      * ***over XXX** easyconfig PRs were merged since last conf call*
+      * ***~100** easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * fix installation of Python bindings for Arrow by adding `--no-build-isolation` to pip install command ([PR #18440](https://github.com/easybuilders/easybuild-easyconfigs/pull/18440) + [PR #18441](https://github.com/easybuilders/easybuild-easyconfigs/pull/18441))
+        * copy missing `default_files` directory for PICRUSt2 ([PR #18459](https://github.com/easybuilders/easybuild-easyconfigs/pull/18459))
       * *enhancements*
         * ...
       * *(noteworthy) new software*
@@ -84,8 +85,9 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
       * *noteworthy software updates*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
         * SciPy-bundle with `gfbf/2023a` ([PR #18442](https://github.com/easybuilders/easybuild-easyconfigs/pull/18442))
+        * QIIME2 v2023.5.1 w/ `foss/2022a` ([PR #18407](https://github.com/easybuilders/easybuild-easyconfigs/pull/18407))
       * changes
-        * ...
+        * use custom easyblock for sympy to prevent test failures ([PR #18428](https://github.com/easybuilders/easybuild-easyconfigs/pull/18428))
 * work in progress
     * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
@@ -137,7 +139,7 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
       * *noteworthy software updates*
         * Qt5 v5.15.10 ([PR #18558](https://github.com/easybuilders/easybuild-easyconfigs/pull/18558))
       * changes
-        * use custom easyblock for sympy to prevent test failures ([PR #18428](https://github.com/easybuilders/easybuild-easyconfigs/pull/18428))
+        * ...
 
 ### Q&A
 
