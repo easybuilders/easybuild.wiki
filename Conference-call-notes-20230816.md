@@ -58,7 +58,7 @@ List of attendees (XXX):
         * don't add MATLAB libraries to `$LD_LIBRARY_PATH` ([PR #2981](https://github.com/easybuilders/easybuild-easyblocks/pull/2981), fixes [issue #2965](https://github.com/easybuilders/easybuild-easyblocks/issues/2965))
         * conditionally add `-Wno-unused-command-line-argument` to `$CFLAGS` to fix error when installing imkl-FFTW with RPATH ([PR #2975](https://github.com/easybuilders/easybuild-easyblocks/pull/2975))
       * *enhancements*
-        * ...
+        * add support to `PerlModule` easyblock to customize prefix option used in installation command via `prefix_opt` ([PR #2979](https://github.com/easybuilders/easybuild-easyblocks/pull/2979))
       * *updates*
         * update OpenMPI easyblock to fix sanity check for Clang-based compilers ([PR #2774](https://github.com/easybuilders/easybuild-easyblocks/pull/2774))
         * update Clang easyblock for versions >= 16 + run tests only for final stage of bootstrap build ([PR #2929](https://github.com/easybuilders/easybuild-easyblocks/pull/2929))
@@ -76,16 +76,29 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
     * **easyconfigs** *(merged PRs)*
       * ***~100** easyconfig PRs were merged since last conf call*
       * *bug fixes*
+        * add/fix patches for PyTorch 1.13.1 w/ `foss/2022a` ([PR #18371](https://github.com/easybuilders/easybuild-easyconfigs/pull/18371))
+        * add patch to fix CUDA race condition problem for Score-P v8.0 ([PR #18411](https://github.com/easybuilders/easybuild-easyconfigs/pull/18411))
+        * fix source URL for PyTables v3.5.2 ([PR #18429](https://github.com/easybuilders/easybuild-easyconfigs/pull/18429))
+        * add missing patches for PyTorch 1.12.0 w/ foss/2022a ([PR #18430](https://github.com/easybuilders/easybuild-easyconfigs/pull/18430))
         * fix installation of Python bindings for Arrow by adding `--no-build-isolation` to pip install command ([PR #18440](https://github.com/easybuilders/easybuild-easyconfigs/pull/18440) + [PR #18441](https://github.com/easybuilders/easybuild-easyconfigs/pull/18441))
+        * add patch for LIBSVM 3.30 to pass $CFLAGS + $LDFLAGS and run tests ([PR #18454](https://github.com/easybuilders/easybuild-easyconfigs/pull/18454))
         * copy missing `default_files` directory for PICRUSt2 ([PR #18459](https://github.com/easybuilders/easybuild-easyconfigs/pull/18459))
+        * add patch for Automake 1.16.5 to fix help2man error ([PR #18468](https://github.com/easybuilders/easybuild-easyconfigs/pull/18468))
+        * add patch to fix quantization failure in PyTorch 1.11.0 on POWER ([PR #18489](https://github.com/easybuilders/easybuild-easyconfigs/pull/18489))
+        * add missing patches for PyTorch 1.12.0 w/ `foss/2022a` + CUDA 11.7.0 ([PR #18491](https://github.com/easybuilders/easybuild-easyconfigs/pull/18491))
+        * add patches to fix PyTorch 1.13.1 w/ `foss/2022a` on POWER + fix flaky `test_jit_legacy` test ([PR #18500](https://github.com/easybuilders/easybuild-easyconfigs/pull/18500))
       * *enhancements*
         * ...
       * *(noteworthy) new software*
-        * ...
+        * Boost.Python-NumPy v1.79.0 ([PR #18505](https://github.com/easybuilders/easybuild-easyconfigs/pull/18505))
       * *noteworthy software updates*
         * see also https://github.com/easybuilders/easybuild-easyconfigs/pulls?q=is%3Apr+is%3Amerged+label%3Aupdate+
         * SciPy-bundle with `gfbf/2023a` ([PR #18442](https://github.com/easybuilders/easybuild-easyconfigs/pull/18442))
         * QIIME2 v2023.5.1 w/ `foss/2022a` ([PR #18407](https://github.com/easybuilders/easybuild-easyconfigs/pull/18407))
+        * Mesa v23.1.4 w/ `GCCcore/12.3.0` ([PR #18449](https://github.com/easybuilders/easybuild-easyconfigs/pull/18449))
+        * OpenFOAM v11 w/ `foss/2022a` ([PR #18475](https://github.com/easybuilders/easybuild-easyconfigs/pull/18475))
+        * Clang v16.0.4 w/ `GCCcore/12.2.0` ([PR #17921](https://github.com/easybuilders/easybuild-easyconfigs/pull/17921))
+        * HDF5 v1.14.0 + netCDF v4.9.2 w/ `{gompi,iimpi}/2023a` ([PR #18523](https://github.com/easybuilders/easybuild-easyconfigs/pull/18523))
       * changes
         * use custom easyblock for sympy to prevent test failures ([PR #18428](https://github.com/easybuilders/easybuild-easyconfigs/pull/18428))
 * work in progress
@@ -116,7 +129,6 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
       * enhancements
         * improve cpu-arch optimization settings for OpenCV ([PR #2954](https://github.com/easybuilders/easybuild-easyblocks/pull/2954))
         * add options to `MesonNinja` easyblock to customize `build_cmd`, `install_cmd`, `builddir` ([PR #2963](https://github.com/easybuilders/easybuild-easyblocks/pull/2963))
-        * add support to `PerlModule` easyblock to customize prefix option used in installation command via `prefix_opt` ([PR #2979](https://github.com/easybuilders/easybuild-easyblocks/pull/2979))
         * `lld` is missing for Clang < 14.0 even when `build_lld` is enabled ([PR #2974](https://github.com/easybuilders/easybuild-easyblocks/issues/2974))
       * *updates*
         * update CP2K easyblock for compatibility with CP2K v2023.1 release (GCC only) + fix GPU support ([PR #2918](https://github.com/easybuilders/easybuild-easyblocks/pull/2918))
@@ -131,15 +143,29 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
         * ...
     * **easyconfigs** *(open PRs + issues)*
       * bug fixes/reports
+        * fix spelling of BOOL values in CMake configopts ([PR #18484](https://github.com/easybuilders/easybuild-easyconfigs/pull/18484))
         * add alternative checksum for Extrae v4.0.4 ([PR #18564](https://github.com/easybuilders/easybuild-easyconfigs/pull/18564))
+        * add patches to fix PyTorch-1.12.1 w/ foss/2021a + CUDA v11.3.1 on POWER ([PR #18492](https://github.com/easybuilders/easybuild-easyconfigs/pull/18492))
+        * add patches to fix PyTorch 1.12 (CPU-only) w/ foss/2022a on POWER ([PR #18490](https://github.com/easybuilders/easybuild-easyconfigs/pull/18490))
+        * add patches to fix PyTorch-1.12.1 w/ foss/2022a + CUDA v11.7.0 on POWER ([PR #18494](https://github.com/easybuilders/easybuild-easyconfigs/pull/18494))
+        * add patches to fix PyTorch-1.12.1 w/ foss/2021b + CUDA v11.5.2 on POWER ([PR #18493](https://github.com/easybuilders/easybuild-easyconfigs/pull/18493))
       * enhancements
-        * ...
+        * don't disable building of third and fourth derivates in libxc 6.1.0 ([PR #18467](https://github.com/easybuilders/easybuild-easyconfigs/pull/18467))
+        * run ESPResSo tests in parallel ([PR #18517](https://github.com/easybuilders/easybuild-easyconfigs/pull/18517))
       * *new software*
         * ...
       * *noteworthy software updates*
         * Qt5 v5.15.10 ([PR #18558](https://github.com/easybuilders/easybuild-easyconfigs/pull/18558))
+        * `intel/2023.07` ([PR #18439](https://github.com/easybuilders/easybuild-easyconfigs/pull/18439))
+        * Clang v16.0.6 ([PR #18509](https://github.com/easybuilders/easybuild-easyconfigs/pull/18509))
+        * PyTorch v1.13.1 w/ `foss/2022a` + CUDA 11.7.0 ([PR #18424](https://github.com/easybuilders/easybuild-easyconfigs/pull/18424))
+        * AlphaPulldown v0.30.7 w/ `foss/2022a` ([PR #18506](https://github.com/easybuilders/easybuild-easyconfigs/pull/18506))
+        * CP2K v2023.1 ([PR #18557](https://github.com/easybuilders/easybuild-easyconfigs/pull/18557))
+        * PyTorch v1.13.1 w/ `foss/2022b` ([PR #18421](https://github.com/easybuilders/easybuild-easyconfigs/pull/18421))
+        * Python v2.7.18 w/ `GCCcore/12.3.0` ([PR #18540](https://github.com/easybuilders/easybuild-easyconfigs/pull/18540))
       * changes
-        * ...
+        * use GCC/12.2.0 toolchain for GSL 2.7, remove easyconfig for GSL 2.7 with GCCcore/12.2.0 ([PR #18501](https://github.com/easybuilders/easybuild-easyconfigs/pull/18501))
+        * use GCC/12.3.0 rather than GCCcore/12.3.0 for GSL v2.7 ([PR #18502](https://github.com/easybuilders/easybuild-easyconfigs/pull/18502))
 
 ### Q&A
 
