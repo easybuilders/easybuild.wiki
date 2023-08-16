@@ -101,6 +101,8 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
         * HDF5 v1.14.0 + netCDF v4.9.2 w/ `{gompi,iimpi}/2023a` ([PR #18523](https://github.com/easybuilders/easybuild-easyconfigs/pull/18523))
       * changes
         * use custom easyblock for sympy to prevent test failures ([PR #18428](https://github.com/easybuilders/easybuild-easyconfigs/pull/18428))
+        * use `GCC/12.2.0` toolchain for GSL 2.7, remove easyconfig for GSL 2.7 with `GCCcore/12.2.0` ([PR #18501](https://github.com/easybuilders/easybuild-easyconfigs/pull/18501))
+        * use `GCC/12.3.0` rather than `GCCcore/12.3.0` for GSL v2.7 ([PR #18502](https://github.com/easybuilders/easybuild-easyconfigs/pull/18502))
 * work in progress
     * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
@@ -164,8 +166,7 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
         * PyTorch v1.13.1 w/ `foss/2022b` ([PR #18421](https://github.com/easybuilders/easybuild-easyconfigs/pull/18421))
         * Python v2.7.18 w/ `GCCcore/12.3.0` ([PR #18540](https://github.com/easybuilders/easybuild-easyconfigs/pull/18540))
       * changes
-        * use GCC/12.2.0 toolchain for GSL 2.7, remove easyconfig for GSL 2.7 with GCCcore/12.2.0 ([PR #18501](https://github.com/easybuilders/easybuild-easyconfigs/pull/18501))
-        * use GCC/12.3.0 rather than GCCcore/12.3.0 for GSL v2.7 ([PR #18502](https://github.com/easybuilders/easybuild-easyconfigs/pull/18502))
+        * ...
 
 ### Q&A
 
