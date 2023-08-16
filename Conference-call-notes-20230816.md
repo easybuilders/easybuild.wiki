@@ -115,7 +115,7 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
         * add `usedforsecurity=False` to usage of `md5` for FIPS mode ([PR #4317](https://github.com/easybuilders/easybuild-framework/issues/4317))
         * avoid hardcoding `/bin/bash` ([PR #4320](https://github.com/easybuilders/easybuild-framework/issues/4320))
       * *enhancements*
-        * ...
+        * add `--silence-hook-trigger` configuration option to supress printing of debug message every time a hook is triggered ([PR #4329](https://github.com/easybuilders/easybuild-framework/pull/4329))
       * *changes*
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -124,6 +124,7 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
           * improved error reporting by `run` function (now just raises `subprocess.CalledProcessError`)
           * sync with `develop` after introduction of `run_shell_cmd` hook in `run_cmd`
           * rename `run` to `run_shell_cmd`
+          * should `shell` option for `run` function be renamed to `use_bash`?
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
         * enhance PythonPackage easyblock to deal with posix_local installation scheme used by Python in recent Debian/Ubuntu versions ([PR #2977](https://github.com/easybuilders/easybuild-easyblocks/pull/2977))
