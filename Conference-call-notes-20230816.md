@@ -4,22 +4,17 @@ Notes on the **227th** EasyBuild conference call, Wednesday 16 Aug 2023 (08:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (9):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Thomas Hoffman (EMBL, Heidelberg, Germany
-* Alain van Hoof (TU Eindhoven, Netherlands)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-
-
-
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Jörg Saßmannshausen (Imperial College London, UK)
 * Sebastian Achilles (JSC, Germany)
-* Kraig Theriault (Astellas)
-* Xavier Besseron (Univ. of Luxembourg)
-
+* Alexander Grund (TU Dresden, Germany)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Thomas Hoffman (EMBL, Heidelberg, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Adam Huffman (Big Data Institute, Oxford, UK)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Lara Peeters (HPC-UGent, Belgium)
+* Alain van Hoof (TU Eindhoven, Netherlands)
 
 #### Agenda
 
@@ -180,4 +175,8 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
 
 ### Q&A
 
-* ...
+* cctbx-base in AlphaPulldown [PR #18506](https://github.com/easybuilders/easybuild-easyconfigs/pull/18506)
+  * see Thomas' suggestion w.r.t. failing tests + avoiding download during installation (draft PR with his easyconfig file coming up)
+* RFdiffusion [PR #18359](https://github.com/easybuilders/easybuild-easyconfigs/pull/18359)
+  * how to deal with models?
+  * should EasyBuild framework have concept of data files?
