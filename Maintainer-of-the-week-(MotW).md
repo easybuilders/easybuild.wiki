@@ -4,27 +4,7 @@
 
 ## Planning
 
-* July'23
-  * 3-7 Jul'23
-    * _easyconfigs_: Bob (*OK*)
-    * _everything else_: Alex (*OK*)
-  * 10-14 Jul'23
-    * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Bart (*OK*)
-  * 17-21 Jul'23
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Miguel (*OK*)
-  * 24-28 Jul'23
-    * _easyconfigs_: Alex (*OK*)
-    * _everything else_: Alan (*OK*)
-
 * Aug'23
-  * 31 Jul - 4 Aug'23
-    * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Miguel (*OK*)
-  * 7-11 Aug'23
-    * _easyconfigs_: Simon (*OK*)
-    * _everything else_: Alan (*OK*)
   * 14-18 Aug'23
     * _easyconfigs_: Caspar (*OK*)
     * _everything else_: Jasper (*OK*)
@@ -859,3 +839,25 @@ Most recently updated issues/PRs:
   * 26-30 Jun'23
     * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Åke (*OK*)
+
+* July'23
+  * 3-7 Jul'23
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Alex (*OK*)
+  * 10-14 Jul'23
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Bart (*OK*)
+  * 17-21 Jul'23
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Miguel (*OK*)
+  * 24-28 Jul'23
+    * _easyconfigs_: Alex (*OK*)
+    * _everything else_: Alan (*OK*)
+
+* Aug'23
+  * 31 Jul - 4 Aug'23
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Miguel (*OK*)
+  * 7-11 Aug'23
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Alan (*OK*)
