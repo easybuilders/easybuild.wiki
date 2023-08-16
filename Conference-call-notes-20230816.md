@@ -7,12 +7,15 @@ Notes on the **227th** EasyBuild conference call, Wednesday 16 Aug 2023 (08:00 U
 List of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-
-
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Thomas Hoffman (EMBL, Heidelberg, Germany
+* Alain van Hoof (TU Eindhoven, Netherlands)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+
+
+
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Sebastian Achilles (JSC, Germany)
 * Kraig Theriault (Astellas)
 * Xavier Besseron (Univ. of Luxembourg)
@@ -25,6 +28,8 @@ List of attendees (XXX):
 
 ### Recent developments
 
+* latest EasyBuild release: 4.8.0 (7 July 2023)
+  * ETA for next EasyBuild release: end of Aug'23
 * recent changes
     * **docs** *(merged PRs)*
         * ...
