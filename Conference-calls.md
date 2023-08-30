@@ -22,24 +22,26 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 30 Aug 2023 (15:00 UTC, 17:00 CEST)
+* Wed 13 Sep 2023 (08:00 UTC, 10:00 CEST)
 * topics:
-  * overview of recent developments + outlook to next EasyBuild release;
+  * overview of recent developments;
   * Q&A
 
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
 
-* Wed 13 Sep 2023 (08:00 UTC, 10:00 CEST)
 * Wed 27 Sep 2023 (15:00 UTC, 17:00 CEST)
 * Wed 11 Oct 2023 (08:00 UTC, 10:00 CEST)
 * Wed 25 Oct 2023 (15:00 UTC, 17:00 CEST)
+* Wed 8 Nov 2023 (16:00 UTC, 17:00 CET)
+* Wed 22 Nov 2023 (09:00 UTC, 10:00 CET)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20230830]]
  * [[Conference call notes 20230816]]
  * [[Conference call notes 20230802]]
  * [[Conference call notes 20230719]]
