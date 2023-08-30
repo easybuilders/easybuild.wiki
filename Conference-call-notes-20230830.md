@@ -7,11 +7,19 @@ Notes on the **228th** EasyBuild conference call, Wednesday 30 Aug 2023 (15:00 U
 List of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Simon Branford
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Thomas Hoffman (EMBL, Heidelberg, Germany)
+* Jure Pečar
+* Sebastien Moretti
+* Bart Oldeman
+* Sam
+* Adam
+
+
 
 * Sebastian Achilles (JSC, Germany)
 * Alexander Grund (TU Dresden, Germany)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Thomas Hoffman (EMBL, Heidelberg, Germany)
 * Adam Huffman (Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Lara Peeters (HPC-UGent, Belgium)
@@ -96,7 +104,8 @@ List of attendees (XXX):
         * fix error message when `checksums` is set to `[None]` ([PR #4261](https://github.com/easybuilders/easybuild-framework/pull/4261))
         * only add extensions in module file if there are extensions ([PR #4331](https://github.com/easybuilders/easybuild-framework/pull/4331))
       * *enhancements*
-        * ...
+        * add CI workflow to run unit tests with Python 2 (again) ([PR #4333](https://github.com/easybuilders/easybuild-framework/pull/4333))
+          * needs more work due to handful of tests failing in a weird way (incl. due to genuine bugs in Python 2.7), should maybe use Ubuntu 20.04 rather than CentOS 7.9 which is dead and buried...
       * *changes*
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
