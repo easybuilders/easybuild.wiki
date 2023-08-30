@@ -4,26 +4,19 @@ Notes on the **228th** EasyBuild conference call, Wednesday 30 Aug 2023 (15:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (11):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Simon Branford
+* Simon Branford (Univ. of Birmingham, UK)
+* Alexander Grund (TU Dresden, Germany)
 * Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Thomas Hoffman (EMBL, Heidelberg, Germany)
-* Jure Pečar
-* Sebastien Moretti
-* Bart Oldeman
-* Sam
-* Adam
-
-
-
-* Sebastian Achilles (JSC, Germany)
-* Alexander Grund (TU Dresden, Germany)
 * Adam Huffman (Adam Huffman (Big Data Institute, Oxford, UK)
-* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Lara Peeters (HPC-UGent, Belgium)
-* Alain van Hoof (TU Eindhoven, Netherlands)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sebastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (Digital Research Alliance of Canada)
+* Jure Pečar (EMBL, Germany)
 
 #### Agenda
 
@@ -151,4 +144,8 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* `2023b` update of common toolchains
+  * most likely using GCC 13.2 as a base
+  * need to check whether classic Intel Fortran compiler 2023.2.1 is compatible with GCC 13.2 (relevant for libstdc++, etc.)
+* start archiving easyconfigs using oldest toolchain before EasyBuild 5.0?
+  * cfr. policy being added to docs in https://github.com/easybuilders/easybuild-docs/pull/200
