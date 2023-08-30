@@ -142,8 +142,4 @@ List of attendees (XXX):
 
 ### Q&A
 
-* cctbx-base in AlphaPulldown [PR #18506](https://github.com/easybuilders/easybuild-easyconfigs/pull/18506)
-  * see Thomas' suggestion w.r.t. failing tests + avoiding download during installation (draft PR with his easyconfig file coming up)
-* RFdiffusion [PR #18359](https://github.com/easybuilders/easybuild-easyconfigs/pull/18359)
-  * how to deal with models?
-  * should EasyBuild framework have concept of data files?
+* ...
