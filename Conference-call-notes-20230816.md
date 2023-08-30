@@ -116,7 +116,7 @@ don't run scipy test suite in parallel for scipy >= 1.11 ([PR #2980](https://git
           * we didn't catch this in CI because we're no longer testing with Python 2 (cfr. [PR #4267](https://github.com/easybuilders/easybuild-framework/pull/4267))
           * looking into resuming running tests with Python 2 via CentOS 7.9 container...
         * add `usedforsecurity=False` to usage of `md5` for FIPS mode ([issue #4317](https://github.com/easybuilders/easybuild-framework/issues/4317))
-        * avoid hardcoding `/bin/bash` ([PR #4320](https://github.com/easybuilders/easybuild-framework/issues/4320))
+        * avoid hardcoding `/bin/bash` ([issue #4320](https://github.com/easybuilders/easybuild-framework/issues/4320))
       * *enhancements*
         * add end-to-end test for running EasyBuild in different Linux distros using containers ([PR #3968](https://github.com/easybuilders/easybuild-framework/pull/3968))
         * add `--silence-hook-trigger` configuration option to supress printing of debug message every time a hook is triggered ([PR #4329](https://github.com/easybuilders/easybuild-framework/pull/4329))
