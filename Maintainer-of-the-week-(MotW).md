@@ -4,17 +4,35 @@
 
 ## Planning
 
-* Aug'23
-  * 14-18 Aug'23
-    * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Jasper (*OK*)
-  * 21-25 Aug'23
-    * _easyconfigs_: Åke (*OK*)
-    * _everything else_: Bart (*OK*)
-  * 28 Aug - 1 Sep'23
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Simon (*OK*)
-
+* Sept'23
+  * 4-8 Sept'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 11-15 Sept'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 18-22 Sept'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 25-29 Sept'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+* Oct'23
+  * 2-6 Oct'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 9-13 Oct'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 16-20 Oct'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 23-27 Oct'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 30 Oct-3 Nov'23
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 ## Goals
 
@@ -861,3 +879,12 @@ Most recently updated issues/PRs:
   * 7-11 Aug'23
     * _easyconfigs_: Simon (*OK*)
     * _everything else_: Alan (*OK*)
+  * 14-18 Aug'23
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Jasper (*OK*)
+  * 21-25 Aug'23
+    * _easyconfigs_: Åke (*OK*)
+    * _everything else_: Bart (*OK*)
+  * 28 Aug - 1 Sep'23
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Simon (*OK*)
