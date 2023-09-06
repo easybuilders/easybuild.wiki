@@ -6,8 +6,8 @@
 
 * Sept'23
   * 4-8 Sept'23
-    * _easyconfigs_: Alan (*OK*)
-    * _everything else_: Adam (*OK*)
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Alan (*OK*)
   * 11-15 Sept'23
     * _easyconfigs_: Simon (*proposal*)
     * _everything else_: Åke (*proposal*)
@@ -16,7 +16,7 @@
     * _everything else_: Bart (*proposal*)
   * 25-29 Sept'23
     * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Alan (*proposal*)
 * Oct'23
   * 2-6 Oct'23
     * _easyconfigs_: Bob (*proposal*)
