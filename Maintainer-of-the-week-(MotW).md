@@ -19,7 +19,7 @@
     * _everything else_: Alan (*proposal*)
 * Oct'23
   * 2-6 Oct'23
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Simon (*proposal*)
     * _everything else_: Bart (*proposal*)
   * 9-13 Oct'23
     * _easyconfigs_: Sam (*proposal*)
