@@ -15,7 +15,7 @@
     * _easyconfigs_: Sebastian (*OK*)
     * _everything else_: Bart (*OK*)
   * 25-29 Sept'23
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Alex (*OK*)
 * Oct'23
   * 2-6 Oct'23
@@ -31,7 +31,7 @@
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Bart (*OK*)
   * 30 Oct-3 Nov'23
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Åke (*OK*)
 
 ## Goals
