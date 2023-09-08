@@ -28,7 +28,7 @@
     * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Caspar (*OK*)
   * 23-27 Oct'23
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
     * _everything else_: Bart (*OK*)
   * 30 Oct-3 Nov'23
     * _easyconfigs_: Bob (*OK*)
