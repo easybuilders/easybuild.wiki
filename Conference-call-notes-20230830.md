@@ -129,7 +129,7 @@ List of attendees (11):
         * Paraview 5.11.1 fat build compatible with hardware rendering, software rendering, headless server mode, as well as interactive mode ([PR #18631](https://github.com/easybuilders/easybuild-easyconfigs/pull/18631))
         * add test for easyconfig file permissions ([PR #18647](https://github.com/easybuilders/easybuild-easyconfigs/pull/18647))
       * *new software*
-        * tensorflow-compression ([PR #](https://github.com/easybuilders/easybuild-easyconfigs/pull/18676))
+        * tensorflow-compression ([PR #18676](https://github.com/easybuilders/easybuild-easyconfigs/pull/18676))
       * *noteworthy software updates*
         * AlphaPulldown v0.30.7 w/ `foss/2022a` ([PR #18506](https://github.com/easybuilders/easybuild-easyconfigs/pull/18506))
         * GTK3 v3.24.37 w/ `GCCcore/12.3.0` ([PR #18595](https://github.com/easybuilders/easybuild-easyconfigs/pull/18595))
