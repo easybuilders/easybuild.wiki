@@ -4,20 +4,17 @@ Notes on the **229th** EasyBuild conference call, Wednesday 13 Sep 2023 (08:00 U
 
 #### Attendees
 
-List of attendees (XXX):
-
-* Kenneth Hoste (HPC-UGent, Belgium)
+List of attendees (9):
 
 * Simon Branford (Univ. of Birmingham, UK)
-* Alexander Grund (TU Dresden, Germany)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Thomas Hoffman (EMBL, Heidelberg, Germany)
-* Adam Huffman (Adam Huffman (Big Data Institute, Oxford, UK)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Sebastien Moretti (SIB, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
-* Jure Pečar (EMBL, Germany)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Alan O'Cais (CECAM)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Alain van Hoof (TU Eindhoven, Netherlands)
+* Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
 
@@ -107,12 +104,14 @@ List of attendees (XXX):
       * *enhancements*
         * add CI workflow to run unit tests with Python 2 (again) ([WIP PR #4333](https://github.com/easybuilders/easybuild-framework/pull/4333))
           * still a handful of tests failing only with Python 2.7, both in CentOS 7.9 and Ubuntu 22.04 container
+          * we should just skip those 4 failing tests on top Python 2.7
       * *changes*
         * avoid using a priority in `prepend_module_path` (Lmod) to avoid costly module calls ([PR #3636](https://github.com/easybuilders/easybuild-framework/pull/3636))
         * reduce number of CI jobs by testing for Lua and Tcl module syntax in a single CI job ([PR #4192](https://github.com/easybuilders/easybuild-framework/pull/4192))
       * *EasyBuild 5.0* (to `5.0.x` branch)
           * improved error reporting by `run_shell_cmd` function (now just raises `subprocess.CalledProcessError`)
           * should `shell` option for `run_shell_cmd` function be renamed to `use_bash`?
+          * see also [EasyBuild 5.0 sync meeting notes](https://hackmd.io/tZtz6vMmRfGL6N9Rf__OEA?view)
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
@@ -122,7 +121,7 @@ List of attendees (XXX):
       * enhancements
         * allow use of `test_cmd` without runtest for `ConfigureMake` ([PR #2837](https://github.com/easybuilders/easybuild-easyblocks/pull/2837))
         * enhance `CMakeMake` easyblock to run ctest command if runtest is True ([PR #2838](https://github.com/easybuilders/easybuild-easyblocks/pull/2838))
-        * enhance `Conda` easyblock: add support for specifying list of conda packages and Python version to install + using mambaBetter conda support ([PR #2992](https://github.com/easybuilders/easybuild-easyblocks/pull/2992))
+        * enhance `Conda` easyblock: add support for specifying list of conda packages and Python version to install + using mamba ([PR #2992](https://github.com/easybuilders/easybuild-easyblocks/pull/2992))
         * enhance `Conda` easyblock: add support for using custom `conda` command (like `mamba`), and clean up after installation ([PR #2996](https://github.com/easybuilders/easybuild-easyblocks/pull/2996))
         * update numpy easyblock to be able to use FlexiBLAS with MKL as dependcy ([PR #2999](https://github.com/easybuilders/easybuild-easyblocks/pull/2999))
       * *updates*
@@ -143,7 +142,7 @@ List of attendees (XXX):
       * bug fixes/reports
         * installation of `Transformers-4.29.2-foss-2022a.eb` is broken, requires newer Rust ([issue #18611](https://github.com/easybuilders/easybuild-easyconfigs/issues/18611))
         * remove executable flag from easyconfigs ([PR #18646](https://github.com/easybuilders/easybuild-easyconfigs/pull/18646))
-        * backport lchown patch to PMIx 3.1.x + 3.2.x ([PR #18759](https://github.com/easybuilders/easybuild-easyconfigs/pull/18759))
+        * backport `lchown` patch to PMIx 3.1.x + 3.2.x ([PR #18759](https://github.com/easybuilders/easybuild-easyconfigs/pull/18759))
       * enhancements
         * also run easyconfigs test suite with Python 3.11 ([PR #18009](https://github.com/easybuilders/easybuild-easyconfigs/pull/18009))
         * Paraview 5.11.1 fat build compatible with hardware rendering, software rendering, headless server mode, as well as interactive mode ([PR #18631](https://github.com/easybuilders/easybuild-easyconfigs/pull/18631))
@@ -165,4 +164,6 @@ List of attendees (XXX):
 
 ### Q&A
 
-* ...
+* We could look into an "EasyBuild maintenance" project at LUMI to test contributions related to AMD ROCm ecosystem
+* How to create a toolchain for AMD ROCm?
+    * Kurt has some ideas on this
