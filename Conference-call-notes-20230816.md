@@ -11,7 +11,7 @@ List of attendees (9):
 * Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Thomas Hoffman (EMBL, Heidelberg, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Adam Huffman (Adam Huffman (Big Data Institute, Oxford, UK)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Lara Peeters (HPC-UGent, Belgium)
 * Alain van Hoof (TU Eindhoven, Netherlands)
