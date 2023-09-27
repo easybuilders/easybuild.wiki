@@ -153,7 +153,7 @@ List of attendees (9):
         * `intel/2023.07` ([PR #18439](https://github.com/easybuilders/easybuild-easyconfigs/pull/18439))
             * awaiting bump to `GCCcore/13.2.0` as dependency for `intel-compilers`...
         * PETSc 3.19.4 w/ `foss/2023a` ([PR #18608](https://github.com/easybuilders/easybuild-easyconfigs/pull/18608))
-        * PyTorch v1.13.1 w/ `foss/2022a` + CUDA 11.7.0 ([PR #18424](https://github.com/easybuilders/easybuild-easyconfigs/pull/18424)
+        * PyTorch v1.13.1 w/ `foss/2022a` + CUDA 11.7.0 ([PR #18424](https://github.com/easybuilders/easybuild-easyconfigs/pull/18424))
         * PyTorch v1.13.1 w/ `foss/2022b` ([PR #18421](https://github.com/easybuilders/easybuild-easyconfigs/pull/18421))
         * Qt6 v6.5.2 ([PR #18683](https://github.com/easybuilders/easybuild-easyconfigs/pull/18683))
         * rocm-smi v5.6.0 ([PR #18278](https://github.com/easybuilders/easybuild-easyconfigs/pull/18278))
