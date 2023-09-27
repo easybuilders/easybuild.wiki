@@ -100,7 +100,7 @@ List of attendees (9):
       * *reported bugs / bug fixes*
         * fix `to_checksums` with `None` values in dicts and recursion ([PR #4159](https://github.com/easybuilders/easybuild-framework/pull/4159))
         * fix the checksum type check ([PR #4164](https://github.com/easybuilders/easybuild-framework/pull/4164))
-        * nested temporary directories for easystack items ([PR #4291](https://github.com/easybuilders/easybuild-framework/issues/4291))
+        * nested temporary directories for easystack items ([issue #4291](https://github.com/easybuilders/easybuild-framework/issues/4291))
       * *enhancements*
         * add CI workflow to run unit tests with Python 2 (again) ([WIP PR #4333](https://github.com/easybuilders/easybuild-framework/pull/4333))
           * still a handful of tests failing only with Python 2.7, both in CentOS 7.9 and Ubuntu 22.04 container
