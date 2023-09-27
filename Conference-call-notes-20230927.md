@@ -4,18 +4,22 @@ Notes on the **230th** EasyBuild conference call, Wednesday 27 Sep 2023 (15:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (13):
 
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
+* Jasper Grimm (University of York, UK)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
-
-* Simon Branford (Univ. of Birmingham, UK)
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Chia-Jung Hsu (colleague of Mikael)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Alan O'Cais (CECAM)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sebastien Moretti (SIB, Switzerland)
+* Alan O'Cais (CECAM, Univ. of Barcelona)
+* Bart Oldeman (Digital Research Alliance of Canada
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Alain van Hoof (TU Eindhoven, Netherlands)
-* Lars Viklund (Umeå University, Sweden)
+
 
 #### Agenda
 
@@ -52,7 +56,7 @@ List of attendees (XXX):
         * allow use of `test_cmd` without runtest for `ConfigureMake` ([PR #2837](https://github.com/easybuilders/easybuild-easyblocks/pull/2837))
         * enhance `CMakeMake` easyblock to run ctest command if runtest is True ([PR #2838](https://github.com/easybuilders/easybuild-easyblocks/pull/2838))
         * enhance `Conda` easyblock: add support for using custom `conda` command (like `mamba`), and clean up after installation ([PR #2996](https://github.com/easybuilders/easybuild-easyblocks/pull/2996))
-        * update numpy easyblock to be able to use FlexiBLAS with MKL as dependcy ([PR #2999](https://github.com/easybuilders/easybuild-easyblocks/pull/2999))
+        * update numpy easyblock to be able to use FlexiBLAS with MKL as dependency ([PR #2999](https://github.com/easybuilders/easybuild-easyblocks/pull/2999))
       * *updates*
         * ...
       * *changes*
@@ -81,6 +85,8 @@ List of attendees (XXX):
         * PyTorch v1.13.1 w/ `foss/2022a` + CUDA 11.7.0 ([PR #18424](https://github.com/easybuilders/easybuild-easyconfigs/pull/18424))
         * PyTorch v1.13.1 w/ `foss/2022b` ([PR #18421](https://github.com/easybuilders/easybuild-easyconfigs/pull/18421))
         * Qt6 v6.5.2 ([PR #18683](https://github.com/easybuilders/easybuild-easyconfigs/pull/18683))
+            * PyQt6 would be next step
+            * gnuplot not compatible yet with Qt6
       * changes
         * ...
 * work-in-progress
@@ -104,9 +110,12 @@ List of attendees (XXX):
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
             * some recent progress on this by Åke, see [easyconfigs PR #18789](https://github.com/easybuilders/easybuild-easyconfigs/pull/18789)
+            * PerlBundle also runs tests for all extension
+                * fixing that for all existing Perl easyconfigs would be very painful (whole bunch of `Test::*` extensions to add + fix order)
         * update WRF easyblock to avoid running tests directly in installation directory ([PR #3006](https://github.com/easybuilders/easybuild-easyblocks/pull/3006))
             * needs more work since test installations with existing WRF easyconfigs failed
         * fix `--sanity-check-only` and `--module-only` for UCX plugins ([PR #3007](https://github.com/easybuilders/easybuild-easyblocks/pull/3007))
+            * nice example of how to make easyblocks compatible with `--sanity-check-only` and `--module-only`
       * enhancements
         * ...
       * *updates*
@@ -145,9 +154,22 @@ List of attendees (XXX):
         * PyTorch v1.13.1 w/ `foss/2022b` + CUDA 11.7.0 ([PR #18853](https://github.com/easybuilders/easybuild-easyconfigs/pull/18853))
         * PyTorch v1.13.1 w/ `foss/2022b` + CUDA 12.0.0 ([PR #18806](https://github.com/easybuilders/easybuild-easyconfigs/pull/18806))
         * SciPy-bundle v2023.07 w/ `iimkl/2023a` ([PR #18875](https://github.com/easybuilders/easybuild-easyconfigs/pull/18875))
+            * if installation works, we'll probably still have some trouble with the tests (cfr. [PR #17539](https://github.com/easybuilders/easybuild-easyconfigs/pull/17539))
+            * we could check if f2py part is optional? may be used internally by numpy/scipy? should we ask the developers?
       * changes
         * ...
 
 ### Q&A
 
-* ...
+* time to plan another easyconfigs merge sprint?
+* Jörg's PR for GAMESS-US easyblock
+    * needs a bit of work to get it ready to merge
+    * creates install.info file rather than doing Q&A dance
+    * we don't care too much about the existing GAMESS-US easyconfigs, which are ancient
+    * uses ILP64 for BLAS
+        * Bart has been looking into this recently
+        * ILP64 variants of OpenBLAS/FlexiBLAS can be included in existing installation, no need for separate easyconfigs/installations
+        * Jasper has looked into this a while ago too (see [PR #15748](https://github.com/easybuilders/easybuild-easyconfigs/pull/15748))
+    * Kurt also mentioned that GAMESS-US is a mess to get installed
+    * there's one optional module in GAMESS-US that claims it needs MKL
+    * there seems to be a Python script as well that just accepts options rather than using Q&A
