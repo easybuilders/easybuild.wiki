@@ -93,6 +93,7 @@
     ./easybuild/scripts/create_source_tarball.sh easybuild-framework 4.1.0
     twine upload dist/easybuild-framework-4.1.0.tar.gz
     ```
+    * note: when using an API token to upload to PyPI using `twine`, use `__token__` as username, and the API token as password (see also https://pypi.org/help/#apitoken)
 
 * open PR for easyconfig file for latest EasyBuild release (required for `eb --install-latest-eb-release`)
   * re-test `eb --install-latest-eb-release` after it gets merged
