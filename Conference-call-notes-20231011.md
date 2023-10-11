@@ -33,6 +33,8 @@ List of attendees (XXX):
   * ETA for next EasyBuild release: end of Oct'23
   * ETA for EasyBuild 5.0 release: by the end of 2023 (?)
       * started doing short sprint meetings, each Monday at 10:00 CEST to set next 5 goals to tackle that week
+* easyconfigs merge sprint
+    * planned for Mon 23 Oct'23
 * recent changes
     * **docs** *(merged PRs)*
         * ...
@@ -47,7 +49,7 @@ List of attendees (XXX):
         * ...
     * **easyblocks** *(merged PRs)*
       * *bug fixes*
-        * only use -DCMAKE_SKIP_RPATH=ON for CMake < 3.5.0 ([PR #3012](https://github.com/easybuilders/easybuild-easyblocks/pull/3012))
+        * only use `-DCMAKE_SKIP_RPATH=ON` for CMake < 3.5.0 ([PR #3012](https://github.com/easybuilders/easybuild-easyblocks/pull/3012))
       * *enhancements*
         * use more test programs in sanity check step of OpenMPI easyblock ([PR #3016](https://github.com/easybuilders/easybuild-easyblocks/pull/3016))
       * *updates*
@@ -65,6 +67,7 @@ List of attendees (XXX):
         * add missing required PyPy dependency for Clair3, also copy preprocess and shared subdirectories, and enhance sanity check for provided libclair3 Python package ([PR #18847](https://github.com/easybuilders/easybuild-easyconfigs/pull/18847))
         * fix source URL for segemehl 0.3.4 ([PR #18878](https://github.com/easybuilders/easybuild-easyconfigs/pull/18878))
         * avoid use of hardcoded paths for Pillow by using `--disable-platform-guessing option` ([PR #18881](https://github.com/easybuilders/easybuild-easyconfigs/pull/18881))
+            * was motivated by problems with installing Pillow in EESSI, see also [EESSI support issue #9](https://gitlab.com/eessi/support/-/issues/9)
         * add patch to disable flaky DDRGES3 LAPACK test in OpenBLAS 0.3.23 + 0.3.24 ([PR #18887](https://github.com/easybuilders/easybuild-easyconfigs/pull/18887))
         * add alternate checksum for NCCL v2.18.3 ([PR #18906](https://github.com/easybuilders/easybuild-easyconfigs/pull/18906))
         * add missing dependencies for MONAI to support extras required by MONAI-Label ([PR #18921](https://github.com/easybuilders/easybuild-easyconfigs/pull/18921))
@@ -103,10 +106,9 @@ List of attendees (XXX):
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
             * see also [easyconfigs PR #18789](https://github.com/easybuilders/easybuild-easyconfigs/pull/18789)
-        * update WRF easyblock to avoid running tests directly in installation directory ([WIP PR #3006](https://github.com/easybuilders/easybuild-easyblocks/pull/3006))
         * fix `--sanity-check-only` and `--module-only` for UCX plugins ([PR #3007](https://github.com/easybuilders/easybuild-easyblocks/pull/3007))
             * nice example of how to make easyblocks compatible with `--sanity-check-only` and `--module-only`
-        * enhance TensorFlow easyblock to avoid use of -mcpu=native for XNNPACK component when building on aarch64 ([PR #3011](https://github.com/easybuilders/easybuild-easyblocks/pull/3011))
+        * enhance TensorFlow easyblock to avoid use of `-mcpu=native` for XNNPACK component when building on aarch64 ([PR #3011](https://github.com/easybuilders/easybuild-easyblocks/pull/3011))
       * enhancements
         * don't blindly overwrite `-Dccflags` + honour preconfigopts in Perl easyblock ([PR #3010](https://github.com/easybuilders/easybuild-easyblocks/pull/3010))
       * *updates*
@@ -122,11 +124,15 @@ List of attendees (XXX):
         * stop importing from `easybuild.tools.py2vs3` (+ minor cleanup in init easyblocks test) ([PR #3015](https://github.com/easybuilders/easybuild-easyblocks/pull/3015))
     * **easyconfigs** *(open PRs + issues)*
       * bug fixes/reports
-        * installation of `Transformers-4.29.2-foss-2022a.eb` is broken, requires newer Rust ([issue #18611](https://github.com/easybuilders/easybuild-easyconfigs/issues/18611))
+        * failing build of recent TensorFlow easyconfigs on AWS Graviton3 (`aarch64/neoverse_v1`) ([issue #18899](https://github.com/easybuilders/easybuild-easyconfigs/issues/18899))
+        * MPI hanging if `MPI_Init_thread` is used with `foss/2023a` ([issue #18925](https://github.com/easybuilders/easybuild-easyconfigs/issues/18925))
+            * due to bug in libfabric, various workarounds possible (like setting `$PSM3_DEVICES` to `self,shm`)
+        * make sure Python dependency included for ESPResSo is actually used by specifying `-DPYTHON_EXECUTABLE` ([PR #18963](https://github.com/easybuilders/easybuild-easyconfigs/pull/18963))
+            * YIL that `-DPython3_EXECUTABLE`, `-DPython_EXECUTABLE`, and `-DPYTHON_EXECUTABLE` are three very different options :man-facepalming:
       * enhancements
         * also run easyconfigs test suite with Python 3.11 ([PR #18009](https://github.com/easybuilders/easybuild-easyconfigs/pull/18009))
             * we will ~~probably~~ need to rename `CVS` to something else to dance around recent `setuptools` filtering out directories named `CVS`...
-        * add patch to improve CUDA 11 compatibility of `GCCcore/12.2.0` ([PR #18854](https://github.com/easybuilders/easybuild-easyconfigs/pull/18854))
+        * add patch to improve CUDA 11 compatibility of `GCCcore/12.2.0` + `GCCcore/12.3.0` ([PR #18854](https://github.com/easybuilders/easybuild-easyconfigs/pull/18854))
       * *new software*
         * ...
       * *noteworthy software updates*
@@ -135,9 +141,16 @@ List of attendees (XXX):
         * PyTorch v1.13.1 w/ `foss/2022b` + CUDA 12.0.0 ([PR #18806](https://github.com/easybuilders/easybuild-easyconfigs/pull/18806))
       * changes
         * ...
+      * *EasyBuild 5.0* (to `5.0.x` branch)
+          * scripts to archive easyconfigs ([PR #18934](https://github.com/easybuilders/easybuild-easyconfigs/pull/18934))
+          * remove old archived easyconfigs (EasyBuild 4.x archive) ([PR #18982](https://github.com/easybuilders/easybuild-easyconfigs/pull/18982))
 
 ### 2023b update of common toolchains
 
+* `2023b` toolchains should be included in EasyBuild 4.9.0 release
+    * probably not yet next release (4.8.2, ETA end Oct'23)
+    * candidate toolchains are merged, ready for more extensive testing of "big" apps
+* most significant change is jump to GCC 13.x
 * `foss/2023.09` ([PR #18886](https://github.com/easybuilders/easybuild-easyconfigs/pull/18886)) - candidate for `foss/2023b`
     * GCC 13.2.0 + binutils 2.40
     * OpenMPI 4.1.6 (+ UCX 1.15.0, PMIx 4.2.6, libfabric 1.19.0)
