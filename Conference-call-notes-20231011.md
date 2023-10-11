@@ -60,7 +60,7 @@ List of attendees (XXX):
         * ... 
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * update version of `config.guess` used by ConfigureMake ([PR #3013](https://github.com/easybuilders/easybuild-easyblocks/pull/3013))
-        * fix test suite: stop testing with Python 3.5 and Lmod 6.x, stop using toolchain.DUMMY ([PR #3014](https://github.com/easybuilders/easybuild-easyblocks/pull/3014))
+        * fix test suite: stop testing with Python 3.5 and Lmod 6.x, stop using `toolchain.DUMMY` ([PR #3014](https://github.com/easybuilders/easybuild-easyblocks/pull/3014))
     * **easyconfigs** *(merged PRs)*
       * ***over 100** easyconfig PRs were merged since last conf call*
       * *bug fixes*
@@ -68,6 +68,7 @@ List of attendees (XXX):
         * fix source URL for segemehl 0.3.4 ([PR #18878](https://github.com/easybuilders/easybuild-easyconfigs/pull/18878))
         * avoid use of hardcoded paths for Pillow by using `--disable-platform-guessing option` ([PR #18881](https://github.com/easybuilders/easybuild-easyconfigs/pull/18881))
             * was motivated by problems with installing Pillow in EESSI, see also [EESSI support issue #9](https://gitlab.com/eessi/support/-/issues/9)
+            * more problems remain because `Pillow`'s `setup.py` want to locate `zlib.h` and `libz.*` in creative ways...
         * add patch to disable flaky DDRGES3 LAPACK test in OpenBLAS 0.3.23 + 0.3.24 ([PR #18887](https://github.com/easybuilders/easybuild-easyconfigs/pull/18887))
         * add alternate checksum for NCCL v2.18.3 ([PR #18906](https://github.com/easybuilders/easybuild-easyconfigs/pull/18906))
         * add missing dependencies for MONAI to support extras required by MONAI-Label ([PR #18921](https://github.com/easybuilders/easybuild-easyconfigs/pull/18921))
