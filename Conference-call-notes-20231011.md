@@ -6,7 +6,7 @@ Notes on the **231th** EasyBuild conference call, Wednesday 11 Oct 2023 (08:00 U
 
 List of attendees (9):
 
-* Massimiliano Culpo
+* Massimiliano Culpo (Spack core developer)
 * Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
