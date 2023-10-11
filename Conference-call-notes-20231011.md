@@ -200,4 +200,4 @@ List of attendees (9):
     * setting `$SRUN_CPUS_PER_TASK` causes trouble with `mpirun` (because it uses `srun` and affinity is then wrong)
     * using patch for `mpirun` that unsets `$SRUN_CPUS_PER_TASK`
     * similar patching was done at LUMI for a while, but it causes problems
-    * CSCS may have more info on how they dealt with this (cfr. their bug report to Slurm)
+    * CSCS may have more info on how they dealt with this (cfr. their bug report to Slurm: https://bugs.schedmd.com/show_bug.cgi?id=15632#c43)
