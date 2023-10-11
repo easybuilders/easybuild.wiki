@@ -23,6 +23,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 #### Next EasyBuild conference call
 
 * Wed 25 Oct 2023 (15:00 UTC, 17:00 CEST)
+* hosted by Bart Oldeman
 * topics:
   * overview of recent developments
   * outlook to 2023b update of common toolchains
