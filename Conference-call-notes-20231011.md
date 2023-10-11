@@ -85,6 +85,7 @@ List of attendees (XXX):
         * archive 2016a generation of easyconfigs ([PR #18958](https://github.com/easybuilders/easybuild-easyconfigs/pull/18958))
         * archive easyconfigs using a pre-2016a compiler as toolchain ([PR #18968](https://github.com/easybuilders/easybuild-easyconfigs/pull/18968))
         * archive 2016b generation of easyconfigs ([PR #18976](https://github.com/easybuilders/easybuild-easyconfigs/pull/18976))
+        * archive easyconfigs using compiler from 2016b generation (+ older GCC 4.x and 5.x) ([PR #18978](https://github.com/easybuilders/easybuild-easyconfigs/pull/18978))
 * work-in-progress
     * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
