@@ -4,23 +4,17 @@ Notes on the **231th** EasyBuild conference call, Wednesday 11 Oct 2023 (08:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (9):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
+* Massimiliano Culpo
 * Jasper Grimm (University of York, UK)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
-* Chia-Jung Hsu (colleague of Mikael)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sebastien Moretti (SIB, Switzerland)
-* Alan O'Cais (CECAM, Univ. of Barcelona)
-* Bart Oldeman (Digital Research Alliance of Canada
 * Mikael Öhman (Chalmers University of Technology, Sweden)
+* Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
-
 
 #### Agenda
 
@@ -95,6 +89,7 @@ List of attendees (XXX):
     * **framework** *(open PRs + issues)*
       * *reported bugs / bug fixes*
         * add optimal optimization flags for Intel compilers on AMD CPUs ([issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
+            * for AMD Genoa, we don't want to use `-mavx2` since then we won't get AVX-512 instructions
       * *enhancements*
         * ...
       * *changes*
@@ -131,6 +126,7 @@ List of attendees (XXX):
             * due to bug in libfabric, various workarounds possible (like setting `$PSM3_DEVICES` to `self,shm`)
         * make sure Python dependency included for ESPResSo is actually used by specifying `-DPYTHON_EXECUTABLE` ([PR #18963](https://github.com/easybuilders/easybuild-easyconfigs/pull/18963))
             * YIL that `-DPython3_EXECUTABLE`, `-DPython_EXECUTABLE`, and `-DPYTHON_EXECUTABLE` are three very different options :man-facepalming:
+            * `CMakeMake` should be settingv`-DPython_EXECUTABLE` & co (in EasyBuild 5.0)?
       * enhancements
         * also run easyconfigs test suite with Python 3.11 ([PR #18009](https://github.com/easybuilders/easybuild-easyconfigs/pull/18009))
             * we will ~~probably~~ need to rename `CVS` to something else to dance around recent `setuptools` filtering out directories named `CVS`...
@@ -164,7 +160,44 @@ List of attendees (XXX):
     * intel-compilers 2023.2.1
     * impi 2021.10.0
     * imkl 2023.2.1
+* testing
+    * OSU-Micro-Benchmarks (already done?)
+    * SciPy-bundle (numpy, scipy)
+    * GROMACS (C++)
+    * OpenFOAM (C++)
+        * requires ParaView, Qt5, etc.
+        * should we keep building on top of ParaView (only needed for paraFoam utility)?
+            * installing paraFoam stand-alone is a PITA
+            * paraFoam isn't actually used when running OpenFOAM simulations
+    * CP2K (Fortran)
+    * check if Qt6 can be used
 
 ### Q&A
 
-* ...
+* discussion about problem with VTK that Jörg was hitting
+* is there any testing being done on IPv6-only clusters?
+    * internal network in HPC cluster at Imperial College London is IPv6
+    * not currently, seems like a pretty exotic setup?
+* (Jörg) anyone working on PyTorch 2.x?
+    * see Simon's closed [PR #18269](https://github.com/easybuilders/easybuild-easyconfigs/pull/18269)
+    * maybe Flamefire is looking into it?
+    * there's a PyTorch 2.1 release now
+    * we're held back a bit by the relative aggressive testing here...
+        * what would be a good minimal requirement?
+        * RHEL8, A100, Intel+AMD CPUs
+        * we should put a policy in place for this
+* (Jörg) fluidity which requires Zoltan (provided by Trilinos)
+    * why is Fortran90 interface not enabled in Trilinos?
+        * ```
+          -DZoltan_ENABLE_F90INTERFACE=ON -DZoltan_ENABLE_ParMETIS=ON -DZoltan_ENABLE_Scotch=ON
+          ```
+        * can adjust "minimal" Trilinos that was added in [PR #17448](https://github.com/easybuilders/easybuild-easyconfigs/pull/17448)
+* (Jörg) question on Bazel
+    * download problem when building Bazel, may be a red herring
+    * there may be an actual other problem higher up
+* (Åke) how are people changes in Slurm 22.05.x w.r.t. `srun` and `$SLURM_CPUS_PER_TASK`?
+    * `srun` is only listening to `$SRUN_CPUS_PER_TASK` (or use `srun -c`)
+    * setting `$SRUN_CPUS_PER_TASK` causes trouble with `mpirun` (because it uses `srun` and affinity is then wrong)
+    * using patch for `mpirun` that unsets `$SRUN_CPUS_PER_TASK`
+    * similar patching was done at LUMI for a while, but it causes problems
+    * CSCS may have more info on how they dealt with this (cfr. their bug report to Slurm)
