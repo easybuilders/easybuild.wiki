@@ -175,7 +175,7 @@ List of attendees (XXX):
     * GCC 13.2.0 + binutils 2.40
     * intel-compilers 2023.2.1
     * impi 2021.10.0
-    * imkl 2023.2.1
+    * imkl 2023.2.0
 * testing
     * OSU-Micro-Benchmarks (already done?)
     * SciPy-bundle (numpy, scipy)
