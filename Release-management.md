@@ -60,6 +60,8 @@
     * preview in readthedocs.io
     * update Changelog.rst and bump docs/conf.py
   * auto-update docs (make sure `eb` is using the release branch in all repos)
+* **bump version in `mkdocs.yml` in [easybuild-docs](https://github.com/easybuilders/easybuild-docs) repo**
+
 
 (to minimize time waiting for tests, once the release notes PR for each repo is merged, the PR to 'main' branch for that repo in the next step can be opened)
 
