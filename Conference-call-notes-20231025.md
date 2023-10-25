@@ -4,11 +4,12 @@ Notes on the **232nd** EasyBuild conference call, Wednesday 25 Oct 2023 (15:00 U
 
 #### Attendees
 
-List of attendees (9):
+List of attendees (XXX):
 
+* Bart Oldeman (Digital Research Alliance of Canada)
+* ...
 * Massimiliano Culpo (Spack core developer)
 * Jasper Grimm (University of York, UK)
-* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Sebastien Moretti (SIB, Switzerland)
@@ -25,27 +26,40 @@ List of attendees (9):
 
 * latest EasyBuild release: 4.8.1 (11 Sept 2023)
   * ETA for next EasyBuild release: end of Oct'23
+      * Kenneth is working on preparing release as we speak...
   * ETA for EasyBuild 5.0 release: by the end of 2023 (?)
       * started doing short sprint meetings, each Monday at 10:00 CEST to set next 5 goals to tackle that week
 * easyconfigs merge sprint
     * done Mon 23 Oct'23
+    * started at ~792 open easyconfig PRs
+    * ended with ~720 open easyconfig PRs
+    * there may be another easyconfigs merge sprint this year (early Dec?)
 * recent changes
     * **docs** *(merged PRs)*
-        * ...
+		*  document policy on supported toolchain generations (PRs [#200](https://github.com/easybuilders/easybuild-docs/pull/200) + [#216](https://github.com/easybuilders/easybuild-docs/pull/216))
+			*  see https://docs.easybuild.io/policies/toolchains
+        * bump EasyBuild version in docs ([PR #216](https://github.com/easybuilders/easybuild-docs/pull/218))
+			* how can we avoid making this mistake again?
+		* fix all typos to make test suite happy ([PR #214](https://github.com/easybuilders/easybuild-docs/pull/214))
+			* see also [framework PR #4352](https://github.com/easybuilders/easybuild-framework/pull/4352)
+		* review of "Tracing progress" ([PR #205](https://github.com/easybuilders/easybuild-docs/pull/205)) and "Wrapping dependencies" ([PR #217](https://github.com/easybuilders/easybuild-docs/pull/217)) pages
     * **framework** *(merged PRs)*
       * *bug fixes*
         * ...
       * *enhancements*
         * ...
       * *changes*
-        * reduce number of CI jobs by testing for Lua and Tcl module syntax in a single CI job ([PR #4192](https://github.com/easybuilders/easybuild-framework/pull/4192))
-      * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
+      * *EasyBuild 5.0* (to `5.0.x` branch)
+        * improve error reporting for failing shell commands (and EasyBuild crashes) ([PR #4351](https://github.com/easybuilders/easybuild-framework/pull/4351))
+        * use 5.0.x branch for easyblocks + easyconfigs in CI workflows (for now) ([PR #4358](https://github.com/easybuilders/easybuild-framework/pull/4358))
+  	    * take into account that `VERBOSE_VERSION` imported from `easybuild.easyblocks` is now a string value ([PR #4357](https://github.com/easybuilders/easybuild-framework/pull/4357))
     * **easyblocks** *(merged PRs)*
       * *bug fixes*
-        * only use `-DCMAKE_SKIP_RPATH=ON` for CMake < 3.5.0 ([PR #3012](https://github.com/easybuilders/easybuild-easyblocks/pull/3012))
+        * ...
       * *enhancements*
-        * use more test programs in sanity check step of OpenMPI easyblock ([PR #3016](https://github.com/easybuilders/easybuild-easyblocks/pull/3016))
+ 		* don't blindly overwrite `-Dccflags` + honour `preconfigopts` in Perl easyblock ([PR #3010](https://github.com/easybuilders/easybuild-easyblocks/pull/3010))
+        *  fix `CMAKE_PREFIX_PATH` in imkl easyblock ([PR #3021](https://github.com/easybuilders/easybuild-easyblocks/pull/3021))
       * *updates*
         * ...
       * *changes*
@@ -53,95 +67,97 @@ List of attendees (9):
       * new easyblocks
         * ... 
       * *EasyBuild 5.0* (to `5.0.x` branch)
-        * update version of `config.guess` used by ConfigureMake ([PR #3013](https://github.com/easybuilders/easybuild-easyblocks/pull/3013))
-        * fix test suite: stop testing with Python 3.5 and Lmod 6.x, stop using `toolchain.DUMMY` ([PR #3014](https://github.com/easybuilders/easybuild-easyblocks/pull/3014))
+        *  use `LooseVersion` from `easybuild.tools` in all easyblocks ([PR #3018](https://github.com/easybuilders/easybuild-easyblocks/pull/3018))
+        * don't auto-enable use of `-DSCOTCH_PTHREAD` when using MPI library other than Intel MPI in SCOTCH easyblock ([PR #3019](https://github.com/easybuilders/easybuild-easyblocks/pull/3019))
     * **easyconfigs** *(merged PRs)*
       * ***over 100** easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * add missing required PyPy dependency for Clair3, also copy preprocess and shared subdirectories, and enhance sanity check for provided libclair3 Python package ([PR #18847](https://github.com/easybuilders/easybuild-easyconfigs/pull/18847))
-        * fix source URL for segemehl 0.3.4 ([PR #18878](https://github.com/easybuilders/easybuild-easyconfigs/pull/18878))
-        * avoid use of hardcoded paths for Pillow by using `--disable-platform-guessing option` ([PR #18881](https://github.com/easybuilders/easybuild-easyconfigs/pull/18881))
-            * was motivated by problems with installing Pillow in EESSI, see also [EESSI support issue #9](https://gitlab.com/eessi/support/-/issues/9)
-            * more problems remain because `Pillow`'s `setup.py` want to locate `zlib.h` and `libz.*` in creative ways...
-        * add patch to disable flaky DDRGES3 LAPACK test in OpenBLAS 0.3.23 + 0.3.24 ([PR #18887](https://github.com/easybuilders/easybuild-easyconfigs/pull/18887))
-        * add alternate checksum for NCCL v2.18.3 ([PR #18906](https://github.com/easybuilders/easybuild-easyconfigs/pull/18906))
-        * add missing dependencies for MONAI to support extras required by MONAI-Label ([PR #18921](https://github.com/easybuilders/easybuild-easyconfigs/pull/18921))
+        * make sure Python dependency included for ESPResSo is actually used by specifying `-DPYTHON_EXECUTABLE` ([PR #18963](https://github.com/easybuilders/easybuild-easyconfigs/pull/18963))
+            * `CMakeMake` should be setting `-DPython_EXECUTABLE` & co (in EasyBuild 5.0)?
+		*  only add tbb as dependency in recent LAMMPS easyconfigs when installing on x86_64 ([PR #19000](https://github.com/easybuilders/easybuild-easyconfigs/pull/19000))
+		*  detect the correct Python for vcflib ([PR #19001](https://github.com/easybuilders/easybuild-easyconfigs/pull/19001))
+		*   fix invalid pointer access in UCX 1.11-1.14 ([PR #19023](https://github.com/easybuilders/easybuild-easyconfigs/pull/19023))
+		*   disable threadedmpi in recent SCOTCH easyconfigs using gompi toolchain ([PR #19024](https://github.com/easybuilders/easybuild-easyconfigs/pull/19024))
+		*  fix pybind11 incompatibility with some CUDA versions and add Catch2 dependency for tests ([PR #19047](https://github.com/easybuilders/easybuild-easyconfigs/pull/19047))
+		*   add missing GSL dependency for casacore 3.4.0 ([PR #19042](https://github.com/easybuilders/easybuild-easyconfigs/pull/19042))
       * *enhancements*
-        * Paraview 5.11.1 fat build compatible with hardware rendering, software rendering, headless server mode, as well as interactive mode ([PR #18631](https://github.com/easybuilders/easybuild-easyconfigs/pull/18631))
-        * also build Python bindings for ITK 5.2.1 with foss/2022a ([PR #18922](https://github.com/easybuilders/easybuild-easyconfigs/pull/18922))
+        *  add patch for LIBSVM 3.30 to pass $CFLAGS + $LDFLAGS and run tests ([PR #18454](https://github.com/easybuilders/easybuild-easyconfigs/pull/18454))
+        * add patch to improve CUDA 11 compatibility of `GCCcore/12.2.0` + `GCCcore/12.3.0` ([PR #18854](https://github.com/easybuilders/easybuild-easyconfigs/pull/18854))
+        *  don't disable building of third and fourth derivates in libxc 6.1.0 ([PR #18467](https://github.com/easybuilders/easybuild-easyconfigs/pull/18467))
+        *  add patches to build Qt5 5.15.10 with Python 3 instead of Python 2.7 ([PR #19045](https://github.com/easybuilders/easybuild-easyconfigs/pull/19045))
       * *(noteworthy) new software*
         * ...
       * *noteworthy software updates*
-        * ...
+        * Mesa w/ `GCCcore/13.2.0` ([PR #19057](https://github.com/easybuilders/easybuild-easyconfigs/pull/19057))
+        * X11 w/ `GCCcore/13.2.0` ([PR #19056](https://github.com/easybuilders/easybuild-easyconfigs/pull/19056))
+        * Rust w/ `GCCcore/13.2.0` ([PR #19052](https://github.com/easybuilders/easybuild-easyconfigs/pull/19052))
+        * Perl-bundle-CPAN w/ `GCCcore/13.2.0` ([PR #19037](https://github.com/easybuilders/easybuild-easyconfigs/pull/19037))
+        * PyTorch-bundle 1.13.1 w/ `foss/2022a` ([PR #19015](https://github.com/easybuilders/easybuild-easyconfigs/pull/19015))
       * changes
-        * bump OpenSSL 1.1 wrapper fallback to 1.1.1w ([PR #18895](https://github.com/easybuilders/easybuild-easyconfigs/pull/18895))
-        * remove `'cstd': 'c++17'` as this is default in GCC 11 (PRs [#18941](https://github.com/easybuilders/easybuild-easyconfigs/pull/18941), [#18942](https://github.com/easybuilders/easybuild-easyconfigs/pull/18942), [#18943](https://github.com/easybuilders/easybuild-easyconfigs/pull/18943), [#18944](https://github.com/easybuilders/easybuild-easyconfigs/pull/18944), [#18946](https://github.com/easybuilders/easybuild-easyconfigs/pull/18946))
+        * move ASE from `foss/2023a` tol `gfbf/2023a` ([PR #19040](https://github.com/easybuilders/easybuild-easyconfigs/pull/19040))
+        * rename ACT to Artemis (PR #18382](https://github.com/easybuilders/easybuild-easyconfigs/pull/18382))
       * *EasyBuild 5.0* (to `5.0.x` branch)
-        * archive 2016a generation of easyconfigs ([PR #18958](https://github.com/easybuilders/easybuild-easyconfigs/pull/18958))
-        * archive easyconfigs using a pre-2016a compiler as toolchain ([PR #18968](https://github.com/easybuilders/easybuild-easyconfigs/pull/18968))
-        * archive 2016b generation of easyconfigs ([PR #18976](https://github.com/easybuilders/easybuild-easyconfigs/pull/18976))
-        * archive easyconfigs using compiler from 2016b generation (+ older GCC 4.x and 5.x) ([PR #18978](https://github.com/easybuilders/easybuild-easyconfigs/pull/18978))
+          * scripts to archive easyconfigs ([PR #18934](https://github.com/easybuilders/easybuild-easyconfigs/pull/18934))
+          * remove old archived easyconfigs (EasyBuild 4.x archive) ([PR #18982](https://github.com/easybuilders/easybuild-easyconfigs/pull/18982))
+          * remove executable flag from easyconfigs ([PR #19059](https://github.com/easybuilders/easybuild-easyconfigs/pull/19059))
+          *  use more recent easyconfigs in checks for `--search` ([PR #18995](https://github.com/easybuilders/easybuild-easyconfigs/pull/18995))
+          *  archive easyconfigs using a deprecated toolchain (PRs [#18984](https://github.com/easybuilders/easybuild-easyconfigs/pull/18984), [#18989](https://github.com/easybuilders/easybuild-easyconfigs/pull/18989), [#18990](https://github.com/easybuilders/easybuild-easyconfigs/pull/18990), [#18991](https://github.com/easybuilders/easybuild-easyconfigs/pull/18991), [#18992](https://github.com/easybuilders/easybuild-easyconfigs/pull/18992), [#18993](https://github.com/easybuilders/easybuild-easyconfigs/pull/18993), [#19002](https://github.com/easybuilders/easybuild-easyconfigs/pull/19002), [#19004](https://github.com/easybuilders/easybuild-easyconfigs/pull/19004), [#19005](https://github.com/easybuilders/easybuild-easyconfigs/pull/19005), [#19008](https://github.com/easybuilders/easybuild-easyconfigs/pull/19008), [#19013](https://github.com/easybuilders/easybuild-easyconfigs/pull/19013))
 * work-in-progress
     * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
-        * enhance documentation of checksums easyconfig parameter ([PR #104](https://github.com/easybuilders/easybuild-docs/pull/104))
-        * document policy on supported toolchain generations ([PR #200](https://github.com/easybuilders/easybuild-docs/pull/200))
+        * ...
     * **framework** *(open PRs + issues)*
       * *reported bugs / bug fixes*
         * add optimal optimization flags for Intel compilers on AMD CPUs ([issue #3793](https://github.com/easybuilders/easybuild-framework/issues/3793))
             * for AMD Genoa, we don't want to use `-mavx2` since then we won't get AVX-512 instructions
       * *enhancements*
-        * ...
+        *  add `sysroot` template value ([PR #4359](https://github.com/easybuilders/easybuild-framework/pull/4359))
       * *changes*
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
-          * TODO:
-              *  improve error reporting for failing shell commands (and EasyBuild crashes) ([PR #4351](https://github.com/easybuilders/easybuild-framework/pull/4351))
-              * should `shell` option for `run_shell_cmd` function be renamed to `use_bash`?
-              * see also [EasyBuild 5.0 sync meeting notes](https://hackmd.io/tZtz6vMmRfGL6N9Rf__OEA?view)
+          *  change `run_shell_cmd` to always store command output in temporary file(s) + pass `RunShellCmdResult` instance to `RunShellCmdError` ([PR #4356](https://github.com/easybuilders/easybuild-framework/pull/4356))
+			  *  needs work to fix broken tests
+		  * see also [EasyBuild 5.0 sync meeting notes](https://hackmd.io/tZtz6vMmRfGL6N9Rf__OEA?view)
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
             * see also [easyconfigs PR #18789](https://github.com/easybuilders/easybuild-easyconfigs/pull/18789)
         * fix `--sanity-check-only` and `--module-only` for UCX plugins ([PR #3007](https://github.com/easybuilders/easybuild-easyblocks/pull/3007))
             * nice example of how to make easyblocks compatible with `--sanity-check-only` and `--module-only`
-        * enhance TensorFlow easyblock to avoid use of `-mcpu=native` for XNNPACK component when building on aarch64 ([PR #3011](https://github.com/easybuilders/easybuild-easyblocks/pull/3011))
+        *  fix the blas/lapack name passed to meson when building scipy with MKL ([PR #3024](https://github.com/easybuilders/easybuild-easyblocks/pull/3024))
       * enhancements
-        * don't blindly overwrite `-Dccflags` + honour preconfigopts in Perl easyblock ([PR #3010](https://github.com/easybuilders/easybuild-easyblocks/pull/3010))
+        * ...
       * *updates*
         * update WRF easyblock to correctly determine `wrf_subdir` for version >= 4.5.1 ([PR #2997](https://github.com/easybuilders/easybuild-easyblocks/pull/2997))
             * see also [easyconfigs PR #18741](https://github.com/easybuilders/easybuild-easyconfigs/pull/18741)
+		* update sanity check in wxPython easyblock for version 4.2.0 ([PR #3023](https://github.com/easybuilders/easybuild-easyblocks/pull/3023))
       * new easyblocks
         * new custom easyblocks for Spparks and Stitch ([PR #2948](https://github.com/easybuilders/easybuild-easyblocks/pull/2948))
         * add generic `CargoPythonBundle` easyblock ([PR #2964](https://github.com/easybuilders/easybuild-easyblocks/pull/2964))
         * add new easyblock for HPCC and adapt HPL easyblock ([PR #3009](https://github.com/easybuilders/easybuild-easyblocks/pull/3009))
+        *  new easyblock for PALM ([PR #3020](https://github.com/easybuilders/easybuild-easyblocks/pull/3020))
       * *changes*
         * Install only SuiteSparse libraries with make install ([PR #3004](https://github.com/easybuilders/easybuild-easyblocks/pull/3004))
       * *EasyBuild 5.0* (to `5.0.x` branch)
-        * stop importing from `easybuild.tools.py2vs3` (+ minor cleanup in init easyblocks test) ([PR #3015](https://github.com/easybuilders/easybuild-easyblocks/pull/3015))
+        * enable `download_dep_fail`, `use_pip`, `sanity_pip_check` by default in `PythonPackage` easyblock ([PR #3022](https://github.com/easybuilders/easybuild-easyblocks/pull/3022))
     * **easyconfigs** *(open PRs + issues)*
       * bug fixes/reports
-        * failing build of recent TensorFlow easyconfigs on AWS Graviton3 (`aarch64/neoverse_v1`) ([issue #18899](https://github.com/easybuilders/easybuild-easyconfigs/issues/18899))
-        * MPI hanging if `MPI_Init_thread` is used with `foss/2023a` ([issue #18925](https://github.com/easybuilders/easybuild-easyconfigs/issues/18925))
-            * due to bug in libfabric, various workarounds possible (like setting `$PSM3_DEVICES` to `self,shm`)
-        * make sure Python dependency included for ESPResSo is actually used by specifying `-DPYTHON_EXECUTABLE` ([PR #18963](https://github.com/easybuilders/easybuild-easyconfigs/pull/18963))
-            * YIL that `-DPython3_EXECUTABLE`, `-DPython_EXECUTABLE`, and `-DPYTHON_EXECUTABLE` are three very different options :man-facepalming:
-            * `CMakeMake` should be settingv`-DPython_EXECUTABLE` & co (in EasyBuild 5.0)?
+        * remove duplicated PYTHONPATH module entries ([PR #13385](https://github.com/easybuilders/easybuild-easyconfigs/pull/13385))
       * enhancements
         * also run easyconfigs test suite with Python 3.11 ([PR #18009](https://github.com/easybuilders/easybuild-easyconfigs/pull/18009))
-            * we will ~~probably~~ need to rename `CVS` to something else to dance around recent `setuptools` filtering out directories named `CVS`...
-        * add patch to improve CUDA 11 compatibility of `GCCcore/12.2.0` + `GCCcore/12.3.0` ([PR #18854](https://github.com/easybuilders/easybuild-easyconfigs/pull/18854))
+            * requires rename of CVS easyconfigs (see [PR #18985](https://github.com/easybuilders/easybuild-easyconfigs/pull/18985))
+		* add test for duplicate PYTHONPATH in modextrapaths ([PR #19061](https://github.com/easybuilders/easybuild-easyconfigs/pull/19061))
       * *new software*
         * ...
       * *noteworthy software updates*
         * PETSc 3.19.4 w/ `foss/2023a` ([PR #18608](https://github.com/easybuilders/easybuild-easyconfigs/pull/18608))
         * PyTorch v1.13.1 w/ `foss/2022b` + CUDA 11.7.0 ([PR #18853](https://github.com/easybuilders/easybuild-easyconfigs/pull/18853))
         * PyTorch v1.13.1 w/ `foss/2022b` + CUDA 12.0.0 ([PR #18806](https://github.com/easybuilders/easybuild-easyconfigs/pull/18806))
+        * PyTorch v2.0.1 w/ `foss/2022a` ([PR #19066](https://github.com/easybuilders/easybuild-easyconfigs/pull/19066)) and `foss/2022b` ([PR #19067](https://github.com/easybuilders/easybuild-easyconfigs/pull/19067))
       * changes
-        * ...
+        * rename CVS to ConcurrentVersionsSystem ([PR #18985](https://github.com/easybuilders/easybuild-easyconfigs/pull/18985))
       * *EasyBuild 5.0* (to `5.0.x` branch)
-          * scripts to archive easyconfigs ([PR #18934](https://github.com/easybuilders/easybuild-easyconfigs/pull/18934))
-          * remove old archived easyconfigs (EasyBuild 4.x archive) ([PR #18982](https://github.com/easybuilders/easybuild-easyconfigs/pull/18982))
+          * ...
 
 ### 2023b update of common toolchains
 
@@ -174,4 +190,4 @@ List of attendees (9):
 
 ### Q&A
 
-* 
+* ...
