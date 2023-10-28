@@ -4,7 +4,7 @@ Notes on the **232nd** EasyBuild conference call, Wednesday 25 Oct 2023 (15:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (7):
 
 * Jasper Grimm (University of York, UK)
 * Adam Huffman (Big Data Institute, Oxford, UK)
