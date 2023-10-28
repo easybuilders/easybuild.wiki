@@ -194,8 +194,9 @@ List of attendees (7):
   of accidentally picked up from the OS library, if available.
 * Jörg: wxPython for foss/2022a: easyblock [PR#3023](https://github.com/easybuilders/easybuild-easyblocks/pull/3023), which fixes a failed
   sanity check for wxPython 4.2.1:
-```
-Sanity check failed: no file found at 'UNKNOWN/wx/libwx_baseu-3.1.so' in /sw-eb/software/wxPython/4.2.1-foss-2022a
-```
-   Mysteriously the easyconfig passed all the tests in [PR#18427](https://github.com/easybuilders/easybuild-easyconfigs/pull/18427).
-   We should find out why.
+  ```
+  Sanity check failed: no file found at 'UNKNOWN/wx/libwx_baseu-3.1.so' in /sw-eb/software/wxPython/4.2.1-foss-2022a
+  ```
+  * Mysteriously the easyconfig passed all the tests in [PR#18427](https://github.com/easybuilders/easybuild-easyconfigs/pull/18427).
+    We should find out why.
+    * edit (Kenneth): updated wxPython easyblock is only needed for wxPython 4.2.0+ if wxWidgets is a dependency for wxPython
