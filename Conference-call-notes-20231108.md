@@ -4,17 +4,24 @@ Notes on the **233rd** EasyBuild conference call, Wednesday 8 Nov 2023 (09:00 UT
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (16):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
+* Sebastian Achilles (JSC, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
+* Alexander Grund (TU Dresden, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sébastien Moretti (SIB, Switzerland)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (Digital Research Alliance of Canada)
+* Jure Peĉar (EMBL, Heidelberg, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
 * Alexandre Strube (JSC, Geermany)
+* Alain van Hoof (TU Eindhoven, Netherlands)
 
 #### Agenda
 
@@ -55,7 +62,7 @@ List of attendees (XXX):
         * update WRF easyblock to correctly determine `wrf_subdir` for version >= 4.5.1 ([PR #2997](https://github.com/easybuilders/easybuild-easyblocks/pull/2997))
         * update sanity check in wxPython easyblock for version 4.2.0 ([PR #3023](https://github.com/easybuilders/easybuild-easyblocks/pull/3023))
       * *changes*
-        * ...
+        * Install only SuiteSparse libraries with make install ([PR #3004](https://github.com/easybuilders/easybuild-easyblocks/pull/3004))
       * new easyblocks
         * new easyblock for PALM ([PR #3020](https://github.com/easybuilders/easybuild-easyblocks/pull/3020))
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -113,7 +120,7 @@ List of attendees (XXX):
         * add generic `CargoPythonBundle` easyblock ([PR #2964](https://github.com/easybuilders/easybuild-easyblocks/pull/2964))
         * add new easyblock for HPCC and adapt HPL easyblock ([PR #3009](https://github.com/easybuilders/easybuild-easyblocks/pull/3009))
       * *changes*
-        * Install only SuiteSparse libraries with make install ([PR #3004](https://github.com/easybuilders/easybuild-easyblocks/pull/3004))
+        * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * enable `download_dep_fail`, `use_pip`, `sanity_pip_check` by default in `PythonPackage` easyblock ([PR #3022](https://github.com/easybuilders/easybuild-easyblocks/pull/3022))
             * needs some tests to make sure nothing is horribly broken
@@ -135,6 +142,9 @@ List of attendees (XXX):
         * PyTorch v2.0.1 w/ `foss/2022b` ([PR #19067](https://github.com/easybuilders/easybuild-easyconfigs/pull/19067))
         * R-bundle-CRAN v2023.11 w/ `foss/2023a` ([PR #19170](https://github.com/easybuilders/easybuild-easyconfigs/pull/19170))
             * requires R v4.3.1 with `gfbf/2023a` ([PR #18221](https://github.com/easybuilders/easybuild-easyconfigs/pull/18221))
+            * R should ideally have a minimal set of extensions, maybe only `devtools` and what it requires
+                * is `shiny` really required by `devtools`? probably not
+            * Sebastian is already looking into updating to R v4.3.2
       * changes
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -167,7 +177,13 @@ List of attendees (XXX):
             * paraFoam isn't actually used when running OpenFOAM simulations
     * CP2K (Fortran)
     * check if Qt6 can be used
+* Mikael saw a strange compilation with GCC 13.2 for assimp (dep for Qt6)
+    * see https://github.com/assimp/assimp/issues/5315
 
 ### Q&A
 
-* ...
+* Jörg: Intel oneAPI compiler complaining about AMD CPU not supporting AVX2, even though it really does
+    * Kurt: there's different compiler flags to enable AVX2, some involve CPU detection, some don't
+        * see docs of HAWK system at HLRS
+* Adam: OK to add newer version of Bowtie2 for GCC/10.3.0?
+    * see https://github.com/easybuilders/easybuild-easyconfigs/pull/19012
