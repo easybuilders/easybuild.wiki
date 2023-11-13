@@ -17,31 +17,31 @@
 
 * Dec'23
   * 4-8 Dec'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Alex (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 11-15 Dec'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 18-22 Dec'23
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Bob (*proposal*)
   * 25-29 Dec'23
-    * _easyconfigs_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
     * _everything else_: ??? (*proposal*)
 
 * Jan'24
   * 1-5 Jan'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Åke (*proposal*)
+    * _everything else_: Miguel (*proposal*)
   * 8-12 Jan'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 15-19 Jan'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 22-26 Jan'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Alex (*proposal*)
 
 ## Goals
 
