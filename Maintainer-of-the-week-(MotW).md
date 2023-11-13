@@ -5,9 +5,6 @@
 ## Planning
 
 * Nov'23
-  * 6-10 Nov'23
-    * _easyconfigs_: Caspar (*proposal*)
-    * _everything else_: Simon (*proposal*)
   * 13-17 Nov'23
     * _easyconfigs_: Sam (*proposal*)
     * _everything else_: Bart (*proposal*)
@@ -928,3 +925,8 @@ Most recently updated issues/PRs:
   * 30 Oct-3 Nov'23
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Åke (*OK*)
+
+* Nov'23
+  * 6-10 Nov'23
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Simon (*proposal*)
