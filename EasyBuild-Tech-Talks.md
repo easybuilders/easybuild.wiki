@@ -1,3 +1,5 @@
+For recent EasyBuild Tech Talks, see https://easybuild.io/tech-talks
+
 * [MPItrampoline](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-V:-MPItrampoline) - Erik Schnetter<br/>*(20 Dec 2021)*
 * [AMD Rome & Milan](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-IV:-AMD-Rome-&-Milan) - Evan Burness + Jithin Jose (Microsoft Azure)<br/>*(17 Aug 2021)*
 * [FlexiBLAS](https://github.com/easybuilders/easybuild/wiki/EasyBuild-tech-talks-III:-FlexiBLAS) - Martin Köhler (Max Planck Institute Magdeburg)<br/>*(29 Mar 2021)*
