@@ -4,9 +4,21 @@ Notes on the **235th** EasyBuild conference call, Wednesday 6 Dec 2023 (09:00 UT
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (12):
 
+* Sebastian Achilles (JSC, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jasper Grimm (University of York, UK)
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sébastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Jure Pečar (EMBL, Heidelberg, Germany)
+* Åke Sandgren (Umeå University, Sweden)
+* Alexandre Strube (JSC, Germany)
+
 
 #### Agenda
 
@@ -59,6 +71,9 @@ List of attendees (XXX):
       * *bug fixes*
         * patch setup.py for grpcio extension in TensorFlow 2.13.0 easyconfigs to take into account alternate sysroot ([PR #19268](https://github.com/easybuilders/easybuild-easyconfigs/pull/19268))
         * fix failing tokenizers with CargoPythonPackage easyblock ([PR #19333](https://github.com/easybuilders/easybuild-easyconfigs/pull/19333))
+            * quite annoying to fix this after the fact
+            * especially because Rust crates that won't actually be used also have to be listed (like `windows_*`)
+            * you often also need to provide multiple versions of the same crate
       * *enhancements*
         * ...
       * *(noteworthy) new software*
@@ -107,6 +122,9 @@ List of attendees (XXX):
       * new easyblocks
         * new custom easyblocks for Spparks and Stitch ([PR #2948](https://github.com/easybuilders/easybuild-easyblocks/pull/2948))
         * add generic `CargoPythonBundle` easyblock ([PR #2964](https://github.com/easybuilders/easybuild-easyblocks/pull/2964))
+            * still stuck due to weird MRO problem
+            * Mikael has asked Lars for input
+            * similar issue in [issue #2815](https://github.com/easybuilders/easybuild-easyblocks/issues/2815)
       * *changes*
         * Use `$EB_COMSOL_LICENSE_FILE` variable in custom easyblock for COMSOL ([PR #3044](https://github.com/easybuilders/easybuild-easyblocks/pull/3044))
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -182,4 +200,10 @@ w/ `foss/2023a` ([PR #19182](https://github.com/easybuilders/easybuild-easyconfi
 
 ### Q&A / others
 
-* ...
+* SciPy-bundle with recent intel toolchain
+    * https://github.com/easybuilders/easybuild-easyconfigs/pull/18875
+* CUDA in 2023a
+    * problem with TensorFlow 2.13.0, but that's very specific to TensorFlow, see https://github.com/easybuilders/easybuild-easyconfigs/pull/19182#pullrequestreview-1734961905
+* updates to GAMESS easyblock (see [open PRs](https://github.com/easybuilders/easybuild-easyblocks/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+gamess))
+    * Alex is looking into this
+    * will open new PR and close existing old PRs
