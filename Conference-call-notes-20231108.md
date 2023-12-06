@@ -20,7 +20,7 @@ List of attendees (16):
 * Jure Peĉar (EMBL, Heidelberg, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
-* Alexandre Strube (JSC, Geermany)
+* Alexandre Strube (JSC, Germany)
 * Alain van Hoof (TU Eindhoven, Netherlands)
 
 #### Agenda
