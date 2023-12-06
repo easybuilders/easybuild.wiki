@@ -105,7 +105,7 @@ List of attendees (12):
       * *reported bugs / bug fixes*
         * fix support for Environment Modules as modules tool to pass unit tests with v4.2+ ([PR #4369](https://github.com/easybuilders/easybuild-framework/pull/4369))
         * adapt module function check for Environment Modules v4+ ([PR #4371](https://github.com/easybuilders/easybuild-framework/pull/4371))
-        * fix `LIBBLAS_MT` for FlexiBLAS, ensure `-lpthread` is included ([PR #4379]())
+        * fix `LIBBLAS_MT` for FlexiBLAS, ensure `-lpthread` is included ([PR #4379](https://github.com/easybuilders/easybuild-framework/pull/4379))
         * eliminate duplicate multideps from generated module files ([PR #4386](https://github.com/easybuilders/easybuild-framework/pull/4386))
         * relax major version match regex in `find_related_easyconfigs` ([PR #4385](https://github.com/easybuilders/easybuild-framework/pull/4385))
       * *enhancements*
@@ -160,8 +160,8 @@ List of attendees (12):
       * *EasyBuild 5.0* (to `5.0.x` branch)
           * ...
       * closed PRs
-       * dead end for TensorFlow v2.13.0 w/ CUDA 12.1.1
-w/ `foss/2023a` ([PR #19182]())
+        * dead end for TensorFlow v2.13.0 w/ CUDA 12.1.1
+w/ `foss/2023a` ([PR #19182](https://github.com/easybuilders/easybuild-easyconfigs/pull/19182))
 
 ### 2023b update of common toolchains
 
