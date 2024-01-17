@@ -4,10 +4,27 @@ Notes on the **238th** EasyBuild conference call, Wednesday 17 Jan 2024 (16:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (19):
 
+* Sebastian Achilles (JSC, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Markus Geimer (JSC, Germany)
+* Jasper Grimm (University of York, UK)
+* Stefan Harst (Univ. of Oldenburg)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* ...
+* Chia-Jung Hsu (Chalmers University of Technology, Sweden)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sébastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (The Alliance, Canada)
+* Jure Pečar (EMBL, Heidelberg, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Alexandre Strube (JSC, Germany)
+* Lars Viklund (Umeå University, Sweden)
 
 
 #### Agenda
@@ -25,7 +42,7 @@ List of attendees (XXX):
 * next EasyBuild release: hopefully EasyBuild v5.0.0
   * there will only be an EasyBuild v4.9.1 if there's a clear need for it, or if getting EasyBuild 5.0 is taking too long (way beyond 8 weeks v4.9.0 release)
 * ETA for EasyBuild 5.0 release: hopefully first EasyBuild release of 2024
-  * started doing short sprint meetings, each Monday at 10:00 CE(S)T to set next 5 goals to tackle that week
+  * started doing short sprint meetings, each Monday at 15:00 CE(S)T to set next 5 goals to tackle that week
   * monthly sync meetings every 1st Wed of the month at 14:00 CE(S)T: next *today* Wed 3 Jan'24 at 14:00 CET
   * see also https://hackmd.io/tZtz6vMmRfGL6N9Rf__OEA
 * recent changes
@@ -111,7 +128,7 @@ List of attendees (XXX):
           * replace `parallel` easyconfig parameter by `maxparallel` ([PR #4398](https://github.com/easybuilders/easybuild-framework/pull/4398))
           * rename unclear `run` methods to install extensions ([PR #4400](https://github.com/easybuilders/easybuild-framework/pull/4400))
               * needs more work, current approach of deprecating `run` methods & co is not working as intended...
-          * bump minimum required Tmod (4.x) to 4.3.0 ([PR #4425](https://github.com/easybuilders/easybuild-framework/pull/4425
+          * bump minimum required Tmod (4.x) to 4.3.0 ([PR #4425](https://github.com/easybuilders/easybuild-framework/pull/4425))
               * requires that [PR #4415](https://github.com/easybuilders/easybuild-framework/pull/4415) is merged first
           * deprecate `run_cmd` and `run_cmd_qa` & co, move them to `easybuild._deprecated` module (WIP) ([PR #4433](https://github.com/easybuilders/easybuild-framework/pull/4433))
               * requires that implementation of `run_shell_cmd` is complete, incl. support for asynchronously running commands and running interactive shell commands (WIP)
@@ -170,7 +187,32 @@ List of attendees (XXX):
 
 ###  Clang-based toolchains
 
-- cfr. discussion in Slack
+- raised by Thomas, cfr. discussion in Slack
+- `flang` support in Clang makes it more interesting to have a Clang-based toolchain
+- two variants of Flang
+    - LLVM-based `flang-new` (previously F18)
+        - this is what you get when installing Clang >= 15.x with EasyBuild (binary named `flang-new`)
+    - classic Fortran Clang compiler
+        - based on PGI compilers
+        - used by AMD (AOMP (CPU+GPU) + AOCC (CPU-only) + ROCm compilers (`amd-clang`, etc.)), Arm, etc. compiler suite
+        - AOMP's Fortran compiler also included OpenMP offloading
+        - current Clang-AOMP easyconfig PR produces `flang` binary (*not* `flang-new`)
+    - Fortran mod files produced by these are not compatible
+    - completely different compiler options
+- Fortran compiler in Intel oneAPI, NVHPC are a totally different frontend (with LLVM backend)
+- Markus has been playing with Clang-based toolchains for a while, but only for C/C++
+- current `toolchains/compiler/clang.py` can be updated to also support Fortran compiler (`flang-new`)
+- additional compiler support can be implemented in additional classes for AOMP, AOCC, etc so they can be used in EasyBuild toolchains
+- combining Clang (Fortran) compiler and Autotools/CMake can be a hassle...
+- battle plan
+    - `foss/2023b` -> replace with `GCC` with `Clang` with `flang-new` included
+        - naming? `cofbf`
+        - version: `2023b`
+    - `foss/2023b` -> replace `GCC` with `AOMP` or `ROCm` compiler
+        - `aomp-ofbf`
+        - `aocc-ofbf`
+        - `rocm-ofbf`
+- `--include-toolchains` is useful here, see http://docs.easybuild.io/including-additional-python-modules/#include_toolchains
 
 ### Supporting OSs with OpenSSL 3.x
 
@@ -180,9 +222,31 @@ List of attendees (XXX):
     - wraps around system OpenSSL 1.1.x if available
     - installs OpenSSL 1.1.x from source if not
     - used as dependency for `cURL`, `Python`, `Perl`, `Rust`, `R`, `TensorFlow`, `wget`,
+    - we need to update [`openssl_wrapper.py` easyblock](https://github.com/easybuilders/easybuild-easyblocks/blob/develop/easybuild/easyblocks/o/openssl_wrapper.py) to also support OpenSSL 3.0.x
+        - so we can create an `OpenSSL/3.0` wrapper 
+        - => already done by Sebastian a while ago, see also [easyconfigs PR #15659](https://github.com/easybuilders/easybuild-easyconfigs/pull/15659)
+- for which toolchains to we pick OpenSSL/3.0 instead of OpenSSL/1.1
+- `OpenSSL/1.1` => `OpenSSL/system`
+    - OS openssl 1.1 => `OpenSSL/1.1`
+    - openssl 3 => `OpenSSL/3.0` (or `OpenSSL/3`, cfr. their plan with using semantic versioning)
+- Jörg ran into trouble with recent Perl version when building on top of OpenSSL 3.x
+  ```
+  undefined symbol: OSSL_PROVIDER_get0_name at
+  ```
+- can test on `jsc-zen3` that Sebastian has set up for testing easyconfig PRs
+- The Alliance is using OpenSSL 3.x in their new compat layer (with `openssl-compat-1.1.1` also installed)
+    - EESSI ran into trouble with OpenSSL 3.x, cfr. 
+- `openssl3-devel` package is available for RHEL8 & friends
+- for testing, we can use the container images provided via https://github.com/easybuilders/easybuild-containers
 
 ### Q&A / others
 
 * EasyBuild User Meeting 2024
     * Tue-Thu 23-25 April 2024 in Umeå (Sweden)
     * https://easybuild.io/eum24
+* how to update list of Ruby gems?
+    * was probably done manually up until now...
+    * talk to `rubygems.org`
+    * could do update in a Ruby virtual environment
+* AFNI installing into `$HOME/.local`?!
+    * cfr. Jörg's [PR #17309](https://github.com/easybuilders/easybuild-easyconfigs/pull/17309)
