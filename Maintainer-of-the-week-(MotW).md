@@ -4,31 +4,6 @@
 
 ## Planning
 
-* Nov'23
-  * 13-17 Nov'23
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Bart (*proposal*)
-  * 20-24 Nov'23
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
-  * 27 Nov-1 Dec'23
-    * _easyconfigs_: Jasper (*proposal*)
-    * _everything else_: Alex (*proposal*)
-
-* Dec'23
-  * 4-8 Dec'23
-    * _easyconfigs_: Alex (*proposal*)
-    * _everything else_: Simon (*OK*)
-  * 11-15 Dec'23
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Bart (*proposal*)
-  * 18-22 Dec'23
-    * _easyconfigs_: Caspar (*OK*)
-    * _everything else_: Bob (*OK*)
-  * 25-29 Dec'23
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: ??? (*proposal*)
-
 * Jan'24
   * 1-5 Jan'24
     * _easyconfigs_: Åke (*OK*)
@@ -42,6 +17,23 @@
   * 22-26 Jan'24
     * _easyconfigs_: Adam (*OK*)
     * _everything else_: Alex (*proposal*)
+
+* Feb'24
+  * 29 Jan-2 Feb'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 5-9 Feb'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 12-16 Feb'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 19-23 Feb'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 26 Feb-1 Mar'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 ## Goals
 
@@ -930,3 +922,26 @@ Most recently updated issues/PRs:
   * 6-10 Nov'23
     * _easyconfigs_: Caspar (*proposal*)
     * _everything else_: Simon (*proposal*)
+  * 13-17 Nov'23
+    * _easyconfigs_: Sam (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * 20-24 Nov'23
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Åke (*proposal*)
+  * 27 Nov-1 Dec'23
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Alex (*proposal*)
+
+* Dec'23
+  * 4-8 Dec'23
+    * _easyconfigs_: Alex (*proposal*)
+    * _everything else_: Simon (*OK*)
+  * 11-15 Dec'23
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Bart (*proposal*)
+  * 18-22 Dec'23
+    * _easyconfigs_: Caspar (*OK*)
+    * _everything else_: Bob (*OK*)
+  * 25-29 Dec'23
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: ??? (*proposal*)
