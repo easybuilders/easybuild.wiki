@@ -4,34 +4,34 @@
 
 ## Planning
 
-* Jan'24
-  * 1-5 Jan'24
-    * _easyconfigs_: Åke (*OK*)
-    * _everything else_: Miguel (*proposal*)
-  * 8-12 Jan'24
-    * _easyconfigs_: Sam (*OK*)
-    * _everything else_: Bart (*proposal*)
-  * 15-19 Jan'24
-    * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Simon (*OK*)
-  * 22-26 Jan'24
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Alex (*proposal*)
-
 * Feb'24
   * 29 Jan-2 Feb'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 5-9 Feb'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Alex (*proposal*)
   * 12-16 Feb'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 19-23 Feb'24
+    * _easyconfigs_: Jasper (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * 26 Feb-1 Mar'24
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Alan (*proposal*)
+
+* Mar'24
+  * 4-7 Mar'24
     * _easyconfigs_: ??? (*proposal*)
     * _everything else_: ??? (*proposal*)
-  * 26 Feb-1 Mar'24
+  * 11-15 Mar'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 18-22 Mar'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 25-29 Mar'24
     * _easyconfigs_: ??? (*proposal*)
     * _everything else_: ??? (*proposal*)
 
@@ -945,3 +945,17 @@ Most recently updated issues/PRs:
   * 25-29 Dec'23
     * _easyconfigs_: Sam (*OK*)
     * _everything else_: ??? (*proposal*)
+
+* Jan'24
+  * 1-5 Jan'24
+    * _easyconfigs_: Åke (*OK*)
+    * _everything else_: Miguel (*proposal*)
+  * 8-12 Jan'24
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Bart (*proposal*)
+  * 15-19 Jan'24
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Simon (*OK*)
+  * 22-26 Jan'24
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Alex (*proposal*)
