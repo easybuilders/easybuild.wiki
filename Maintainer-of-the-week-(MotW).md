@@ -6,19 +6,19 @@
 
 * Feb'24
   * 29 Jan-2 Feb'24
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Bart (*proposal*)
   * 5-9 Feb'24
-    * _easyconfigs_: Jasper (*proposal*)
+    * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Alex (*proposal*)
   * 12-16 Feb'24
     * _easyconfigs_: Adam (*proposal*)
     * _everything else_: Simon (*proposal*)
   * 19-23 Feb'24
-    * _easyconfigs_: Jasper (*proposal*)
+    * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Bart (*proposal*)
   * 26 Feb-1 Mar'24
-    * _easyconfigs_: Miguel (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
     * _everything else_: Alan (*proposal*)
 
 * Mar'24
