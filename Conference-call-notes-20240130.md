@@ -8,6 +8,26 @@ List of attendees (XXX):
 
 * Kenneth Hoste (HPC-UGent, Belgium)
 
+* Sebastian Achilles (JSC, Germany)
+* Simon Branford (Univ. of Birmingham, UK)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Markus Geimer (JSC, Germany)
+* Jasper Grimm (University of York, UK)
+* Stefan Harst (Univ. of Oldenburg)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Chia-Jung Hsu (Chalmers University of Technology, Sweden)
+* Adam Huffman (Big Data Institute, Oxford, UK)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sébastien Moretti (SIB, Switzerland)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (The Alliance, Canada)
+* Jure Pečar (EMBL, Heidelberg, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Alexandre Strube (JSC, Germany)
+* Lars Viklund (Umeå University, Sweden)
+
 
 #### Agenda
 
@@ -27,11 +47,13 @@ List of attendees (XXX):
   * see also https://hackmd.io/tZtz6vMmRfGL6N9Rf__OEA
 * recent changes
     * **docs** *(merged PRs)*
-        * ...
+        * document how to transition from `run_cmd` to `run_shell_cmd` ([PR #238](https://github.com/easybuilders/easybuild-docs/pull/238))
+            * see https://docs.easybuild.io/easybuild-v5/run_shell_cmd/#transitioning-from-run_cmd-to-run_shell_cmd
     * **framework** *(merged PRs)*
       * *bug fixes*
         * ...
       * *enhancements*
+        * add support for appending to path environment variables via `modextrapaths_append` (and add corresponding `allow_append_abs_path`) ([PR #4436](https://github.com/easybuilders/easybuild-framework/pull/4436))
         * improve output produced by `--check-github` ([PR #4437](https://github.com/easybuilders/easybuild-framework/pull/4437))
         * show error when multiple PR options are passed ([PR #4440](https://github.com/easybuilders/easybuild-framework/pull/4440))
       * *changes*
@@ -41,6 +63,7 @@ List of attendees (XXX):
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * *bug fixes*
             * don't hardcode `/bin/bash` in eb script, RPATH wrapper script, and `run_shell_cmd` ([PR #4441](https://github.com/easybuilders/easybuild-framework/pull/4441))
+            * fix error reporting when test step fails ([PR #4443](https://github.com/easybuilders/easybuild-framework/pull/4443))
         * *changes*
           * deprecate `EnvironmentModulesC` and `EnvironmentModulesTcl` ([PR #4439](https://github.com/easybuilders/easybuild-framework/pull/4439))
         * *enhancements*
@@ -49,9 +72,12 @@ List of attendees (XXX):
       * *bug fixes*
         * pick Tcl/Tk lib directory correctly in R easyblock, may be either lib or lib64 ([PR #3072](https://github.com/easybuilders/easybuild-easyblocks/pull/3072))
         * use `(=|:=)` in regex because OpenFOAM rule files use `:=` instead of `=` since v2212 ([PR #3073](https://github.com/easybuilders/easybuild-easyblocks/pull/3073))
-        * apply CMake policy to select python based on $PATH order, instead of highest Python version ([PR #3088](https://github.com/easybuilders/easybuild-easyblocks/pull/3088))
+        * improve `generate_crate_list` + parsing of crates in `Cargo` easyblock ([PR #3084](https://github.com/easybuilders/easybuild-easyblocks/pull/3084))
+        * remove trailing slash in `PETSC_DIR` set by custom easyblock for PETSc ([PR #3086](https://github.com/easybuilders/easybuild-easyblocks/pull/3086))
+        * apply CMake policy to select `python` based on $PATH order, instead of highest Python version ([PR #3088](https://github.com/easybuilders/easybuild-easyblocks/pull/3088))
+        * use correct TCL configure options for Python 3.11+ ([PR #3087](https://github.com/easybuilders/easybuild-easyblocks/pull/3087))
       * *enhancements*
-        * ...
+        * also support OpenSSL 3 in OpenSSL wrapper easyblock ([PR #3081](https://github.com/easybuilders/easybuild-easyblocks/pull/3081))
       * *updates*
         * ...
       * *changes*
@@ -60,26 +86,48 @@ List of attendees (XXX):
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * enable `download_dep_fail`, `use_pip`, `sanity_pip_check` by default in `PythonPackage` easyblock ([PR #3022](https://github.com/easybuilders/easybuild-easyblocks/pull/3022))
+        * disable `use_pip` by default for PyTorch, except for recent versions (>= 2.0) ([PR #3079](https://github.com/easybuilders/easybuild-easyblocks/pull/3079))
+        * don't change `installopts` easyconfig parameter value in-place in `PythonPackage` easyblock ([PR #3080](https://github.com/easybuilders/easybuild-easyblocks/pull/3080))
+        * remove unused easyblocks (ARB, ATLAS, BLACS, CHARMM, cppcheck, Doxygen, ESPResSo) (PRs [#3096](https://github.com/easybuilders/easybuild-easyblocks/pull/3096), [#3103](https://github.com/easybuilders/easybuild-easyblocks/pull/3103), [#3104](https://github.com/easybuilders/easybuild-easyblocks/pull/3104), [#3108](https://github.com/easybuilders/easybuild-easyblocks/pull/3108), [#3111](https://github.com/easybuilders/easybuild-easyblocks/pull/3111), [#3114](https://github.com/easybuilders/easybuild-easyblocks/pull/3114), [#3117](https://github.com/easybuilders/easybuild-easyblocks/pull/3117))
+        * replace run_cmd with `run_shell_cmd` in custom easyblock for ADF, Amber, Anaconda, ant, ANSYS, Bazel, binutils, Boost, bzip2, Chimera, COMSOL, cryptography, ScaLAPACK, wxPython, Xmipp (PRs [#3090](https://github.com/easybuilders/easybuild-easyblocks/pull/3090), [#3091](https://github.com/easybuilders/easybuild-easyblocks/pull/3091), [#3092](https://github.com/easybuilders/easybuild-easyblocks/pull/3092), [#3093](https://github.com/easybuilders/easybuild-easyblocks/pull/3093), [#3094](https://github.com/easybuilders/easybuild-easyblocks/pull/3094), [#3098](https://github.com/easybuilders/easybuild-easyblocks/pull/3098), [#3099](https://github.com/easybuilders/easybuild-easyblocks/pull/3099), [#3100](https://github.com/easybuilders/easybuild-easyblocks/pull/3100), [#3101](https://github.com/easybuilders/easybuild-easyblocks/pull/3101), [#3102](https://github.com/easybuilders/easybuild-easyblocks/pull/3102), [#3105](https://github.com/easybuilders/easybuild-easyblocks/pull/3105), [#3106](https://github.com/easybuilders/easybuild-easyblocks/pull/3106), [#3107](https://github.com/easybuilders/easybuild-easyblocks/pull/3107), [#3109](https://github.com/easybuilders/easybuild-easyblocks/pull/3109), [#3110](https://github.com/easybuilders/easybuild-easyblocks/pull/3110))
+          * see also overview in [issue #3089](https://github.com/easybuilders/easybuild-easyblocks/issues/3089)
+      * drop support for versions < 2.0  and replace `run_cmd` with `run_shell_cmd` in custom easyblock for ScaLAPACK ([PR #3106](https://github.com/easybuilders/easybuild-easyblocks/pull/3106))
     * **easyconfigs** *(merged PRs)*
-      * ***~over XXX** easyconfig PRs were merged since last conf call*
+      * ***~over 100** easyconfig PRs were merged since last conf call*
       * *bug fixes*
-        * ...
+        * add missing KronaTools dep to q2-krona ([PR #19633](https://github.com/easybuilders/easybuild-easyconfigs/pull/19633))
+        * add missing dm-tree dependency for dm-reverb 0.2.0 ([PR #19653](https://github.com/easybuilders/easybuild-easyconfigs/pull/19653))
+        * add libyaml import check to PyYAML and fix builds since split to minimal Python ([PR #19662](https://github.com/easybuilders/easybuild-easyconfigs/pull/19662))
+        * demote meson-python to a build dependency in recent matplotlib easyconfigs ([PR #19670](https://github.com/easybuilders/easybuild-easyconfigs/pull/19670))
+        * demote poetry to build dependency in easyconfig for expecttest v0.1.5 ([PR #19675](https://github.com/easybuilders/easybuild-easyconfigs/pull/19675))
+        * fix missing spaces in Graphviz configure options ([PR #19687](https://github.com/easybuilders/easybuild-easyconfigs/pull/19687))
+        * use separate bcrypt easyconfig (using `CargoPythonPackage`) as dependency for JupyterHub v4.0.2 ([PR #19703](https://github.com/easybuilders/easybuild-easyconfigs/pull/19703))
+        * use maturin easyconfig using `CargoPythonPackage` as a dependency for fastparquet v2023.4.0 ([PR #19704](https://github.com/easybuilders/easybuild-easyconfigs/pull/19704))
+        * add patches for Perl-bundle-CPAN v5.36.1 to fix installation of `Sys::Info::Driver::Linux*` extensions on Debian Bookworm ([PR #19727](https://github.com/easybuilders/easybuild-easyconfigs/pull/19727))
+        * explicitly specify Fortran compiler for recent CDO versions to fix issues on non-x86_64 architectures ([PR #19735](https://github.com/easybuilders/easybuild-easyconfigs/pull/19735))
+        * add Python build dependency to Doxygen v1.9.x ([PR #19743](https://github.com/easybuilders/easybuild-easyconfigs/pull/19743))
       * *enhancements*
-        * ...
+        * add tidybayes + spdep to R-bundle-CRAN v2023.12 (PRs [#19712](https://github.com/easybuilders/easybuild-easyconfigs/pull/19712) + [#19729](https://github.com/easybuilders/easybuild-easyconfigs/pull/19729))
       * *(noteworthy) new software*
         * ...
       * *noteworthy software updates*
-        * ...
+        * SciPy-bundle v2023.07 w/ `iimkl/2023a` ([PR #18875](https://github.com/easybuilders/easybuild-easyconfigs/pull/18875))
+            * problems with failing tests dealt with by:
+                * adding patches to disable selected tests
+                * enabling toolchain options `lowopt` (`-O1`) + `strict` (stricter precision-related compiler flags)
       * changes
-        * ...
+        * stop using custom easyblock for Doxygen ([PR #19742](https://github.com/easybuilders/easybuild-easyconfigs/pull/19742))
       * *EasyBuild 5.0* (to `5.0.x` branch)
-        * ...
+        * archive EasyBuild 3.x easyconfigs ([PR #19656](https://github.com/easybuilders/easybuild-easyconfigs/pull/19656))
+        * move `setuptools_scm` from `hatchling` to Python easyconfig ([PR #19651](https://github.com/easybuilders/easybuild-easyconfigs/pull/19651))
+        * replace usage of `easybuild.tools.py2vs3` in easyconfigs test suite ([PR #19744](https://github.com/easybuilders/easybuild-easyconfigs/pull/19744))
 * work-in-progress
     * **docs** *(open PRs + issues)*
         * project board to perform yearly review cycle of all documentation pages: https://github.com/orgs/easybuilders/projects/17/views/1
     * **framework** *(open PRs + issues)*
       * *reported bugs / bug fixes*
         * Run unit tests on an updated version of Modules 4 ([PR #4415](https://github.com/easybuilders/easybuild-framework/pull/4415))
+        * treat colon as special path in modextrapath ([WIP PR #4442](https://github.com/easybuilders/easybuild-framework/pull/4442))
       * *enhancements*
         * ...
       * *changes*
@@ -90,7 +138,7 @@ List of attendees (XXX):
           * deprecate failure to resolve a template value ([PR #3285](https://github.com/easybuilders/easybuild-framework/pull/3285))
           * change `tar` command used in `get_source_tarball_from_git` to get reproducible tarballs ([PR #4248](https://github.com/easybuilders/easybuild-framework/pull/4248))
           * replace `parallel` easyconfig parameter by `maxparallel` ([PR #4398](https://github.com/easybuilders/easybuild-framework/pull/4398))
-          * rename unclear `run` methods to install extensions ([PR #4400](https://github.com/easybuilders/easybuild-framework/pull/4400))
+          * rename unclear `*run*` methods to `*install_extension*` + rename `install_extensions` to `install_all_extensions` ([PR #4400](https://github.com/easybuilders/easybuild-framework/pull/4400))
           * bump minimum required Tmod (4.x) to 4.3.0 ([PR #4425](https://github.com/easybuilders/easybuild-framework/pull/4425))
               * requires that [PR #4415](https://github.com/easybuilders/easybuild-framework/pull/4415) is merged first
           * deprecate `run_cmd` and `run_cmd_qa` & co, move them to `easybuild._deprecated` module (WIP) ([PR #4433](https://github.com/easybuilders/easybuild-framework/pull/4433))
@@ -99,6 +147,7 @@ List of attendees (XXX):
           * support uninstalling software + module ([issue #590](https://github.com/easybuilders/easybuild-framework/issues/590))
           * clean up SLURM/Batchsystem environment before doing builds ([issue #4434](https://github.com/easybuilders/easybuild-framework/issues/4434))
               * unset all `$SLURM_*` environment variables to avoid trouble with `srun`/MPI
+          * add support for running shell commands asynchronously with `run_shell_cmd` (WIP) ([PR #4444](https://github.com/easybuilders/easybuild-framework/pull/4444))
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
         * fix extension filter for Perl packages ([PR #2699](https://github.com/easybuilders/easybuild-easyblocks/pull/2699))
@@ -108,6 +157,8 @@ List of attendees (XXX):
         * update KOKKOS_CPU_MAPPING for AArch64 in LAMMPS ([PR #3036](https://github.com/easybuilders/easybuild-easyblocks/pull/3036))
         * refactor GAMESS-US easyblock to directly write `install.info` (v2) ([PR #3047](https://github.com/easybuilders/easybuild-easyblocks/pull/3047))
         * Support GROMACS builds with SYCL (AdaptiveCpp implementation) ([PR #3077](https://github.com/easybuilders/easybuild-easyblocks/pull/3077))
+        * 4 Conda Fixes to allow `Conda.py` to work with Micromamba ([PR #3082](https://github.com/easybuilders/easybuild-easyblocks/pull/3082))
+        * Improve error checking in PyTorch easyblock ([PR #3085](https://github.com/easybuilders/easybuild-easyblocks/pull/3085))
       * *updates*
         * update Clang-AOMP easyblock for ROCm 5.6 ([PR #2958](https://github.com/easybuilders/easybuild-easyblocks/pull/2958))
       * new easyblocks
@@ -116,22 +167,31 @@ List of attendees (XXX):
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * update `ConfigureMake` easyblock to error out on unknown configure args ([PR #3025](https://github.com/easybuilders/easybuild-easyblocks/pull/3025) + [#3026](https://github.com/easybuilders/easybuild-easyblocks/pull/3026))
+        * rename `run` method to `install_extension`, and likewise for `prerun` to `pre_install_extension`, `postrun` to `post_install_extension`, and `run_async` to `install_extension_async` ([PR #3064](https://github.com/easybuilders/easybuild-easyblocks/pull/3064))
+        * replace `run_cmd` with `run_shell_cmd` in custom easyblock for CP2K, CUDAcompat, ESMF (PRs [#3112](https://github.com/easybuilders/easybuild-easyblocks/pull/3112), [#3113](https://github.com/easybuilders/easybuild-easyblocks/pull/3113), [#3115](https://github.com/easybuilders/easybuild-easyblocks/pull/3115))
+          * see also overview in [issue #3089](https://github.com/easybuilders/easybuild-easyblocks/issues/3089)
+          * **all help to migrate easyblocks to `run_shell_cmd` is welcome!**
     * **easyconfigs** *(open PRs + issues)*
       * bug fixes/reports
-        * ...
+        * fix `JULIA_DEPOT_PATH` for Julia ([PR #19650](https://github.com/easybuilders/easybuild-easyconfigs/pull/19650))
       * enhancements
 	    * ...
       * *new software*
         * ...
       * *noteworthy software updates*
-        * Qt5 v5.15.11 w/ `GCCcore/13.2.0` (for `foss/2023b`) ([PR #19320](https://github.com/easybuilders/easybuild-easyconfigs/pull/19320))
+        * Qt5 v5.15.11 w/ `GCCcore/13.2.0` (for `foss/2023b`) ([WIP PR #19320](https://github.com/easybuilders/easybuild-easyconfigs/pull/19320))
+        * PyTorch v2.1.2 w/ `foss/2023a` + CUDA 12.1.1 ([PR #19666](https://github.com/easybuilders/easybuild-easyconfigs/pull/19666))
       * changes
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
           * clean up easyconfigs that explicitly set `use_pip`, `sanity_pip_check` and `download_dep_fail` ([PR #19265](https://github.com/easybuilders/easybuild-easyconfigs/pull/19265))
+          * replace `parallel` by `maxparallel` ([PR #19375](https://github.com/easybuilders/easybuild-easyconfigs/pull/19375))
       * closed PRs
         * ...
 
 ### Q&A / others
 
-* ...
+* EasyBuild User Meeting 2023 - agenda
+    * suggestions for talk welcome!
+    * ideas:
+        * deep-dive into EasyBuild 5.0
