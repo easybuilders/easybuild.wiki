@@ -4,28 +4,21 @@ Notes on the **239th** EasyBuild conference call, Wednesday 30 Jan 2024 (09:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (14):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Sebastian Achilles (JSC, Germany)
-* Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Markus Geimer (JSC, Germany)
 * Jasper Grimm (University of York, UK)
-* Stefan Harst (Univ. of Oldenburg)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Chia-Jung Hsu (Chalmers University of Technology, Sweden)
 * Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sébastien Moretti (SIB, Switzerland)
+* Gizo Nanava (Leibniz Universit ät Hannover, Germany)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (The Alliance, Canada)
 * Jure Pečar (EMBL, Heidelberg, Germany)
+* Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Alexandre Strube (JSC, Germany)
+* Alain van Hoof (TU Eindhoven, Netherlands)
 * Lars Viklund (Umeå University, Sweden)
 
 
@@ -89,7 +82,7 @@ List of attendees (XXX):
         * disable `use_pip` by default for PyTorch, except for recent versions (>= 2.0) ([PR #3079](https://github.com/easybuilders/easybuild-easyblocks/pull/3079))
         * don't change `installopts` easyconfig parameter value in-place in `PythonPackage` easyblock ([PR #3080](https://github.com/easybuilders/easybuild-easyblocks/pull/3080))
         * remove unused easyblocks (ARB, ATLAS, BLACS, CHARMM, cppcheck, Doxygen, ESPResSo) (PRs [#3096](https://github.com/easybuilders/easybuild-easyblocks/pull/3096), [#3103](https://github.com/easybuilders/easybuild-easyblocks/pull/3103), [#3104](https://github.com/easybuilders/easybuild-easyblocks/pull/3104), [#3108](https://github.com/easybuilders/easybuild-easyblocks/pull/3108), [#3111](https://github.com/easybuilders/easybuild-easyblocks/pull/3111), [#3114](https://github.com/easybuilders/easybuild-easyblocks/pull/3114), [#3117](https://github.com/easybuilders/easybuild-easyblocks/pull/3117))
-        * replace run_cmd with `run_shell_cmd` in custom easyblock for ADF, Amber, Anaconda, ant, ANSYS, Bazel, binutils, Boost, bzip2, Chimera, COMSOL, cryptography, ScaLAPACK, wxPython, Xmipp (PRs [#3090](https://github.com/easybuilders/easybuild-easyblocks/pull/3090), [#3091](https://github.com/easybuilders/easybuild-easyblocks/pull/3091), [#3092](https://github.com/easybuilders/easybuild-easyblocks/pull/3092), [#3093](https://github.com/easybuilders/easybuild-easyblocks/pull/3093), [#3094](https://github.com/easybuilders/easybuild-easyblocks/pull/3094), [#3098](https://github.com/easybuilders/easybuild-easyblocks/pull/3098), [#3099](https://github.com/easybuilders/easybuild-easyblocks/pull/3099), [#3100](https://github.com/easybuilders/easybuild-easyblocks/pull/3100), [#3101](https://github.com/easybuilders/easybuild-easyblocks/pull/3101), [#3102](https://github.com/easybuilders/easybuild-easyblocks/pull/3102), [#3105](https://github.com/easybuilders/easybuild-easyblocks/pull/3105), [#3106](https://github.com/easybuilders/easybuild-easyblocks/pull/3106), [#3107](https://github.com/easybuilders/easybuild-easyblocks/pull/3107), [#3109](https://github.com/easybuilders/easybuild-easyblocks/pull/3109), [#3110](https://github.com/easybuilders/easybuild-easyblocks/pull/3110))
+        * replace `run_cmd` with `run_shell_cmd` in custom easyblock for ADF, Amber, Anaconda, ant, ANSYS, Bazel, binutils, Boost, bzip2, Chimera, COMSOL, cryptography, ScaLAPACK, wxPython, Xmipp (PRs [#3090](https://github.com/easybuilders/easybuild-easyblocks/pull/3090), [#3091](https://github.com/easybuilders/easybuild-easyblocks/pull/3091), [#3092](https://github.com/easybuilders/easybuild-easyblocks/pull/3092), [#3093](https://github.com/easybuilders/easybuild-easyblocks/pull/3093), [#3094](https://github.com/easybuilders/easybuild-easyblocks/pull/3094), [#3098](https://github.com/easybuilders/easybuild-easyblocks/pull/3098), [#3099](https://github.com/easybuilders/easybuild-easyblocks/pull/3099), [#3100](https://github.com/easybuilders/easybuild-easyblocks/pull/3100), [#3101](https://github.com/easybuilders/easybuild-easyblocks/pull/3101), [#3102](https://github.com/easybuilders/easybuild-easyblocks/pull/3102), [#3105](https://github.com/easybuilders/easybuild-easyblocks/pull/3105), [#3106](https://github.com/easybuilders/easybuild-easyblocks/pull/3106), [#3107](https://github.com/easybuilders/easybuild-easyblocks/pull/3107), [#3109](https://github.com/easybuilders/easybuild-easyblocks/pull/3109), [#3110](https://github.com/easybuilders/easybuild-easyblocks/pull/3110))
           * see also overview in [issue #3089](https://github.com/easybuilders/easybuild-easyblocks/issues/3089)
       * drop support for versions < 2.0  and replace `run_cmd` with `run_shell_cmd` in custom easyblock for ScaLAPACK ([PR #3106](https://github.com/easybuilders/easybuild-easyblocks/pull/3106))
     * **easyconfigs** *(merged PRs)*
@@ -115,6 +108,7 @@ List of attendees (XXX):
             * problems with failing tests dealt with by:
                 * adding patches to disable selected tests
                 * enabling toolchain options `lowopt` (`-O1`) + `strict` (stricter precision-related compiler flags)
+            * see overview of test platforms at https://github.com/easybuilders/easybuild-easyconfigs/pull/18875#issuecomment-1912508980
       * changes
         * stop using custom easyblock for Doxygen ([PR #19742](https://github.com/easybuilders/easybuild-easyconfigs/pull/19742))
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -156,11 +150,14 @@ List of attendees (XXX):
       * enhancements
         * update KOKKOS_CPU_MAPPING for AArch64 in LAMMPS ([PR #3036](https://github.com/easybuilders/easybuild-easyblocks/pull/3036))
         * refactor GAMESS-US easyblock to directly write `install.info` (v2) ([PR #3047](https://github.com/easybuilders/easybuild-easyblocks/pull/3047))
+            * currently only parallel tests are being run
+            * we should run the sequential tests, see `GAMESS_MPI_TEST_BLACKLIST`
         * Support GROMACS builds with SYCL (AdaptiveCpp implementation) ([PR #3077](https://github.com/easybuilders/easybuild-easyblocks/pull/3077))
         * 4 Conda Fixes to allow `Conda.py` to work with Micromamba ([PR #3082](https://github.com/easybuilders/easybuild-easyblocks/pull/3082))
         * Improve error checking in PyTorch easyblock ([PR #3085](https://github.com/easybuilders/easybuild-easyblocks/pull/3085))
       * *updates*
         * update Clang-AOMP easyblock for ROCm 5.6 ([PR #2958](https://github.com/easybuilders/easybuild-easyblocks/pull/2958))
+            * we maybe should look into merging the Clang and Clang-AOMP easyblocks
       * new easyblocks
         * ...
       * *changes*
@@ -174,6 +171,7 @@ List of attendees (XXX):
     * **easyconfigs** *(open PRs + issues)*
       * bug fixes/reports
         * fix `JULIA_DEPOT_PATH` for Julia ([PR #19650](https://github.com/easybuilders/easybuild-easyconfigs/pull/19650))
+            * Alex: maybe alternative can be to play with `JULIA_LOAD_PATH` instead?
       * enhancements
 	    * ...
       * *new software*
@@ -181,6 +179,7 @@ List of attendees (XXX):
       * *noteworthy software updates*
         * Qt5 v5.15.11 w/ `GCCcore/13.2.0` (for `foss/2023b`) ([WIP PR #19320](https://github.com/easybuilders/easybuild-easyconfigs/pull/19320))
         * PyTorch v2.1.2 w/ `foss/2023a` + CUDA 12.1.1 ([PR #19666](https://github.com/easybuilders/easybuild-easyconfigs/pull/19666))
+            * test reports look pretty good, only a handful of failing tests on a bunch of GPUs
       * changes
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -191,7 +190,23 @@ List of attendees (XXX):
 
 ### Q&A / others
 
-* EasyBuild User Meeting 2023 - agenda
+* EasyBuild User Meeting 2024 - agenda
+    * https://easybuild.io/eum
     * suggestions for talk welcome!
     * ideas:
         * deep-dive into EasyBuild 5.0
+* Jure: hitting `PATH_MAX` for `$LD_LIBRARY_PATH`
+    * hitting this with R-bundle-Bioconductor on Rocky 8.x
+        * loads ~125 modules...
+    * value of `$LD_LIBRARY_PATH` seems to ignored at 4096 characters?
+    * @Jure: please open issue with instructions on how to reproduce
+    * fixes/workarounds:
+        * shorter install paths (via symlinks, if needed)
+        * use RPATH (because then `$LD_LIBRARY_PATH` is only used as a fallback)
+        * symlink farm (maybe even as needed, via Lmod hook?)
+    * paths that don't have libraries should not be added to `$LD_LIBRARY_PATH`
+        * see also https://github.com/easybuilders/easybuild-framework/issues/3504
+* Jörg is looking into warpX
+    * https://github.com/ECP-WarpX/WarpX
+    * test jobs require additional Python packages
+    * need to inject some subdirectories on `$PYTHONPATH` to run examples
