@@ -4,30 +4,18 @@ Notes on the **240th** EasyBuild conference call, Wednesday 14 Feb 2024 (16:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (10):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-* ...
 * Sebastian Achilles (JSC, Germany)
 * Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Markus Geimer (JSC, Germany)
-* Jasper Grimm (University of York, UK)
-* Stefan Harst (Univ. of Oldenburg)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics, Germany)
+* Thomas Hoffman (EMBL, Heidelberg, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Chia-Jung Hsu (Chalmers University of Technology, Sweden)
 * Adam Huffman (Big Data Institute, Oxford, UK)
-* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sébastien Moretti (SIB, Switzerland)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Bart Oldeman (The Alliance, Canada)
-* Jure Pečar (EMBL, Heidelberg, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Alexandre Strube (JSC, Germany)
+* Jure Pečar (EMBL, Heidelberg, Germany)
 * Lars Viklund (Umeå University, Sweden)
-
 
 #### Agenda
 
@@ -45,6 +33,20 @@ List of attendees (XXX):
   * started doing short sprint meetings, each Monday at 15:00 CE(S)T to set next 5 goals to tackle that week
   * monthly sync meetings every 1st Wed of the month at 14:00 CE(S)T: next *today* Wed 7 Feb'24 at 14:00 CET
   * see also https://hackmd.io/tZtz6vMmRfGL6N9Rf__OEA
+  * to test development version of EasyBuild 5.0:
+    ```shell
+    # set up Python virtual environment, and jump into it
+    python3 -m venv eb5
+    source eb5/bin/activate
+
+    # install EasyBuild 5.0 development version into it
+    pip install https://github.com/easybuilders/easybuild-framework/archive/5.0.x.tar.gz
+    pip install https://github.com/easybuilders/easybuild-easyblocks/archive/5.0.x.tar.gz
+    pip install https://github.com/easybuilders/easybuild-easyconfigs/archive/5.0.x.tar.gz
+
+    # go!
+    eb --version
+    ```
 * recent changes
     * **docs** *(merged PRs)*
         * RPATH is enabled by default in EasyBuild v5.0 ([PR #241](https://github.com/easybuilders/easybuild-docs/pull/241))
@@ -85,13 +87,13 @@ List of attendees (XXX):
             * fail on non-zero exit code in command to run Perl test suite ([PR #3170](https://github.com/easybuilders/easybuild-easyblocks/pull/3170))
             * enable `use_pip` for extensions that are installed along with Python ([PR #3221](https://github.com/easybuilders/easybuild-easyblocks/pull/3221))
         * changes:
-            * remove ~22 unused easyblocks (see [PR overview](https://github.com/easybuilders/easybuild-easyblocks/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+remove+custom+easyblock+label%3AEasyBuild-5.0+))
+            * remove ~22 unused custom easyblocks (see [PR overview](https://github.com/easybuilders/easybuild-easyblocks/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+remove+custom+easyblock+label%3AEasyBuild-5.0+))
                 * [5 open PRs](https://github.com/easybuilders/easybuild-easyblocks/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3AEasyBuild-5.0+remove) left to remove unused easyblocks
             * replace `run_cmd` with `run_shell_cmd` in ~52 custom easyblocks (see [PR overview](https://github.com/easybuilders/easybuild-easyblocks/pulls?q=is%3Apr+is%3Amerged+sort%3Aupdated-desc+run_shell_cmd+easyblock+label%3AEasyBuild-5.0+))
               * see also overview in [issue #3089](https://github.com/easybuilders/easybuild-easyblocks/issues/3089)
               * 16 easyblocks left to migrate to `run_shell_cmd` (see [open PRs](https://github.com/easybuilders/easybuild-easyblocks/pulls?q=is%3Apr+is%3Aopen+sort%3Aupdated-desc+label%3AEasyBuild-5.0+run_shell_cmd+custom))
     * **easyconfigs** *(merged PRs)*
-      * ***~over XXX** easyconfig PRs were merged since last conf call*
+      * ***~70** easyconfig PRs were merged since last conf call*
       * *bug fixes/reports*
         * make sure that Brunsli libraries are installed into /lib ([PR #19805](https://github.com/easybuilders/easybuild-easyconfigs/pull/19805))
         * avoid spurious test failure when enabling RPATH for Perl ([PR #19835](https://github.com/easybuilders/easybuild-easyconfigs/pull/19835))
@@ -129,7 +131,7 @@ List of attendees (XXX):
                   * Alex has some idea on how to ensure that tarball created for sources obtained via `git_config` are identical across Linux & macOS
               * rename unclear `*run*` methods to `*install_extension*` + rename `install_extensions` to `install_all_extensions` ([PR #4400](https://github.com/easybuilders/easybuild-framework/pull/4400))
                   * problems fixed by Alex, ready for review/merge
-              * add support for running shell commands asynchronously with `run_shell_cmd` (WIP [PR #4444](https://github.com/easybuilders/easybuild-framework/pull/4444))
+              * add support for running shell commands asynchronously with `run_shell_cmd` ([PR #4444](https://github.com/easybuilders/easybuild-framework/pull/4444))
               * implement support for running interactive commands with `run_shell_cmd` ([WIP PR #4453](https://github.com/easybuilders/easybuild-framework/pull/4453))
                   * initial working implementation, but very much still WIP...
           * dormant issues/PRs (for now)
@@ -153,8 +155,7 @@ List of attendees (XXX):
         * Support GROMACS builds with SYCL (AdaptiveCpp implementation) ([PR #3077](https://github.com/easybuilders/easybuild-easyblocks/pull/3077))
         * 4 Conda Fixes to allow `Conda.py` to work with Micromamba ([PR #3082](https://github.com/easybuilders/easybuild-easyblocks/pull/3082))
       * *updates*
-        * update Clang-AOMP easyblock for ROCm 5.6 ([PR #2958](https://github.com/easybuilders/easybuild-easyblocks/pull/2958))
-            * we maybe should look into merging the Clang and Clang-AOMP easyblocks
+        * ...
       * new easyblocks
         * ...
       * *changes*
@@ -190,4 +191,34 @@ List of attendees (XXX):
 
 ### Q&A / others
 
-* ...
+* EasyBuild User Meeting 2024 - agenda
+    * https://easybuild.io/eum
+    * suggestions for talk welcome!
+    * draft agenda is being puzzled together behind the scenes
+    * **suggestions/ideas for talks still welcome!**
+* Jörg looking into installation of Dynare
+    * requires path to MATLAB installation
+    * Jörg's comment:
+      ```python
+      # That is what I am currently doing:
+      preconfigopts = 'module add MATLAB/%s && export MATLABROOT=${EBROOTMATLAB} && ' % (local_mlver)
+      preconfigopts += 'module del MATLAB/%s && ml; ' % (local_mlver)
+      configopts = "-Dprefer_static=true -Dmatlab_path=${MATLABROOT} -Dbuildtype=release "
+      ```
+      slightly better:
+      ```python
+      local_mlver = '2023a_Update_3'
+      versionsuffix = '-MATLAB-%s' % local_mlver
+      ```
+      ```python
+      builddependencies = [('MATLAB', local_mlver)]
+
+      preconfigopts = 'export MATLABROOT=${EBROOTMATLAB} && ' % (local_mlver)
+      preconfigopts += 'module unload MATLAB && '
+      configopts = '...'
+      ```
+    * can the code be patched to use `$EBROOTMATLAB` rather than using a hardcoded path?
+        * not really, because during installation time it's also building stuff on top of that MATLAB
+    * Alex has done a similar workaround for other things (like `MATLAB-Engine`)
+    * Thomas: another option could be to simply strip out the subdirectory that contains `libstdc++` in MATLAB installation dir (`glx...`)
+        * this was used to make old MATLAB version (2016) work on CentOS 8, in combination with a GCC/foss toolchain controlled by EasyBuild
