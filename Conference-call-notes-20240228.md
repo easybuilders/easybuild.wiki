@@ -4,18 +4,26 @@ Notes on the **241th** EasyBuild conference call, Wednesday 28 Feb 2024 (09:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (19):
 
-* Kenneth Hoste (HPC-UGent, Belgium)
-
-* Sebastian Achilles (JSC, Germany)
-* Simon Branford (Univ. of Birmingham, UK)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Davide Grassano (CECAM, Switzerland)
+* Jasper Grimm (University of York, UK)
+* Alexander Grund (TU Dresden, Germany)
+* Jorge Guerra (Universidad Politécnica de Madrid, Spain)
+* Sven Hansen (RWTH, Germany)
 * Thomas Hoffman (EMBL, Heidelberg, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
 * Adam Huffman (Big Data Institute, Oxford, UK)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sébastien Moretti (SIB, Switzerland)
-* Jörg Saßmannshausen (Imperial College London, UK)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Jure Pečar (EMBL, Heidelberg, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Alexandre Strube (JSC, Germany)
+* Alain van Hoof (TU Eindhoven, Netherlands)
 * Lars Viklund (Umeå University, Sweden)
 
 #### Agenda
@@ -104,6 +112,14 @@ List of attendees (XXX):
       * *noteworthy software updates*
         * PyTorch v2.1.2 w/ `foss/2023a` + CUDA 12.1.1 ([PR #19666](https://github.com/easybuilders/easybuild-easyconfigs/pull/19666))
             * `max_failed_tests` sets to `50`
+            * common causes of failures in PyTorch test suite
+                * running with random seed
+                * use of hypothesis by generating random inputs for tests
+                * actual bugs in compiler, OpenMPI, OpenBLAS, ...
+            * can we reach out to PyTorch team to give feedback on this?
+            * ideally there would be a subset of tests that should definitely never fail, more reliable way of checking the installation
+            * follow-up PRs that depends on PyTorch, should introduce PyTorch-bundle first (see [easyconfigs PR #19987](https://github.com/easybuilders/easybuild-easyconfigs/pull/19987))
+                * Alex: older ignite version required for MONAI, can still depend on PyTorch-bundle + add older ignite version as extension to MONAI easyconfig
       * changes
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -181,6 +197,7 @@ List of attendees (XXX):
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
           * replace `parallel` by `maxparallel` ([PR #19375](https://github.com/easybuilders/easybuild-easyconfigs/pull/19375))
+          * detect easyconfigs where missing information about downloading sources ([PR #19881](https://github.com/easybuilders/easybuild-easyconfigs/pull/19881))
       * closed PRs
         * ...
 
@@ -191,3 +208,9 @@ List of attendees (XXX):
     * suggestions for talk welcome!
     * draft agenda is being puzzled together behind the scenes
     * **suggestions/ideas for talks still welcome!**
+* We may be a bit too aggressive with compiler version w.r.t. being able to combine it with latest CUDA/NVCC
+    * CUDA 12.3.0 is not compatible with GCC 13.2
+    * cfr. [easyconfigs PR #19799](https://github.com/easybuilders/easybuild-easyconfigs/pull/19799)
+* Jörg: some software requires citing the use of it in paper
+    * can we try honoring this
+    * for example if there's a CITATION file in the source tarballs
