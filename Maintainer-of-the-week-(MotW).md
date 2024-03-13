@@ -4,30 +4,36 @@
 
 ## Planning
 
-* Feb'24
-  * 12-16 Feb'24
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Simon (*OK*)
-  * 19-23 Feb'24
-    * _easyconfigs_: Jasper (*OK*)
-    * _everything else_: Bart (*OK*)
-  * 26 Feb-1 Mar'24
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Alan (*OK*)
-
 * Mar'24
   * 4-7 Mar'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: *(none)* (*proposal*)
+    * _everything else_: *(none)* (*proposal*)
   * 11-15 Mar'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Bart (*proposal*)
   * 18-22 Mar'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Caspar (*proposal*)
+    * _everything else_: Simon (*proposal*)
   * 25-29 Mar'24
-    * _easyconfigs_: ??? (*proposal*)
-    * _everything else_: ??? (*proposal*)
+    * _easyconfigs_: Åke (*proposal*)
+    * _everything else_: Sam (*proposal*)
+
+* Apr'24
+  * 1-5 Apr'24
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Simon (*proposal*)
+  * 8-12 Apr'24
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * 15-19 Apr'24
+    * _easyconfigs_: Miguel (*proposal*)
+    * _everything else_: Sam (*proposal*)
+  * 22-26 Apr'24 (EUM24)
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Bart (*proposal*)
+  * 29 Apr-3 May'24
+    * _easyconfigs_: Adam (*proposal*)
+    * _everything else_: Simon (*proposal*)
 
 ## Goals
 
@@ -961,3 +967,12 @@ Most recently updated issues/PRs:
   * 5-9 Feb'24
     * _easyconfigs_: Jasper (*OK*)
     * _everything else_: Alex (*OK*)
+  * 12-16 Feb'24
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Simon (*OK*)
+  * 19-23 Feb'24
+    * _easyconfigs_: Jasper (*OK*)
+    * _everything else_: Bart (*OK*)
+  * 26 Feb-1 Mar'24
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Alan (*OK*)
