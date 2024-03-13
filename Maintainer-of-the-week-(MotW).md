@@ -16,7 +16,7 @@
     * _everything else_: Simon (*proposal*)
   * 25-29 Mar'24
     * _easyconfigs_: Åke (*proposal*)
-    * _everything else_: Sam (*proposal*)
+    * _everything else_: Alex (*proposal*)
 
 * Apr'24
   * 1-5 Apr'24
@@ -32,7 +32,7 @@
     * _easyconfigs_: Bob (*proposal*)
     * _everything else_: Bart (*proposal*)
   * 29 Apr-3 May'24
-    * _easyconfigs_: Adam (*proposal*)
+    * _easyconfigs_: Alex (*proposal*)
     * _everything else_: Simon (*proposal*)
 
 ## Goals
