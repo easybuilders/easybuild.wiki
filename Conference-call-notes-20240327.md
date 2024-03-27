@@ -24,6 +24,7 @@ List of attendees (XXX):
 * latest EasyBuild release: 4.9.0 (30 Dec 2023)
   * see [release notes](https://docs.easybuild.io/release-notes/#release_notes_eb490) + [highlights](https://github.com/easybuilders/easybuild/releases/tag/easybuild-v4.9.0)
 * next EasyBuild release: **EasyBuild v4.9.1** (ASAP)
+    * (KH) blocked by framework PR to add support for `--from-commit`
 * ETA for EasyBuild 5.0 release: in the coming weeks...
   * started doing short sprint meetings, each Monday at 15:00 CE(S)T to set next 5 goals to tackle that week
   * monthly sync meetings every 1st Wed of the month at 14:00 CE(S)T: next *today* Wed 7 Feb'24 at 14:00 CET
@@ -61,13 +62,18 @@ List of attendees (XXX):
           * ...
     * **easyblocks** *(merged PRs)*
       * *bug fixes*
-        * ...
+        * remove trailing slash in `SLEPC_DIR` ([PR #3229](https://github.com/easybuilders/easybuild-easyblocks/pull/3229))
+        * fix OpenFOAM easyblock to fix motorBike example in sanity check for v >=11 ([PR #3232](https://github.com/easybuilders/easybuild-easyblocks/pull/3232))
+        * Feature improve QuantumESPRESSO easyblock ([PR #3241](https://github.com/easybuilders/easybuild-easyblocks/pull/3241))
+            * essentially a re-write of the QuantumESPRESSO easyblock
+        * Removed FoX constraint on GIPAW for QuantumESPRESSO easyblock ([PR #3258](https://github.com/easybuilders/easybuild-easyblocks/pull/3258))
       * *enhancements*
-        * ...
+        * allow overriding testinstall in PyTorch easyconfigs ([PR #3250](https://github.com/easybuilders/easybuild-easyblocks/pull/3250))
+        * set `$LIBRARY_PATH` and disable building of NVPTX offload support on RISC-V systems ([PR #3256](https://github.com/easybuilders/easybuild-easyblocks/pull/3256))
       * *updates*
         * ...
       * *changes*
-        * ...
+        * do not rename GCC's include-fixed directory by default + add script to regenerate it ([PR #3254](https://github.com/easybuilders/easybuild-easyblocks/pull/3254))
       * new easyblocks
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
@@ -76,19 +82,37 @@ List of attendees (XXX):
         * changes:
             * ...
         * enhancements:
-          * ...
+          * change `tar` command used in `get_source_tarball_from_git` to get reproducible tarballs ([PR #4248](https://github.com/easybuilders/easybuild-framework/pull/4248))
+          * also run unit tests with Python 3.12 ([PR #4484](https://github.com/easybuilders/easybuild-framework/pull/4484))
     * **easyconfigs** *(merged PRs)*
-      * ***~XXX** easyconfig PRs were merged since last conf call*
+      * ***~125** easyconfig PRs were merged since last conf call*
       * *bug fixes/reports*
-        * ... 
+        * fix finding correct Python for MDI ([PR #20083](https://github.com/easybuilders/easybuild-easyconfigs/pull/20083))
+            * recent changes to `CMakeMake` to ensure that correct Python is picked up are not working as hoped?
+            * cfr. [easyblocks PR #3088](https://github.com/easybuilders/easybuild-easyblocks/pull/3088)
+        * add patch to fix multiarch support for RISC-V to all GCCcore 12.x and 13.x easyconfigs ([easyconfigs #20035](https://github.com/easybuilders/easybuild-easyconfigs/pull/20035))
+        * switch to gitlab source URL for libxc + add alternative checksum ([PR #20163](https://github.com/easybuilders/easybuild-easyconfigs/pull/20163))
+        * fix post-install command for SuperLU_DIST in case library prefix is `lib` instead of `lib64` ([PR #20162](https://github.com/easybuilders/easybuild-easyconfigs/pull/20162))
+        * use 32-bit indexing for SUNDIALS 6.6.0 (with `foss/2023a`) to enable sunmatrix-cusparse ([PR #20075](https://github.com/easybuilders/easybuild-easyconfigs/pull/20075))
+        * Fix test issues in PyTorch-2.1.2-foss-2023a-CUDA-12.1.1 ([PR #20156](https://github.com/easybuilders/easybuild-easyconfigs/pull/20156))
+        * add patch to fix PyTorch for Linux kernel 6.x (PRs [#20177](https://github.com/easybuilders/easybuild-easyconfigs/pull/20177), [#20176](https://github.com/easybuilders/easybuild-easyconfigs/pull/20176), [#20178](https://github.com/easybuilders/easybuild-easyconfigs/pull/20178), [#20179](https://github.com/easybuilders/easybuild-easyconfigs/pull/20179), [#20180](https://github.com/easybuilders/easybuild-easyconfigs/pull/20180), [#20181](https://github.com/easybuilders/easybuild-easyconfigs/pull/20181), [#20182](https://github.com/easybuilders/easybuild-easyconfigs/pull/20182))
+        * Fix several typos in GlobalArrays 5.8.x configure step ([PR #20188](https://github.com/easybuilders/easybuild-easyconfigs/pull/20188))
+        * Add missing zlib + OpenSSL deps to Ruby easyconfigs + promote binutils to runtime dependency ([PR #20214](https://github.com/easybuilders/easybuild-easyconfigs/pull/20214))
+        * Add patch for `jupyter_core` extension in `jupyter-server` to set jupyter path by `$EB_ENV_JUPYTER_ROOT` ([PR #19737](https://github.com/easybuilders/easybuild-easyconfigs/pull/19737))
+        * add patch to fix tree-optimization bug in GCC 12.3.0 and 13.1.0 for ARM architectures with SVE support ([PR #20218](https://github.com/easybuilders/easybuild-easyconfigs/pull/20218))
       * *enhancements*
-        * ...
+        * Add support for Vulkan software rendering in Mesa v23.1.9 ([PR #20069](https://github.com/easybuilders/easybuild-easyconfigs/pull/20069))
+        * Enable LittleCMS2 and WebP support in recent Pillow ([PR #20195](https://github.com/easybuilders/easybuild-easyconfigs/pull/20195))
       * *(noteworthy) new software*
         * ...
       * *noteworthy software updates*
-        * ...
+        * OpenSSL/3 wrapper ([PR #19623](https://github.com/easybuilders/easybuild-easyconfigs/pull/19623))
+        * CUDA 12.4 ([PR #20107](https://github.com/easybuilders/easybuild-easyconfigs/pull/20107))
+        * QuantumESPRESSO v7.3 ([PR #20105](https://github.com/easybuilders/easybuild-easyconfigs/pull/20105))
+        * PyTorch v2.1.2 w/ `foss/2023b` ([PR #20171](https://github.com/easybuilders/easybuild-easyconfigs/pull/20171))
       * changes
-        * ...
+        * Unify Z3 4.12.2 easyconfigs into a single one with Python bindings (and fix Z3 dependency for PyTorch 2.1.2 accordingly) ([PR #20050](https://github.com/easybuilders/easybuild-easyconfigs/pull/20050))
+        * add GPAW-setups v24.1.0 + use it in existing GPAW easyconfigs ([PR #20117](https://github.com/easybuilders/easybuild-easyconfigs/pull/20117))
       * *EasyBuild 5.0* (to `5.0.x` branch)
         * ...
     * **docs** *(open PRs + issues)*
@@ -104,8 +128,6 @@ List of attendees (XXX):
         * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
           * active PRs
-              * change `tar` command used in `get_source_tarball_from_git` to get reproducible tarballs ([PR #4248](https://github.com/easybuilders/easybuild-framework/pull/4248))
-                  * awaiting feedback from contributor on Alex' suggestions...
               * implement support for running interactive commands with `run_shell_cmd` ([WIP PR #4453](https://github.com/easybuilders/easybuild-framework/pull/4453))
                   * TODO: support for `qa_wait_patterns` (WIP) + some more tests + testing with actual easyblock that uses interactive commands
               * rename easyconfig parameters ([PR #4483](https://github.com/easybuilders/easybuild-framework/pull/4483))
@@ -113,8 +135,9 @@ List of attendees (XXX):
               * add support for disabling strict RPATH sanity check ([PR #4475](https://github.com/easybuilders/easybuild-framework/pull/4475))
                 * to deal with mixing of RPATH and non-RPATH installations
                 * needs more work (incorrect regex)
-              * Remove distutils use from `setup.py` ([PR #4478](https://github.com/easybuilders/easybuild-framework/pull/4478))
-          * dormant issues/PRs (for now)
+            * add mechanism for easyconfig template deprecation ([PR #4485](https://github.com/easybuilders/easybuild-framework/pull/4485))
+            * Log shell cmds to temp file which allow users to revisit them ([PR #4486](https://github.com/easybuilders/easybuild-framework/pull/4486))
+          * dormant PRs/issues (for now)
               * deprecate failure to resolve a template value ([PR #3285](https://github.com/easybuilders/easybuild-framework/pull/3285))
             * drop load storm safe guard for Environment Modules v4.2.4+ ([PR #4373](https://github.com/easybuilders/easybuild-framework/pull/4373))
                 * we should also enable `depends_on` by default when using Lmod as modules tool in EasyBuild 5.0
@@ -129,13 +152,7 @@ List of attendees (XXX):
                 * should be done opt-in (`--clean-slurm-env` configuration option)
     * **easyblocks** *(open PRs + issues)*
       * bug reports/fixes
-        * remove trailing slash in `SLEPC_DIR` ([PR #3229](https://github.com/easybuilders/easybuild-easyblocks/pull/3229))
-        * fix OpenFOAM easyblock to correctly have `is_dot_org` as `True` when v >=11 and fix motorBike example for v >=11 ([PR #3232](https://github.com/easybuilders/easybuild-easyblocks/pull/3232))
         * ensure localrc is created in the correct subdir for NVHPC v22.9+ ([PR #3240](https://github.com/easybuilders/easybuild-easyblocks/pull/3240))
-        * Feature improve QuantumESPRESSO easyblock ([PR #3241](https://github.com/easybuilders/easybuild-easyblocks/pull/3241))
-            * see also [issue #3234](https://github.com/easybuilders/easybuild-easyblocks/issues/3234)
-        * Don't rename GCCs `include-fixed` directory by default and add script to regenerate it ([PR #3254](https://github.com/easybuilders/easybuild-easyblocks/pull/3254))
-            * see also [isuse #3253](https://github.com/easybuilders/easybuild-easyblocks/issues/3253)
         * RPATH sanity check fails for OCaml ([issue #3247](https://github.com/easybuilders/easybuild-easyblocks/issues/3247))
       * enhancements
         * Support GROMACS builds with SYCL (AdaptiveCpp implementation) ([PR #3077](https://github.com/easybuilders/easybuild-easyblocks/pull/3077))
@@ -143,7 +160,6 @@ List of attendees (XXX):
         * enhance `CMakeMake` easyblock to check whether correct Python installation was picked up by `cmake` ([PR #3233](https://github.com/easybuilders/easybuild-easyblocks/pull/3233))
         * Make OpenBLAS easyblock aware to `--optarch=GENERIC` ([issue #3230](https://github.com/easybuilders/easybuild-easyblocks/issues/3230))
         * make a project environment and manage `LOAD_PATH` for `JuliaPackage` ([PR #3239](https://github.com/easybuilders/easybuild-easyblocks/pull/3239))
-        * allow overriding `testinstall` in PyTorch easyconfigs + use `--verbose` option when using `pip` ([PR #3250](https://github.com/easybuilders/easybuild-easyblocks/pull/3250))
         * Explicitely mention that the PyTorch easyblock needs updating when failing for this reason ([PR #3255](https://github.com/easybuilders/easybuild-easyblocks/pull/3255))
       * *updates*
         * Update` namd.py` to run successfully NAMD-3.0b6-foss-2023a-mpi.eb ([PR #3248](https://github.com/easybuilders/easybuild-easyblocks/pull/3248))
@@ -161,19 +177,15 @@ List of attendees (XXX):
         * Quantum espresso 7.2 gives segmentation faults if compiled with OpenMP ([issue #20077](https://github.com/easybuilders/easybuild-easyconfigs/issues/20077))
         * add wrapper for Julia with linking safeguards and delegate environment setup to JuliaPackage ([PR #20103](https://github.com/easybuilders/easybuild-easyconfigs/pull/20103))
         * strip Suprressor out of ResistanceGA ([PR #20106](https://github.com/easybuilders/easybuild-easyconfigs/pull/20106))
-        * add multiarch support for RISC-V to all GCCcore 12.x and 13.x easyconfigs ([PR #20035](https://github.com/easybuilders/easybuild-easyconfigs/pull/20035))
       * enhancements
 	    * Correct configuration of QuantumESPRESSO for 6.7/7.2 ([PR #20070](https://github.com/easybuilders/easybuild-easyconfigs/pull/20070))
       * *new software*
         * ...
       * *noteworthy software updates*
-        * OpenSSL/3 ([PR #19623](https://github.com/easybuilders/easybuild-easyconfigs/pull/19623))
-        * Qt5 v5.15.11 w/ `GCCcore/13.2.0` (for `foss/2023b`) ([WIP PR #19320](https://github.com/easybuilders/easybuild-easyconfigs/pull/19320))
+        * Qt5 v5.15.13 w/ `GCCcore/13.2.0` (for `foss/2023b`) ([WIP PR #20201](https://github.com/easybuilders/easybuild-easyconfigs/pull/20201)
         * jax v0.4.24 w/ foss/2023a + CUDA 12.1.1 ([PR #19841](https://github.com/easybuilders/easybuild-easyconfigs/pull/19841))
-        * CUDA v12.4.0 + GCCcore/13.2.0 ([PR #20107](https://github.com/easybuilders/easybuild-easyconfigs/pull/20107))
-        * Added QuantumESPRESSO easyconfigs for 7.3 (both intel and foss) ([PR #20105](https://github.com/easybuilders/easybuild-easyconfigs/pull/20105))
       * changes
-        * unify Z3 easyconfigs into a single one with Python bindings ([PR #20050](https://github.com/easybuilders/easybuild-easyconfigs/pull/20050))
+        * ...
       * *EasyBuild 5.0* (to `5.0.x` branch)
           * replace `parallel` by `maxparallel` ([PR #19375](https://github.com/easybuilders/easybuild-easyconfigs/pull/19375))
           * detect easyconfigs where missing information about downloading sources ([PR #19881](https://github.com/easybuilders/easybuild-easyconfigs/pull/19881))
