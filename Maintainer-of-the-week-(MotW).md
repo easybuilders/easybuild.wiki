@@ -16,7 +16,7 @@
     * _everything else_: Alex (*proposal*)
   * 27-31 May'24
     * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _everything else_: Alan (*OK*)
 
 * June'24
   * 3-7 June'24
