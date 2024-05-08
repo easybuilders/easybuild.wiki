@@ -32,9 +32,9 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 10 Apr 2024 (15:00 UTC, 17:00 CEST)
-* Wed 24 Apr 2024 (08:00 UTC, 10:00 CEST) => during EUM'24, so skipped
-* Wed 8 Apr 2024 (15:00 UTC, 17:00 CEST)
+* Wed 22 May 2024 (08:00 UTC, 10:00 CEST)
+* Wed 5 Jun 2024 (15:00 UTC, 17:00 CEST)
+* Wed 19 Jun 2024 (08:00 UTC, 10:00 CEST)
 
 ### Notes
 
