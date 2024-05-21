@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **245rd** EasyBuild conference call, Wednesday 8 May 2024 (15:00 UTC)
+Notes on the **245th** EasyBuild conference call, Wednesday 8 May 2024 (15:00 UTC)
 
 #### Attendees
 
