@@ -1,19 +1,19 @@
 (back to [[Conference calls]])
 
-Notes on the **244rd** EasyBuild conference call, Wednesday 10 Apr 2024 (15:00 UTC)
+Notes on the **244th** EasyBuild conference call, Wednesday 10 Apr 2024 (15:00 UTC)
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (10):
 
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Adam
+* Adam Huffman
 * Bart Oldeman
 * Chia-Jung Hsu
 * Em Dragowsky
 * Jasper Grimm
 * Jörg Saßmannshausen
-* Mikael
+* Mikael Öhman
 * Thomas Hayward-Schneider
 * Yunqi Shao
 
