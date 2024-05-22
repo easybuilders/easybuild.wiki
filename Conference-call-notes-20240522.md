@@ -4,9 +4,25 @@ Notes on the **246th** EasyBuild conference call, Wednesday 22 May 2024 (08:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (17):
 
-* Kenneth Hoste
+* Sebastian Achilles (JSC, Germany)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Jasper Grimm (University of York, UK)
+* Alexander Grund (TU Dresden, Germany)
+* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
+* Thomas Hoffman (EMBL, Germany)
+* Kenneth Hoste (HPC-UGent, Belgium)
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Luca Marsella (CSCS, Switzerland)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Sébastien Moretti (SIB, Switzerland)
+* Alan O'Cais (CECAM + Univ. of. Barcelona, Spain)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Jure Pečar (EMBL, Heidelberg, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Alain van Hoof (TU Eindhoven, Netherlands)
 
 #### Agenda
 
@@ -67,7 +83,7 @@ List of attendees (XXX):
 * **easyconfigs** *(merged PRs)*
   * ***~60** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
-disable test that fetches from the web for torchtext extension in PyTorch-bundle v2.1.2 ([PR #20484](https://github.com/easybuilders/easybuild-easyconfigs/pull/20484))
+    * disable test that fetches from the web for torchtext extension in PyTorch-bundle v2.1.2 ([PR #20484](https://github.com/easybuilders/easybuild-easyconfigs/pull/20484))
     * use the included gmxapi for GROMACS 2024.1 ([PR #20522](https://github.com/easybuilders/easybuild-easyconfigs/pull/20522))
     * add new checksum for `signal_1.8-0` to R-bundle-CRAN-2023.12 ([PR #20527](https://github.com/easybuilders/easybuild-easyconfigs/pull/20527))
   * *enhancements*
@@ -97,7 +113,13 @@ disable test that fetches from the web for torchtext extension in PyTorch-bundle
       * add support for easyconfig parameter `module_only` ([PR #4537](https://github.com/easybuilders/easybuild-framework/pull/4537))
   * *changes*
     * Prefer `$EBPYTHONPREFIXES` over `$PYTHONPATH` ([PR #4496](https://github.com/easybuilders/easybuild-framework/pull/4496))
+        * open questions when using `system` toolchain
+        * should be easy to handle in `PythonPackage` & `PythonBundle`
+        * harder to deal with when set through `modextrapaths`
+        * code that determines path to `site-packages` dir is quite long, unclear why...
+        * complicates goal to have this enabled by default
     * add support for alternate easyconfig parameters/templates/constants ([PR #4511](https://github.com/easybuilders/easybuild-framework/pull/4511))
+        * problems with extra tests that are leaking into each other
     * Standarize behaviour on changing of working directory ([PR #4525](https://github.com/easybuilders/easybuild-framework/pull/4525), [PR #4390](https://github.com/easybuilders/easybuild-framework/pull/4390))
     * Make generic `EasyBlock` usable ([WIP PR #4531](https://github.com/easybuilders/easybuild-framework/pull/4531))
     * More granular exit codes ([PR #4534](https://github.com/easybuilders/easybuild-framework/pull/4534))
@@ -125,9 +147,10 @@ disable test that fetches from the web for torchtext extension in PyTorch-bundle
       * QuantumESPRESSO:
           * 7.3.1 with cmake ([PR #20138](https://github.com/easybuilders/easybuild-easyconfigs/pull/20138))
           * Correct configuration of QuantumESPRESSO for 6.7/7.2/7.3, move all QE easyconfigs to "legacy" easyblock ([PR #20070](https://github.com/easybuilders/easybuild-easyconfigs/pull/20070))
-      * jax 0.4.25 ([PR #20119](https://github.com/easybuilders/easybuild-easyconfigs/pull/20119))
+      * jax 0.4.25 w/ CUDA ([PR #20119](https://github.com/easybuilders/easybuild-easyconfigs/pull/20119))
       * RELION v5.0.0_beta.2024.0.01 w/ CUDA 12.1.1 9 ([PR #19678](https://github.com/easybuilders/easybuild-easyconfigs/pull/19678))
       * PyTorch v2.3.0 ([PR #20489](https://github.com/easybuilders/easybuild-easyconfigs/pull/20489))
+          * Alexander is in touch with PyTorch devs on getting machine-readable output for PyTorch test suite
   * *changes*
     * ...
 
@@ -148,7 +171,21 @@ disable test that fetches from the web for torchtext extension in PyTorch-bundle
         - Intel C/C++/Fortran compilers 2024.1.0 (20240327)
         - Intel MPI 2021.12.1 (20240424)
         - Intel MKL 2024.1.0 (20240327)
+- notes
+    - Python 3.11.x or 3.12.x => trying with Python 3.12 for now
+    - Sam: Cython should be a build dependency for Python-bundle-PyPI
 
 ### Q&A / others
 
 * more fine-grained bundles of R extensions going forward?
+    * someone should come up with a proposal on how to 
+* "fat" installation of MPICH like we have with OpenMPI doesn't really seem possible
+    * would need to have separate easyconfigs for different variants of MPICH, so you can opt-in to the one you need for your system
+    * https://github.com/cea-hpc/wi4mpi or MPITrampoline could help, but are in some sense only a partial fix
+    * some work also being done on a common ABI for MPI (but accelerator stuff is out of scope for that)
+* Sebastian: PSM2 as added to libfabric recently
+    * but its deprecated in favor of OPX
+        * hard to write easyconfig for OPX?
+    * cfr. https://github.com/easybuilders/easybuild-easyconfigs/pull/20501
+    * reasonable performance with PSM2 on Omnipath systems when instructing OpenMPI to use libfabric
+    * PSM2 fails on Arm, so should only be done on x86_64
