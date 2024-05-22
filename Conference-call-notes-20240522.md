@@ -11,6 +11,8 @@ List of attendees (XXX):
 #### Agenda
 
 * overview of recent developments
+* outlook to EasyBuild 5.0 release
+* 2024a update of common toolchains
 * Q&A
 
 ### Recent developments
