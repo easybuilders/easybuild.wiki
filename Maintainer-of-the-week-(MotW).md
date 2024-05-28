@@ -6,31 +6,31 @@
 
 * May'24
   * 6-10 May'24
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Bart (*OK*)
   * 13-17 May'24
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Åke (*OK*)
   * 20-24 May'24
-    * _easyconfigs_: Miguel (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Alex (*OK*)
   * 27-31 May'24
-    * _easyconfigs_: Bob (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
     * _everything else_: Alan (*OK*)
 
 * June'24
   * 3-7 June'24
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Bart (*proposal*)
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Bart (*OK*)
   * 10-14 June'24
-    * _easyconfigs_: Sam (*proposal*)
-    * _everything else_: Bob (*proposal*)
+    * _easyconfigs_: Sam (*OK*)
+    * _everything else_: Bob (*OK*)
   * 17-21 June'24
-    * _easyconfigs_: Adam (*proposal*)
-    * _everything else_: Åke (*proposal*)
+    * _easyconfigs_: Simon (*OK*)
+    * _everything else_: Åke (*OK*)
   * 24-28 June'24
-    * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Alex (*proposal*)
+    * _easyconfigs_: Bob (*OK*)
+    * _everything else_: Alex (*OK*)
 
 ## Goals
 
