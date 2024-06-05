@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **247th** EasyBuild conference call, Wednesday 5 June 2024 (15:00 UTC)
+Notes on the **247th** EasyBuild conference call, Wednesday 05 Jun 2024 (15:00 UTC)
 
 #### Attendees
 
@@ -9,20 +9,13 @@ List of attendees (XXX):
 * Sebastian Achilles (JSC, Germany)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
-* Alexander Grund (TU Dresden, Germany)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
-* Thomas Hoffman (EMBL, Germany)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Luca Marsella (CSCS, Switzerland)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
-* Sébastien Moretti (SIB, Switzerland)
-* Alan O'Cais (CECAM + Univ. of. Barcelona, Spain)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Jure Pečar (EMBL, Heidelberg, Germany)
+* Em Dragowsky
+* Bart Oldeman
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Alain van Hoof (TU Eindhoven, Netherlands)
+* Simon Branford
+* Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
 
 #### Agenda
 
@@ -103,15 +96,55 @@ List of attendees (XXX):
   * *EasyBuild 5.0*
     * set CMake installation LIBDIR to `lib` by default in CMakeMake easyblock ([PR #3227](https://github.com/easybuilders/easybuild-easyblocks/pull/3227))
 * **easyconfigs** *(merged PRs)*
-  * ***~XXX** easyconfig PRs were merged since last conf call*
+  * ***~100** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
-    * ...
+    * use PSM2 dependency in libfabric only on x86_64 [PR#20585](https://github.com/easybuilders/easybuild-easyconfigs/pull/20585)
+    * bump async-timeout to 4.0.3 in aiohttp 3.8.5 ([PR#20553](https://github.com/easybuilders/easybuild-easyconfigs/pull/20553))
   * *enhancements*
     * ...
   * *(noteworthy) new software*
     * ...
   * *noteworthy software updates*
-    * ...
+    * Laying ground in GCCcore/13.3.0 (2024a)
+      * GCC v13.3.0 [PR#20559](https://github.com/easybuilders/easybuild-easyconfigs/pull/20559)
+      * Autotools v20231222, Autoconf v2.72, Automake v1.16.5, libtool v2.4.7, Perl v5.38.2 [PR#20570](https://github.com/easybuilders/easybuild-easyconfigs/pull/20570)
+      * pkgconf v2.2.0 [PR#20572](https://github.com/easybuilders/easybuild-easyconfigs/pull/20572)
+      * gettext v0.22.5, XZ v5.4.5, libxml2 v2.12.7, libiconv v1.17, ncurses v6.5 [PR#20573](https://github.com/easybuilders/easybuild-easyconfigs/pull/20573)
+      * CMake v3.29.3, bzip2 v1.0.8, cURL v8.7.1, libarchive v3.7.4, UnZip v6.0 [PR#20574](https://github.com/easybuilders/easybuild-easyconfigs/pull/20574)
+      * numactl v2.0.18, libfabric v1.21.0, PSM2 v12.0.1  [PR#20575](https://github.com/easybuilders/easybuild-easyconfigs/pull/20575)
+      * libevent v2.1.12 [PR#20576](https://github.com/easybuilders/easybuild-easyconfigs/pull/20576)
+      * Python v3.12.3, libreadline v8.2, Tcl v8.6.14, libffi v3.4.5, SQLite v3.45.3 [PR#20579](https://github.com/easybuilders/easybuild-easyconfigs/pull/20579)
+      * Ninja v1.12.1, Meson v1.4.0, libpciaccess v0.18.1 [PR#20580](https://github.com/easybuilders/easybuild-easyconfigs/pull/20580)
+      * hwloc v2.10.0, UCX v1.16.0, UCC v1.3.0 [PR#20581](https://github.com/easybuilders/easybuild-easyconfigs/pull/20581)
+      * xorg-macros v1.20.1 [PR#20583](https://github.com/easybuilders/easybuild-easyconfigs/pull/20583)
+      * make v4.4.1, BLIS v1.0 [PR#20608](https://github.com/easybuilders/easybuild-easyconfigs/pull/20608)
+      * OpenBLAS v0.3.27 [PR#20621](https://github.com/easybuilders/easybuild-easyconfigs/pull/20621)
+      * expat v2.6.2, git v2.45.1 [PR#20628](https://github.com/easybuilders/easybuild-easyconfigs/pull/20628)
+      * cffi v1.16.0, gzip v1.13, libyaml v0.2.5 [PR#20629](https://github.com/easybuilders/easybuild-easyconfigs/pull/20629)
+      * Rust v1.78.0, patchelf v0.18.0 [PR#20631](https://github.com/easybuilders/easybuild-easyconfigs/pull/20631)
+      * gperf v3.1, libpng v1.6.43, util-linux v2.40 [PR#20632](https://github.com/easybuilders/easybuild-easyconfigs/pull/20632)
+      * Doxygen v1.11.0, Eigen v3.4.0, GDRCopy v2.4.1 [PR#20633](https://github.com/easybuilders/easybuild-easyconfigs/pull/20633)
+      *  jbigkit v2.1, LibTIFF v4.6.0, libdeflate v1.20 [PR#20635](https://github.com/easybuilders/easybuild-easyconfigs/pull/20635)
+      *  mold v2.31.0 [PR#20637](https://github.com/easybuilders/easybuild-easyconfigs/pull/20637)
+      *  ICU v75.1, nodejs v20.13.1 [PR#20638](https://github.com/easybuilders/easybuild-easyconfigs/pull/20638)
+      *  FlexiBLAS v3.4.4 [PR#20643](https://github.com/easybuilders/easybuild-easyconfigs/pull/20643)
+      *  GDB v14.2, ISL v0.26, MPC v1.3.1 [PR#20644](https://github.com/easybuilders/easybuild-easyconfigs/pull/20644)
+      *  FFTW v3.3.10, gfbf v2024.05 [PR#20645](https://github.com/easybuilders/easybuild-easyconfigs/pull/20645)
+      *  foss v2024.05, gompi v2024.05, FFTW.MPI v3.3.10 [PR#20646](https://github.com/easybuilders/easybuild-easyconfigs/pull/20646)
+
+    * Jupyter ecosystem in GCCcore/13.2.0 (2023b)
+      * tornado v6.4 [PR#20563](https://github.com/easybuilders/easybuild-easyconfigs/pull/20563)
+      * JupyterLab v4.2.0, JupyterNotebook v7.2.0, jupyter-server v2.14.0, hatch-jupyter-builder v0.9.1 [PR#20606](https://github.com/easybuilders/easybuild-easyconfigs/pull/20606)
+      * JupyterHub v4.1.5, bcrypt v4.1.3, configurable-http-proxy v4.6.1 [PR#20612](https://github.com/easybuilders/easybuild-easyconfigs/pull/20612)
+      *  Jupyter-bundle v20240522, nbclassic v1.0.0, jupyter-server-proxy v4.1.2, aiohttp v3.9.5, jupyter-resource-usage v1.0.2, jupyter-server-proxy v4.1.2, nbclassic v1.0.0 [PR#20613](https://github.com/easybuilders/easybuild-easyconfigs/pull/20613)
+      *  ipympl v0.9.4 [PR#20626](https://github.com/easybuilders/easybuild-easyconfigs/pull/20626)
+      *  dask v2024.5.1, bokeh v3.4.1 [PR#20657](https://github.com/easybuilders/easybuild-easyconfigs/pull/20657)
+      *  dask-labextension v7.0.0 [PR#20658](https://github.com/easybuilders/easybuild-easyconfigs/pull/20658)
+
+
+
+
+    * OCaml v5.1.1 ([PR#20552](https://github.com/easybuilders/easybuild-easyconfigs/pull/20552))
     
 #### Open (active) PRs
 
@@ -155,7 +188,8 @@ List of attendees (XXX):
           * 7.3.1 with cmake ([PR #20138](https://github.com/easybuilders/easybuild-easyconfigs/pull/20138))
           * Correct configuration of QuantumESPRESSO for 6.7/7.2/7.3, move all QE easyconfigs to "legacy" easyblock ([PR #20070](https://github.com/easybuilders/easybuild-easyconfigs/pull/20070))
       * jax 0.4.25 w/ CUDA ([PR #20119](https://github.com/easybuilders/easybuild-easyconfigs/pull/20119))
-      * RELION v5.0.0_beta.2024.0.01 w/ CUDA 12.1.1 9 ([PR #19678](https://github.com/easybuilders/easybuild-easyconfigs/pull/19678))
+      * RELION v5.0.0_beta.2024.0.01 w/ CUDA 12.1.1 9 ([PR #19678](https://gi
+      * thub.com/easybuilders/easybuild-easyconfigs/pull/19678))
       * PyTorch v2.3.0 ([PR #20489](https://github.com/easybuilders/easybuild-easyconfigs/pull/20489))
           * Alexander is in touch with PyTorch devs on getting machine-readable output for PyTorch test suite
   * *changes*
@@ -184,4 +218,25 @@ List of attendees (XXX):
 
 ### Q&A / others
 
-* ...
+* Jorg: python-javabridge in CellProfiler is not working [PR#20725](https://github.com/easybuilders/easybuild-easyconfigs/pull/20725)
+    * cloning with `git_config` will not help, as it will result in the same tarball already configure to be pulled from github
+    * issue is a typo in `source_urls` extention parameter
+
+* Jorg: what is the recommnded solution to build optimized code with Intel compilers on non-Intel platforms
+    * optarch for Intel compilers on AMD hardware has to be done manually
+    * optimal optarch for zen4 is `rocketlake`
+    * Jasper: we could have a list of optarch per archs hardcoded somewhere in EB
+
+* Bart: new version Intel C/C++ compiler v2024.1.2, but not for Fortran. However installation of C/C++ compiler with Fortran compiler that have different versions fails.
+    * we can wait for the same update on Fortran side
+    * issue lies on Intel compilers side, so difficult to fix by us
+    * Jasper: if you download the bundle, you get v2024.1.0 for all compilers (C++ and Fortran), we should stick to this combination as well
+
+* Bart: opinions on [PR#4513](https://github.com/easybuilders/easybuild-framework/pull/4513) get_software_libdir: return dir if it's only 1 with libs?
+    * looks good, approach is reasonable but we have to check uses of `get_software_libdir` in other easyblocks
+
+* Jasper: what linker will be used in 2024a?
+    * mold has its easyconfig merged in GCCcore/13.3.0, but foss/2024.05 continues to be based on good old binutils and nothing else
+    * Simon: developer of mold suggested some time ago to change licensing to a non fully open-source model
+
+
