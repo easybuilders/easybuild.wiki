@@ -4,7 +4,7 @@ Notes on the **247th** EasyBuild conference call, Wednesday 05 Jun 2024 (15:00 U
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (10):
 
 * Sebastian Achilles (JSC, Germany)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
