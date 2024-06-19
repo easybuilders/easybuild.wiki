@@ -4,25 +4,23 @@ Notes on the **248th** EasyBuild conference call, Wednesday 19 June 2024 (08:00 
 
 #### Attendees
 
-List of attendees (XXX):
+List of attendees (15):
 
-* Sebastian Achilles (JSC, Germany)
+* Bibek Chapagain (Barcelona Supercomputing Centre, Spain)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
 * Alexander Grund (TU Dresden, Germany)
-* Thomas Hayward-Schneider (Max Planck Institute for Plasma Physics (IPP))
-* Thomas Hoffman (EMBL, Germany)
 * Kenneth Hoste (HPC-UGent, Belgium)
+* Chia-Jung Hsu (Chalmers University of Technology, Sweden)
+* Adam Huffman (Big Data Institute, Oxford, UK)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-* Luca Marsella (CSCS, Switzerland)
-* Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sébastien Moretti (SIB, Switzerland)
-* Alan O'Cais (CECAM + Univ. of. Barcelona, Spain)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Jure Pečar (EMBL, Heidelberg, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
+* Yunqi Shao (Chalmers University of Technology, Sweden)
 * Alain van Hoof (TU Eindhoven, Netherlands)
+* Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 
 #### Agenda
 
@@ -59,7 +57,7 @@ List of attendees (XXX):
 
 * **framework** *(merged PRs)*
   * *bug fixes*
-    - symlink downloaded repo at specified commit when using --from-commit so easyconfigs for dependencies are found ([PR #4552](https://github.com/easybuilders/easybuild-framework/pull/4552))
+    - symlink downloaded repo at specified commit when using `--from-commit` so easyconfigs for dependencies are found ([PR #4552](https://github.com/easybuilders/easybuild-framework/pull/4552))
     - don't try to determine repo version when file that contains version doesn't exist ([PR #4553](https://github.com/easybuilders/easybuild-framework/pull/4553))
   * *enhancements*
     - improve behavior when using extension which has nosource enabled ([PR #4506](https://github.com/easybuilders/easybuild-framework/pull/4506))
@@ -75,7 +73,7 @@ List of attendees (XXX):
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    * don't manipulate setup.py for Python 3.12+ when using alternate sysroot ([PR #3313](https://github.com/easybuilders/easybuild-easyblocks/pull/3313))
+    * don't manipulate `setup.py` for Python 3.12+ when using alternate sysroot ([PR #3313](https://github.com/easybuilders/easybuild-easyblocks/pull/3313))
     * avoid sanity check on the software itself for `CargoPythonBundle` easyblock ([PR #3341](https://github.com/easybuilders/easybuild-easyblocks/pull/3341))
     * fix malformed `$CPATH` for intel-compilers on Debian/Ubuntu ([PR #3346](https://github.com/easybuilders/easybuild-easyblocks/pull/3346))
     * use PRRTE MCA environment variable for oversubscription in OpenMPI easyblock ([PR #3360](https://github.com/easybuilders/easybuild-easyblocks/pull/3360))
@@ -105,6 +103,10 @@ List of attendees (XXX):
     * add missing dependencies for funannotate ([PR #17690](https://github.com/easybuilders/easybuild-easyconfigs/pull/17690))
     * compile LERC test binary in postinstallcmds to fix sanity check error when RPATH linking is enabled ([PR #19386](https://github.com/easybuilders/easybuild-easyconfigs/pull/19386))
     * Fix Highway 1.0.3 on some systems by disabling `AVX3_DL` ([PR #20298](https://github.com/easybuilders/easybuild-easyconfigs/pull/20298))
+        * initial fix was for build problem, but then tests failed, so disabled AVX3_DL for Highway 1.0.3
+        * similar problems with Highway on AMD Genoa
+            * see https://github.com/EESSI/software-layer/pull/613
+        * VUB has adopted  Highway version 1.0.5 on Genoa + custom `modulerc` to provide a fake module for older Highway version (1.0.4)
     * add patch to increase compatibility with AVX512 platforms for bwa-mem2 v2.2.1 ([PR #20434](https://github.com/easybuilders/easybuild-easyconfigs/pull/20434))
     * Fix detection of CC/CXX compilers for wmake in OpenFOAM v2306 + v2312 ([PR #20517](https://github.com/easybuilders/easybuild-easyconfigs/pull/20517))
     * add missing HDF5 dependency in recent Armadillo easyconfigs (>= 11.4.3) ([PR #20710](https://github.com/easybuilders/easybuild-easyconfigs/pull/20710))
@@ -112,9 +114,14 @@ List of attendees (XXX):
     * make sure mummerplot can use gnuplot if available for recent MUMmer ([PR #20749](https://github.com/easybuilders/easybuild-easyconfigs/pull/20749))
     * prevent configure script of recent BLAST+ versions from prepending system paths to `$PATH` ([PR #20751](https://github.com/easybuilders/easybuild-easyconfigs/pull/20751))
     * Fix fastparquet v2023.4.0 using `CargoPythonBundle` easyblock ([PR #20775](https://github.com/easybuilders/easybuild-easyconfigs/pull/20775))
+        * Mikael is trying to make sure there's a working easyconfig for things that should be using `CargoPythonBundle` to control which Rust crates are being installed
+        * there's other cases (librsvg, libavif) that use `cargo` behind our backs, which will be trickier to control...
     * add 'pic' flag to IML ([PR #20789](https://github.com/easybuilders/easybuild-easyconfigs/pull/20789))
     * add patch to fix build of pdsh 2.34 with Slurm 23.x ([PR #20795](https://github.com/easybuilders/easybuild-easyconfigs/pull/20795))
     * add patch to fix build error with numpy with some compilers ([PR #20817](https://github.com/easybuilders/easybuild-easyconfigs/pull/20817))
+        * patch was added to `SciPy-bundle` easyconfigs for consistency
+        * Alexander's upstream PR was not accepted because `numpy.distutils` is not actually used anymore in recent numpy versions (>=1.24)
+        * numpy 2.0 is out, should be fun...
     * rename unpacked sources for components of EasyBuild v4.9.2, to ensure that '`--install-latest-eb-release`' works with older EasyBuild versions ([PR #20818](https://github.com/easybuilders/easybuild-easyconfigs/pull/20818))
     * fix build of OpenBLAS 0.3.24 on A64FX ([PR #20820](https://github.com/easybuilders/easybuild-easyconfigs/pull/20820))
     * add GMP and MPFR as dependencies to OpenFOAM v2306 and v2312 ([PR #20841](https://github.com/easybuilders/easybuild-easyconfigs/pull/20841))
@@ -171,16 +178,24 @@ List of attendees (XXX):
     * rename custom easyblock parameters to adher to naming policy and make things more consistent ([PR #3361](https://github.com/easybuilders/easybuild-easyblocks/issues/3361))
 * **easyconfigs** *(open PRs + issues)*
   * *bug fixes/reports*
-    * Checksums have changed for all libxc versions ([issue #20417](https://github.com/easybuilders/easybuild-easyconfigs/issues/20417)) 
+    * Checksums have changed for all libxc versions ([issue #20417](https://github.com/easybuilders/easybuild-easyconfigs/issues/20417))
+        * We'll be able to properly fix this in EasyBuild 5.0 by creating our own tarballs via `git clone`
     * disable more torchtext tests that fetch remote data in PyTorch-bundle v2.1.2 ([PR #20713](https://github.com/easybuilders/easybuild-easyconfigs/pull/20713))
     * add patch to SciPy-bundle 2024.05 that fixes numpy test failures on RISC-V ([PR #20847](https://github.com/easybuilders/easybuild-easyconfigs/pull/20847))
   * *enhancements*
     * ...
   * *(noteworthy) new software*
       * jax 0.4.25 w/ CUDA ([PR #20119](https://github.com/easybuilders/easybuild-easyconfigs/pull/20119))
+          * failing tests on V100 (lack of sufficient VRAM) + H100 (too new platform?)
+          * we may need to proceed with ignoring failing tests...
       * TensorFlow v2.15.1 w/ CUDA 12.1.1 ([PR #20358](https://github.com/easybuilders/easybuild-easyconfigs/pull/20358))
+          * Alexander says "should be fine"
       * R-bundle-CRAN w/ 2023b ([PR #20756](https://github.com/easybuilders/easybuild-easyconfigs/pull/20756))
+          * https://github.com/easybuilders/easybuild-easyconfigs/pull/20675 should get merged first
       * GROMACS v2024.2 w/ CUDA 12.5.0 ([PR #20809](https://github.com/easybuilders/easybuild-easyconfigs/pull/20809))
+          * `TimeOut` test on HPC-UGent systems, or test suite takes forever, not clear why
+          * more test reports from GPU systems welcome here...
+          * using CUDA 12.5.0 because building with older CUDA version didn't work (due to header file in GCC 13.2)
   * *changes*
     * ...
 
@@ -199,9 +214,25 @@ List of attendees (XXX):
     - `intel/2024a` (**TODO: set up candidate toolchain `intel/2024.04`?**)
         - GCCcore 13.3 + binutils 2.42
         - Intel C/C++/Fortran compilers 2024.1.0 (20240327)
+            - some trouble arose when combining C/C++ 2024.1.2 with Fortran 2024.1.0
+            - bundle provided by Intel sticks to 2024.1.0 for both
+            - we should take a look at the release notes
         - Intel MPI 2021.12.1 (20240424)
         - Intel MKL 2024.1.0 (20240327)
 
 ### Q&A / others
 
-* ...
+* (Jörg) problems with ELPA with Intel compilers on AMD systems
+    * see [easyblocks issue #3363](https://github.com/easybuilders/easybuild-easyblocks/issues/3363)
+    * use of `-xHost` causes trouble here
+    * is `get_cpu_features` claiming that AMD Rome supports AVX512?!
+* (Adam) `--module-only` question:
+  ```
+  Not sure my mic is working - one of my colleagues wants to try out different MNSs. Is using --module-only with --installpath-modules the advisable way to do that?
+  ```
+  * need to make sure that current modules are not in view (`$MODULEPATH`)
+  * according to Åke/Mikael using `--module-only` works quite well
+      * only handful of problems arose
+  * we could be doing a better job at testing whether `--module-only` works (and produces the same module file)
+* (Jörg) can we grab Rust crates for a particular commit
+    * see polars easyonfig
