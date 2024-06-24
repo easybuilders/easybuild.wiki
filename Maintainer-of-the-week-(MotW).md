@@ -32,6 +32,39 @@
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Alex (*OK*)
 
+* July'24
+  * 1-5 July'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 8-12 July'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 15-19 July'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 22-26 July'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 29 July - 2 Aug'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+
+* Aug'24
+  * 5-9 Aug'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 12-16 Aug'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 19-23 Aug'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 26-30 Aug'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+
+
+
 ## Goals
 
 * MotW aims to spend ~1h each (working) day looking at incoming questions/problems/contributions
