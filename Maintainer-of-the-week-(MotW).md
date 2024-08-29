@@ -4,23 +4,6 @@
 
 ## Planning
 
-* July'24
-  * 1-5 July'24
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Simon (*OK*)
-  * 8-12 July'24
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Bart (*proposal*)
-  * 15-19 July'24
-    * _easyconfigs_: Bob (*proposal*)
-    * _everything else_: Alan (*proposal*)
-  * 22-26 July'24
-    * _easyconfigs_: Miguel (*OK*)
-    * _everything else_: Alex (*OK*)
-  * 29 July - 2 Aug'24
-    * _easyconfigs_: Adam (*OK*)
-    * _everything else_: Bart (*proposal*)
-
 * Aug'24
   * 5-9 Aug'24
     * _easyconfigs_: Mikael (*proposal*)
@@ -35,6 +18,35 @@
     * _easyconfigs_: Alex (*OK*)
     * _everything else_: Bart (*proposal*)
 
+* Sept'24
+  * 2-6 Sept'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 9-13 Sept'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 16-20 Sept'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+  * 23-27 Sept'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+* Oct'24
+  * 30 Sept - 4 Oct'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+ * 7-11 Oct'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+ * 14-18 Oct'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+ * 21-25 Oct'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
+ * 28 Oct - 1 Nov'24
+    * _easyconfigs_: ??? (*proposal*)
+    * _everything else_: ??? (*proposal*)
 
 
 ## Goals
@@ -1037,3 +1049,20 @@ Most recently updated issues/PRs:
   * 24-28 June'24
     * _easyconfigs_: Bob (*OK*)
     * _everything else_: Alex (*OK*)
+
+* July'24
+  * 1-5 July'24
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Simon (*OK*)
+  * 8-12 July'24
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Bart (*proposal*)
+  * 15-19 July'24
+    * _easyconfigs_: Bob (*proposal*)
+    * _everything else_: Alan (*proposal*)
+  * 22-26 July'24
+    * _easyconfigs_: Miguel (*OK*)
+    * _everything else_: Alex (*OK*)
+  * 29 July - 2 Aug'24
+    * _easyconfigs_: Adam (*OK*)
+    * _everything else_: Bart (*proposal*)
