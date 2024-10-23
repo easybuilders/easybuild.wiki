@@ -131,15 +131,16 @@ List of attendees (18):
   * *enhancements*
     - `[develop]` Add trimmomatic wrapper script for recent Trimmomatic 0.39 easyconfigs ([PR #21704](https://github.com/easybuilders/easybuild-easyconfigs/pull/21704))
   * *(noteworthy) new software*
-    - `[develop]` RAPIDS ([PR #21058](https://github.com/easybuilders/easybuild-easyconfigs/pull/21058))
+    - ...
   * *noteworthy software updates* 
       * ...
   * *cleanup*
-    - `[5.0.x]` stop using `modextrapaths` to update `$PYTHONPATH` with standard path to installed Python packages (`lib/python%(pyshortver)s/site-packages`) ([PR #20960](https://github.com/easybuilders/easybuild-easyconfigs/pull/20960))
+    - ...
   * *changes*
-    - `[5.0.x]` use `pycodestyle` for code style check + stop using `l` in list comprehensions ([PR #21502](https://github.com/easybuilders/easybuild-easyconfigs/pull/21502))
+    - `[develop]` move jedi package from IPython 8.14.0 to own easyconfig ([PR #21650](https://github.com/easybuilders/easybuild-easyconfigs/pull/21650))
+    - `[develop]` remove explicit use of `ld.gold` in recent PLUMED easyconfigs ([PR #21613](https://github.com/easybuilders/easybuild-easyconfigs/pull/21613))
   * *EasyBuild 5.0*
-    * `[5.0.x]` sync with `develop` (20240930) ([PR #21497](https://github.com/easybuilders/easybuild-easyconfigs/pull/21497))
+    - ...
 
 #### Open (active) PRs
 
