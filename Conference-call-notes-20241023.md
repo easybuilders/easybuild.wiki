@@ -119,17 +119,17 @@ List of attendees (18):
 
 * **easyconfigs** *(merged PRs)*
 
-  * ***~75** easyconfig PRs were merged since last conf call*
+  * ***~65** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
-    - `[develop]` replace buggy ESIpy v20240709 with v20240731 ([PR #21095](https://github.com/easybuilders/easybuild-easyconfigs/pull/21095))
-    - `[develop]` add patch to fix compilation of HPDBSCAN 20210826 ([PR #21467](https://github.com/easybuilders/easybuild-easyconfigs/pull/21467))
-    - `[develop]` add patch for ROOT v6.24.06, v6.26.06, v6.26.10, v6.30.6 to disable sysroot for cling at runtime ([PR #21526](https://github.com/easybuilders/easybuild-easyconfigs/pull/21526))
-    - `[develop]` link `libOpenCL.so.1` to the `lib` directory for NextGenMap (required when using RPATH linking) ([PR #21528](https://github.com/easybuilders/easybuild-easyconfigs/pull/21528))
-    - `[develop]` add patch for bug/typo in RISC-V toolchain options to EasyBuild 4.9.4 easyconfig ([PR #21547](https://github.com/easybuilders/easybuild-easyconfigs/pull/21547))
-    - `[develop]` strip out '`-minsize 1`' option from `umi_binning.sh` in longread_umi 0.3.2, since it's not supported by VSEARCH ([PR #21557](https://github.com/easybuilders/easybuild-easyconfigs/pull/21557))
+    - `[develop]` fix the zero division bug of `networkx-3.1` ([PR #21702](https://github.com/easybuilders/easybuild-easyconfigs/pull/21702))
+    - `[develop]` Remove redundant sanity check from jedi easyconfigs ([PR #21686](https://github.com/easybuilders/easybuild-easyconfigs/pull/21686))
+    - `[develop]` Fix alignment bug in patchelf 0.18.0 by adding patch ([PR #21674](https://github.com/easybuilders/easybuild-easyconfigs/pull/21674))
+    - `[5.0.x]` fix failing RPATH sanity check for recent dorado easyconfigs using `foss/2023a` toolchain ([PR #21673](https://github.com/easybuilders/easybuild-easyconfigs/pull/21673))
+    - `[develop]` demote hatchling to build-only dependency in easyconfigs for anndata 0.10.5.post1, Cassiopeia 2.0.0, phonemizer 3.2.1, scanpy 1.9.8, wandb 0.16.1 ([PR #21657](https://github.com/easybuilders/easybuild-easyconfigs/pull/21657))
+    - `[develop]` stop using `--buildtype=release` in easyconfigs using `MesonNinja` easyblock ([PR #21619](https://github.com/easybuilders/easybuild-easyconfigs/pull/21619))
+    - `[develop]` fix installation of NextPolish v1.4.1 when RPATH linking is used (+ move to GCC toolchain) ([PR #21588](https://github.com/easybuilders/easybuild-easyconfigs/pull/21588))
   * *enhancements*
-    - `[develop]` add missing (optional) dependency `cp2k-input-tools` to phonopy 2.20.0 ([PR #21550](https://github.com/easybuilders/easybuild-easyconfigs/pull/21550))
-    - `[develop]` add goldilocks + gsDesign extensions to R-bundle-CRAN v2024.06 ([PR #21583](https://github.com/easybuilders/easybuild-easyconfigs/pull/21583))
+    - `[develop]` Add trimmomatic wrapper script for recent Trimmomatic 0.39 easyconfigs ([PR #21704](https://github.com/easybuilders/easybuild-easyconfigs/pull/21704))
   * *(noteworthy) new software*
     - `[develop]` RAPIDS ([PR #21058](https://github.com/easybuilders/easybuild-easyconfigs/pull/21058))
   * *noteworthy software updates* 
