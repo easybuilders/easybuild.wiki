@@ -1,6 +1,6 @@
 (back to [[Conference calls]])
 
-Notes on the **256th** EasyBuild conference call, Wednesday 23 Oct 2024 (15:00 UTC)
+Notes on the **257th** EasyBuild conference call, Wednesday 23 Oct 2024 (15:00 UTC)
 
 #### Attendees
 
@@ -94,21 +94,28 @@ List of attendees (18):
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    - `[5.0.x]` Make `CMakeMake` respect the toolchainopts when selecting build type ([PR #3452](https://github.com/easybuilders/easybuild-easyblocks/pull/3452))
-    - `[develop]` strip leading `local/` from pylibdir where appropriate ([PR #3464](https://github.com/easybuilders/easybuild-easyblocks/pull/3464))
-    - `[develop]` Remove X11 flag for GROMACS 2023+ ([PR #3466](https://github.com/easybuilders/easybuild-easyblocks/pull/3466))
-  * *enhancements* 
-    * `[5.0.x]` update easyblock to let EasyBuild framework take care of prepend to `$PYTHONPATH` or `$EBPYTHONPREFIXES` + make `PythonBundle` and `PythonPackage` aware of `--prefer-python-search-path` EasyBuild configuration option ([PR #3343](https://github.com/easybuilders/easybuild-easyblocks/pull/3343))
-    * `[develop]` Update ROOT easyblock to support sysroot ([PR #3467](https://github.com/easybuilders/easybuild-easyblocks/pull/3467))
+    - `[5.0.x]` take into account that '`pic`' toolchain option may not be defined in `CMakeMake` easyblock ([PR #3470](https://github.com/easybuilders/easybuild-easyblocks/pull/3470))
+    - `[5.0.x]` Make `MesonNinja` respect the `toolchainopts` with buildtype as well as `--debug` and `--optimization` flags ([PR #3454](https://github.com/easybuilders/easybuild-easyblocks/pull/3454))
+    - `[5.0.x]` use `*DESCRIPTION` rather than `*/DESCRIPTION` in `RPackage.requires_deps` ([PR #3490](https://github.com/easybuilders/easybuild-easyblocks/pull/3490))
+    - `[5.0.x]` add missing `return` for customised `install_extension_async` methods in Rserve and Rmpi easyblocks ([PR #3474](https://github.com/easybuilders/easybuild-easyblocks/pull/3474))
+    - `[develop]` disable CPU-specific optimizations for generic builds (by using a custom `processor_arch`) in LAMMPS easyblock ([PR #3484](https://github.com/easybuilders/easybuild-easyblocks/pull/3484))
+    - `[develop]` update Kokkos CPU mapping for LAMMPS >= 2Aug2023 to use `icx` on Intel Icelake systems ([PR #3321](https://github.com/easybuilders/easybuild-easyblocks/pull/3321))
+    - `[develop]` use `DYNAMIC_ARCH=1` when building OpenBLAS with `--optarch=GENERIC` ([PR #3492](https://github.com/easybuilders/easybuild-easyblocks/pull/3492))
+    - `[develop]` also add path to `libtorch.so` & co to `$LIBRARY_PATH` in generated module file for PyTorch ([PR #3488](https://github.com/easybuilders/easybuild-easyblocks/pull/3488)) 
+  * *enhancements*
+    - `[5.0.x]` enhance `CMakeMake` easyblock to check whether correct Python installation was picked up by CMake ([PR #3399](https://github.com/easybuilders/easybuild-easyblocks/pull/3399))
+    - `[develop]` enhance Cargo easyblock to printmessage for generating Cargo.lock if it's missing ([PR #3491](https://github.com/easybuilders/easybuild-easyblocks/pull/3491))
+    - `[develop]` Enhance AOCC EasyBlock to correctly pass GCC toolchain and compiler driver ([PR #3480](https://github.com/easybuilders/easybuild-easyblocks/pull/3480))
+    - `[develop]` let `CMakeMake` easyblock also set `Python_EXECUTABLE` option, as well as `Python3_EXECUTABLE` and `Python2_EXECUTABLE` derivatives (when appropriate) ([PR #3463](https://github.com/easybuilders/easybuild-easyblocks/pull/3463))
+    - `[develop]` enhance cuDNN easyblock to verify that EULA is accepted before installing it (([PR #3473](https://github.com/easybuilders/easybuild-easyblocks/pull/3473))
   * *updates*
-    * `[develop]` enhance AOCC EasyBlock to work with LLVM 16 and newer ([PR #3458](https://github.com/easybuilders/easybuild-easyblocks/pull/3458))
-    * `[develop]` Update VTune EasyBlock to work with v2024 and newer ([PR #3465](https://github.com/easybuilders/easybuild-easyblocks/pull/3465))
+    - ...
   * *changes*
-    * ...
+    - ...
   * *new easyblocks*
-    * ...
+    - ...
   * *code cleanup*
-    * ...
+    - `[5.0.x]` refactor search for `python_cmd` ([PR #3475](https://github.com/easybuilders/easybuild-easyblocks/pull/3475))
 
 * **easyconfigs** *(merged PRs)*
 
@@ -187,22 +194,17 @@ List of attendees (18):
   * bug fixes
     * `[develop]` update Kokkos CPU mapping for LAMMPS >= 2Aug2023 to use icx on Intel Icelake systems #3321  ([PR #3321](https://github.com/easybuilders/easybuild-easyblocks/pull/3321))
     * `[5.0.x]` run `pip check` only once for `PythonBundle` ([PR #3432](https://github.com/easybuilders/easybuild-easyblocks/pull/3432))
-    - `[5.0.x]` Make `MesonNinja` respect the `toolchainopts` with buildtype as well as `--debug` and `--optimization` flags ([PR #3454](https://github.com/easybuilders/easybuild-easyblocks/pull/3454))
     - `[develop]` Avoid failure in Python sanity check when `PIP_REQUIRE_VIRTUALENV` is set ([PR #3460](https://github.com/easybuilders/easybuild-easyblocks/pull/3460))
     - `[develop]` let `CMakeMake` easyblock also set `Python_EXECUTABLE` option, as well as `Python3_EXECUTABLE` and `Python2_EXECUTABLE` derivatives (when appropriate) ([PR #3463](https://github.com/easybuilders/easybuild-easyblocks/pull/3463))
     - `[develop]` take into account that `f90wrap_version` may be `None` in MetalWalls easyblock ([PR #3468](https://github.com/easybuilders/easybuild-easyblocks/pull/3468))
-    - `[5.0.x]` take into account that '`pic`' toolchain option may not be defined in `CMakeMake` easyblock ([PR #3470](https://github.com/easybuilders/easybuild-easyblocks/pull/3470))
     - `[develop]` fix setting of `CMAKE_OPTIONS` for SuiteSparse versions between 5.1.2 and 6.0.0 ([PR #3471](https://github.com/easybuilders/easybuild-easyblocks/pull/3471))
-    - `[5.0.x]` add missing `return` for customised `install_extension_async` methods in Rserve and Rmpi easyblocks ([PR #3474](https://github.com/easybuilders/easybuild-easyblocks/pull/3474))
   * enhancements
     * `[develop]` Set CMake hints for path to Python installation if it's direct or indirect dependency (when using CMake >= 3.12) ([PR #3282](https://github.com/easybuilders/easybuild-easyblocks/pull/3282))
     * `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373))
         * related: https://github.com/easybuilders/easybuild/issues/640
         * support for LLVM 19.x is a work in progress (by Davide), interesting target for a full LLVM-based toolchain since it's supposed to have a decent Fortran compiler
-    * `[5.0.x]` enhance `CMakeMake` easyblock to check whether correct Python installation was picked up by CMake ([PR #3399](https://github.com/easybuilders/easybuild-easyblocks/pull/3399))
     - `[develop]` ignore user python packages by using `-s` option when running Python code via "`python -c`" ([PR #3440](https://github.com/easybuilders/easybuild-easyblocks/pull/3440))
     - `[develop]` enhance generic `Bundle` EasyBlock to transfer module requirements of components ([PR #3472](https://github.com/easybuilders/easybuild-easyblocks/pull/3472))
-    - `[develop]` enhance cuDNN easyblock to verify that EULA is accepted before installing it (([PR #3473](https://github.com/easybuilders/easybuild-easyblocks/pull/3473))
   * *updates*
     * `[develop]` update custom easyblock for CP2K >= v2024 ([PR #3433](https://github.com/easybuilders/easybuild-easyblocks/pull/3433))
   * *changes*
