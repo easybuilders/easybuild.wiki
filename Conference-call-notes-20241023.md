@@ -4,32 +4,18 @@ Notes on the **257th** EasyBuild conference call, Wednesday 23 Oct 2024 (15:00 U
 
 #### Attendees
 
-List of attendees (18):
+List of attendees (14):
 
-*  Simon Branford (Univ. of Birmingham, UK)
-*  Bibek Chapagain (Barcelona Supercomputing Centre, Spain)
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Davide Grassano (CECAM, Switzerland)
 * Jasper Grimm (University of York, UK)
-*  Jorge Guerra (Universidad Politécnica de Madrid, Spain)
-*  Alexander Grund (ZIH, Dresden, Germany)
-*  Leonardo Honfi Camilo (Univ. of Wageningen, Netherlands)
-*  Kenneth Hoste (HPC-UGent, Belgium)
-*  Adam Huffman (Big Data Institute, Oxford, UK)
-*  Sébastien Moretti (SIB, Switzerland)
-*  Alan O'Cais (CECAM, Univ. of Barcelona)
 * Jan Reuter (JSC, Germany)
-*  Jörg Saßmannshausen (Imperial College London, UK)
+* Jörg Saßmannshausen (Imperial College London, UK)
 * Åke Sandgren (Umeå University, Sweden)
-*  Alexandre Strube (JSC, Germany)
-*  Alain van Hoof (TU Eindhoven, Netherlands)
 * Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
-*  David Coster (Max Planck Institute for Plasma Physics, Germany)
 * Em Dragowsky (Case Western Reserve University, Ohio, US)
-*  Chia-Jung Hsu (Chalmers University of Technology, Sweden)
 * Georgios Kafanas (University of Luxembourg)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-*  Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Davide Vanzo (Azure)
 * Jure Pecar (EMBL)
@@ -260,3 +246,7 @@ List of attendees (18):
 
 ### Q&A / others
 
+- Jure: compute capability < 5.3 not supported in CUDA for CUTLASS (half precision), will open issue.
+- Jure: CUTLASS/SCALENE downloading things via git
+- Jorg: https://github.com/easybuilders/easybuild-easyconfigs/issues/21715
+- Jorg: NVHPC: CUDA compute capability (only one)
