@@ -198,10 +198,8 @@ List of attendees (18):
 * **easyblocks** *(open PRs + issues)*
 
   * bug fixes
-    * `[develop]` update Kokkos CPU mapping for LAMMPS >= 2Aug2023 to use icx on Intel Icelake systems #3321  ([PR #3321](https://github.com/easybuilders/easybuild-easyblocks/pull/3321))
-    * `[5.0.x]` run `pip check` only once for `PythonBundle` ([PR #3432](https://github.com/easybuilders/easybuild-easyblocks/pull/3432))
+    - `[5.0.x]` run `pip check` only once for `PythonBundle` ([PR #3432](https://github.com/easybuilders/easybuild-easyblocks/pull/3432))
     - `[develop]` Avoid failure in Python sanity check when `PIP_REQUIRE_VIRTUALENV` is set ([PR #3460](https://github.com/easybuilders/easybuild-easyblocks/pull/3460))
-    - `[develop]` let `CMakeMake` easyblock also set `Python_EXECUTABLE` option, as well as `Python3_EXECUTABLE` and `Python2_EXECUTABLE` derivatives (when appropriate) ([PR #3463](https://github.com/easybuilders/easybuild-easyblocks/pull/3463))
     - `[develop]` take into account that `f90wrap_version` may be `None` in MetalWalls easyblock ([PR #3468](https://github.com/easybuilders/easybuild-easyblocks/pull/3468))
     - `[develop]` fix setting of `CMAKE_OPTIONS` for SuiteSparse versions between 5.1.2 and 6.0.0 ([PR #3471](https://github.com/easybuilders/easybuild-easyblocks/pull/3471))
   * enhancements
@@ -211,6 +209,15 @@ List of attendees (18):
         * support for LLVM 19.x is a work in progress (by Davide), interesting target for a full LLVM-based toolchain since it's supposed to have a decent Fortran compiler
     - `[develop]` ignore user python packages by using `-s` option when running Python code via "`python -c`" ([PR #3440](https://github.com/easybuilders/easybuild-easyblocks/pull/3440))
     - `[develop]` enhance generic `Bundle` EasyBlock to transfer module requirements of components ([PR #3472](https://github.com/easybuilders/easybuild-easyblocks/pull/3472))
+    - `[develop]` Enhance Cargo easyblock to better support crates from git repositories ([PR #3476](https://github.com/easybuilders/easybuild-easyblocks/pull/3476))
+    - `[develop]` fix `enhance_sanity_check` for `PythonPackage` ([PR #3477](https://github.com/easybuilders/easybuild-easyblocks/pull/3477))
+    - `[5.0.x]` Fix handling of maximum python version in pick_python_cmd ([PR #3478](https://github.com/easybuilders/easybuild-easyblocks/pull/3478))
+    - `[develop]` avoid name clash in cargo crates downloaded from git repositories ([PR #3481](https://github.com/easybuilders/easybuild-easyblocks/pull/3481))
+    - `[develop]` Handle cargo workspaces in git repositories ([PR #3482](https://github.com/easybuilders/easybuild-easyblocks/pull/3482))
+    - `[develop]` enhance cargo easyblock for sources from git repositories ([PR #3483](https://github.com/easybuilders/easybuild-easyblocks/pull/3483))
+    - `[develop]` generate version from the source files when using `software-commit` ([PR #3485](https://github.com/easybuilders/easybuild-easyblocks/pull/3485))
+    - `[develop]` flesh out logic to determine location to binutils commands into a standalone function `det_binutils_bin_path` in TensorFlow easyblock, and leverage it from jaxlib easyblock ([PR #3486](https://github.com/easybuilders/easybuild-easyblocks/pull/3486))
+    - `[develop]` Modularized getting of CMake options ([PR #3487](https://github.com/easybuilders/easybuild-easyblocks/pull/3487))
   * *updates*
     * `[develop]` update custom easyblock for CP2K >= v2024 ([PR #3433](https://github.com/easybuilders/easybuild-easyblocks/pull/3433))
   * *changes*
@@ -220,6 +227,9 @@ List of attendees (18):
 
 * **easyconfigs** *(open PRs + issues)*
   * *bug fixes/reports*
+    - `[develop]` Switch to using new spaces as delimiters for TCLLIBPATH ([PR #21724](https://github.com/easybuilders/easybuild-easyconfigs/pull/21724))
+    - `[develop]` add patch for SciPy-bundle 2023.07 + 2023.11 to fix vectorization bug in scipy 1.11.1 ([PR #21693](https://github.com/easybuilders/easybuild-easyconfigs/pull/21693))
+    - 21678
     - `[develop -> 5.0.x]` switch to `CargoPythonBundle` easyblock for orjson 3.9.15 ([PR #21392](https://github.com/easybuilders/easybuild-easyconfigs/pull/21392))
         - requires being able to produce reproducible source tarballs from Git repository (WIP in `5.0.x` branch of EasyBuild framework)
     - `[5.0.x]` promote pybind11 to runtime dependency for CPPE (to fix `pip check` failure) ([PR #21564](https://github.com/easybuilders/easybuild-easyconfigs/pull/21564))
@@ -241,25 +251,9 @@ List of attendees (18):
 
 - GCC 14.2 as a base (see [easyconfigs PR #21114](https://github.com/easybuilders/easybuild-easyconfigs/pull/21114))
 - we should define candidate toolchains using latest version of all components
-    - are newer versions of Intel components compared to `intel/2024a` already available?
+    - are newer versions of Intel components compared to `intel/2024a` already available? No, not really, just a minor 2024.2.1.
 - should we consider replacing `intel` with Clang-based toolchain as 2nd common toolchain next to `foss`?
     - Fortran frontend in Clang is becoming mature enough?
 
 ### Q&A / others
 
-* NVHPC
-    * missing library path for QC libraries, should be added to NVHPC easyblock
-* trouble with building Wannier90 with NVHPC (Fortran code)
-* "funny" case: infinite loop in `spaln` configure script (see https://github.com/ogotoh/spaln/issues/74)
-* Implement sanity check in EasyBuild for CUDA compute capabilities ([see EESSI support issue #92](https://gitlab.com/eessi/support/-/issues/92))
-    * should probably be implemented in EasyBuild, but as opt-in?
-    * needs to be taken into account in easyblocks like LAMMPS that pick one of the specified CUDA compute capabilities
-        * easyblock should "register" which CUDA compute capability it's actually using
-        * which one is picked is inconsistent across easyblocks
-* (Alexandre) why are we still using Bazel 6.x (not 7.x)
-    * there are several open PRs for Bazel 7.x
-    * TensorFlow & friends may require specific (older) Bazel versions
-* (Jan) PR to implement `make_module_req_guess` in `Bundle` (see [PR #3472](https://github.com/easybuilders/easybuild-easyblocks/pull/3472))
-    * should try and avoid re-creating easyblock instances
-    * required for CodePlay SYCL, see [easyconfigs PR #21582](https://github.com/easybuilders/easybuild-easyconfigs/pull/21582)
-* (Alexander) upcoming PR for `Cargo` easyblock to change how it deal with `git_config`, would be good to test it throroughly
