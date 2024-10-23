@@ -7,19 +7,19 @@ Notes on the **257th** EasyBuild conference call, Wednesday 23 Oct 2024 (15:00 U
 List of attendees (14):
 
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
+* Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Davide Grassano (CECAM, Switzerland)
 * Jasper Grimm (University of York, UK)
-* Jan Reuter (JSC, Germany)
-* Jörg Saßmannshausen (Imperial College London, UK)
-* Åke Sandgren (Umeå University, Sweden)
-* Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
 * Georgios Kafanas (University of Luxembourg)
 * Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Davide Vanzo (Azure)
-* Jure Pečar (EMBL)
 * Bart Oldeman (McGill University, Digital Research Alliance of Canada)
+* Jure Pečar (EMBL)
+* Jan Reuter (JSC, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Åke Sandgren (Umeå University, Sweden)
+* Davide Vanzo (Azure)
+* Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 
 #### Agenda
 
