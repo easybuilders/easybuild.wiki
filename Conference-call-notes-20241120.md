@@ -101,6 +101,7 @@ List of attendees (15):
     - `[develop]` strip Suppressor out of ResistanceGA ([PR #20106](https://github.com/easybuilders/easybuild-easyconfigs/pull/20106))
     - `[develop]` use skani rather than FastANI as dependency for GTDB-Tk v2.4.0 ([PR #21518](https://github.com/easybuilders/easybuild-easyconfigs/pull/21518))
     - `[develop]` add patch for SciPy-bundle 2023.07 + 2023.11 to fix vectorization bug in scipy 1.11.1 ([PR #21693](https://github.com/easybuilders/easybuild-easyconfigs/pull/21693))
+    - `[develop]` Change tagbot workflow to run on `pull_request_target` and comment on security ([PR #21779](https://github.com/easybuilders/easybuild-easyconfigs/pull/21779))
     - `[develop]` Fix tagbot concurrency group ([PR #21793](https://github.com/easybuilders/easybuild-easyconfigs/pull/21793))
     - `[develop]` Actually perform temporary merge in tagbot workflow to determine PR changes ([PR #21795](https://github.com/easybuilders/easybuild-easyconfigs/pull/21795))
     - `[develop]` add path to Faiss shared libraries to $LD_LIBRARY_PATH ([PR #21799](https://github.com/easybuilders/easybuild-easyconfigs/pull/21799))
@@ -202,10 +203,15 @@ List of attendees (15):
     - `[develop -> 5.0.x]` switch to `CargoPythonBundle` easyblock for orjson 3.9.15 ([PR #21392](https://github.com/easybuilders/easybuild-easyconfigs/pull/21392))
         - requires being able to produce reproducible source tarballs from Git repository (WIP in `5.0.x` branch of EasyBuild framework)
     - `[5.0.x]` promote pybind11 to runtime dependency for CPPE (to fix `pip check` failure) ([PR #21564](https://github.com/easybuilders/easybuild-easyconfigs/pull/21564))
+    - `[develop]` bugfix of `HTSplotter-2.11` ([PR #21812](https://github.com/easybuilders/easybuild-easyconfigs/pull/21812))
+    - `[develop]` add missing dependencies (TSEBRA, compleasm) + use more recent AUGUSTUS version for BRAKER v3.0.8 ([draft PR #21837](https://github.com/easybuilders/easybuild-easyconfigs/pull/21837))
+    - `[develop]` build CORSIKA v77550 in installation directory ([PR #21868](https://github.com/easybuilders/easybuild-easyconfigs/pull/21868))
+    - `[develop]` Fix confliction platformdirs dependency in Pylint-3.2.5-GCCcore-13.2.0 ([PR #21873](https://github.com/easybuilders/easybuild-easyconfigs/pull/21873))
   * *enhancements*
     - `[develop]` ignore user-installed packages when running python in sanitycheck ([PR #21362](https://github.com/easybuilders/easybuild-easyconfigs/pull/21362))
-    - `[develop]` also install w90spn2spn.x + w90chk2chk.x for Wannier90 3.1.0 ([PR #21383](https://github.com/easybuilders/easybuild-easyconfigs/pull/21383))
-    - `[develop]` Change tagbot workflow to run on `pull_request_target` and comment on security ([PR #21779](https://github.com/easybuilders/easybuild-easyconfigs/pull/21779))
+    - `[develop]` Update workflows to 24.04 + update actions ([PR #21826](https://github.com/easybuilders/easybuild-easyconfigs/pull/21826))
+    - `[develop]` Convert jupyter-resource-usage ECs to PythonPackage ([PR #21863](https://github.com/easybuilders/easybuild-easyconfigs/pull/21863))
+    - `[develop]` detect use of deprecated behavior in test runs ([PR #21885](https://github.com/easybuilders/easybuild-easyconfigs/pull/21885))
   * *(noteworthy) new software*
     * ...
   * software updates
@@ -213,7 +219,6 @@ List of attendees (15):
         * blocked by changes in how results of PyTorch test suite are reported
   * *changes*
     * `[5.0.x]` Replace `parallel` by `maxparallel` ([PR #19375](https://github.com/easybuilders/easybuild-easyconfigs/pull/19375))
-    * `[develop]` GTDB-Tk v2.4.0 should use skani and not FastANI ([PR #21518](https://github.com/easybuilders/easybuild-easyconfigs/pull/21518))
 
 
 ### 2024b common toolchains
