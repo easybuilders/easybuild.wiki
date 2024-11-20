@@ -163,8 +163,8 @@ List of attendees (9):
     - `[develop]` take into account that `f90wrap_version` may be `None` in MetalWalls easyblock ([PR #3468](https://github.com/easybuilders/easybuild-easyblocks/pull/3468))
     - ORCA Easyblock does not install packaged executable in ORCA 6.0.0 ([issue #3479](https://github.com/easybuilders/easybuild-easyblocks/issues/3479))
     - `[develop]` tweak libpaths in TensorFlow easyblock by adding directory containing `libnccl.so.2` ([PR #3497](https://github.com/easybuilders/easybuild-easyblocks/pull/3497))
-    - `[develop]` Unset PMIX variables when configuring OpenMPI ([PR #3511] (https://github.com/easybuilders/easybuild-easyblocks/pull/3511))
-    - `[develop]` Minor changes to make hotfixes 2441 and 2424 working ([PR #3512] (https://github.com/easybuilders/easybuild-easyblocks/pull/3512))
+    - `[develop]` Unset PMIX variables when configuring OpenMPI ([PR #3511](https://github.com/easybuilders/easybuild-easyblocks/pull/3511))
+    - `[develop]` Minor changes to make hotfixes 2441 and 2424 working ([PR #3512](https://github.com/easybuilders/easybuild-easyblocks/pull/3512))
   * enhancements
     * `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373))
         * related: https://github.com/easybuilders/easybuild/issues/640
