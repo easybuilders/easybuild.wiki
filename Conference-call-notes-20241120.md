@@ -8,18 +8,25 @@ List of attendees (15):
 
 *  David Coster (Max Planck Institute for Plasma Physics, Germany)
 *  Alex Domingo (Vrije Universiteit Brussel, Belgium)
+*  Em Dragowsky (Case Western Reserve University, Ohio, US)
 *  Davide Grassano (CECAM, Switzerland)
 *  Jasper Grimm (University of York, UK)
 *  Leonardo Honfi Camilo (Univ. of Wageningen, Netherlands)
 *  Kenneth Hoste (HPC-UGent, Belgium)
 *  Adam Huffman (Big Data Institute, Oxford, UK)
 *  Diana Iusan (SNIC/UPPMAX, Sweden)
+*  Georgios Kafanas (University of Luxembourg)
 *  Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
 *  Alan O'Cais (CECAM, Univ. of Barcelona)
+*  Mikael Öhman (Chalmers University of Technology, Sweden)
+*  Bart Oldeman (McGill University, Digital Research Alliance of Canada)
+*  Jure Pečar (EMBL)
 *  Lara Peeters (HPC-UGent, Belgium)
 *  Jan Reuter (JSC, Germany)
+*  Åke Sandgren (Umeå University, Sweden)
 *  Jörg Saßmannshausen (Imperial College London, UK)
 *  Alain van Hoof (TU Eindhoven, Netherlands)
+*  Davide Vanzo (Azure)
 *  Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 
 #### Agenda
@@ -137,6 +144,8 @@ List of attendees (15):
     - `[5.0.x]` add a CUDA device code sanity check ([PR #4692](https://github.com/easybuilders/easybuild-framework/pull/4692))
     - `[5.0.x]` add support for developer mode ([WIP PR #4693](https://github.com/easybuilders/easybuild-framework/pull/4693))
         - allows to specify a particular prepared unpacked source directory rather than unpacking source tarball
+    - `[5.0.x]` add option search-path-linker to control linker options at build time ([PR #4697](https://github.com/easybuilders/easybuild-framework/pull/4697))
+    - `[develop]` enhance `get_software_libdir` to return full paths if requested ([PR #4699](https://github.com/easybuilders/easybuild-framework/pull/4699))
   * *code cleanup*
     - `[5.0.x]` simplify code for determining the `$PYTHONPATH` module entries ([PR #4686](https://github.com/easybuilders/easybuild-framework/pull/4686))
     - `[5.0.x]` simplify loop in collect_exts_file_info ([PR #4689](https://github.com/easybuilders/easybuild-framework/pull/4689))
@@ -147,6 +156,10 @@ List of attendees (15):
     - `[5.0.x]` proposed changest to add a `timeout` to `run_shell_cmd` ([PR #4665](https://github.com/easybuilders/easybuild-framework/pull/4665))
     - `[5.0.x]` Let jobs retweak easyconfigs themselves ([draft PR #4669](https://github.com/easybuilders/easybuild-framework/pull/4669))
     - `[5.0.x]` Refactor make_extension_string ([PR #4690](https://github.com/easybuilders/easybuild-framework/pull/4690))
+    - `[5.0.x]` Add dashes directly in compiler optimization flags ([PR #4698](https://github.com/easybuilders/easybuild-framework/pull/4698))
+    - `[develop]` filter the installed EC to remove the statistics and built with version XX ([PR #4702](https://github.com/easybuilders/easybuild-framework/pull/4702))
+    - `[develop]` EasyBlock: Allow to pass logfile from other EasyBlock ([PR #4704](https://github.com/easybuilders/easybuild-framework/pull/4704))
+    - `[5.0.x]` change semantics of `--dry-run`, so it doesn't imply `--robot` ([PR #4706](https://github.com/easybuilders/easybuild-framework/pull/4706))
 
 * **easyblocks** *(open PRs + issues)*
 
