@@ -4,30 +4,17 @@ Notes on the **259th** EasyBuild conference call, Wednesday 20 Nov 2024 (16:00 U
 
 #### Attendees
 
-List of attendees (15):
+List of attendees (9):
 
-*  David Coster (Max Planck Institute for Plasma Physics, Germany)
-*  Alex Domingo (Vrije Universiteit Brussel, Belgium)
-*  Em Dragowsky (Case Western Reserve University, Ohio, US)
-*  Davide Grassano (CECAM, Switzerland)
-*  Jasper Grimm (University of York, UK)
-*  Leonardo Honfi Camilo (Univ. of Wageningen, Netherlands)
-*  Kenneth Hoste (HPC-UGent, Belgium)
-*  Adam Huffman (Big Data Institute, Oxford, UK)
-*  Diana Iusan (SNIC/UPPMAX, Sweden)
-*  Georgios Kafanas (University of Luxembourg)
-*  Kurt Lust (UAntwerpen, Belgium + LUMI User Support Team)
-*  Alan O'Cais (CECAM, Univ. of Barcelona)
-*  Mikael Öhman (Chalmers University of Technology, Sweden)
-*  Bart Oldeman (McGill University, Digital Research Alliance of Canada)
-*  Jure Pečar (EMBL)
-*  Lara Peeters (HPC-UGent, Belgium)
-*  Jan Reuter (JSC, Germany)
-*  Åke Sandgren (Umeå University, Sweden)
-*  Jörg Saßmannshausen (Imperial College London, UK)
-*  Alain van Hoof (TU Eindhoven, Netherlands)
-*  Davide Vanzo (Azure)
-*  Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
+* Eesaan Atluri (University of Alabama at Birmingham, USA)
+* Leonardo Honfi Camilo (Univ. of Wageningen, Netherlands)
+* Georgios Kafanas (University of Luxembourg)
+* Sebastien Moretti (SIB Swiss Institute of Bioinformatics, Lausanne, Switzerland)
+* Bart Oldeman (McGill University, Digital Research Alliance of Canada)
+* Jure Pečar (EMBL)
+* Jan Reuter (JSC, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Roberto Scipioni (Red Oak Consulting UK)
 
 #### Agenda
 
@@ -233,3 +220,6 @@ List of attendees (15):
 ### Q&A / others
 
 * EUM'25 will be 25-27 March 2025 at Jülich Supercomputing Centre
+* Jorg: Intel compiler 2025 on Ubuntu 18, glibc too old, should we check in easyblock?
+* Leonardo: how to check for updates, which easyconfigs have updated between versions? Can check with reprod folder, release notes from Kenneth.
+* Roberto: Python package installation, challenges with GUIs. Suggested to use Slack and GitHub issues.
