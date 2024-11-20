@@ -80,11 +80,11 @@ List of attendees (15):
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
     - `[develop]` revert changes from PR #3472, seems to be leading to an infinite loop in easyconfigs test suite?([PR #3504](https://github.com/easybuilders/easybuild-easyblocks/pull/3504))
-  * *enhancements* 
-    - `[develop]` gromacs: make it possible to disable single precision as build target. ([PR #3501](https://github.com/easybuilders/easybuild-easyblocks/pull/3501))
-    - `[develop]` enhance cargo easyblock for sources from git repositories ([PR #3483](https://github.com/easybuilders/easybuild-easyblocks/pull/3483))
-    - `[develop]` enhance generic `Bundle` EasyBlock to transfer module requirements of components ([PR #3472](https://github.com/easybuilders/easybuild-easyblocks/pull/3472))
+  * *enhancements*
     - `[develop]` fix setting of `CMAKE_OPTIONS` for SuiteSparse versions between 5.1.2 and 6.0.0 ([PR #3471](https://github.com/easybuilders/easybuild-easyblocks/pull/3471))
+    - `[develop]` enhance generic `Bundle` EasyBlock to transfer module requirements of components ([PR #3472](https://github.com/easybuilders/easybuild-easyblocks/pull/3472))
+    - `[develop]` enhance cargo easyblock for sources from git repositories ([PR #3483](https://github.com/easybuilders/easybuild-easyblocks/pull/3483))
+    - `[develop]` gromacs: make it possible to disable single precision as build target. ([PR #3501](https://github.com/easybuilders/easybuild-easyblocks/pull/3501))
   * *updates*
     - `[develop]` Enhance NAMD easyblock to support NAMD v3.0 ([PR #3494](https://github.com/easybuilders/easybuild-easyblocks/pull/3494))
   * *changes*
@@ -99,15 +99,15 @@ List of attendees (15):
   * ***~80** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
     - `[develop]` strip Suppressor out of ResistanceGA ([PR #20106](https://github.com/easybuilders/easybuild-easyconfigs/pull/20106))
-    - `[develop]` add missing hatchling build dependency for scArches 0.6.1 w/ foss/2023a ([PR #21844](https://github.com/easybuilders/easybuild-easyconfigs/pull/21844))
-    - `[develop]` add missing hatchling build dependency for epiScanpy 0.4.0 w/ foss/2023a ([PR #21809](https://github.com/easybuilders/easybuild-easyconfigs/pull/21809))
+    - `[develop]` use skani rather than FastANI as dependency for GTDB-Tk v2.4.0 ([PR #21518](https://github.com/easybuilders/easybuild-easyconfigs/pull/21518))
+    - `[develop]` add patch for SciPy-bundle 2023.07 + 2023.11 to fix vectorization bug in scipy 1.11.1 ([PR #21693](https://github.com/easybuilders/easybuild-easyconfigs/pull/21693))
+    - `[develop]` Fix tagbot concurrency group ([PR #21793](https://github.com/easybuilders/easybuild-easyconfigs/pull/21793))
+    - `[develop]` Actually perform temporary merge in tagbot workflow to determine PR changes ([PR #21795](https://github.com/easybuilders/easybuild-easyconfigs/pull/21795))
+    - `[develop]` add path to Faiss shared libraries to $LD_LIBRARY_PATH ([PR #21799](https://github.com/easybuilders/easybuild-easyconfigs/pull/21799))
     - `[develop]` add patch to fix vectorization bug in scipy 1.11.1 also to SciPy-bundle 2023.07 w/ iimkl/2023a
 ([PR #21805](https://github.com/easybuilders/easybuild-easyconfigs/pull/21805))
-    - `[develop]` add path to Faiss shared libraries to $LD_LIBRARY_PATH ([PR #21799](https://github.com/easybuilders/easybuild-easyconfigs/pull/21799))
-    - `[develop]` add patch for SciPy-bundle 2023.07 + 2023.11 to fix vectorization bug in scipy 1.11.1 ([PR #21693](https://github.com/easybuilders/easybuild-easyconfigs/pull/21693))
-    - `[develop]` use skani rather than FastANI as dependency for GTDB-Tk v2.4.0 ([PR #21518](https://github.com/easybuilders/easybuild-easyconfigs/pull/21518))
-    - `[develop]` Actually perform temporary merge in tagbot workflow to determine PR changes ([PR #21795](https://github.com/easybuilders/easybuild-easyconfigs/pull/21795))
-    - `[develop]` Fix tagbot concurrency group ([PR #21793](https://github.com/easybuilders/easybuild-easyconfigs/pull/21793))
+    - `[develop]` add missing hatchling build dependency for epiScanpy 0.4.0 w/ foss/2023a ([PR #21809](https://github.com/easybuilders/easybuild-easyconfigs/pull/21809))
+    - `[develop]` add missing hatchling build dependency for scArches 0.6.1 w/ foss/2023a ([PR #21844](https://github.com/easybuilders/easybuild-easyconfigs/pull/21844))
   * *(noteworthy) new software*
     - ...
   * *noteworthy software updates* 
