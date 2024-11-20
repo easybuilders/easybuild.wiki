@@ -156,10 +156,16 @@ List of attendees (15):
     - `[5.0.x]` proposed changest to add a `timeout` to `run_shell_cmd` ([PR #4665](https://github.com/easybuilders/easybuild-framework/pull/4665))
     - `[5.0.x]` Let jobs retweak easyconfigs themselves ([draft PR #4669](https://github.com/easybuilders/easybuild-framework/pull/4669))
     - `[5.0.x]` Refactor make_extension_string ([PR #4690](https://github.com/easybuilders/easybuild-framework/pull/4690))
+    -  Honor `SOURCELOWER_TAR_GZ` in `source_tmpl` of extensions ([issue #4695](https://github.com/easybuilders/easybuild-framework/issues/4695))
+    -  Utility for `--check-patches` ([issue #4696](https://github.com/easybuilders/easybuild-framework/issues/4696))
     - `[5.0.x]` Add dashes directly in compiler optimization flags ([PR #4698](https://github.com/easybuilders/easybuild-framework/pull/4698))
     - `[develop]` filter the installed EC to remove the statistics and built with version XX ([PR #4702](https://github.com/easybuilders/easybuild-framework/pull/4702))
-    - `[develop]` EasyBlock: Allow to pass logfile from other EasyBlock ([PR #4704](https://github.com/easybuilders/easybuild-framework/pull/4704))
-    - `[5.0.x]` change semantics of `--dry-run`, so it doesn't imply `--robot` ([PR #4706](https://github.com/easybuilders/easybuild-framework/pull/4706))
+    - `[5.0.x]` change semantics of `--dry-run`, so it doesn't imply `--robot` ([PR #4704](https://github.com/easybuilders/easybuild-framework/pull/4704))
+    - Trigger rebuild on change of easybuild config ([issue #4705](https://github.com/easybuilders/easybuild-framework/issues/4705))
+    - Extensions can should not be allowed to impact global environment during builds ([issue #4706](https://github.com/easybuilders/easybuild-framework/issues/4706))
+    - `[develop]` EasyBlock: Allow to pass logfile from other EasyBlock ([PR #4707](https://github.com/easybuilders/easybuild-framework/pull/4707))
+    - Integrate easy_update capabilities into EasyBuild ([issue #4708](https://github.com/easybuilders/easybuild-framework/issues/4708))
+    - add an option to run eb with a debugger such as pdb ([issue #4709](https://github.com/easybuilders/easybuild-framework/issues/4709))
 
 * **easyblocks** *(open PRs + issues)*
 
@@ -169,15 +175,24 @@ List of attendees (15):
     - `[develop]` take into account that `f90wrap_version` may be `None` in MetalWalls easyblock ([PR #3468](https://github.com/easybuilders/easybuild-easyblocks/pull/3468))
     - ORCA Easyblock does not install packaged executable in ORCA 6.0.0 ([issue #3479](https://github.com/easybuilders/easybuild-easyblocks/issues/3479))
     - `[develop]` tweak libpaths in TensorFlow easyblock by adding directory containing `libnccl.so.2` ([PR #3497](https://github.com/easybuilders/easybuild-easyblocks/pull/3497))
+    - `[develop]` Unset PMIX variables when configuring OpenMPI ([PR #3511] (https://github.com/easybuilders/easybuild-easyblocks/pull/3511))
+    - `[develop]` Minor changes to make hotfixes 2441 and 2424 working ([PR #3512] (https://github.com/easybuilders/easybuild-easyblocks/pull/3512))
   * enhancements
     * `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373))
         * related: https://github.com/easybuilders/easybuild/issues/640
     - `[develop]` ignore user python packages by using `-s` option when running Python code via "`python -c`" ([PR #3440](https://github.com/easybuilders/easybuild-easyblocks/pull/3440))
+    - `[5.0.x]` PythonPackage fix python shebangs by default ([PR #3499](https://github.com/easybuilders/easybuild-easyblocks/pull/3499))
+    - `[5.0.x]` add support for optarch to GoPackage easyblock ([PR #3503](https://github.com/easybuilders/easybuild-easyblocks/pull/3503))
+    - `[develop]` QuantumESPRESSO: Let internal EasyBlock not create a log file ([PR #3505](https://github.com/easybuilders/easybuild-easyblocks/pull/3505))
+    - `[develop]` Reintroduce #3472 (transfer Bundle requirements to module) but do not create logfile in components ([PR #3509](https://github.com/easybuilders/easybuild-easyblocks/pull/3509)) 
   * *updates*
     * `[develop]` update custom easyblock for CP2K >= v2024 ([PR #3433](https://github.com/easybuilders/easybuild-easyblocks/pull/3433))
+    * Update numpy easyblock for numpy>=2.0 ([issue #3508](https://github.com/easybuilders/easybuild-easyblocks/issues/3508))
+    * `[develop]` Add support for STAR-CCM+ installs with .aol installer ([PR #3510](https://github.com/easybuilders/easybuild-easyblocks/pull/3510))
   * *changes*
     * Put our Python `sitecustomize.py` into the site-packages folder ([issue #3493](https://github.com/easybuilders/easybuild-easyblocks/issues/3493))
     * Should `fix_python_shebang_for="bin/*"` be default in `PythonPackage`? ([issue #3498](https://github.com/easybuilders/easybuild-easyblocks/issues/3498))
+    * Sanity check python package versions ([issue #3507](https://github.com/easybuilders/easybuild-easyblocks/issues/3507))
   * *new*
     * `[develop]` add custom easyblock for Bandicoot ([PR #3380](https://github.com/easybuilders/easybuild-easyblocks/pull/3380))
     * `[develop]` custom easyblock for DeepSpeed ([PR #3450](https://github.com/easybuilders/easybuild-easyblocks/pull/3450))
@@ -213,12 +228,3 @@ List of attendees (15):
 ### Q&A / others
 
 * EUM'25 will be 25-27 March 2025 at Jülich Supercomputing Centre
-* (Jörg) feedback welcome on PRs for VASP
-    * GPU (with NVHPC): [PR #21641](https://github.com/easybuilders/easybuild-easyconfigs/pull/21641)
-* (Jörg) feedback welcome on Molcas PRs: [PR #21764](https://github.com/easybuilders/easybuild-easyconfigs/pull/21764) + [PR #21780](https://github.com/easybuilders/easybuild-easyconfigs/pull/21780)
-* (Alex) errors/warnings when doing `import tensorflow` for TensorFlow 2.15 w/ CUDA 12.1
-    * are others seeing warnings too related to cuDNN?
-      ```
-      Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
-      ```
-    * Alex will open an issue with more details, see also upstream: https://github.com/tensorflow/tensorflow/issues/62075
