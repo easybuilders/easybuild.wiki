@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 20 Nov 2024 (16:00 UTC, 17:00 CET)
+* Wed 4 Dec 2024 (09:00 UTC, 10:00 CET)
 * topics:
   * overview of recent developments
   * update on progress towards EasyBuild 5.0 release
@@ -33,16 +33,17 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 4 Dec 2024 (09:00 UTC, 10:00 CET)
 * Wed 18 Dec 2024 (16:00 UTC, 17:00 CET)
 * *(no conf call on Wed 1 Jan 2025, New Years Day)*
 * Wed 15 Jan 2025 (16:00 UTC, 17:00 CET)
 * Wed 29 Jan 2025 (09:00 UTC, 10:00 CET)
+* Wed 12 Feb 2025 (16:00 UTC, 17:00 CET)
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20241120]]
  * [[Conference call notes 20241106]]
  * [[Conference call notes 20241023]]
  * [[Conference call notes 20241009]]
