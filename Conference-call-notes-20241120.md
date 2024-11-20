@@ -72,35 +72,39 @@ List of attendees (15):
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    - `[develop]` fix setting of `CMAKE_OPTIONS` for SuiteSparse versions between 5.1.2 and 6.0.0 ([PR #3471](https://github.com/easybuilders/easybuild-easyblocks/pull/3471))
-    - `[develop]` fix check in Score-P's configure scripts that may fail if the path to certain dependencies include `yes` or `no` ([PR #3496](https://github.com/easybuilders/easybuild-easyblocks/pull/3496))
+    - `[develop]` revert changes from PR #3472, seems to be leading to an infinite loop in easyconfigs test suite?([PR #3504](https://github.com/easybuilders/easybuild-easyblocks/pull/3504))
   * *enhancements* 
-    * ...
+    - `[develop]` gromacs: make it possible to disable single precision as build target. ([PR #3501](https://github.com/easybuilders/easybuild-easyblocks/pull/3501))
+    - `[develop]` enhance cargo easyblock for sources from git repositories ([PR #3483](https://github.com/easybuilders/easybuild-easyblocks/pull/3483))
+    - `[develop]` enhance generic `Bundle` EasyBlock to transfer module requirements of components ([PR #3472](https://github.com/easybuilders/easybuild-easyblocks/pull/3472))
+    - `[develop]` fix setting of `CMAKE_OPTIONS` for SuiteSparse versions between 5.1.2 and 6.0.0 ([PR #3471](https://github.com/easybuilders/easybuild-easyblocks/pull/3471))
   * *updates*
-    * `[develop]` Fix oneAPI sanity check for ifort removal in 2025.0 and newer ([PR #3495](https://github.com/easybuilders/easybuild-easyblocks/pull/3495))
+    - `[develop]` Enhance NAMD easyblock to support NAMD v3.0 ([PR #3494](https://github.com/easybuilders/easybuild-easyblocks/pull/3494))
   * *changes*
-    * ...
+    - ...
   * *new easyblocks*
-    * ...
+    - ...
   * *code cleanup*
-    * ...
+    - ...
 
 * **easyconfigs** *(merged PRs)*
 
-  * ***~50** easyconfig PRs were merged since last conf call*
+  * ***~80** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
-    - `[develop]` Fix fastparquet v2023.4.0 using CargoPythonBundle easyblock ([PR #20775](https://github.com/easybuilders/easybuild-easyconfigs/pull/20775))
-    - `[develop]` add patch to SciPy-bundle 2024.05 that fixes test failure on aarch64 ([PR #21559](https://github.com/easybuilders/easybuild-easyconfigs/pull/21559))
-    - `[develop]` fix CI check for extension patches using `alt_location` ([PR #21700](https://github.com/easybuilders/easybuild-easyconfigs/pull/21700))
-    - `[develop]` remove `-m64` compiler flag for non-x86-64 CPU architectures in SIONlib 1.7.7 easyconfigs ([PR #21752](https://github.com/easybuilders/easybuild-easyconfigs/pull/21752))
-    - `[develop]` add missing perl-bundle-cpan to recent parallel versions ([PR #21776](https://github.com/easybuilders/easybuild-easyconfigs/pull/21776))
-    - `[develop]` use new checksum for source tarball of SIONlib 1.7.7 ([PR #21748](https://github.com/easybuilders/easybuild-easyconfigs/pull/21748))
-  * *enhancements*
-    - `[develop]` Add a github workflow that tags PRs with new/update/change + add diffs in comments ([PR #21758](https://github.com/easybuilders/easybuild-easyconfigs/pull/21758))
+    - `[develop]` strip Suppressor out of ResistanceGA ([PR #20106](https://github.com/easybuilders/easybuild-easyconfigs/pull/20106))
+    - `[develop]` add missing hatchling build dependency for scArches 0.6.1 w/ foss/2023a ([PR #21844](https://github.com/easybuilders/easybuild-easyconfigs/pull/21844))
+    - `[develop]` add missing hatchling build dependency for epiScanpy 0.4.0 w/ foss/2023a ([PR #21809](https://github.com/easybuilders/easybuild-easyconfigs/pull/21809))
+    - `[develop]` add patch to fix vectorization bug in scipy 1.11.1 also to SciPy-bundle 2023.07 w/ iimkl/2023a
+([PR #21805](https://github.com/easybuilders/easybuild-easyconfigs/pull/21805))
+    - `[develop]` add path to Faiss shared libraries to $LD_LIBRARY_PATH ([PR #21799](https://github.com/easybuilders/easybuild-easyconfigs/pull/21799))
+    - `[develop]` add patch for SciPy-bundle 2023.07 + 2023.11 to fix vectorization bug in scipy 1.11.1 ([PR #21693](https://github.com/easybuilders/easybuild-easyconfigs/pull/21693))
+    - `[develop]` use skani rather than FastANI as dependency for GTDB-Tk v2.4.0 ([PR #21518](https://github.com/easybuilders/easybuild-easyconfigs/pull/21518))
+    - `[develop]` Actually perform temporary merge in tagbot workflow to determine PR changes ([PR #21795](https://github.com/easybuilders/easybuild-easyconfigs/pull/21795))
+    - `[develop]` Fix tagbot concurrency group ([PR #21793](https://github.com/easybuilders/easybuild-easyconfigs/pull/21793))
   * *(noteworthy) new software*
     - ...
   * *noteworthy software updates* 
-      * ...
+    - ...
   * *cleanup*
     - ...
   * *changes*
@@ -150,14 +154,12 @@ List of attendees (15):
     * `[5.0.x]` run `pip check` only once for `PythonBundle` ([PR #3432](https://github.com/easybuilders/easybuild-easyblocks/pull/3432))
     - `[develop]` Avoid failure in Python sanity check when `PIP_REQUIRE_VIRTUALENV` is set ([PR #3460](https://github.com/easybuilders/easybuild-easyblocks/pull/3460))
     - `[develop]` take into account that `f90wrap_version` may be `None` in MetalWalls easyblock ([PR #3468](https://github.com/easybuilders/easybuild-easyblocks/pull/3468))
-    - `[develop]` fix setting of `CMAKE_OPTIONS` for SuiteSparse versions between 5.1.2 and 6.0.0 ([PR #3471](https://github.com/easybuilders/easybuild-easyblocks/pull/3471))
     - ORCA Easyblock does not install packaged executable in ORCA 6.0.0 ([issue #3479](https://github.com/easybuilders/easybuild-easyblocks/issues/3479))
     - `[develop]` tweak libpaths in TensorFlow easyblock by adding directory containing `libnccl.so.2` ([PR #3497](https://github.com/easybuilders/easybuild-easyblocks/pull/3497))
   * enhancements
     * `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373))
         * related: https://github.com/easybuilders/easybuild/issues/640
     - `[develop]` ignore user python packages by using `-s` option when running Python code via "`python -c`" ([PR #3440](https://github.com/easybuilders/easybuild-easyblocks/pull/3440))
-    - `[develop]` enhance generic `Bundle` EasyBlock to transfer module requirements of components ([PR #3472](https://github.com/easybuilders/easybuild-easyblocks/pull/3472))
   * *updates*
     * `[develop]` update custom easyblock for CP2K >= v2024 ([PR #3433](https://github.com/easybuilders/easybuild-easyblocks/pull/3433))
   * *changes*
