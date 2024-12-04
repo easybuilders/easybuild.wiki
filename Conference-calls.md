@@ -34,7 +34,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 **(note: subject to change)**
 
 * *(no conf call on Wed 1 Jan 2025, New Years Day)*
-* Wed 15 Jan 2025 (16:00 UTC, 17:00 CET)
+* Wed 15 Jan 2025 (16:00 UTC, 17:00 CET) *(hosted by Bart)*
 * Wed 29 Jan 2025 (09:00 UTC, 10:00 CET)
 * Wed 12 Feb 2025 (16:00 UTC, 17:00 CET)
 
