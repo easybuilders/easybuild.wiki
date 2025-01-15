@@ -71,24 +71,24 @@ List of attendees (15):
 * **framework** *(merged PRs)*
   * *bug fixes*
     - `[5.0.x]` Fix to_checksums with None values in dicts and recursion ([PR #4579] (https://github.com/easybuilders/easybuild-framework/pull/4579))
-    - `[5.0.x]` Allow nesting values in checksum dicts ([PR #4711] https://github.com/easybuilders/easybuild-framework/pull/4711))
-    - `[5.0.x]` allow deprecated behaviour when running `test_fetch_sources_git` with Python ([PR #4733] https://github.com/easybuilders/easybuild-framework/pull/4733))
-    - `[5.0.x]` attach `/dev/null` to STDIN on `run_shell_cmd` without input content ([PR #4731] https://github.com/easybuilders/easybuild-framework/pull/4731))
+    - `[5.0.x]` Allow nesting values in checksum dicts ([PR #4711] (https://github.com/easybuilders/easybuild-framework/pull/4711))
+    - `[5.0.x]` allow deprecated behaviour when running `test_fetch_sources_git` with Python ([PR #4733] (https://github.com/easybuilders/easybuild-framework/pull/4733))
+    - `[5.0.x]` attach `/dev/null` to STDIN on `run_shell_cmd` without input content ([PR #4731] (https://github.com/easybuilders/easybuild-framework/pull/4731))
     - `[5.0.x]` do not attach PIPE file handle on STDIN of `run_shell_cmd` unless there are contents for it ([PR #4728) https://github.com/easybuilders/easybuild-framework/pull/4728))
-    - `[5.0.x]` resolve template values when getting checksums for extensions ([PR #4727) https://github.com/easybuilders/easybuild-framework/pull/4727))
-    - `[5.0.x]` Fix the checksum type check ([PR #4578) https://github.com/easybuilders/easybuild-framework/pull/4578))
-    - `[5.0.x]` fall back to getting values with unresolved templates in `EasyBlock.check_checksums_for` ([PR #4725) https://github.com/easybuilders/easybuild-framework/pull/4725))
-    - `[develop]` Fix FFT entry in --list-toolchain output for Cray toolchains ([PR #4719) https://github.com/easybuilders/easybuild-framework/pull/4719))
+    - `[5.0.x]` resolve template values when getting checksums for extensions ([PR #4727] (https://github.com/easybuilders/easybuild-framework/pull/4727))
+    - `[5.0.x]` Fix the checksum type check ([PR #4578] (https://github.com/easybuilders/easybuild-framework/pull/4578))
+    - `[5.0.x]` fall back to getting values with unresolved templates in `EasyBlock.check_checksums_for` ([PR #4725] (https://github.com/easybuilders/easybuild-framework/pull/4725))
+    - `[develop]` Fix FFT entry in --list-toolchain output for Cray toolchains ([PR #4719] (https://github.com/easybuilders/easybuild-framework/pull/4719))
   * *enhancements*
-    - `[5.0.x]` faster nub function ([PR #4737] https://github.com/easybuilders/easybuild-framework/pull/4737))
-    - `[5.0.x]` add support for temporarily disabling requirement that all template values must resolve via EasyConfig.expect_resolved_template_values ([PR #4726] https://github.com/easybuilders/easybuild-framework/pull/4726))
-    - `[5.0.x]` update info being printed when fetch step is running to make it clear that checksums are verified as well ([PR #4729] https://github.com/easybuilders/easybuild-framework/pull/4729))
+    - `[5.0.x]` faster nub function ([PR #4737] (https://github.com/easybuilders/easybuild-framework/pull/4737))
+    - `[5.0.x]` add support for temporarily disabling requirement that all template values must resolve via EasyConfig.expect_resolved_template_values ([PR #4726] (https://github.com/easybuilders/easybuild-framework/pull/4726))
+    - `[5.0.x]` update info being printed when fetch step is running to make it clear that checksums are verified as well ([PR #4729] (https://github.com/easybuilders/easybuild-framework/pull/4729))
   * *documentation*
-    - `[develop]` Add license notice to findPythonDeps ([PR #4740] https://github.com/easybuilders/easybuild-framework/pull/4740))
+    - `[develop]` Add license notice to findPythonDeps ([PR #4740] (https://github.com/easybuilders/easybuild-framework/pull/4740))
   * *updates*
-    - `[develop]` update copyright lines for 2025 ([PR #4734] https://github.com/easybuilders/easybuild-framework/pull/4734))
-    - `[5.0.x]` sync with develop (20241226) ([PR #4732] https://github.com/easybuilders/easybuild-framework/pull/4732))
-    - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #4724] https://github.com/easybuilders/easybuild-framework/pull/4724))
+    - `[develop]` update copyright lines for 2025 ([PR #4734] (https://github.com/easybuilders/easybuild-framework/pull/4734))
+    - `[5.0.x]` sync with develop (20241226) ([PR #4732] (https://github.com/easybuilders/easybuild-framework/pull/4732))
+    - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #4724] (https://github.com/easybuilders/easybuild-framework/pull/4724))
     - `[5.0.x]` run sanity checks commands from an empty temporary directory (rather than the software install directory) ([PR #4723](https://github.com/easybuilders/easybuild-framework/pull/4723))
   * *code cleanup*
     - ...
