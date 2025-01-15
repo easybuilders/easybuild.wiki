@@ -6,26 +6,17 @@ Notes on the **262nd** EasyBuild conference call, Wednesday 15 Jan 2025 (16:00 U
 
 List of attendees (15):
 
-*  Simon Branford (Univ. of Birmingham, UK)
-*  Em Dragowsky (Case Western Reserve University, Ohio, US)
-*  Thomas Hoffman (EMBL, Germany)
-*  Jasper Grimm (University of York, UK)
-* Alexander Grund (ZIH, Dresden, Germany)
-*  Kenneth Hoste (HPC-UGent, Belgium)
-*  Adam Huffman (Big Data Institute, Oxford, UK)
-* Georgios Kafanas (University of Luxembourg)
-* Bart Oldeman (McGill University, Digital Research Alliance of Canada)
-*  Jurij Pečar (EMBL, Germany)
-*  Andrea Pisercia (E4 consultancy company, Italy)
-* Jan Reuter (JSC, Germany)
-* Ãke Sandgren (Umeå University, Sweden)
-* Jörg Saßmannshausen (Imperial College London, UK)
-*  Roberto Scipioni (Red Oak Consulting, UK)
-* Leonardo Honfi Camilo - Wageningen
-* Raoul Lahom
 * Jayesh Badwaik (JSC)
-* Kurt Lust (UAntwerpen)
-* Mikael
+* Alexander Grund (ZIH, Dresden, Germany)
+* Leonardo Honfi Camilo (Wageningen University, The Netherlands)
+* Georgios Kafanas (University of Luxembourg)
+* Raoul Lahom
+* Kurt Lust (UAntwerpen / LUMI)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (McGill University, Digital Research Alliance of Canada)
+* Jan Reuter (JSC, Germany)
+* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (Imperial College London, UK)
 
 #### Agenda
 
@@ -169,7 +160,7 @@ List of attendees (15):
   * bug fixes
     - 
   * enhancements
-    - `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373)). Some discussion about clang and Intel compilers vs GCCcore.
+    - `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373)). Some discussion about Clang and Intel compilers vs GCCcore, ideally clang would be a toolchain compiler since not always compatible with GCC (e.g. with OpenMP).
     - `[develop]` enable hwloc and HeFFTe support in GROMACS easyblock ([PR #3531](https://github.com/easybuilders/easybuild-easyblocks/pull/3531))
     - `[5.0.x]` Print a warning when mixing `$EBPYTHONPREFIXES` and `$PYTHONPATH` modules ([PR #3521](https://github.com/easybuilders/easybuild-easyblocks/pull/3521))
     - `[develop]` Add support for detecting external MAGMA library for ELSI ([PR #3536](https://github.com/easybuilders/easybuild-easyblocks/pull/3536))
@@ -215,13 +206,11 @@ List of attendees (15):
 
 - GCC 14.2 as a base (see [easyconfigs PR #21114](https://github.com/easybuilders/easybuild-easyconfigs/pull/21114))
 - first candidate toolchain `gfbf/2025.01` [PR #22126](https://github.com/easybuilders/easybuild-easyconfigs/pull/22126)
-  - OpenBLAS 0.3.29 released Jan 12.
+  - OpenBLAS 0.3.29 released Jan 12, could update to it.
 - Also Open MPI 5.0.6 in [PR #22112](https://github.com/easybuilders/easybuild-easyconfigs/pull/22112)
 - to discuss: skip `2024b`, jump straight from `2024a` to `2025a` to "catch up" on release cycle
     - EasyBuild v5.0 is ideal excuse for that break in continuity...
-- Mikael has looked into Perl (see merged PR)
-- Python 3.13.1 (or 3.13.2?) seems likely candidate for this toolchain...
-https://github.com/easybuilders/easybuild-easyconfigs/pull/22126 has stuff linked
+- Python 3.13.1 (or 3.13.2, update still possible) seems likely candidate for this toolchain...
 
 ### Q&A / others
 
