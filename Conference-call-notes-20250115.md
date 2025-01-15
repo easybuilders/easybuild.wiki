@@ -82,7 +82,7 @@ List of attendees (15):
   * *enhancements*
     - `[5.0.x]` faster nub function ([PR #4737](https://github.com/easybuilders/easybuild-framework/pull/4737))
     - `[5.0.x]` add support for temporarily disabling requirement that all template values must resolve via EasyConfig.expect_resolved_template_values ([PR #4726](https://github.com/easybuilders/easybuild-framework/pull/4726))
-    - `[5.0.x]` update info being printed when fetch step is running to make it clear that checksums are verified as well ([PR #4729(https://github.com/easybuilders/easybuild-framework/pull/4729))
+    - `[5.0.x]` update info being printed when fetch step is running to make it clear that checksums are verified as well ([PR #4729](https://github.com/easybuilders/easybuild-framework/pull/4729))
   * *documentation*
     - `[develop]` Add license notice to findPythonDeps ([PR #4740](https://github.com/easybuilders/easybuild-framework/pull/4740))
   * *updates*
