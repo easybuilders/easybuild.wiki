@@ -86,7 +86,7 @@ List of attendees (15):
   * *documentation*
     - `[develop]` Add license notice to findPythonDeps ([PR #4740] https://github.com/easybuilders/easybuild-framework/pull/4740))
   * *updates*
-    - `[5.0.x]` update copyright lines for 2025 ([PR #4734] https://github.com/easybuilders/easybuild-framework/pull/4734))
+    - `[develop]` update copyright lines for 2025 ([PR #4734] https://github.com/easybuilders/easybuild-framework/pull/4734))
     - `[5.0.x]` sync with develop (20241226) ([PR #4732] https://github.com/easybuilders/easybuild-framework/pull/4732))
     - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #4724] https://github.com/easybuilders/easybuild-framework/pull/4724))
     - `[5.0.x]` run sanity checks commands from an empty temporary directory (rather than the software install directory) ([PR #4723](https://github.com/easybuilders/easybuild-framework/pull/4723))
@@ -95,19 +95,27 @@ List of attendees (15):
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    - `[5.0.x]` ([PR #3] https://github.com/easybuilders/easybuild-framework/pull/3))
-    - `[develop]` ([PR #3](https://github.com/easybuilders/easybuild-easyblocks/pull/3))
+    - `[5.0.x]` imports without the single folder letter ([PR #3543] https://github.com/easybuilders/easybuild-framework/pull/3543))
+    - `[5.0.x]` inject custom `'%(python)s'` template value before getting value of `'buildcmd'` custom easyconfig parameter in `PythonPackage` easyblock ([PR #3539](https://github.com/easybuilders/easybuild-easyblocks/pull/3539))
+    - `[5.0.x]` be more careful when getting value of particular easyconfig parameter in PythonBundle and PythonPackage easyblock, to avoid trouble with unresolved template values ([PR #3537](https://github.com/easybuilders/easybuild-easyblocks/pull/3537))
+    - `[develop]` update CUDA easyblock to add CUPTI and nvvm library directories to `$LIBRARY_PATH` ([PR #3516](https://github.com/easybuilders/easybuild-easyblocks/pull/3516))
+    - `[develop]` let internal easyblock not create a log file in QuantumESPRESSO easyblock ([PR #3505](https://github.com/easybuilders/easybuild-easyblocks/pull/3505))
   * *enhancements* 
-    * 
+    - `[develop]` enhance generic Bundle easyblock to transfer module requirements of components, but do not create logfile in components ([PR #3509](https://github.com/easybuilders/easybuild-easyblocks/pull/3509))
   * *updates*
-    * 
+    - `[develop]` update copyright lines for 2025 ([PR #3545] https://github.com/easybuilders/easybuild-framework/pull/3545))
+    - `[5.0.x]` sync with develop (20241226) ([PR #3542] https://github.com/easybuilders/easybuild-framework/pull/3542))
+    - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #3534] https://github.com/easybuilders/easybuild-framework/pull/3534))
   * *changes*
-    * 
-    * 
+    - `[5.0.x]` switch default to `install_pip=True` in custom Python easyblock ([PR #3546] https://github.com/easybuilders/easybuild-framework/pull/3546))
+    - `[5.0.x]` update `Python` easyblock to move `sitecustomize.py` into `site-packages` ([PR #3514] https://github.com/easybuilders/easybuild-framework/pull/3514))
   * *new easyblocks*
     * ...
   * *code cleanup*
-    * 
+    - `[5.0.x]` remove Python 2 fallback in `openssl_wrapper` ([PR #3544] https://github.com/easybuilders/easybuild-framework/pull/3544))
+    - `[5.0.x]` remove use of deprecated `extract_errors_from_log` in `configuremake` ([PR #3540] https://github.com/easybuilders/easybuild-framework/pull/3540))
+    - `[5.0.x]` Remove code supporting obsolete versions from IntelBase family of easyblocks + remove unused custom easyblock for IPP ([PR #3533] https://github.com/easybuilders/easybuild-framework/pull/3533))
+    - `[5.0.x]` remove use of deprecated `parse_log_for_error` in `RPackage` easyblock ([PR #3515] https://github.com/easybuilders/easybuild-framework/pull/3515))
 
 * **easyconfigs** *(merged PRs)*
 
