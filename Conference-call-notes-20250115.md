@@ -209,10 +209,11 @@ List of attendees (15):
 ### ~~`2024b`~~ `2025a` common toolchains
 
 - GCC 14.2 as a base (see [easyconfigs PR #21114](https://github.com/easybuilders/easybuild-easyconfigs/pull/21114))
-- we should define candidate toolchains using latest version of all components
+- first candidate toolchain `gfbf/2025.01` [PR #22126](https://github.com/easybuilders/easybuild-easyconfigs/pull/22126)
+- Also Open MPI 5.0.6 in [PR #22112](https://github.com/easybuilders/easybuild-easyconfigs/pull/22112)
 - to discuss: skip `2024b`, jump straight from `2024a` to `2025a` to "catch up" on release cycle
     - EasyBuild v5.0 is ideal excuse for that break in continuity...
-- Mikael is looked into Perl (see merged PR)
+- Mikael has looked into Perl (see merged PR)
 - Python 3.13.1 seems likely candidate for this toolchain...
 
 
