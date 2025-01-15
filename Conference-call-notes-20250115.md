@@ -6,27 +6,33 @@ Notes on the **262nd** EasyBuild conference call, Wednesday 15 Jan 2025 (16:00 U
 
 List of attendees (15):
 
-* Simon Branford (Univ. of Birmingham, UK)
-* Em Dragowsky (Case Western Reserve University, Ohio, US)
-* Thomas Hoffman (EMBL, Germany)
-* Jasper Grimm (University of York, UK)
+*  Simon Branford (Univ. of Birmingham, UK)
+*  Em Dragowsky (Case Western Reserve University, Ohio, US)
+*  Thomas Hoffman (EMBL, Germany)
+*  Jasper Grimm (University of York, UK)
 * Alexander Grund (ZIH, Dresden, Germany)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Adam Huffman (Big Data Institute, Oxford, UK)
+*  Kenneth Hoste (HPC-UGent, Belgium)
+*  Adam Huffman (Big Data Institute, Oxford, UK)
 * Georgios Kafanas (University of Luxembourg)
 * Bart Oldeman (McGill University, Digital Research Alliance of Canada)
-* Jurij Pečar (EMBL, Germany)
-* Andrea Pisercia (E4 consultancy company, Italy)
+*  Jurij Pečar (EMBL, Germany)
+*  Andrea Pisercia (E4 consultancy company, Italy)
 * Jan Reuter (JSC, Germany)
 * Ãke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
-* Roberto Scipioni (Red Oak Consulting, UK)
+*  Roberto Scipioni (Red Oak Consulting, UK)
+* Leonardo Honfi Camilo - Wageningen
+* Raoul Lahom
+* Jayesh Badwaik (JSC)
+* Kurt Lust (UAntwerpen)
+* Mikael
 
 #### Agenda
 
 * overview of recent developments
 * outlook to EasyBuild 5.0 release
 * 2024b update of common toolchains
+* EUM
 * Q&A
 
 ### Recent developments
@@ -74,7 +80,7 @@ List of attendees (15):
     - `[5.0.x]` Allow nesting values in checksum dicts ([PR #4711](https://github.com/easybuilders/easybuild-framework/pull/4711))
     - `[5.0.x]` allow deprecated behaviour when running `test_fetch_sources_git` with Python ([PR #4733](https://github.com/easybuilders/easybuild-framework/pull/4733))
     - `[5.0.x]` attach `/dev/null` to STDIN on `run_shell_cmd` without input content ([PR #4731](https://github.com/easybuilders/easybuild-framework/pull/4731))
-    - `[5.0.x]` do not attach PIPE file handle on STDIN of `run_shell_cmd` unless there are contents for it ([PR #4728)https://github.com/easybuilders/easybuild-framework/pull/4728))
+    - `[5.0.x]` do not attach PIPE file handle on STDIN of `run_shell_cmd` unless there are contents for it ([PR #4728](https://github.com/easybuilders/easybuild-framework/pull/4728))
     - `[5.0.x]` resolve template values when getting checksums for extensions ([PR #4727](https://github.com/easybuilders/easybuild-framework/pull/4727))
     - `[5.0.x]` Fix the checksum type check ([PR #4578](https://github.com/easybuilders/easybuild-framework/pull/4578))
     - `[5.0.x]` fall back to getting values with unresolved templates in `EasyBlock.check_checksums_for` ([PR #4725](https://github.com/easybuilders/easybuild-framework/pull/4725))
@@ -163,8 +169,7 @@ List of attendees (15):
   * bug fixes
     - 
   * enhancements
-    - `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373))
-    - `[develop]` enhance generic `Bundle` easyblock to transfer module requirements of components, but do not create logfile in components ([PR #3509](https://github.com/easybuilders/easybuild-easyblocks/pull/3509))
+    - `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373)). Some discussion about clang and Intel compilers vs GCCcore.
     - `[develop]` enable hwloc and HeFFTe support in GROMACS easyblock ([PR #3531](https://github.com/easybuilders/easybuild-easyblocks/pull/3531))
     - `[5.0.x]` Print a warning when mixing `$EBPYTHONPREFIXES` and `$PYTHONPATH` modules ([PR #3521](https://github.com/easybuilders/easybuild-easyblocks/pull/3521))
     - `[develop]` Add support for detecting external MAGMA library for ELSI ([PR #3536](https://github.com/easybuilders/easybuild-easyblocks/pull/3536))
@@ -210,13 +215,15 @@ List of attendees (15):
 
 - GCC 14.2 as a base (see [easyconfigs PR #21114](https://github.com/easybuilders/easybuild-easyconfigs/pull/21114))
 - first candidate toolchain `gfbf/2025.01` [PR #22126](https://github.com/easybuilders/easybuild-easyconfigs/pull/22126)
+  - OpenBLAS 0.3.29 released Jan 12.
 - Also Open MPI 5.0.6 in [PR #22112](https://github.com/easybuilders/easybuild-easyconfigs/pull/22112)
 - to discuss: skip `2024b`, jump straight from `2024a` to `2025a` to "catch up" on release cycle
     - EasyBuild v5.0 is ideal excuse for that break in continuity...
 - Mikael has looked into Perl (see merged PR)
-- Python 3.13.1 seems likely candidate for this toolchain...
-
+- Python 3.13.1 (or 3.13.2?) seems likely candidate for this toolchain...
+https://github.com/easybuilders/easybuild-easyconfigs/pull/22126 has stuff linked
 
 ### Q&A / others
 
-* 
+* Mikael: improved bots, steal from EESSI project
+* EUM in Jülich https://easybuild.io/eum25/
