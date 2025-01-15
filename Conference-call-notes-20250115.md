@@ -161,23 +161,35 @@ List of attendees (15):
 * **easyblocks** *(open PRs + issues)*
 
   * bug fixes
-    - `[develop]` let internal easyblock not create a log file in QuantumESPRESSO easyblock ([PR #3505](https://github.com/easybuilders/easybuild-easyblocks/pull/3505))
-    - `[develop]` fix `enhance_sanity_check` for `PythonPackage` ([PR #3477](https://github.com/easybuilders/easybuild-easyblocks/pull/3477))
+    - 
   * enhancements
-    * `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373))
-    * `[develop]` enhance generic `Bundle` easyblock to transfer module requirements of components, but do not create logfile in components ([PR #3509](https://github.com/easybuilders/easybuild-easyblocks/pull/3509))
-    * `[develop]` enable hwloc and HeFFTe support in GROMACS easyblock ([PR #3531](https://github.com/easybuilders/easybuild-easyblocks/pull/3531))
+    - `[develop -> 5.0.x]` enhance LLVM easyblock for compilation of clang/flang + other llvm-projects ([PR #3373](https://github.com/easybuilders/easybuild-easyblocks/pull/3373))
+    - `[develop]` enhance generic `Bundle` easyblock to transfer module requirements of components, but do not create logfile in components ([PR #3509](https://github.com/easybuilders/easybuild-easyblocks/pull/3509))
+    - `[develop]` enable hwloc and HeFFTe support in GROMACS easyblock ([PR #3531](https://github.com/easybuilders/easybuild-easyblocks/pull/3531))
+    - `[5.0.x]` Print a warning when mixing `$EBPYTHONPREFIXES` and `$PYTHONPATH` modules ([PR #3521](https://github.com/easybuilders/easybuild-easyblocks/pull/3521))
+    - `[develop]` Add support for detecting external MAGMA library for ELSI ([PR #3536](https://github.com/easybuilders/easybuild-easyblocks/pull/3536))
   * *updates*
-    * ...
+    - `[develop]` Add support for STAR-CCM+ installs with .aol installer ([PR #3510](https://github.com/easybuilders/easybuild-easyblocks/pull/3510))
   * *changes*
-    * updates to easyblock required because `make_module_req_guess` is being deprecated:
-        * adopt `module_load_environment`: `Bundle` ([PR #3513](https://github.com/easybuilders/easybuild-easyblocks/pull/3513))
-        * adopt `module_load_environment` in `PerlModule` + custom easyblock for FlexiBLAS ([PR #3529](https://github.com/easybuilders/easybuild-easyblocks/pull/3529))
-        * adopt `module_load_environment`: `PythonPackage` ([PR #3530](https://github.com/easybuilders/easybuild-easyblocks/pull/3530))
+    - `[5.0.x]` Update easyblocks to use `EasyConfig.parallel` property ([PR #3557](https://github.com/easybuilders/easybuild-easyblocks/pull/3557))
+    - `[develop]` Update TensorRT easyblock for TensorRT 10+ ([PR #3554](https://github.com/easybuilders/easybuild-easyblocks/pull/3554))
+    - `[5.0.x]` Make `CmdCp` easier to use ([PR #3549](https://github.com/easybuilders/easybuild-easyblocks/pull/3549))
+    - `[5.0.x]` Enhance Score-P EasyBlock for future releases and better oneAPI support. ([PR #3548](https://github.com/easybuilders/easybuild-easyblocks/pull/3548))
+    - `[5.0.x]` Use context managers for templating changes in Bundle easyblock ([PR #3547](https://github.com/easybuilders/easybuild-easyblocks/pull/3547))
+    - `[develop]` [gcc.py] Add extra flag to enable the build of the libstdcxx-backtrace library. ([PR #3538](https://github.com/easybuilders/easybuild-easyblocks/pull/3538))
+    - updates to easyblock required because `make_module_req_guess` is being deprecated:
+        - adopt `module_load_environment`: `Bundle` ([PR #3513](https://github.com/easybuilders/easybuild-easyblocks/pull/3513))
+        - adopt `module_load_environment` in `PerlModule` + custom easyblock for FlexiBLAS ([PR #3529](https://github.com/easybuilders/easybuild-easyblocks/pull/3529))
+        - adopt `module_load_environment`: `PythonPackage` ([PR #3530](https://github.com/easybuilders/easybuild-easyblocks/pull/3530))
+        - adopt `module_load_environment`: `GCC` ([PR #3556](https://github.com/easybuilders/easybuild-easyblocks/pull/3556))
+        - adopt `module_load_environment`: `imkl` ([PR #3555](https://github.com/easybuilders/easybuild-easyblocks/pull/3555))
+        - adopt `module_load_environment`: `impi` ([PR #3553](https://github.com/easybuilders/easybuild-easyblocks/pull/3553))
+        - adopt `module_load_environment`: `intel-compilers` ([PR #3552](https://github.com/easybuilders/easybuild-easyblocks/pull/3552))
+        - adopt `module_load_environment`:  IntelBase, Advisor, Inspector, VTune ([PR #3551](https://github.com/easybuilders/easybuild-easyblocks/pull/3551))
+        - adopt `module_load_environment`:  icc, ifort, iccifort ([PR #3550](https://github.com/easybuilders/easybuild-easyblocks/pull/3550))
   * *code cleanup*
-    - `[5.0.x]` Remove code supporting obsolete versions from `IntelBase` family of easyblocks + remove unused custom easyblock for IPP ([PR #3533](https://github.com/easybuilders/easybuild-easyblocks/pull/3533))
   * *new*
-    * ...
+    - ...
 
 * **easyconfigs** *(open PRs + issues)*
   * **over 1,000 open easyconfig PRs...**
@@ -190,19 +202,6 @@ List of attendees (15):
   * *(noteworthy) new software*
     * ...
   * software updates
-    * `[develop]` PyTorch v2.3.0 ([PR #20489](https://github.com/easybuilders/easybuild-easyconfigs/pull/20489))
-        * blocked by changes in how results of PyTorch test suite are reported...
-        * custom easyblock for PyTorch will need to be updated, Flamefire has started looking into it
-    * `[develop]` AlphaFold 3 ([PR #21864](https://github.com/easybuilders/easybuild-easyconfigs/pull/21864))
-        * Jörg is involved in meeting soon with DeepMind on their parameter DB
-            * only ~1GB of model files, so feasible to let users download themselves
-            * public database of data (couple of TBs) they also need can be installed centrally
-            * Jurij is interested in contacts related to this
-        * Thomas is actively looking into it
-            * jax builds (see open PR)
-            * Triton works (requires specific commit of LLVM...)
-            * dm-haiku (requires tensorstore), also ready (see open PR)
-            * non-working easyconfig for AlphaFold 3 available (missing deps)
   * *changes*
     * ...
 
