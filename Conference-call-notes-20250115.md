@@ -141,18 +141,22 @@ List of attendees (15):
 * **framework** *(open PRs + issues)*
 
   * *bug fixes*
-    - `[develop]` Allow nesting values in checksum dicts ([PR #4711](https://github.com/easybuilders/easybuild-framework/pull/4711))
     - `[develop]` fix handling of quotes in rpath wrapper ([PR #4722](https://github.com/easybuilders/easybuild-framework/pull/4722))
   * *enhancements*
     - Problem using `$CPATH` in modulefiles overwriting system paths ([issue #3331](https://github.com/easybuilders/easybuild-framework/issues/3331))
-        - `[5.0.x]`  refactor generation of required environment variables in module files + deprecate `make_module_req_guess` method in `EasyBlock` class #4653  ([PR #4653](https://github.com/easybuilders/easybuild-framework/pull/4653))
-            - see also (initial) companion PR for easyblocks: [PR #3513](https://github.com/easybuilders/easybuild-easyblocks/pull/3513)
-        - `[5.0.x]` add `module-search-path-headers` configuration option to control how modules set search paths to header files ([PR #4655](https://github.com/easybuilders/easybuild-framework/pull/4655))
-    - initial work towards integrating `easy_update` functionality ([PR #4714](https://github.com/easybuilders/easybuild-framework/pull/4714))
+       - `[5.0.x]`  refactor generation of required environment variables in module files + deprecate `make_module_req_guess` method in `EasyBlock` class #4653  ([PR #4653](https://github.com/easybuilders/easybuild-framework/pull/4653))
+       - see also (initial) companion PR for easyblocks: [PR #3513](https://github.com/easybuilders/easybuild-easyblocks/pull/3513)
+       - `[5.0.x]` add `module-search-path-headers` configuration option to control how modules set search paths to header files ([PR #4655](https://github.com/easybuilders/easybuild-framework/pull/4655))
+   - `[develop]` initial work towards integrating `easy_update` functionality ([PR #4714](https://github.com/easybuilders/easybuild-framework/pull/4714))
+   - `[develop]` Copy build log and artifacts to a permanent location after failures ([PR #4601](https://github.com/easybuilders/easybuild-framework/pull/4601))
   * *code cleanup*
-    - `[develop]` use `enumerate` where applicable fixing `_generate_multi_deps_list` ([PR #4720](https://github.com/easybuilders/easybuild-framework/pull/4720))
+   - `[develop]` use `enumerate` where applicable fixing `_generate_multi_deps_list` ([PR #4720](https://github.com/easybuilders/easybuild-framework/pull/4720))
   * *changes*
     - `[5.0.x]` Deprecate use of `parallel` easyconfig parameter and fix updating the template value ([PR #4580](https://github.com/easybuilders/easybuild-framework/pull/4580))
+    - `[5.0.x]` Adapt `module show` command run to cope with Environment Modules v5.5+ ([PR #4739](https://github.com/easybuilders/easybuild-framework/pull/4739))
+    - `[develop]` show readable error message when applying patch without (extracted) source ([PR #4738](https://github.com/easybuilders/easybuild-framework/pull/4738))
+    - `[develop]` Avoid making builddir read-only ([PR #4736](https://github.com/easybuilders/easybuild-framework/pull/4736))
+    - `[5.0.x]` Add context manager for allowing unresolved templates and make the state members private ([PR #4735](https://github.com/easybuilders/easybuild-framework/pull/4735))
 
 * **easyblocks** *(open PRs + issues)*
 
