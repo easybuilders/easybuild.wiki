@@ -70,32 +70,32 @@ List of attendees (15):
 
 * **framework** *(merged PRs)*
   * *bug fixes*
-    - `[5.0.x]` Fix to_checksums with None values in dicts and recursion ([PR #4579] (https://github.com/easybuilders/easybuild-framework/pull/4579))
-    - `[5.0.x]` Allow nesting values in checksum dicts ([PR #4711] (https://github.com/easybuilders/easybuild-framework/pull/4711))
-    - `[5.0.x]` allow deprecated behaviour when running `test_fetch_sources_git` with Python ([PR #4733] (https://github.com/easybuilders/easybuild-framework/pull/4733))
-    - `[5.0.x]` attach `/dev/null` to STDIN on `run_shell_cmd` without input content ([PR #4731] (https://github.com/easybuilders/easybuild-framework/pull/4731))
-    - `[5.0.x]` do not attach PIPE file handle on STDIN of `run_shell_cmd` unless there are contents for it ([PR #4728) https://github.com/easybuilders/easybuild-framework/pull/4728))
-    - `[5.0.x]` resolve template values when getting checksums for extensions ([PR #4727] (https://github.com/easybuilders/easybuild-framework/pull/4727))
-    - `[5.0.x]` Fix the checksum type check ([PR #4578] (https://github.com/easybuilders/easybuild-framework/pull/4578))
-    - `[5.0.x]` fall back to getting values with unresolved templates in `EasyBlock.check_checksums_for` ([PR #4725] (https://github.com/easybuilders/easybuild-framework/pull/4725))
-    - `[develop]` Fix FFT entry in --list-toolchain output for Cray toolchains ([PR #4719] (https://github.com/easybuilders/easybuild-framework/pull/4719))
+    - `[5.0.x]` Fix to_checksums with None values in dicts and recursion ([PR #4579](https://github.com/easybuilders/easybuild-framework/pull/4579))
+    - `[5.0.x]` Allow nesting values in checksum dicts ([PR #4711](https://github.com/easybuilders/easybuild-framework/pull/4711))
+    - `[5.0.x]` allow deprecated behaviour when running `test_fetch_sources_git` with Python ([PR #4733](https://github.com/easybuilders/easybuild-framework/pull/4733))
+    - `[5.0.x]` attach `/dev/null` to STDIN on `run_shell_cmd` without input content ([PR #4731](https://github.com/easybuilders/easybuild-framework/pull/4731))
+    - `[5.0.x]` do not attach PIPE file handle on STDIN of `run_shell_cmd` unless there are contents for it ([PR #4728)https://github.com/easybuilders/easybuild-framework/pull/4728))
+    - `[5.0.x]` resolve template values when getting checksums for extensions ([PR #4727](https://github.com/easybuilders/easybuild-framework/pull/4727))
+    - `[5.0.x]` Fix the checksum type check ([PR #4578](https://github.com/easybuilders/easybuild-framework/pull/4578))
+    - `[5.0.x]` fall back to getting values with unresolved templates in `EasyBlock.check_checksums_for` ([PR #4725](https://github.com/easybuilders/easybuild-framework/pull/4725))
+    - `[develop]` Fix FFT entry in --list-toolchain output for Cray toolchains ([PR #4719](https://github.com/easybuilders/easybuild-framework/pull/4719))
   * *enhancements*
-    - `[5.0.x]` faster nub function ([PR #4737] (https://github.com/easybuilders/easybuild-framework/pull/4737))
-    - `[5.0.x]` add support for temporarily disabling requirement that all template values must resolve via EasyConfig.expect_resolved_template_values ([PR #4726] (https://github.com/easybuilders/easybuild-framework/pull/4726))
-    - `[5.0.x]` update info being printed when fetch step is running to make it clear that checksums are verified as well ([PR #4729] (https://github.com/easybuilders/easybuild-framework/pull/4729))
+    - `[5.0.x]` faster nub function ([PR #4737](https://github.com/easybuilders/easybuild-framework/pull/4737))
+    - `[5.0.x]` add support for temporarily disabling requirement that all template values must resolve via EasyConfig.expect_resolved_template_values ([PR #4726](https://github.com/easybuilders/easybuild-framework/pull/4726))
+    - `[5.0.x]` update info being printed when fetch step is running to make it clear that checksums are verified as well ([PR #4729(https://github.com/easybuilders/easybuild-framework/pull/4729))
   * *documentation*
-    - `[develop]` Add license notice to findPythonDeps ([PR #4740] (https://github.com/easybuilders/easybuild-framework/pull/4740))
+    - `[develop]` Add license notice to findPythonDeps ([PR #4740](https://github.com/easybuilders/easybuild-framework/pull/4740))
   * *updates*
-    - `[develop]` update copyright lines for 2025 ([PR #4734] (https://github.com/easybuilders/easybuild-framework/pull/4734))
-    - `[5.0.x]` sync with develop (20241226) ([PR #4732] (https://github.com/easybuilders/easybuild-framework/pull/4732))
-    - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #4724] (https://github.com/easybuilders/easybuild-framework/pull/4724))
+    - `[develop]` update copyright lines for 2025 ([PR #4734](https://github.com/easybuilders/easybuild-framework/pull/4734))
+    - `[5.0.x]` sync with develop (20241226) ([PR #4732](https://github.com/easybuilders/easybuild-framework/pull/4732))
+    - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #4724](https://github.com/easybuilders/easybuild-framework/pull/4724))
     - `[5.0.x]` run sanity checks commands from an empty temporary directory (rather than the software install directory) ([PR #4723](https://github.com/easybuilders/easybuild-framework/pull/4723))
   * *code cleanup*
     - ...
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    - `[5.0.x]` imports without the single folder letter ([PR #3543] https://github.com/easybuilders/easybuild-framework/pull/3543))
+    - `[5.0.x]` imports without the single folder letter ([PR #3543](https://github.com/easybuilders/easybuild-framework/pull/3543))
     - `[5.0.x]` inject custom `'%(python)s'` template value before getting value of `'buildcmd'` custom easyconfig parameter in `PythonPackage` easyblock ([PR #3539](https://github.com/easybuilders/easybuild-easyblocks/pull/3539))
     - `[5.0.x]` be more careful when getting value of particular easyconfig parameter in PythonBundle and PythonPackage easyblock, to avoid trouble with unresolved template values ([PR #3537](https://github.com/easybuilders/easybuild-easyblocks/pull/3537))
     - `[develop]` update CUDA easyblock to add CUPTI and nvvm library directories to `$LIBRARY_PATH` ([PR #3516](https://github.com/easybuilders/easybuild-easyblocks/pull/3516))
@@ -103,19 +103,19 @@ List of attendees (15):
   * *enhancements* 
     - `[develop]` enhance generic Bundle easyblock to transfer module requirements of components, but do not create logfile in components ([PR #3509](https://github.com/easybuilders/easybuild-easyblocks/pull/3509))
   * *updates*
-    - `[develop]` update copyright lines for 2025 ([PR #3545] https://github.com/easybuilders/easybuild-framework/pull/3545))
-    - `[5.0.x]` sync with develop (20241226) ([PR #3542] https://github.com/easybuilders/easybuild-framework/pull/3542))
-    - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #3534] https://github.com/easybuilders/easybuild-framework/pull/3534))
+    - `[develop]` update copyright lines for 2025 ([PR #3545](https://github.com/easybuilders/easybuild-framework/pull/3545))
+    - `[5.0.x]` sync with develop (20241226) ([PR #3542](https://github.com/easybuilders/easybuild-framework/pull/3542))
+    - `[5.0.x]` sync with develop (20241218) + version bump to 5.0.0beta1 ([PR #3534](https://github.com/easybuilders/easybuild-framework/pull/3534))
   * *changes*
-    - `[5.0.x]` switch default to `install_pip=True` in custom Python easyblock ([PR #3546] https://github.com/easybuilders/easybuild-framework/pull/3546))
-    - `[5.0.x]` update `Python` easyblock to move `sitecustomize.py` into `site-packages` ([PR #3514] https://github.com/easybuilders/easybuild-framework/pull/3514))
+    - `[5.0.x]` switch default to `install_pip=True` in custom Python easyblock ([PR #3546](https://github.com/easybuilders/easybuild-framework/pull/3546))
+    - `[5.0.x]` update `Python` easyblock to move `sitecustomize.py` into `site-packages` ([PR #3514](https://github.com/easybuilders/easybuild-framework/pull/3514))
   * *new easyblocks*
     * ...
   * *code cleanup*
-    - `[5.0.x]` remove Python 2 fallback in `openssl_wrapper` ([PR #3544] https://github.com/easybuilders/easybuild-framework/pull/3544))
-    - `[5.0.x]` remove use of deprecated `extract_errors_from_log` in `configuremake` ([PR #3540] https://github.com/easybuilders/easybuild-framework/pull/3540))
-    - `[5.0.x]` Remove code supporting obsolete versions from IntelBase family of easyblocks + remove unused custom easyblock for IPP ([PR #3533] https://github.com/easybuilders/easybuild-framework/pull/3533))
-    - `[5.0.x]` remove use of deprecated `parse_log_for_error` in `RPackage` easyblock ([PR #3515] https://github.com/easybuilders/easybuild-framework/pull/3515))
+    - `[5.0.x]` remove Python 2 fallback in `openssl_wrapper` ([PR #3544](https://github.com/easybuilders/easybuild-framework/pull/3544))
+    - `[5.0.x]` remove use of deprecated `extract_errors_from_log` in `configuremake` ([PR #3540](https://github.com/easybuilders/easybuild-framework/pull/3540))
+    - `[5.0.x]` Remove code supporting obsolete versions from IntelBase family of easyblocks + remove unused custom easyblock for IPP ([PR #3533](https://github.com/easybuilders/easybuild-framework/pull/3533))
+    - `[5.0.x]` remove use of deprecated `parse_log_for_error` in `RPackage` easyblock ([PR #3515](https://github.com/easybuilders/easybuild-framework/pull/3515))
 
 * **easyconfigs** *(merged PRs)*
 
