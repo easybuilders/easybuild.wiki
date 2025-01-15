@@ -119,7 +119,7 @@ List of attendees (15):
 
 * **easyconfigs** *(merged PRs)*
 
-  * ***~XXX** easyconfig PRs were merged since last conf call*
+  * ***~83** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
     - ...
   * *enhancements*
