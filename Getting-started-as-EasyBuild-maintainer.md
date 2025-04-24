@@ -31,5 +31,5 @@
 
 * make sure labels and milestones are set correctly
 * consider if easyconfigs can be moved to lower subtoolchains
-* consider using the shared testing environment provided by [CSCS](https://github.com/easybuilders/easybuild/wiki/generoso)
+* consider using the shared testing environment provided by JSC (`jsc-zen3`)
 * use https://octobox.io to manage GitHub notifications
