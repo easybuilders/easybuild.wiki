@@ -1,3 +1,5 @@
+### Note: generoso was retired in Feb'25, and is no longer being used. The `jsc-zen3` test cluster hosted at JSC is used instead.
+
 Notes on the use of the `generoso` shared test infrastructure (hosted at CSCS) by EasyBuild maintainers.
 
 Based info:
