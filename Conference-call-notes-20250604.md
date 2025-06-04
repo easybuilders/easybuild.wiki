@@ -6,27 +6,18 @@ Notes on the **271st** EasyBuild conference call, Wednesday 4 June 2025 (15:00 U
 
 List of attendees (15):
 
-* Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* * Loris Ercole (CECA)
-* * Davide Grassano (CECAM)
-* * Jasper Grimm (University of York, UK)
-* Alexander Grund (ZIH, Dresden, Germany)
-* * Leonardo Honfi Camilo (Wageningen University, The Netherlands)
-* Kenneth Hoste (HPC-UGent, Belgium)
-* Kurt Lust (UAntwerpen / LUMI)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* * Jure Pečar (EMBL, Germany)
-* Andrea Piserchia (E4)
-* * Jan Reuter (JSC, Germany)
-* * Jörg Saßmannshausen (Imperial College London, UK)
-* Alain van Hoof (TU Eindhoven, Netherlands)
-* Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
-* Bart Oldeman
-* Georios Kafanas (ULHPC)
-* Roberto Scipioni (Red Oak Consulting, UK)
-* Sebastien Moretti
 * Sebastian Achilles
-
+* Loris Ercole (CECA)
+* Davide Grassano (CECAM)
+* Jasper Grimm (University of York, UK)
+* Leonardo Honfi Camilo (Wageningen University, The Netherlands)
+* Georios Kafanas (ULHPC)
+* Sebastien Moretti
+* Bart Oldeman (McGill, CQ, Digital Research Alliance Canada)
+* Jure Pečar (EMBL, Germany)
+* Jan Reuter (JSC, Germany)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Roberto Scipioni (Red Oak Consulting, UK
 
 #### Agenda
 
