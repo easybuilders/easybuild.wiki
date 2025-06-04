@@ -7,20 +7,26 @@ Notes on the **271st** EasyBuild conference call, Wednesday 4 June 2025 (15:00 U
 List of attendees (15):
 
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
-* Loris Ercole (CECA)
-* Davide Grassano (CECAM)
-* Jasper Grimm (University of York, UK)
+* * Loris Ercole (CECA)
+* * Davide Grassano (CECAM)
+* * Jasper Grimm (University of York, UK)
 * Alexander Grund (ZIH, Dresden, Germany)
-* Leonardo Honfi Camilo (Wageningen University, The Netherlands)
+* * Leonardo Honfi Camilo (Wageningen University, The Netherlands)
 * Kenneth Hoste (HPC-UGent, Belgium)
 * Kurt Lust (UAntwerpen / LUMI)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Jure Pečar (EMBL, Germany)
+* * Jure Pečar (EMBL, Germany)
 * Andrea Piserchia (E4)
-* Jan Reuter (JSC, Germany)
-* Jörg Saßmannshausen (Imperial College London, UK)
+* * Jan Reuter (JSC, Germany)
+* * Jörg Saßmannshausen (Imperial College London, UK)
 * Alain van Hoof (TU Eindhoven, Netherlands)
 * Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
+* Bart Oldeman
+* Georios Kafanas (ULHPC)
+* Roberto Scipioni (Red Oak Consulting, UK)
+* Sebastien Moretti
+* Sebastian Achilles
+
 
 #### Agenda
 
@@ -31,7 +37,7 @@ List of attendees (15):
 ### Recent developments
 
 * latest EasyBuild release: EasyBuild v5.1.0 (27 May 2025) :partying_face: 
-* next (stable) EasyBuild release: EasyBuid v5.1.1?, preliminary milestone for 27 June 2025
+* next (stable) EasyBuild release: EasyBuild v5.1.1?, preliminary milestone for 27 June 2025
 
 #### News
 
@@ -46,8 +52,6 @@ List of attendees (15):
     - trim down # configurations in CI workflows for easyconfigs repo
 
 #### Merged PRs
-
-*(changed made in PRs marked with `*` are included latest EasyBuild stable release)*
 
 * **docs** *(merged PRs)*
     - ...
@@ -102,7 +106,7 @@ List of attendees (15):
     - enhance Rust easyblock to allow specifying channel to use (stable vs nightly) ([PR #3749](https://github.com/easybuilders/easybuild-easyblocks/pull/3749))
     - enhance `Bundle` generic easyblock to also run test step for each bundle component ([PR #3748](https://github.com/easybuilders/easybuild-easyblocks/pull/3748))
     - add Kokkos mapping for zen4 and nvidia grace to LAMMPS easyblock ([PR #3742](https://github.com/easybuilders/easybuild-easyblocks/pull/3742))
-    - add support for iterative build of OpenBLAS with 64-bit integers ([PR #2753](https://github.com/easybuilders/easybuild-easyblocks/pull/3742))
+    - add support for iterative build of OpenBLAS with 64-bit integers ([PR #2753](https://github.com/easybuilders/easybuild-easyblocks/pull/2753))
     - enhance `Cargo` easyblock to handle single-line members in workspaces ([PR #3705](https://github.com/easybuilders/easybuild-easyblocks/pull/3705)) (in 5.1.0)
     - generate version from the source files for LAMMPS when using `software-commit` ([PR #3485](https://github.com/easybuilders/easybuild-easyblocks/pull/3485)) (in 5.1.0)
     - add support for neoverse_n1 instances of Azure (cortex-a72) to LAMMPs easyblock ([PR #3580](https://github.com/easybuilders/easybuild-easyblocks/pull/3580)) (in 5.1.0)
@@ -203,8 +207,9 @@ List of attendees (15):
     - `foss` using GCC 14.2.0, Open MPI 5.0.7, FlexiBLAS 3.4.5
     - `intel` using Intel Compilers 2025.1.1, Intel MPI 2021.15.0
 - UCC-CUDA v1.3.0 w/ CUDA 12.8.0 for GCCcore 14.2.0 merged but not in 5.1.0 ([easyconfigs PR #22956](https://github.com/easybuilders/easybuild-easyconfigs/pull/22956)
-- GCC 14.3.0 was released 23 May, in 5.1.0 but not as part of high level toolchain (see [easyconfigs PR #22942](https://github.com/easybuilders/easybuild-easyconfigs/pull/22942)
+- GCC 14.3.0 was released 23 May, in 5.1.0 but not as part of high level toolchain (see [easyconfigs PR #22942](https://github.com/easybuilders/easybuild-easyconfigs/pull/22942). May be used as based for 2025b since GCC 15.1.0 has some issues.
 
 ### Q&A / others
 
-* 
+* Davide: https://github.com/easybuilders/easybuild-framework/pull/4884
+* Jorg: Perl versions on Debian/Ubuntu https://github.com/easybuilders/easybuild-easyconfigs/pull/23030
