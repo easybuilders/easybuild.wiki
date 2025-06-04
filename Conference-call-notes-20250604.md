@@ -86,30 +86,39 @@ List of attendees (15):
     - add `-std=c++11` to `$CXXFLAGS` when building binutils 2.42+ with system GCC 4.8.1 to 5.x ([PR #3728](https://github.com/easybuilders/easybuild-easyblocks/pull/3728)) (in 5.1.0)
     - configure Rust to use `stable` channel ([PR #3691](https://github.com/easybuilders/easybuild-easyblocks/pull/3691)) (in 5.1.0)
         - impact on easyconfigs that use Rust is unclear, some creates may use that nightly channel is used? => to be tested...
-    - Fix access to unassigned variable when installing Python < 3.9.1 with using sysroot ([PR #3686](https://github.com/easybuilders/easybuild-easyblocks/pull/3686))
+    - Fix access to unassigned variable when installing Python < 3.9.1 with using sysroot ([PR #3686](https://github.com/easybuilders/easybuild-easyblocks/pull/3686)) (in 5.1.0)
+    - Fix handling of maximum Python version in `pick_python_cmd` function in `PythonPackage` easyblock + require that maximum major Python version is specified if maximum minor Python version is specified ([PR #3478](https://github.com/easybuilders/easybuild-easyblocks/pull/3478)) (in 5.1.0)
+    - actually ignore stderr of '`pip list`' in `det_installed_python_packages` function provided by Python easyblock ([PR #3731](https://github.com/easybuilders/easybuild-easyblocks/pull/3731)) (in 5.1.0)
+    - only run `pip check` once for Python installation + move `det_installed_python_packages`, `det_pip_version`, `run_pip_check` to Python easyblock ([PR #3730](https://github.com/easybuilders/easybuild-easyblocks/pull/3730)) (in 5.1.0)
+    - Unset PMIX variables when configuring OpenMPI ([PR #3511](https://github.com/easybuilders/easybuild-easyblocks/pull/3511)) (in 5.1.0)
+    - fix dry run for `openssl_wrapper` ([PR #3719](https://github.com/easybuilders/easybuild-easyblocks/pull/3719)) (in 5.1.0)
+    - replace deprecated `expand_module_search_path` with `ModuleEnvironmentVariable.expand_paths()` in `Bundle` and `Java` easyblocks ([PR #3727](https://github.com/easybuilders/easybuild-easyblocks/pull/3727)) (in 5.1.0)
+    - run `pip check` only once for PythonBundle ([PR #3432](https://github.com/easybuilders/easybuild-easyblocks/pull/3432)) (in 5.1.0)
+    - don't build GO tests by default for LLVM versions < 16 ([PR #3690](https://github.com/easybuilders/easybuild-easyblocks/pull/3690)) (in 5.1.0)
+    - Avoid leaking file handles in `PythonPackage` ([PR #3704](https://github.com/easybuilders/easybuild-easyblocks/pull/3704)) (in 5.1.0)
+    - Rebuild C++ API for Gurobi ([PR #3714](https://github.com/easybuilders/easybuild-easyblocks/pull/3714)) (in 5.1.0)
+    - allow downloaded Python packages if implicitely requested ([PR #3722](https://github.com/easybuilders/easybuild-easyblocks/pull/3722)) (in 5.1.0)
   * *enhancements* 
     - enhance Rust easyblock to allow specifying channel to use (stable vs nightly) ([PR #3749](https://github.com/easybuilders/easybuild-easyblocks/pull/3749))
     - enhance `Bundle` generic easyblock to also run test step for each bundle component ([PR #3748](https://github.com/easybuilders/easybuild-easyblocks/pull/3748))
     - add Kokkos mapping for zen4 and nvidia grace to LAMMPS easyblock ([PR #3742](https://github.com/easybuilders/easybuild-easyblocks/pull/3742))
     - add support for iterative build of OpenBLAS with 64-bit integers ([PR #2753](https://github.com/easybuilders/easybuild-easyblocks/pull/3742))
     - enhance `Cargo` easyblock to handle single-line members in workspaces ([PR #3705](https://github.com/easybuilders/easybuild-easyblocks/pull/3705)) (in 5.1.0)
-    - generate version from the source files for LAMMPS when using `software-commit` ([PR #3485](https://github.com/easybuilders/easybuild-easyblocks/pull/3485))
+    - generate version from the source files for LAMMPS when using `software-commit` ([PR #3485](https://github.com/easybuilders/easybuild-easyblocks/pull/3485)) (in 5.1.0)
     - add support for neoverse_n1 instances of Azure (cortex-a72) to LAMMPs easyblock ([PR #3580](https://github.com/easybuilders/easybuild-easyblocks/pull/3580)) (in 5.1.0)
-    - also install `easybuild` package for `EasyBuild >= 5` [PR #3700](https://github.com/easybuilders/easybuild-easyblocks/pull/3700) (in 5.1.0) (in 5.1.0)
+    - also install `easybuild` package for `EasyBuild >= 5` [PR #3700](https://github.com/easybuilders/easybuild-easyblocks/pull/3700) (in 5.1.0)
         * see also add easybuild package to EasyBuild/5.0.0 ([easyconfigs PR #22774](https://github.com/easybuilders/easybuild-easyconfigs/pull/22774))
-        
-
-
-
+    - produce clean trace message for '`pip check`' [PR #3732](https://github.com/easybuilders/easybuild-easyblocks/pull/3732) (in 5.1.0)  
+    - generate an egg-info file for the easybuild meta package [PR #3725](https://github.com/easybuilders/easybuild-easyblocks/pull/3725) (in 5.1.0)
   * *updates*
+    - minor updates to ABAQUS easyblock to make hotfixes 2441 and 2424 working ([PR #3512](https://github.com/easybuilders/easybuild-easyblocks/pull/3512)) (in 5.1.0)
   * *changes*
     - deprecate `JAR` easyblock, `Binary` easyblock should be used instead ([PR #3721](https://github.com/easybuilders/easybuild-easyblocks/pull/3721)) (in 5.1.0)
     - update Amber easyblock for version 24.x and newer ([PR #3685](https://github.com/easybuilders/easybuild-easyblocks/pull/3685)) (in 5.1.0)
-
   * *new easyblocks*
-    - add generic `Dataset` easyblock ([PR #3246](https://github.com/easybuilders/easybuild-easyblocks/pull/3246))
+    - add custom easyblock for `Term::ReadLine::Gnu` Perl module ([PR #3712](https://github.com/easybuilders/easybuild-easyblocks/pull/3712)) (in 5.1.0)
   * *code cleanup*
-    - Remove Python2 style `super()`-calls and fix `ExtensionEasyBlock` ([PR #3681](https://github.com/easybuilders/easybuild-easyblocks/pull/3681))
+    - Remove superflous assignment of sanity check module data in custom easyblock for torchvision ([PR #3701](https://github.com/easybuilders/easybuild-easyblocks/pull/3701)) (in 5.1.0)
   * *CI*
     - ...
 
@@ -149,14 +158,6 @@ List of attendees (15):
 * **easyblocks** *(open PRs + issues)*
 
   * bug fixes/reports
-    - run `pip check` only once for PythonBundle ([PR #3432](https://github.com/easybuilders/easybuild-easyblocks/pull/3432))
-    - Unset PMIX variables when configuring OpenMPI ([PR #3511](https://github.com/easybuilders/easybuild-easyblocks/pull/3511))
-
-    - fix using LLVM easyblock for bundle component + don't build GO tests by default for LLVM versions < 16 ([PR #3690](https://github.com/easybuilders/easybuild-easyblocks/pull/3690))
-    - Avoid leaking file handles in PythonPackage ([PR #3704](https://github.com/easybuilders/easybuild-easyblocks/pull/3704))
-    - Rebuild C++ API for Gurobi ([PR #3714](https://github.com/easybuilders/easybuild-easyblocks/pull/3714))
-    - fix dry run for `openssl_wrapper` ([PR #3719](https://github.com/easybuilders/easybuild-easyblocks/pull/3719))
-    - allow downloaded Python packages if implicitely requested ([PR #3722](https://github.com/easybuilders/easybuild-easyblocks/pull/3722))
     - Improve reliability of PyTorch test reporting ([PR #3723](https://github.com/easybuilders/easybuild-easyblocks/pull/3723))
         - required for PyTorch 2.6
     - Fix failure in sanity-check-only/module-only rebuilds of OpenMPI ([PR #3724](https://github.com/easybuilders/easybuild-easyblocks/pull/3724))
@@ -171,7 +172,7 @@ List of attendees (15):
   * *code cleanup*
     - ...
   * *new easyblocks*
-    - add custom easyblock for `Term::ReadLine::Gnu` Perl module ([PR #3712](https://github.com/easybuilders/easybuild-easyblocks/pull/3712))
+
 
 * **easyconfigs** *(open PRs + issues)*
   * **~1k open easyconfig PRs**
