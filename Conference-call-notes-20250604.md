@@ -75,16 +75,37 @@ List of attendees (15):
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    - Enhance LLVM EasyBlock to better handle offload builds ([PR #3675](https://github.com/easybuilders/easybuild-easyblocks/pull/3675))
-    - various fixes for the LLVM easyblock ([PR #3706](https://github.com/easybuilders/easybuild-easyblocks/pull/3706))
-        - still missing: making sure that we don't pick up on system CUDA/ROCm
+    - honour `--skip-test-step` in `Bundle` easyblock ([PR #3752](https://github.com/easybuilders/easybuild-easyblocks/pull/3752))
+    - take into account that `$PYTHONPATH` and `$PATH` may be unset in configure step of custom easyblock for scipy ([PR #3744](https://github.com/easybuilders/easybuild-easyblocks/pull/3744))
+    - Make sure rpath wrappers shipped via buildenv are world executable ([PR #3743](https://github.com/easybuilders/easybuild-easyblocks/pull/3743))
+    - use `--enable-install-libiberty` to enable `libiberty` for `binutils` ([PR #3736](https://github.com/easybuilders/easybuild-easyblocks/pull/3736))
+    - Fix missed f-string in pythonpackage ([PR #3729](https://github.com/easybuilders/easybuild-easyblocks/pull/3729))
+    - Ensure OpenCOSMORS is installed for ORCA 6 ([PR #3726](https://github.com/easybuilders/easybuild-easyblocks/pull/3726))
+    - fix Python shebangs for scripts in Python and Conda-like installations ([PR #3717](https://github.com/easybuilders/easybuild-easyblocks/pull/3717)) (in 5.1.0)
+    - Avoid failure in Python package installation and sanity check when `$PIP_REQUIRE_VIRTUALENV` is set ([PR #3460](https://github.com/easybuilders/easybuild-easyblocks/pull/3460)) (in 5.1.0)
+    - add `-std=c++11` to `$CXXFLAGS` when building binutils 2.42+ with system GCC 4.8.1 to 5.x ([PR #3728](https://github.com/easybuilders/easybuild-easyblocks/pull/3728)) (in 5.1.0)
+    - configure Rust to use `stable` channel ([PR #3691](https://github.com/easybuilders/easybuild-easyblocks/pull/3691)) (in 5.1.0)
+        - impact on easyconfigs that use Rust is unclear, some creates may use that nightly channel is used? => to be tested...
+    - Fix access to unassigned variable when installing Python < 3.9.1 with using sysroot ([PR #3686](https://github.com/easybuilders/easybuild-easyblocks/pull/3686))
   * *enhancements* 
-    - ...
+    - enhance Rust easyblock to allow specifying channel to use (stable vs nightly) ([PR #3749](https://github.com/easybuilders/easybuild-easyblocks/pull/3749))
+    - enhance `Bundle` generic easyblock to also run test step for each bundle component ([PR #3748](https://github.com/easybuilders/easybuild-easyblocks/pull/3748))
+    - add Kokkos mapping for zen4 and nvidia grace to LAMMPS easyblock ([PR #3742](https://github.com/easybuilders/easybuild-easyblocks/pull/3742))
+    - add support for iterative build of OpenBLAS with 64-bit integers ([PR #2753](https://github.com/easybuilders/easybuild-easyblocks/pull/3742))
+    - enhance `Cargo` easyblock to handle single-line members in workspaces ([PR #3705](https://github.com/easybuilders/easybuild-easyblocks/pull/3705)) (in 5.1.0)
+    - generate version from the source files for LAMMPS when using `software-commit` ([PR #3485](https://github.com/easybuilders/easybuild-easyblocks/pull/3485))
+    - add support for neoverse_n1 instances of Azure (cortex-a72) to LAMMPs easyblock ([PR #3580](https://github.com/easybuilders/easybuild-easyblocks/pull/3580)) (in 5.1.0)
+    - also install `easybuild` package for `EasyBuild >= 5` [PR #3700](https://github.com/easybuilders/easybuild-easyblocks/pull/3700) (in 5.1.0) (in 5.1.0)
+        * see also add easybuild package to EasyBuild/5.0.0 ([easyconfigs PR #22774](https://github.com/easybuilders/easybuild-easyconfigs/pull/22774))
+        
+
+
+
   * *updates*
-    - minor updates to ABAQUS easyblock to make hotfixes 2441 and 2424 working ([PR #3512](https://github.com/easybuilders/easybuild-easyblocks/pull/3512))
-    - Update TensorFlow easyblock for v2.18.x ([PR #3699](https://github.com/easybuilders/easybuild-easyblocks/pull/3699))
   * *changes*
-    - deprecate the JAR easyblock ([PR #3721](https://github.com/easybuilders/easybuild-easyblocks/pull/3721))
+    - deprecate `JAR` easyblock, `Binary` easyblock should be used instead ([PR #3721](https://github.com/easybuilders/easybuild-easyblocks/pull/3721)) (in 5.1.0)
+    - update Amber easyblock for version 24.x and newer ([PR #3685](https://github.com/easybuilders/easybuild-easyblocks/pull/3685)) (in 5.1.0)
+
   * *new easyblocks*
     - add generic `Dataset` easyblock ([PR #3246](https://github.com/easybuilders/easybuild-easyblocks/pull/3246))
   * *code cleanup*
@@ -129,12 +150,9 @@ List of attendees (15):
 
   * bug fixes/reports
     - run `pip check` only once for PythonBundle ([PR #3432](https://github.com/easybuilders/easybuild-easyblocks/pull/3432))
-    - Avoid failure in Python package installation and sanity check when `$PIP_REQUIRE_VIRTUALENV` is set ([PR #3460](https://github.com/easybuilders/easybuild-easyblocks/pull/3460))
     - Unset PMIX variables when configuring OpenMPI ([PR #3511](https://github.com/easybuilders/easybuild-easyblocks/pull/3511))
-    - Fix access to unassigned variable when installing Python < 3.9.1 with using sysroot ([PR #3686](https://github.com/easybuilders/easybuild-easyblocks/pull/3686))
+
     - fix using LLVM easyblock for bundle component + don't build GO tests by default for LLVM versions < 16 ([PR #3690](https://github.com/easybuilders/easybuild-easyblocks/pull/3690))
-    - Set Rust channel to stable to prevent usage of rust-lld as default linker ([PR #3691](https://github.com/easybuilders/easybuild-easyblocks/pull/3691))
-        - impact on easyconfigs that use Rust is unclear, some creates may use that nightly channel is used? => to be tested...
     - Avoid leaking file handles in PythonPackage ([PR #3704](https://github.com/easybuilders/easybuild-easyblocks/pull/3704))
     - Rebuild C++ API for Gurobi ([PR #3714](https://github.com/easybuilders/easybuild-easyblocks/pull/3714))
     - fix dry run for `openssl_wrapper` ([PR #3719](https://github.com/easybuilders/easybuild-easyblocks/pull/3719))
@@ -143,13 +161,11 @@ List of attendees (15):
         - required for PyTorch 2.6
     - Fix failure in sanity-check-only/module-only rebuilds of OpenMPI ([PR #3724](https://github.com/easybuilders/easybuild-easyblocks/pull/3724))
   * enhancements
-    - LAMMPS: generate version from the source files when using software-commit ([PR #3485](https://github.com/easybuilders/easybuild-easyblocks/pull/3485))
     - Let `CMakeMake` set the Python paths for CMake ([PR #3694](https://github.com/easybuilders/easybuild-easyblocks/pull/3694))
-    - Handle single-line members in Cargo workspaces ([PR #3705](https://github.com/easybuilders/easybuild-easyblocks/pull/3705))
-    - Fix Python shebangs for Python and Conda-like modules ([PR #3717](https://github.com/easybuilders/easybuild-easyblocks/pull/3717))
+
+
   * *updates*
     - Update Mathematica easyblock to support versions > 14.1 ([PR #3707](https://github.com/easybuilders/easybuild-easyblocks/pull/3707))
-    - update Amber easyblock for version 24.x and newer ([PR #3685](https://github.com/easybuilders/easybuild-easyblocks/pull/3685))
   * *changes*
     - ...
   * *code cleanup*
@@ -169,8 +185,6 @@ List of attendees (15):
     * PyTorch 2.6.0 w/ `foss/2024a` ([PR #22824](https://github.com/easybuilders/easybuild-easyconfigs/pull/22824))
     * `foss/2025a` ([PR #22879](https://github.com/easybuilders/easybuild-easyconfigs/pull/22879))
   * *changes*
-    * add easybuild package to EasyBuild/5.0.0 ([PR #22774](https://github.com/easybuilders/easybuild-easyconfigs/pull/22774))
-        * see also change to `EasyBuildMeta` easyblock in [easyblocks PR #3700](https://github.com/easybuilders/easybuild-easyblocks/pull/3700)
 
 
 ### `2025a` common toolchains
