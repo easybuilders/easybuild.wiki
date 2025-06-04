@@ -124,49 +124,57 @@ List of attendees (15):
 
 * **easyconfigs** *(merged PRs)*
 
-  * ***~XXX** easyconfig PRs were merged since last conf call*
+  * ***~75** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
-    - stick to QIIME2 2024.2.0 with foss/2023a, since recent versions (like 2024.10.0) require a more recent version of pandas ([PR #22904](https://github.com/easybuilders/easybuild-easyconfigs/pull/22904))
+    - 
   * *enhancements*
-    - add patch to add zen5 support to OpenBLAS 0.3.27 ([PR #22850](https://github.com/easybuilders/easybuild-easyconfigs/pull/22850))
+    - 
   * *(noteworthy) new software*
     - ...
   * *noteworthy software updates*
-    - LLVM 20.1.5 ([PR #22903](https://github.com/easybuilders/easybuild-easyconfigs/pull/22903))
+    - `foss/2025a` ([PR #22879](https://github.com/easybuilders/easybuild-easyconfigs/pull/22879))
   * *cleanup*
     - ...
   * *changes*
-    - update easyconfigs to use Binary instead of JAR easyblock ([PR #22900](https://github.com/easybuilders/easybuild-easyconfigs/pull/22900))
-    - use Java 17 as default Java version in all 2024a generation easyconfigs ([PR #22862](https://github.com/easybuilders/easybuild-easyconfigs/pull/22862))
+    - 
 
 #### Open (active) PRs
 
 * **docs** *(open PRs + issues)*
-  * there still are some gaps in documentation that covers changed in EasyBuild 5.0.0
-      * for example: https://docs.easybuild.io/interactive-debugging-failing-shell-commands
+  * 
 
 * **framework** *(open PRs + issues)*
   * *bugs*
     - ...
   * *enhancements*
-    - `(***)?` 
-    - `(***)` 
-
+    - Add `required` argument to `get_cuda_cc_template_value` ([PR #4913](https://github.com/easybuilders/easybuild-framework/pull/4913))
+    - add EB configuration option to ignore unversioned (0.0.0) python packages ([PR #4912](https://github.com/easybuilders/easybuild-framework/pull/4912))
+    - enhance LooseVersion test to add cases with leading alphabetical characters ([PR #4901](https://github.com/easybuilders/easybuild-framework/pull/4901))
+    - Update install-EasyBuild-develop.sh to allow installation without forking ([PR #4899](https://github.com/easybuilders/easybuild-framework/pull/4899))
+    - check `module_extensions` value before generating `extensions` string ([PR #4898](https://github.com/easybuilders/easybuild-framework/pull/4898)) (fixes [PR #4887](https://github.com/easybuilders/easybuild-framework/issues/4887))
+    - add build option new-namespace-installdir ([PR #4894](https://github.com/easybuilders/easybuild-framework/pull/4894)), see [issue #4110](https://github.com/easybuilders/easybuild-framework/issues/4110)
+    - (DRAFT) censor values of filtered/sensitive environment variables rather than removing them from test report ([PR #4889](https://github.com/easybuilders/easybuild-framework/pull/4889))
   * *changes*
     - ...
 
 * **easyblocks** *(open PRs + issues)*
 
   * bug fixes/reports
+    - Fix use of CUDA CCs in LLVM easyblock and cleanup ([PR #3755](https://github.com/easybuilders/easybuild-easyblocks/pull/3755))
     - Improve reliability of PyTorch test reporting ([PR #3723](https://github.com/easybuilders/easybuild-easyblocks/pull/3723))
         - required for PyTorch 2.6
     - Fix failure in sanity-check-only/module-only rebuilds of OpenMPI ([PR #3724](https://github.com/easybuilders/easybuild-easyblocks/pull/3724))
+    - Set `$HOME` to temporary folder for TensorFlow build and tests ([PR #3751](https://github.com/easybuilders/easybuild-easyblocks/pull/3751))
+    - disable trace output when unpacking crates in Cargo easyblock ([PR #3750](https://github.com/easybuilders/easybuild-easyblocks/pull/3750))
+    - (DRAFT) LLVM: Ensure sysroot dynamic linker is used ([PR #3741](https://github.com/easybuilders/easybuild-easyblocks/pull/3741))
   * enhancements
+    - respect EB configuration option to ignore unversioned (0.0.0) python packages ([PR #3753](https://github.com/easybuilders/easybuild-easyblocks/pull/3753))
     - Let `CMakeMake` set the Python paths for CMake ([PR #3694](https://github.com/easybuilders/easybuild-easyblocks/pull/3694))
-
-
+    - LLVM: Use dlopen for AMDGPU/CUDA libomptarget / offload target libraries ([PR #3747](https://github.com/easybuilders/easybuild-easyblocks/pull/3747))
+    - take into account --new-namespace-installdir option for Tarball easyblock ([PR #3737](https://github.com/easybuilders/easybuild-easyblocks/pull/3737))
   * *updates*
     - Update Mathematica easyblock to support versions > 14.1 ([PR #3707](https://github.com/easybuilders/easybuild-easyblocks/pull/3707))
+    - Deprecates the Clang Easyblock in Favor of the LLVM one for newer (>=19) versions of LLVM ([PR #3746](https://github.com/easybuilders/easybuild-easyblocks/pull/3746))
   * *changes*
     - ...
   * *code cleanup*
@@ -184,7 +192,6 @@ List of attendees (15):
     * ...
   * software updates
     * PyTorch 2.6.0 w/ `foss/2024a` ([PR #22824](https://github.com/easybuilders/easybuild-easyconfigs/pull/22824))
-    * `foss/2025a` ([PR #22879](https://github.com/easybuilders/easybuild-easyconfigs/pull/22879))
   * *changes*
 
 
