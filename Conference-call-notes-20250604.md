@@ -6,13 +6,13 @@ Notes on the **271st** EasyBuild conference call, Wednesday 4 June 2025 (15:00 U
 
 List of attendees (15):
 
-* Sebastian Achilles
+* Sebastian Achilles (JSC, Germany)
 * Loris Ercole (CECA)
 * Davide Grassano (CECAM)
 * Jasper Grimm (University of York, UK)
 * Leonardo Honfi Camilo (Wageningen University, The Netherlands)
 * Georios Kafanas (ULHPC)
-* Sebastien Moretti
+* Sébastien Moretti (SIB, Switzerland)
 * Bart Oldeman (McGill, CQ, Digital Research Alliance Canada)
 * Jure Pečar (EMBL, Germany)
 * Jan Reuter (JSC, Germany)
@@ -202,5 +202,5 @@ List of attendees (15):
 
 ### Q&A / others
 
-* Davide: https://github.com/easybuilders/easybuild-framework/pull/4884
-* Jorg: Perl versions on Debian/Ubuntu https://github.com/easybuilders/easybuild-easyconfigs/pull/23030
+* Davide: Pointed out [Framework PR #4884](https://github.com/easybuilders/easybuild-framework/pull/4884), possible fix for [issue #4551](https://github.com/easybuilders/easybuild-framework/issues/4451)
+* Jorg: Pointed out Perl package now failing tests on Debian/Ubuntu, fixed by [easyconfigs PR #23030](https://github.com/easybuilders/easybuild-easyconfigs/pull/23030)
