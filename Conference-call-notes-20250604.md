@@ -198,7 +198,7 @@ List of attendees (15):
     - `foss` using GCC 14.2.0, Open MPI 5.0.7, FlexiBLAS 3.4.5
     - `intel` using Intel Compilers 2025.1.1, Intel MPI 2021.15.0
 - UCC-CUDA v1.3.0 w/ CUDA 12.8.0 for GCCcore 14.2.0 merged but not in 5.1.0 ([easyconfigs PR #22956](https://github.com/easybuilders/easybuild-easyconfigs/pull/22956)
-- GCC 14.3.0 was released 23 May, in 5.1.0 but not as part of high level toolchain (see [easyconfigs PR #22942](https://github.com/easybuilders/easybuild-easyconfigs/pull/22942). May be used as based for 2025b since GCC 15.1.0 has some issues.
+- GCC 14.3.0 was released 23 May, in 5.1.0 but not as part of high level toolchain (see [easyconfigs PR #22942](https://github.com/easybuilders/easybuild-easyconfigs/pull/22942). May be used as base for 2025b since GCC 15.1.0 has some issues.
 
 ### Q&A / others
 
