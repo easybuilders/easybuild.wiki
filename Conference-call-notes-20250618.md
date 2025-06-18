@@ -225,6 +225,7 @@ List of attendees (20):
         * https://github.com/rocm/rocm-examples requires way more (~50 ROCm packages)
     * AMD is shifting to monorepo for development of ROCm libraries, see https://github.com/ROCm/rocm-libraries/tree/develop/projects
     * improvements being made to get rid of hardcoded paths (`/opt/rocm`)
+    * see also ROCm overview that was added to EESSI documentation recently: https://eessi.io/docs/rocm
 * xtb got broken because it downloads unlocked dependencies ([issue #23105](https://github.com/easybuilders/easybuild-easyconfigs/issues/23105))
     * Mikael has been looking into similar issues with downloading happening during installation of Rust
 * Alexander: options to deal with "hermetic" CUDA requirement for TensorFlow
