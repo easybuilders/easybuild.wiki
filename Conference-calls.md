@@ -32,7 +32,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 16 July 2025 (08:00 UTC, 10:00 CEST) - hosted by ???
+* Wed 16 July 2025 (08:00 UTC, 10:00 CEST) - hosted by Alex
 * Wed 30 July 2025 (15:00 UTC, 17:00 CEST)
 * Wed 13 Aug 2025 (08:00 UTC, 10:00 CEST) - hosted by ???
 * Wed 27 Aug 2025 (15:00 UTC, 17:00 CEST)
