@@ -68,7 +68,7 @@ List of attendees (20):
 * **framework** *(merged PRs)*
   * *bug fixes*
     - fix handling of broken symlinks in `filetools.remove` ([PR #4921](https://github.com/easybuilders/easybuild-framework/pull/4921))
-    - Fix reporting of method name in `EasyBlock.run_step` ([PR #](https://github.com/easybuilders/easybuild-framework/pull/4920))
+    - Fix reporting of method name in `EasyBlock.run_step` ([PR #4920](https://github.com/easybuilders/easybuild-framework/pull/4920))
   * *enhancements*
     - add configuration option to ignore unversioned (0.0.0) Python packages ([PR #4912](https://github.com/easybuilders/easybuild-framework/pull/4912))
     - Add `required` argument to `get_cuda_cc_template_value` ([PR #4913](https://github.com/easybuilders/easybuild-framework/pull/4913))
