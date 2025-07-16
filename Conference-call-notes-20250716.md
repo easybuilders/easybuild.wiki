@@ -4,7 +4,7 @@ Notes on the **274th** EasyBuild conference call, Wednesday 16 July 2025 (08:00 
 
 #### Attendees
 
-List of attendees (17):
+List of attendees (11):
 
 * Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Jörg Saßmannshausen (Imperial College London, UK)
