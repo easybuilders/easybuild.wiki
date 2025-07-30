@@ -74,7 +74,7 @@ List of attendees (11):
     - don't use non-existing --enable-sve configure option when building FFTW on Arm system that supports SVE ([PR #3696](https://github.com/easybuilders/easybuild-easyblocks/pull/3696))
     - Add missing call to `make_module_step` for components in `Bundle` easyblock ([PR #3801](https://github.com/easybuilders/easybuild-easyblocks/pull/3801))
   * *enhancements* 
-    - symlink CUPTI files to standard locations in CUDA installation ([PR #3832](https://github.com/easybuilders/easybuild-easyblocks/pull/3832))
+    - symlink CUPTI files to standard locations in CUDA installation ([PR #3791](https://github.com/easybuilders/easybuild-easyblocks/pull/3791))
 
   * *updates*
     - ...
