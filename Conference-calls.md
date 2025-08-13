@@ -40,7 +40,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 * Wed 19 Nov 2025 (16:00 UTC, 17:00 CET)
 * Wed 3 Dec 2025 (09:00 UTC, 10:00 CET)
 * Wed 17 Dec 2025 (16:00 UTC, 17:00 CET)
-* ~~Wed 17 Dec 2025 (09:00 UTC, 10:00 CET)~~
+* ~~Wed 31 Dec 2025 (09:00 UTC, 10:00 CET)~~ (last day of 2025, no conf call!)
 * Wed 14 Jan 2026 (16:00 UTC, 17:00 CET)
 
 ### Notes
