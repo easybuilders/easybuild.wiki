@@ -22,7 +22,7 @@ List of attendees (24):
 * Mikael Öhman (Chalmers University of Technology, Sweden)
 * Iker Ortiz de Luzuriaga (DIPC, Spain)
 * Jure Pečar (EMBL, Germany)
-* Steffen Reichert
+* Steffen Reichert (ZIH, Dresden, Germany)
 * Jan Reuter (JSC, Germany)
 * Åke Sandgren (Umeå University, Sweden)
 * Jörg Saßmannshausen (Imperial College London, UK)
