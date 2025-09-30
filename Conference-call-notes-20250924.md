@@ -17,7 +17,7 @@ List of attendees (15):
 * Emik Lin (Univ. of Hong Kong)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Sébastien Moretti (SIB, Switzerland)
-* Bart Oldeman (McGill, CQ, Digital Research Alliance Canada
+* Bart Oldeman (McGill, CQ, Digital Research Alliance Canada)
 * Jan Reuter (JSC, Germany)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
