@@ -1,10 +1,33 @@
-# PyTorch working group
+# EasyBuild PyTorch working group
 
 ## Goal
 
 How can we streamline process to support new PyTorch versions?
 
----
+## Action points
+
+*(based on discussion on 20251009)*
+    
+- **[Kenneth]** implement support for `--test-step-mode` in framework
+    - `skip`, `minimal`, `basic` (default), `full` as possible values?
+        - `--test-step-mode=skip` as replacement for `--skip-test-step`?
+    - **[Alexander]** make PyTorch easyblock aware of it
+        - at least for `basic` mode
+        - current PyTorch test step would then correspond to `full`
+- **[Alex?]** define clear policy w.r.t. merging PyTorch easyconfig PRs
+    - minimal set of test installation that should pass
+    - break up process to add support for new PyTorch versions
+        - experimental easyconfig (passing basic test step)
+        - mature easyconfig (passing full test step)
+        - report problems in issue, follow up in subsequent PRs (adding more patch files, etc.)
+- **[Kenneth]** implement support for experimental easyconfigs
+    - `experimental` easyconfig parameter that can be set to `True`
+        - don't include those easyconfig files in EasyBuild release?
+    - auto-add `-EXPERIMENTAL` to module name + auto-hide module file
+    - for PyTorch: passing `basic` test step is sufficient to merge as experimental easyconfig file
+- **[Loris? Alex?]** evaluate performance benefits of from-source PyTorch installation
+    - vs container images
+    - vs `pip install torch` installation
 
 ## Meetings
 
@@ -137,29 +160,6 @@ attendees:
     - yes, sort of, see comments in recent PyTorch PRs like [easyconfigs PR #23923](https://github.com/easybuilders/easybuild-easyconfigs/pull/23923)
     - can we extract versions that were used from pre-built wheels?
         - maybe a range of versions?
-
-#### Action points
-    
-- (Kenneth/Alex) implement support for `--test-step-mode` in framework
-    - `skip`, `minimal`, `basic` (default), `full` as possible values?
-        - `--test-step-mode=skip` as replacement for `--skip-test-step`?
-    - (Alexander) make PyTorch easyblock aware of it
-        - at least for `basic` mode
-        - current PyTorch test step would then correspond to `full`
-- define clear policy w.r.t. merging PyTorch easyconfig PRs
-    - minimal set of test installation that should pass
-    - break up process to add support for new PyTorch versions
-        - experimental easyconfig (passing basic test step)
-        - mature easyconfig (passing full test step)
-        - report problems in issue, follow up in subsequent PRs (adding more patch files, etc.)
-- implement support for experimental easyconfigs
-    - `experimental` easyconfig parameter that can be set to `True`
-        - don't include those easyconfig files in EasyBuild release?
-    - auto-add `-EXPERIMENTAL` to module name + auto-hide module file
-    - for PyTorch: passing `basic` test step is sufficient to merge as experimental easyconfig file
-- evaluate performance benefits of from-source PyTorch installation
-    - vs container images
-    - vs `pip install torch` installation
     
     
 #### Next meeting
