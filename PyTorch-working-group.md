@@ -137,6 +137,7 @@ attendees:
     - `PyTorch` wrapper to allow for in-place update from wheel to from-source installation?
         - only really works for pure Python packages that only do `import torch`
         - Alex' experiment with `torchvision`
+            - see https://github.com/easybuilders/easybuild/issues/921#issuecomment-3386620931
             - playing with wheels vs from-source installations of PyTorch/torchvision
             - using pre-built wheel of PyTorch with torchvision from-source on top works, but you then can't swap to a from-source PyTorch
                 - only affects stuff that link to `libtorch.so`
