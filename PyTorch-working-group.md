@@ -6,7 +6,7 @@ How can we streamline process to support new PyTorch versions?
 
 ## Action points
 
-*(based on discussion on 20251009)*
+*(based on discussion on 20251009 - by KH)*
     
 - **[Kenneth]** implement support for `--test-step-mode` in framework
     - `skip`, `minimal`, `basic` (default), `full` as possible values?
