@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 8 Oct 2025 (08:00 UTC, 10:00 CEST)
+* Wed 22 Oct 2025 (15:00 UTC, 17:00 CEST)
 * topics:
   * overview of recent developments
   * update on common toolchains
@@ -32,7 +32,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 22 Oct 2025 (15:00 UTC, 17:00 CEST)
 * Wed 5 Nov 2025 (09:00 UTC, 10:00 CET)
 * Wed 19 Nov 2025 (16:00 UTC, 17:00 CET)
 * Wed 3 Dec 2025 (09:00 UTC, 10:00 CET)
@@ -44,6 +43,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20251008]]
  * [[Conference call notes 20250924]]
  * [[Conference call notes 20250910]]
  * [[Conference call notes 20250827]]
