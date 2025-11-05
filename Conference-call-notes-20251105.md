@@ -20,7 +20,7 @@ List of attendees (15):
 * Jörg Sassmannhausen (Imperial College London)
 * Leonardo Honfi (Wageningen University)
 * Loris Ercole
-* Mikael
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 
 
 #### Agenda
