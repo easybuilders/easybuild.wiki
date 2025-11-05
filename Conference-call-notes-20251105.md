@@ -13,6 +13,7 @@ List of attendees (15):
 * Davide Grassano (CECAM)
 * Georgios Kafanas (University of Luxembourg)
 * Helena Vela (DoItNow)
+* Kurt Lust (UAntwerpen / LUMI)
 * Jan Reuter (JSC, Germany)
 * Jarne Renders (Vrije Universiteit Brussel, Belgium)
 * Jasper Grimm (University of York, UK)
