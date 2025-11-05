@@ -12,7 +12,7 @@ List of attendees (15):
 * Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 * Davide Grassano (CECAM)
 * Georgios Kafanas (University of Luxembourg)
-* Helena Vela (DoItNow)
+* Helena Vela (DoITNow)
 * Kurt Lust (UAntwerpen / LUMI)
 * Jan Reuter (JSC, Germany)
 * Jarne Renders (Vrije Universiteit Brussel, Belgium)
