@@ -6,10 +6,10 @@ Notes on the **282st** EasyBuild conference call, Wednesday 05 Nov 2025 (08:00 U
 
 List of attendees (15):
 
-* Alex Domingo (VUB)
+* Alex Domingo (Vrije Universiteit Brussel, Belgium)
 * Alan O'Cais (freelancer)
-* Bob Droge (UG)
-* Cintia Willemyns (VUB)
+* Bob Dröge (Univ. of Groningen, The Netherlands)
+* Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 * Davide Grassano (CECAM)
 * Georgios Kafanas (University of Luxembourg)
 * Helena Vela (DoItNow)
