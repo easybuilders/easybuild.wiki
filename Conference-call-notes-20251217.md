@@ -7,35 +7,20 @@ Notes on the **285th** EasyBuild conference call, Wednesday 17 Dec 2025 (16:00 U
 List of attendees (14):
 
 * Ake Sandgren
-* Jurij Pecar
+* Jurij Pečar (EMBL, Germany)
 * Bart Verheyde (UCB) Pfizer
 * Roberto Scipioni Red Oak Consulting
 * Jorge Guerra Garcia (UPM)
-* Sebastien Moretti
+* Sébastien Moretti (SIB, Switzerland)
 * Andrea Piserchia (E4)
-* Georgios Kafanas (ULHPC)
-* Jan Reuter (JSC)
-* Jorge Delgado Guerrero (UPM)
+* Georgios Kafanas (University of Luxembourg)
+* Jan Reuter (JSC, Germany)
+* Jorge Delgado Guerrero (University of Luxembourg)
 * Jasper Grimm
 * Mikael Ohman
 * Bart
-* Alexander Grund
-* Vladislav Mogilev (BEAR)
-
-* Jorge Delgado Guerrero (University of Luxembourg)
-* Bob Dröge (Univ. of Groningen, The Netherlands)
-* Davide Grassano (CECAM)
 * Alexander Grund (ZIH, Dresden, Germany)
-* Sven Hansen (RWTH, Germany)
-* Kenneth Hoste (HPC-UGent)
-* Georgios Kafanas (University of Luxembourg)
-* Kurt Lust (UAntwerpen & LUMI User Support Team)
-* Sébastien Moretti (SIB, Switzerland)
-* Jurij Pečar (EMBL, Germany)
-* Jan Reuter (JSC, Germany)
-* Alexandre Strube (JSC, Germany)
-* Alain van Hoof (TU Eindhoven, The Netherlands)
-* Helena Vela Beltran (Do IT Now Spain)
+* Vladislav Mogilev (BEAR)
 
 #### Agenda
 
@@ -127,45 +112,6 @@ List of attendees (14):
 * **easyblocks** *(open PRs + issues)*
 
   * bug fixes/reports
-    - Set required environment variables in Python sanity check ([PR #3913](https://github.com/easybuilders/easybuild-easyblocks/pull/3913))
-    - `buildenv` block uses setenv and does not recognise PATH-like variables ([issue #4004](https://github.com/easybuilders/easybuild-easyblocks/issues/4004))
-  * enhancements
-    - `(***)` Add test for PyTorch test-results (XML files) parsing ([PR #3803](https://github.com/easybuilders/easybuild-easyblocks/pull/3803))
-        - would be nice to also merge PR for PyTorch 2.7.1 + CUDA (see [easyconfigs PR #23923](https://github.com/easybuilders/easybuild-easyconfigs/pull/23923))
-        - is it worth the effort to still have a CPU-only PyTorch
-            - CUDA-enabled PyTorch also supports running CPU-only anyway
-            - yes, there are use cases for this
-                - PyTorch installation on a CPU-only cluster, where CUDA should not be installed (to avoid confusing users)
-                - PyTorch as dependency for CPU-only tools that don't do heavy computation
-        - description of PyTorch without CUDA shouldn't claim it provides GPU support
-    - enhance LLVM easyblock to allow control over `$LLVM_PARALLEL_LINK_JOBS` ([PR #3971](https://github.com/easybuilders/easybuild-easyblocks/pull/3971))
-        - to help deal excessive memory requirements when building LLVM, see also [issue #3970](https://github.com/easybuilders/easybuild-easyblocks/issues/3970)
-        - requires using Ninja, make sense to aim for this with LLVM 21+
-    - enhance GROMACS easyblock to provide more control over building `gmxapi` Python package ([PR #3982](https://github.com/easybuilders/easybuild-easyblocks/pull/3982))
-    - enhance GROMACS easyblock to improve control over PLUMED support (native vs. patching) ([PR #3984](https://github.com/easybuilders/easybuild-easyblocks/pull/3984))
-    - Implement merging `Cargo.toml` file with workspace file ([PR #3988](https://github.com/easybuilders/easybuild-easyblocks/pull/3988))
-        - ways to avoid implementing our own TOML parser
-        - use `tombllib` which is available in Python 3.11, vendor it in EaysBuild framework to use in older versions
-        - see https://github.com/python/cpython/tree/3.14/Lib/tomllib
-    - Improve Mathematica easyblock to support license server configuration and version-specific executable names ([PR #3991](https://github.com/easybuilders/easybuild-easyblocks/pull/3991))
-    - Create lockfile for Cargo package if missing ([PR #3995](https://github.com/easybuilders/easybuild-easyblocks/pull/3995))
-    - Allow FlexiBLAS to link to MKL with LLVM ([PR #3997](https://github.com/easybuilders/easybuild-easyblocks/pull/3997))
-    - enhance QuantumESPRESSO easyblock to bind to 1 socket by default in test step ([PR #3998](https://github.com/easybuilders/easybuild-easyblocks/pull/3998))
-        - doesn't fully fix the problem that it intends to fix, but it does help in some contexts, and doesn't seem to hurt in others, so can be merged
-  * *updates*
-    - Update CP2K easyblock for v2024 and v2025 ([PR #3892](https://github.com/easybuilders/easybuild-easyblocks/pull/3892))
-    - Update jaxlib easyblock for jax 0.6.2 with CUDA-12.6.0 ([PR #3951](https://github.com/easybuilders/easybuild-easyblocks/pull/3951))
-    - enhance GROMACS easyblock to add support for optarch X86-64-V? notation ([PR #3981](https://github.com/easybuilders/easybuild-easyblocks/pull/3981))
-    - Update GAMESS easyblock for 20240715-R2 ([PR #3990](https://github.com/easybuilders/easybuild-easyblocks/pull/3990))
-    - update binutils easyblock to handle libzstd in binutils 2.40+ ([PR #3966](https://github.com/easybuilders/easybuild-easyblocks/pull/3966))
-  * *changes*
-    - Make `CargoPythonPackage` the default class for extensions/components of `CargoPythonBundle` ([PR #3993](https://github.com/easybuilders/easybuild-easyblocks/pull/3993))
-    - Call Cargo configure step from `CargoPythonPackage` ([PR #3996](https://github.com/easybuilders/easybuild-easyblocks/pull/3996))
-  * *code cleanup*
-    - Enable flake8-comprehension code style check and fix issues ([PR #3989](https://github.com/easybuilders/easybuild-easyblocks/pull/3989))
-  * *new easyblocks*
-    - add custom easyblock for Kokkos ([PR #3893](https://github.com/easybuilders/easybuild-easyblocks/pull/3893))
-    - new easyblock for sentaurus ([PR #4001](https://github.com/easybuilders/easybuild-easyblocks/pull/4001))
 
 * **easyconfigs** *(open PRs + issues)*
   * *bug fixes/reports*
@@ -175,11 +121,7 @@ List of attendees (14):
   * *(noteworthy) new software*
     * ...
   * software updates
-    * PyTorch v2.3.0 w/ `foss/2023b` + CUDA 12.4.0 ([PR #23553](https://github.com/easybuilders/easybuild-easyconfigs/pull/23553))
-    * PyTorch v2.6.0 w/ `foss/2024a` + CUDA 12.6.0 ([PR #23433](https://github.com/easybuilders/easybuild-easyconfigs/pull/23433))
-    * PyTorch v2.7.1 w/ `foss/2024a` + CUDA 12.6.0 ([PR #23923](https://github.com/easybuilders/easybuild-easyconfigs/pull/23923))
-    * CP2K v2025.2 w/ `foss/2025a` ([PR #23696](https://github.com/easybuilders/easybuild-easyconfigs/pull/23696))
-    * R-bundle-Bioconductor v3.22 w/ `foss/2025b` ([PR #24469](https://github.com/easybuilders/easybuild-easyconfigs/pull/24469))
+    * ...
   * *changes*
     * ...
 
