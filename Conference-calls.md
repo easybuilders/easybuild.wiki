@@ -49,6 +49,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20251217]]
  * [[Conference call notes 20251203]]
  * [[Conference call notes 20251119]]
  * [[Conference call notes 20251105]]
