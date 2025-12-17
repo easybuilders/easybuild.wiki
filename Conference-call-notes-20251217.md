@@ -32,18 +32,17 @@ List of attendees (14):
 * latest EasyBuild release: EasyBuild v5.1.2 (26 Sept 2025)
 * next (stable) EasyBuild release: EasyBuid v5.2.0 *(ETA: ASAP)*
     * incl. support for LLVM-based toolchain, NVHPC toolchain, etc.
-    * window of opportunity for merging PRs to be included in EasyBuild v5.2.0 has closed
-    * one remaining PR: https://github.com/easybuilders/easybuild-easyblocks/pull/3803
+    * window of opportunity for merging PRs to be included in EasyBuild v5.2.0 has closed, `5.2.x` branch created in framework for release.
+    * one remaining blocking PR: https://github.com/easybuilders/easybuild-easyblocks/pull/3803
     * planning to start regression test & start preparing release notes end of this week...
 
 #### News
 
 * 11th EasyBuild User Meeting: 21-23 April 2026 @ Portugal, see https://easybuild.io/eum26
-* `jsc-zen3` bot unavailable from Wed 3 Dec 7am until (potentially) Thu 7pm
-    * see also https://status.jsc.fz-juelich.de/services/40
 
 #### Merge sprints
 
+- Dec 15 merge sprint, open easyconfig PRs 575 -> 533. 
 - future easyconfigs merge sprints planned:
     - Mon 16 Feb 2026
     - Mon 13 Apr 2026
@@ -54,113 +53,60 @@ List of attendees (14):
 
 #### Merged PRs
 
-*(changed made in PRs marked with `*` are included latest EasyBuild stable release)*
+*(changed made in PRs marked with `*` are included in latest EasyBuild stable release)*
 
 * **blog/docs** *(merged PRs)*
   * ...
 
 * **framework** *(merged PRs)*
-  * *bug fixes*
-    - Don't append empty component to `start_dir` in `EasyBlock.guess_start_dir` ([PR #5057](https://github.com/easybuilders/easybuild-framework/pull/5057))
   * *enhancements*
-    - Make specifying `exts_defaultclass` optional ([PR #4800](https://github.com/easybuilders/easybuild-framework/pull/4800))
-    - retry fetching source file for extensions from PyPI with alternative filename (with `-` replaced with `_` in extension name) ([PR #4943](https://github.com/easybuilders/easybuild-framework/pull/4943))
-    - Add templates for source with just version numbers (like `VERSION_TAR_GZ` and `V_VERSION_TAR_GZ`) ([PR #5025](https://github.com/easybuilders/easybuild-framework/pull/5025))
-    - Add templates for patch versions ([PR #5028](https://github.com/easybuilders/easybuild-framework/pull/5028))
-    - Print total runtime of all builds ([PR #5032](https://github.com/easybuilders/easybuild-framework/pull/5032))
-    - Add runtime_only options to `EasyConfig.dependency_names` method ([PR #5044](https://github.com/easybuilders/easybuild-framework/pull/5044))
-    - Remove superflous module `list` call in `ModulesTool.load` ([PR #5046](https://github.com/easybuilders/easybuild-framework/pull/5046))
-    - Add backtrace to logged exception ([PR #5047](https://github.com/easybuilders/easybuild-framework/pull/5047))
-    - add support both `$VAR` and `${VAR}` variable formats in `modextravars` ([PR #5049](https://github.com/easybuilders/easybuild-framework/pull/5049))
-    - Show more readable error message when uploading gist or posting comment failed ([PR #5056](https://github.com/easybuilders/easybuild-framework/pull/5056))
-  * *changes*
-    - unset `$PROMPT_COMMAND` in `cmd.sh` shell ([PR #5034](https://github.com/easybuilders/easybuild-framework/pull/5034))
-  * *code cleanup*
-    - Enable flake8-comprehension code style check and fix issues ([PR #5043](https://github.com/easybuilders/easybuild-framework/pull/5043))
-  * *CI/test suite*
-    - Introduce `saved_env` context manager for restoring environment in tests ([PR #5015](https://github.com/easybuilders/easybuild-framework/pull/5015))
-    - Disable trace output by default in tests ([PR #5053](https://github.com/easybuilders/easybuild-framework/pull/5053))
-  * *other*
-    - add example hook for updating OpenSSL 1.x dependency to 3.x ([PR #5035](https://github.com/easybuilders/easybuild-framework/pull/5035))
+    - `*` Don't show command string again when showing in which folder it runs ([PR #5003](https://github.com/easybuilders/easybuild-framework/pull/5003))
+    - `*` make NVHPC a full toolchain with nvidia-compilers, NVHPCX, NVBLAS, and NVScaLAPACK ([PR #4927](https://github.com/easybuilders/easybuild-framework/pull/4927))
+    - `*` Add `--keep-going` option to fail at the end not at first failing installation + use proper exit code as determined by `main` function ([PR #5022](https://github.com/easybuilders/easybuild-framework/pull/5022))
+    - `*` Vendor copy of `tomli-w` 1.2.0, use it to implement `dump_toml` function in `easybuild.tools.filetools` ([PR #5071](https://github.com/easybuilders/easybuild-framework/pull/5071))
+    - `*` Vendor a copy of `tomli` in `easybuild.tools.tomllib` ([PR #5063](https://github.com/easybuilders/easybuild-framework/pull/5063))
+    - `*` allow `f` suffix in CUDA compute capabilities ([PR #5067](https://github.com/easybuilders/easybuild-framework/pull/5067))
+    - `*` Handle `post_install_patches` in GitHub uploads ([PR #5016](https://github.com/easybuilders/easybuild-framework/pull/5016))
+    - `*` Improve test report formatting ([PR #5018](https://github.com/easybuilders/easybuild-framework/pull/5018))
+    - `*` Add support for `--disable-robot` ([PR #4781](https://github.com/easybuilders/easybuild-framework/pull/4781))
+    - `*` Make command environment of shell commands more discoverable in the log ([PR #4999](https://github.com/easybuilders/easybuild-framework/pull/4999))
+    - `*` Remove escaping when converting `EasyBuildError` to a string ([PR #5009](https://github.com/easybuilders/easybuild-framework/pull/5009))
+    - `*` add `search_path_vars_headers` and `search_path_vars_linker` properties to `Toolchain` ([PR #5031](https://github.com/easybuilders/easybuild-framework/pull/5031))
+    - `*` deprecate support for running EasyBuild with Python < 3.9 ([PR #4966](https://github.com/easybuilders/easybuild-framework/pull/4966))
+    - `*` Implementing a new LLVM based toolchain ([PR #5018](https://github.com/easybuilders/easybuild-framework/pull/5018))
+    - `*` add custom GitHub Actions workflow to run tests with Python 3.6 in Ubuntu 20.04 container ([PR #4790](https://github.com/easybuilders/easybuild-framework/pull/4790))
+    - `*` Set $___EASYBUILD___ environment variable to 'EasyBuild' to indicate that you're in an EasyBuild session ([PR #5058](https://github.com/easybuilders/easybuild-framework/pull/5058))
+  * *bug fixes*
+    - `*` fix subtoolchains for nvompi + old NVHPC toolchains, and mark nvidia-compilers as optional subtoolchain since it's only used for recent NVHPC versions ([PR #5073](https://github.com/easybuilders/easybuild-framework/pull/5073))
+    - `*` Don't append empty component to `start_dir` in `EasyBlock.guess_start_dir` ([PR #5057](https://github.com/easybuilders/easybuild-framework/pull/5057))
+    - `*` Fix typo in `EasyConfig.update` error message ([PR #5072](https://github.com/easybuilders/easybuild-framework/pull/5072))
+    - `*` Add back CI for Python 3.6 by using pyenv ([PR #5064](https://github.com/easybuilders/easybuild-framework/pull/5064))
+    - `*` fix test_github_det_commit_status by using more recent commits ([PR #5066](https://github.com/easybuilders/easybuild-framework/pull/5066))
+
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    - fix search_file for path configuration files in `PythonBundle` and `PythonPackage` ([PR #3975](https://github.com/easybuilders/easybuild-easyblocks/pull/3975))
-    - return result of configure/build/install step in `CMakeNinja` easyblock ([PR #3999](https://github.com/easybuilders/easybuild-easyblocks/pull/3999))
+    - ...
   * *enhancements*
-    - honor `(pre)configopts`, `(pre)buildopts` and `(pre)testopts` in custom easyblock for HPCG ([PR #3986](https://github.com/easybuilders/easybuild-easyblocks/pull/3986))
-    - allow to enable/disable standard library C++ modules in LLVM easyblock ([PR #3994](https://github.com/easybuilders/easybuild-easyblocks/pull/3994))
-    - add options to `CMakeMake.configure_step` to not fail on non-zero exit code of '`cmake`' command and to return full result of '`cmake`' shell command ([PR #4000](https://github.com/easybuilders/easybuild-easyblocks/pull/4000))
-  * *updates*
-    - Update Mathematica easyblock to support versions > 14.1 ([PR #3707](https://github.com/easybuilders/easybuild-easyblocks/pull/3707))
-    - Update LAMMPS easyblock: v2025 fix + extra tests ([PR #3894](https://github.com/easybuilders/easybuild-easyblocks/pull/3894))
-    - Update WRF easyblock for Intel compilers >= 2024 (icx, ...) ([PR #3992](https://github.com/easybuilders/easybuild-easyblocks/pull/3992))
-  * *changes*
-    - ...
-  * *new*
-    - add custom easyblock for gnupg-bundle ([PR #3972](https://github.com/easybuilders/easybuild-easyblocks/pull/3972))
-    - add custom easyblock for QEMU ([PR #3976](https://github.com/easybuilders/easybuild-easyblocks/pull/3976))
-    - add custom easyblock for pocl ([PR #3978](https://github.com/easybuilders/easybuild-easyblocks/pull/3978))
-  * *code cleanup*
-    - ...
-  * *CI*
-    - ...
+
 
 * **easyconfigs** *(merged PRs)*
 
-  * ***~110** easyconfig PRs were merged since last conf call \o/*
+  * ***~100,000** easyconfig PRs were merged since last conf call \o/*
   * *bug fixes/reports*
-    - fix python-igraph easyconfigs to actually use igraph dependency rather than build one + update easyconfig for synthcity 0.2.11 accordingly (changed version for ipython-igraph dependency) ([PR #24288](https://github.com/easybuilders/easybuild-easyconfigs/pull/24288))
-    - use custom easyblock for gnupg-bundle that ensures that UNIX sockets can be created for tests ([PR #24359](https://github.com/easybuilders/easybuild-easyconfigs/pull/24359))
-    - use custom easyblock in recent pocl easyconfigs ([PR #24375](https://github.com/easybuilders/easybuild-easyconfigs/pull/24375))
-    - add patch to LLVM 20.1.x easyconfig to fix bindc commonblocks in fortran compilation ([PR #24495](https://github.com/easybuilders/easybuild-easyconfigs/pull/24495))
-    - add missing ETE dependency for PICRUSt2 v2.6.1 ([PR #24655](https://github.com/easybuilders/easybuild-easyconfigs/pull/24655))
-    - add Python as build dependency for recent QuantumESPRESSO easyconfigs, to ensure pipes Python module is available ([PR #24694](https://github.com/easybuilders/easybuild-easyconfigs/pull/24694))
-    - add patch to LLVM 20.1.8 to always link compiler-rt to flang after libgcc ([PR #24661](https://github.com/easybuilders/easybuild-easyconfigs/pull/24661))
-  * *enhancements*
-    - add cuda-binding, cuda-core, cuda-pathfinder extensions to CUDA-Python v12.8.0 + add easyconfigs for numba-cuda v0.20.0, filecheck-python v1.0.3 w/ foss/2025a + CUDA 12.8.0 ([PR #24665](https://github.com/easybuilders/easybuild-easyconfigs/pull/24665))
-  * *(noteworthy) new software*
     - ...
-  * *noteworthy software updates*
-    * CUDA 13.0.2 ([PR #24635](https://github.com/easybuilders/easybuild-easyconfigs/pull/24635))
-    * [foss/2025a] R-bundle-CRAN v2025.10 ([PR #24389](https://github.com/easybuilders/easybuild-easyconfigs/pull/24389)) + R-bundle-Bioconductor v3.22 w/ R 4.5.1 ([PR #24626](https://github.com/easybuilders/easybuild-easyconfigs/pull/24626))
-  * *cleanup*
-    - ...
-  * *changes*
-    - avoid using bundled HTSlib in Stacks 2.68 + move to GCC toolchain ([PR #24701](https://github.com/easybuilders/easybuild-easyconfigs/pull/24701))
-    - Unbundle python-zlib-ng ([PR #24718](https://github.com/easybuilders/easybuild-easyconfigs/pull/24718))
-        - How far back should we update `zlib-ng` easyconfigs?
-            - 2-3 generations of easyconfigs back makes sense, if the required effort is reasonable
-            - we need to make sure that nothing depending on `zlib-ng` currently requires the Python bindings...
-        - going forward (next common toolchain?) we're considering replacing `zlib` with `zlib-ng`
 
 #### Open (active) PRs
 
-**PRs marked with `(***)` are considered blockers for releasing EasBuild v5.2.0**
-
+**PRs marked with `(***)` are considered blockers for releasing EasyBuild v5.2.0**
+  * `***` Fix issues with PyTorch test-results (XML files) parsing and add tests
+([PR #5072](https://github.com/easybuilders/easybuild-easyblocks/pull/3803))
+ 
 * **blog/docs** *(open PRs + issues)*
   * ...
 
 * **framework** *(open PRs + issues)*
-  * *bugs*
-    - Building easyconfigs with many extensions is much slower with EasyBuild 5.x than with EasyBuild 4.x ([issue #5052](https://github.com/easybuilders/easybuild-framework/issues/5052))
-  * *enhancements*
-    - `(***)` new LLVM based toolchain ([PR #4914](https://github.com/easybuilders/easybuild-framework/pull/4914))
-    - `(***)` make NVHPC a full toolchain with nvidia-compilers, NVHPCX and NVBLAS ([PR #4927](https://github.com/easybuilders/easybuild-framework/pull/4927))
-    - Honor `sanity_check_commands` & `sanity_check_paths` from extensions ([PR #5012](https://github.com/easybuilders/easybuild-framework/pull/5012))
-    - Add `--keep-going option` to fail at the end not at first failing installation ([PR #5022](https://github.com/easybuilders/easybuild-framework/pull/5022))
-    - Add environment variable for profiling EasyBuild ([PR #5040](https://github.com/easybuilders/easybuild-framework/pull/5040))
-    - Add `--debug-module-cmds` option ([PR #5045](https://github.com/easybuilders/easybuild-framework/pull/5045))
-    - Load dependencies of SYSTEM toolchain by full name ([PR #5051](https://github.com/easybuilders/easybuild-framework/pull/5051))
-    - pick up on `config.cfg` EasyBuild configuration file in current working directory ([PR #5054](https://github.com/easybuilders/easybuild-framework/pull/5054))
-    - `(***)` Set `$___EASYBUILD___` environment variable to `'EasyBuild'` to indicate that you're in an EasyBuild session ([PR #5058](https://github.com/easybuilders/easybuild-framework/pull/5058))
-  * *code cleanup*
-    - ...
-  * *changes*
-    - `(***)` Deprecate support for running EasyBuild with Python < 3.9 ([PR #4966](https://github.com/easybuilders/easybuild-framework/pull/4966))
-  * *CI/test suite*
-    - `test_github_det_commit_status` failing ([PR #5062](https://github.com/easybuilders/easybuild-framework/issues/5062))
-
+  * ...
 
 * **easyblocks** *(open PRs + issues)*
 
