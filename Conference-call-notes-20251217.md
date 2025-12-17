@@ -6,6 +6,22 @@ Notes on the **285th** EasyBuild conference call, Wednesday 17 Dec 2025 (16:00 U
 
 List of attendees (14):
 
+* Ake Sandgren
+* Jurij Pecar
+* Bart Verheyde (UCB) Pfizer
+* Roberto Scipioni Red Oak Consulting
+* Jorge Guerra Garcia (UPM)
+* Sebastien Moretti
+* Andrea Piserchia (E4)
+* Georgios Kafanas (ULHPC)
+* Jan Reuter (JSC)
+* Jorge Delgado Guerrero (UPM)
+* Jasper Grimm
+* Mikael Ohman
+* Bart
+* Alexander Grund
+* Vladislav Mogilev (BEAR)
+
 * Jorge Delgado Guerrero (University of Luxembourg)
 * Bob Dröge (Univ. of Groningen, The Netherlands)
 * Davide Grassano (CECAM)
@@ -190,4 +206,16 @@ List of attendees (14):
 
 ### Q&A / other
 
-* 
+* Bart Verheyde: RELION https://github.com/easybuilders/easybuild-easyconfigs/pull/19678
+Jasper:
+I've been working on an updated PR based on my old PR for RELION; I've been waiting on the new PyTorch
+19678 is mine, I'm working on an updated version
+I've been waiting for PyTorch w/CUDA for a new toolchain
+some of the more hacky stuff in the easyconfig will be simpler now that we have the Dataset easyblock
+which will help review
+it's complicated, lots of different ways to install/configure it. Lots of people have their own ideas about what is important
+I tried to get a sensible base install that is easy enough to modify
+getting it to this point was tricky, their upstream docs involve overlaying a conda env on the compiled RELION code. obviously we'd rather avoid conda
+I'll open a PR in the new year I thikn
+they're also allergic to bumping the version lol
+
