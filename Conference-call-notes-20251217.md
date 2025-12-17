@@ -6,21 +6,22 @@ Notes on the **285th** EasyBuild conference call, Wednesday 17 Dec 2025 (16:00 U
 
 List of attendees (14):
 
-* Ake Sandgren
-* Jurij Pečar (EMBL, Germany)
-* Bart Verheyde (UCB) Pfizer
-* Roberto Scipioni Red Oak Consulting
-* Jorge Guerra Garcia (UPM)
-* Sébastien Moretti (SIB, Switzerland)
-* Andrea Piserchia (E4)
-* Georgios Kafanas (University of Luxembourg)
-* Jan Reuter (JSC, Germany)
 * Jorge Delgado Guerrero (University of Luxembourg)
-* Jasper Grimm
-* Mikael Ohman
-* Bart
+* Jasper Grimm (University of York, UK)
 * Alexander Grund (ZIH, Dresden, Germany)
-* Vladislav Mogilev (BEAR)
+* Jorge Guerra Garcia (Universidad Politécnica de Madrid, Spain)
+* Georgios Kafanas (University of Luxembourg)
+* Vladislav Mogilev (Univ. of Birmingham, UK)
+* Sébastien Moretti (SIB, Switzerland)
+* Jurij Pečar (EMBL, Germany)
+* Andrea Piserchia (E4)
+* Jan Reuter (JSC, Germany)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Bart Oldeman (McGill, Calcul Québec, Digital Research Alliance Canada)
+* Åke Sandgren (Umeå University, Sweden)
+* Roberto Scipioni (Red Oak Consulting)
+* Bart Verheyde (UCB Pharmaceutical Manufacturing)
+
 
 #### Agenda
 
@@ -34,7 +35,7 @@ List of attendees (14):
 * next (stable) EasyBuild release: EasyBuid v5.2.0 *(ETA: ASAP)*
     * incl. support for LLVM-based toolchain, NVHPC toolchain, etc.
     * window of opportunity for merging PRs to be included in EasyBuild v5.2.0 has closed, `5.2.x` branch created in framework for release.
-    * one remaining blocking PR: https://github.com/easybuilders/easybuild-easyblocks/pull/3803
+    * one remaining blocking PR: ([#3083](https://github.com/easybuilders/easybuild-easyblocks/pull/3803)). Alexander said there were no inherent showstoppers with this PR, it just needs testing.
     * planning to start regression test & start preparing release notes end of this week...
 
 #### News
@@ -84,24 +85,21 @@ List of attendees (14):
     - `*` Add back CI for Python 3.6 by using pyenv ([PR #5064](https://github.com/easybuilders/easybuild-framework/pull/5064))
     - `*` fix test_github_det_commit_status by using more recent commits ([PR #5066](https://github.com/easybuilders/easybuild-framework/pull/5066))
 
-
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
     - ...
   * *enhancements*
 
-
 * **easyconfigs** *(merged PRs)*
 
-  * ***~100,000** easyconfig PRs were merged since last conf call \o/*
+  * ***~170** easyconfig PRs were merged since last conf call \o/*
   * *bug fixes/reports*
     - ...
 
 #### Open (active) PRs
 
 **PRs marked with `(***)` are considered blockers for releasing EasyBuild v5.2.0**
-  * `***` Fix issues with PyTorch test-results (XML files) parsing and add tests
-([PR #5072](https://github.com/easybuilders/easybuild-easyblocks/pull/3803))
+  * `***` Fix issues with PyTorch test-results (XML files) parsing and add tests ([PR #5072](https://github.com/easybuilders/easybuild-easyblocks/pull/3803))
  
 * **blog/docs** *(open PRs + issues)*
   * ...
@@ -135,8 +133,6 @@ List of attendees (14):
 
 ### Common toolchains
 
-- 
-
 #### `2026a`
 
 - ETA early 2026
@@ -148,16 +144,7 @@ List of attendees (14):
 
 ### Q&A / other
 
-* Bart Verheyde: RELION https://github.com/easybuilders/easybuild-easyconfigs/pull/19678
-Jasper:
-I've been working on an updated PR based on my old PR for RELION; I've been waiting on the new PyTorch
-19678 is mine, I'm working on an updated version
-I've been waiting for PyTorch w/CUDA for a new toolchain
-some of the more hacky stuff in the easyconfig will be simpler now that we have the Dataset easyblock
-which will help review
-it's complicated, lots of different ways to install/configure it. Lots of people have their own ideas about what is important
-I tried to get a sensible base install that is easy enough to modify
-getting it to this point was tricky, their upstream docs involve overlaying a conda env on the compiled RELION code. obviously we'd rather avoid conda
-I'll open a PR in the new year I thikn
-they're also allergic to bumping the version lol
+* Bart Verheyde: ([RELION, see PR #19678](https://github.com/easybuilders/easybuild-easyconfigs/pull/19678)). This PR compiled for him with `foss/2023a` so he was wondering why it wasn't merged, and if it can be updated for 2025b toolchains.
+Jasper replied he's been working on an updated PR based on this old PR for RELION, but he's been waiting on the new PyTorch with CUDA,
+and the easyconfig will be simpler now that we have the Dataset easyblock. He thinks he can open a new PR in 2026.
 
