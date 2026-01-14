@@ -75,7 +75,7 @@ List of attendees (14):
     - `*` Remove escaping when converting `EasyBuildError` to a string ([PR #5009](https://github.com/easybuilders/easybuild-framework/pull/5009))
     - `*` add `search_path_vars_headers` and `search_path_vars_linker` properties to `Toolchain` ([PR #5031](https://github.com/easybuilders/easybuild-framework/pull/5031))
     - `*` deprecate support for running EasyBuild with Python < 3.9 ([PR #4966](https://github.com/easybuilders/easybuild-framework/pull/4966))
-    - `*` Implementing a new LLVM based toolchain ([PR #5018](https://github.com/easybuilders/easybuild-framework/pull/5018))
+    - `*` Improve test report formatting ([PR #5018](https://github.com/easybuilders/easybuild-framework/pull/5018))
     - `*` add custom GitHub Actions workflow to run tests with Python 3.6 in Ubuntu 20.04 container ([PR #4790](https://github.com/easybuilders/easybuild-framework/pull/4790))
     - `*` Set $___EASYBUILD___ environment variable to 'EasyBuild' to indicate that you're in an EasyBuild session ([PR #5058](https://github.com/easybuilders/easybuild-framework/pull/5058))
   * *bug fixes*
