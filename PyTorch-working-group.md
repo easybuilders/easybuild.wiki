@@ -31,16 +31,99 @@ How can we streamline process to support new PyTorch versions?
 
 ## Meetings
 
-### 20251113
+### 20251212
 
-*(Thu 13 Nov'25 15:00 CET)*
+*(Fri 12 Dec'25 14:00 CET)*
 
 attendees:
-- ...
+- Kenneth Hoste (HPC-UGent, Belgium)
+- Alex Domingo (Vrije Universiteit Brussel, Belgium)
+- Lara Peeters (HPC-UGent, Belgium)
+- Emmanuel Kiefer (LuxProvide, Luxembourg)
+- Alexander Grund, a.k.a. Flamefire (ZIH, TU Dresden, Germany)
 
 #### Notes
 
-- ...
+- PyTorch 2.7.1 test suite
+    ```
+    == FAILED: Installation ended unsuccessfully: An error was raised during test step: 'Too many failed tests (8), maximum allowed is 6' (took 45 hours 20 mins 28 secs)
+    == Results of the build can be found in the log file(s) /tmp/eb-znw1uvam/easybuild-PyTorch-2.7.1-20251207.140221.MdHXg.log
+    WARNING: 8 test failures, 0 test errors (out of 262242):
+            distributed/_composable/fsdp/test_fully_shard_state_dict (1 failed, 1 passed, 4 skipped, 0 errors)
+            distributed/test_store (1 failed, 32 passed, 0 skipped, 0 errors)
+            dynamo/test_error_messages (1 failed, 33 passed, 0 skipped, 0 errors)
+            inductor/test_cpu_select_algorithm (2 failed, 22 passed, 1577 skipped, 0 errors)
+            inductor/test_select_algorithm (2 failed, 17 passed, 0 skipped, 0 errors)
+            test_testing (1 failed, 1997 passed, 67 skipped, 0 errors)
+    ```
+    - test build took ~45h, 8 failing tests out of 262k (0.00005%...)
+        - filter out individual tests that take too long (see EasyBuild log)
+        - PyTorch devs shard the tests across different systems
+        - core test set
+    - tests that catch problems with compatibility of dependency versions
+        - CUTLASS, Triton
+    - cut up development phase
+        - initially: only core tests + "important" (groups of) tests that really caught problems for us in the past
+            - tagged as experimental
+                - should also be triggered for stuff that depends on this PyTorch
+                ```python
+                name = torchvision
+                dependencies = [
+                    # PyTorch/2.7.1-foss-2025a-CUDA-13
+                    # $EASYBUILD_EXPERIMENTAL_EASYCONFIGS=PyTorch,torchvision
+                    ('PyTorch', '2.7.1')
+                ]
+                experimental = True   # implies hidden module
+                ```
+            - allows to more easily install stuff on top of it (which may also surface problems)
+            - experimental modules should be hidden from users
+            - module load message to signal to users that this module is experimental
+            - 'experimental' value for moduleclass
+            - still include in EasyBuild release
+            - policy for "good enough to be experimental"
+                - failing tests in full test suite (<1% failing tests)?
+                    - check # failing tests per test suite (max. 1% failing per test suite?)
+                    - example:
+                      ```
+                      Failed suites (12):
+                        distributed/tensor/test_attention (2/6)
+                        distributed/test_c10d_functional_native (1/32)
+                        distributed/test_c10d_nccl (1/6)
+                        dynamo/test_misc (2/596)
+                        dynamo/test_structured_trace (3/29)
+                        inductor/test_cutlass_backend (145/152)
+                        inductor/test_fp8 (12/336)
+                        inductor/test_max_autotune (26/182)
+                        inductor/test_pad_mm (1/19)
+                        inductor/test_torchinductor_strided_blocks (26/297)
+                        inductor/test_triton_kernels (2/361)
+                        profiler/test_profiler (1/81)
+                        ```
+                - lowest bar: pass `core` tests
+                    - cfr. feedback in https://github.com/pytorch/pytorch/issues/167721
+                    - patch out failing tests that we're happy to ignore (based on comparison with upstream build)
+                    - how many tests? how long would it take?
+                - test systems
+                    - `jsc-zen3` bot (A100)
+                    - should cover atleast 2 GPU generations => also cover an H100 system
+        - fully vetted: 
+            - more thorough testing # eb --test-mode=full
+            - => goal is to make it non-experimental, after checking details on failing tests
+- Alexander uses pip installed PyTorch (from upstream) to check whether tests work upstream
+    - Python (+ CUDA) module to set up Python venv and pip install in it
+        - used to run tests with upstream build of PyTorch
+    - `cmd.sh` interactive shell is used to determine shell environment
+    - used to determine whether failing test is worth looking into, or not (do-not-care tests, only fails for specific platform, etc.)
+    - PyTorch CI takes open `DISABLED test_xxx` issues into account
+        - see for example https://github.com/pytorch/pytorch/issues/170259
+- PyTorch shows string like `python test/distributed/tensor/test_attention.py RingFlexAttentionTest.test_ring_flex_attention_document_mask` to easily run particular test in isolation
+- communication with PyTorch devs
+    - see request for input on minimal test suite: https://github.com/pytorch/pytorch/issues/167721
+    - (Kenneth) try to get in touch with PyTorch devs, set up a call
+- additional links w.r.t. PyTorch testing & benchmarking (via Xavier B.)
+    - https://hud.pytorch.org/
+    - https://github.com/pytorch/pytorch/wiki/Using-hud.pytorch.org
+    - https://hud.pytorch.org/benchmark/benchmark_list
 
 ---
 
