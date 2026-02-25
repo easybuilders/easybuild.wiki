@@ -22,7 +22,8 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 25 Feb 2026 (09:00 UTC, 10:00 CET)
+* Wed 11 Mar 2026 (16:00 UTC, 17:00 CET)
+  * *(clashes with EuroHPC Summit 2026, someone other than Kenneth will host the meeting)*
 * topics:
   * overview of recent developments
   * update on common toolchains
@@ -32,7 +33,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 11 Mar 2026 (16:00 UTC, 17:00 CET) *(clashes with EuroHPC Summit 2026?)*
 * Wed 25 Mar 2026 (09:00 UTC, 10:00 CET)
 * Wed 8 Apr 2026 (15:00 UTC, 17:00 CEST)
 * Wed 22 Apr 2026 (08:00 UTC, 10:00 CEST) *(skipped due to EasyBuild User Meeting)*
@@ -44,6 +44,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20260225]]
  * [[Conference call notes 20260211]]
  * [[Conference call notes 20260128]]
  * [[Conference call notes 20260114]]
