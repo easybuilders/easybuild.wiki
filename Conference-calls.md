@@ -24,7 +24,6 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 * Wed 11 Mar 2026 (16:00 UTC, 17:00 CET)
   * *(hosted by Bart Oldeman)*
-someone other than Kenneth will host the meeting)*
 * topics:
   * overview of recent developments
   * update on common toolchains
