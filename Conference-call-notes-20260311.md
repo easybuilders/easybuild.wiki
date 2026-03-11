@@ -92,6 +92,8 @@ List of attendees (20):
     - take into account that no Python dependency may be provided when setting $Python3_ROOT_DIR in configure step of PythonPackage easyblock ([PR #4079](https://github.com/easybuilders/easybuild-easyblocks/pull/4079))
   * *enhancements*
     - add search paths to CUPTI in installations of nvidia-compilers with CUDA ([PR #4085](https://github.com/easybuilders/easybuild-easyblocks/pull/4085))
+  * *updates*
+    - ...
   * *changes*
     - ...
   * *new*
@@ -168,20 +170,29 @@ List of attendees (20):
 * **easyblocks** *(open PRs + issues)*
 
   * bug fixes/reports
-    - Fix `ofi_internal` for impi ([PR #4075](https://github.com/easybuilders/easybuild-easyblocks/pull/4075))
+    - Fix start_dir for components of Bundle easyblock ([PR #3769](https://github.com/easybuilders/easybuild-easyblocks/pull/3769))
+    - Restructure RPATH and elf interpreter setting for Java, and add the LIBRARY_PATH to the additional RPATH and separate java awt libs ([PR #3583](https://github.com/easybuilders/easybuild-easyblocks/pull/3583))
+    - add guard to sanity check in custom easyblock for Stata to avoid running ldd on non ELF executable ([PR #4077](https://github.com/easybuilders/easybuild-easyblocks/pull/4077))
+    - Fix LLVM easyblock for no-runtime builds (like Clang 20.1.8) ([PR #4083](https://github.com/easybuilders/easybuild-easyblocks/pull/4083))
+    - Updated Boost easyblock to avoid libboost_system on version 1.89 or higher ([PR #4088](https://github.com/easybuilders/easybuild-easyblocks/pull/4088))
   * enhancements
+    - support installing pmemd only for Amber easyblock ([PR #4093](https://github.com/easybuilders/easybuild-easyblocks/pull/4093))
+    - add support for --ignore-test-failure to amber easyblock ([PR #4084](https://github.com/easybuilders/easybuild-easyblocks/pull/4084))
+    - Allow specifying the target directory for the Tarball easyblock ([PR #4091](https://github.com/easybuilders/easybuild-easyblocks/pull/4091))
+    - Set TORCH_CUDA_ARCH_LIST in PyTorch modules ([PR #4080](https://github.com/easybuilders/easybuild-easyblocks/pull/4080))
     - add `sanity_pip_list` parameter to verify Python package names and versions with `pip list` ([PR #4049](https://github.com/easybuilders/easybuild-easyblocks/pull/4049))
         - can be tested with `--sanity-check-only` on `jsc-zen3`
         - others can help with `--sanity-check-only --include-easyblocks-from-pr 4049 --upload-test-report`
         - Mikael: should definitely test `CUDA-Python`
   * *updates*
-    - ...
+    - Update CP2K easyblock for CUDA version ([PR #3983](https://github.com/easybuilders/easybuild-easyblocks/pull/3983))
+    - update LLVM easyblock to support LLVM 22 ([PR #4078](https://github.com/easybuilders/easybuild-easyblocks/pull/4078))
   * *changes*
-    - ...
+    - DRAFT: do not set LIBRARY_PATH for LLVM and adapt compiler config to insert paths instead ([draft PR #4089](https://github.com/easybuilders/easybuild-easyblocks/pull/4089))
   * *code cleanup*
-    - ...
+    - Consistently use get_cuda_cc_template_value instead of raw values. ([PR #4092](https://github.com/easybuilders/easybuild-easyblocks/pull/4092))
   * *new easyblocks*
-    - add custom easyblock to build & install ROCm components ([PR #3861](https://github.com/easybuilders/easybuild-easyblocks/pull/3861))
+    - new easyblock for DeepSpeed ([PR #4082](https://github.com/easybuilders/easybuild-easyblocks/pull/4082))
     - custom easyblock for ESPResSo ([PR #4066](https://github.com/easybuilders/easybuild-easyblocks/pull/4066))
 
 * **easyconfigs** *(open PRs + issues)*
