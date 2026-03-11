@@ -6,6 +6,11 @@ Notes on the **290th** EasyBuild conference call, Wednesday 11 Mar 2026 (16:00 U
 
 List of attendees (20):
 
+* Åke Sandgren (Umeå University, Sweden)
+* Mikael
+* Georgios Kafanas (UL HPC)
+* Bart Oldeman
+
 ** Jorge Delgado Guerrero (University of Luxembourg)
 ** Miguel Dias Costa (University of Coimbra, Portugal)
 ** Loris Ercole (CECAM)
@@ -23,7 +28,7 @@ List of attendees (20):
 ** Jarne Renders (Vrije Universiteit Brussel, Belgium)
 ** Jan André Reuter (JSC, Germany)
 ** Jörg Saßmannshausen (Imperial College London, UK)
-** Åke Sandgren (Umeå University, Sweden)
+
 ** Alain van Hoof (TU Eindhoven, Netherlands) 
 ** Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 
