@@ -7,28 +7,36 @@ Notes on the **290th** EasyBuild conference call, Wednesday 11 Mar 2026 (16:00 U
 List of attendees (20):
 
 * Åke Sandgren (Umeå University, Sweden)
-* Mikael
+* Mikael Öhman (Chalmers University of Technology, Sweden)
 * Georgios Kafanas (UL HPC)
 * Bart Oldeman
+* Davide Grassano (CECAM)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Kenneth Hoste (HPC-UGent)
+* Adam
+* Sam
+* Cintia
+* Jan Reuter
+* Kurt Lust
+* Roberto Scipioni
+* Ben Fulton
+* Jorge Delgado
+* Alexander
+
 
 ** Jorge Delgado Guerrero (University of Luxembourg)
 ** Miguel Dias Costa (University of Coimbra, Portugal)
 ** Loris Ercole (CECAM)
-** Davide Grassano (CECAM)
 ** Jasper Grimm (University of York, UK)
 ** Sven Hansen (RWTH, Germany)
 ** Leonardo Honfi Camilo (Wageningen University, The Netherlands)
-** Kenneth Hoste (HPC-UGent)
 ** Adam Huffman (University of Oxford, UK)
 ** Kurt Lust (UAntwerpen & LUMI User Support Team)
 ** Sam Moors (Vrije Universiteit Brussel, Belgium)
 ** Alan O'Cais (freelancer, HPC-UGent)
-** Mikael Öhman (Chalmers University of Technology, Sweden)
 ** Andrea Piserchia (E4)
 ** Jarne Renders (Vrije Universiteit Brussel, Belgium)
 ** Jan André Reuter (JSC, Germany)
-** Jörg Saßmannshausen (Imperial College London, UK)
-
 ** Alain van Hoof (TU Eindhoven, Netherlands) 
 ** Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 
@@ -122,6 +130,7 @@ List of attendees (20):
     - make Python, Meson, Ninja, and CMake build dependencies in easyconfigs for btllib 1.7.0 + 1.7.5 ([PR #25456](https://github.com/easybuilders/easybuild-easyconfigs/pull/25456))
     - fix mpirun patch for CRYSTAL 23.1.0.1 ([PR #25023](https://github.com/easybuilders/easybuild-easyconfigs/pull/25023))
     - Wrong source URL for python-parasail ([PR #25403](https://github.com/easybuilders/easybuild-easyconfigs/pull/25403))
+    - DMTCP: Patch for RHEL-8 syscalls added ([PR #25530](https://github.com/easybuilders/easybuild-easyconfigs/pull/25530))
   * *enhancements*
     - ...
   * *(noteworthy) new software*
@@ -131,7 +140,7 @@ List of attendees (20):
   * *cleanup*
     - ...
   * *changes*
-    - DMTCP: Patch for RHEL-8 syscalls added ([PR #25530](https://github.com/easybuilders/easybuild-easyconfigs/pull/25530))
+    - ...
 
 ---
 
@@ -154,7 +163,8 @@ List of attendees (20):
     - Add ROCm toolchain based on LLVM toolchain efforts ([PR #5099](https://github.com/easybuilders/easybuild-framework/pull/5099))
     - New experimental eb2 CLI using `click` ([PR #4961](https://github.com/easybuilders/easybuild-framework/pull/4961))
     - allow the use of extension specific github_account ([PR #5121](https://github.com/easybuilders/easybuild-framework/pull/5121))
-    - add rich colors to `print_msg` ([draft PR #5125](https://github.com/easybuilders/easybuild-framework/pull/5125))
+    - add rich colors to `print_msg` ([PR #5125](https://github.com/easybuilders/easybuild-framework/pull/5125))
+      - Mikael: fancy coloured success print?
     - add support for installing with `bwrap` ([PR #5130](https://github.com/easybuilders/easybuild-framework/pull/5130))
         - what if `bwrap` doesnt' work?
         - how does this work with `--job`?
@@ -227,4 +237,7 @@ List of attendees (20):
 
 ### Q&A / other
 
-* 
+* Boost at GCCcore (Mikael)
+* Ake/Mikael: 32bit/64bit integers (BLAS/LAPACK/GKLIB/METIS/ParMETIS). Need to borrow things from various distributions/packagers.
+* Davide: #5136
+* Jorg VASP 6.6 option for license checkout (see slack)
