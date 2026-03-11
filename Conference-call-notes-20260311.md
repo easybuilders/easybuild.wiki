@@ -102,12 +102,13 @@ List of attendees (20):
     - ...
 
 * **easyconfigs** *(merged PRs)*
-
-  * ***~XXX** easyconfig PRs were merged since last conf call*
+  * ***~80** easyconfig PRs were merged since last conf call*
   * *bug fixes/reports*
-    - `(*)` add patch to work around failing test in `LWP::Protocol::https` extension due to problem with SSL certificate for example.com ([PR #25333](https://github.com/easybuilders/easybuild-easyconfigs/pull/25333))
-    - add patch to UCX v1.18.0 and v1.19.0 to fix build failure with glibc v2.43 ([PR #25399](https://github.com/easybuilders/easybuild-easyconfigs/pull/25399))
-    - add (post-install) patch for libtool v2.5.4 to improve support for LLVM flang ([PR #25345](https://github.com/easybuilders/easybuild-easyconfigs/pull/25345))
+    - Update git-annex easyconfigs source ([PR #25426](https://github.com/easybuilders/easybuild-easyconfigs/pull/25426))
+    - Fix binutils build dep test for BinariesTarball ([PR #25305](https://github.com/easybuilders/easybuild-easyconfigs/pull/25305))
+    - fix extension name for SMC++-1.15.4 ([PR #25468](https://github.com/easybuilders/easybuild-easyconfigs/pull/25468))
+    - fix pyiron 0.5.2-20251013 extension version ([PR #25473](https://github.com/easybuilders/easybuild-easyconfigs/pull/25473))
+    - add patch to Mesa in 2025a and OpenGL in 2025b to fix build for glibc v2.43 ([PR #25505](https://github.com/easybuilders/easybuild-easyconfigs/pull/25505))
   * *enhancements*
     - ...
   * *(noteworthy) new software*
