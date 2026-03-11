@@ -208,20 +208,4 @@ List of attendees (20):
 
 ### Q&A / other
 
-* recent improvements in Lmod
-    * https://github.com/TACC/Lmod/issues/805
-    * https://github.com/TACC/Lmod/issues/788
-* Mikael: some issues with CUDA-Python reported by Åke
-    * [framework PR #5121](https://github.com/easybuilders/easybuild-framework/pull/5121) would be helpful here
-* Alan: how stable are Xfce/Wayland related easyconfigs?
-    * some known issues with Xfce + Wayland (black desktop, no support for workspaces)
-    * some things to figure out, like connecting via RDP vs VNC
-        * Mikael: lots of work done w.r.t. authentication, connecting to PAM, etc.
-    * Mikael: sway could also be interesting, though less user-friendly perhaps?
-* delays in easyconfigs CI
-    * caused by lots of framework PRs being synced with `develop` yesterday
-    * test configurations in easyconfigs CI could be trimmed down
-* Alan: problem with transitive dependency includes missing during build step ([issue #5124](https://github.com/easybuilders/easybuild-framework/issues/5124))
-    * is this by design?
-    * not a problem with `$CPATH`, which does "leak" through (?)
-    * OSS-Rebuild tooling could be interesting to trace what's going on during build: https://fosdem.org/2026/schedule/event/EP8AMW-oss-rebuild-observability/
+* 
