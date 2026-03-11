@@ -50,7 +50,7 @@ List of attendees (20):
 
 * 11th EasyBuild User Meeting: 21-23 April 2026 @ Portugal, see https://easybuild.io/eum26
     * registration open!
-    * ~50% of in-person seats taken (max. 40)
+    * 97.5% of in-person seats taken (max. 40, 1 available seat left for whole event!)
     * travel + hotels suggestions on website
     * preliminary program available - more talks to be confirmed
 * EasyBuild User Survey
