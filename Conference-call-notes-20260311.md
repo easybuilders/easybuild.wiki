@@ -4,41 +4,24 @@ Notes on the **290th** EasyBuild conference call, Wednesday 11 Mar 2026 (16:00 U
 
 #### Attendees
 
-List of attendees (20):
+List of attendees (16):
 
-* Åke Sandgren (Umeå University, Sweden)
-* Mikael Öhman (Chalmers University of Technology, Sweden)
-* Georgios Kafanas (UL HPC)
-* Bart Oldeman
+* Jorge Delgado Guerrero (University of Luxembourg)
+* Ben Fulton (Imperial College London, UK)
 * Davide Grassano (CECAM)
-* Jörg Saßmannshausen (Imperial College London, UK)
+* Alexander Grund (ZIH, Dresden, Germany)
 * Kenneth Hoste (HPC-UGent)
-* Adam
-* Sam
-* Cintia
-* Jan Reuter
-* Kurt Lust
-* Roberto Scipioni
-* Ben Fulton
-* Jorge Delgado
-* Alexander
-
-
-** Jorge Delgado Guerrero (University of Luxembourg)
-** Miguel Dias Costa (University of Coimbra, Portugal)
-** Loris Ercole (CECAM)
-** Jasper Grimm (University of York, UK)
-** Sven Hansen (RWTH, Germany)
-** Leonardo Honfi Camilo (Wageningen University, The Netherlands)
-** Adam Huffman (University of Oxford, UK)
-** Kurt Lust (UAntwerpen & LUMI User Support Team)
-** Sam Moors (Vrije Universiteit Brussel, Belgium)
-** Alan O'Cais (freelancer, HPC-UGent)
-** Andrea Piserchia (E4)
-** Jarne Renders (Vrije Universiteit Brussel, Belgium)
-** Jan André Reuter (JSC, Germany)
-** Alain van Hoof (TU Eindhoven, Netherlands) 
-** Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
+* Adam Huffman (University of Oxford, UK)
+* Georgios Kafanas (UL HPC)
+* Kurt Lust (UAntwerpen & LUMI User Support Team)
+* Sam Moors (Vrije Universiteit Brussel, Belgium)
+* Bart Oldeman (McGill, Calcul Quebec, Digital Research Alliance Canada)
+* Mikael Öhman (Chalmers University of Technology, Sweden)
+* Jan André Reuter (JSC, Germany)
+* Åke Sandgren (Umeå University, Sweden)
+* Jörg Saßmannshausen (Imperial College London, UK)
+* Roberto Scipioni (Red Oak Consulting)
+* Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 
 #### Agenda
 
@@ -179,6 +162,7 @@ List of attendees (20):
     - Replace assertTrue/False with assertRegex in easyblock test ([PR #5137](https://github.com/easybuilders/easybuild-framework/pull/5137))
   * *changes*
     - use isolated contextes for environment variables ([draft PR #5136](https://github.com/easybuilders/easybuild-framework/pull/5136))
+      - Davide: asked for feedback, if technical issues fleshed out may be useful even before 6.0?
   * *CI/test suite*
     - ...
 
@@ -237,7 +221,9 @@ List of attendees (20):
 
 ### Q&A / other
 
-* Boost at GCCcore (Mikael)
-* Ake/Mikael: 32bit/64bit integers (BLAS/LAPACK/GKLIB/METIS/ParMETIS). Need to borrow things from various distributions/packagers.
-* Davide: #5136
-* Jorg VASP 6.6 option for license checkout (see slack)
+* Mikael: Boost at GCCcore would be useful.
+  - need to be careful about mixing libraries with Boost-MPI etc.
+* Ake/Mikael: 32bit/64bit integers (BLAS/LAPACK/GKLIB/METIS/ParMETIS). 
+  - Would be useful to borrow patches from various distributions such as Debian.
+* Jorg: VASP 6.6 option for license checkout, users responsible.
+  - Installer still needs to use the "installer license".
