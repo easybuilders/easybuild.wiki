@@ -109,19 +109,22 @@ List of attendees (20):
     - fix extension name for SMC++-1.15.4 ([PR #25468](https://github.com/easybuilders/easybuild-easyconfigs/pull/25468))
     - fix pyiron 0.5.2-20251013 extension version ([PR #25473](https://github.com/easybuilders/easybuild-easyconfigs/pull/25473))
     - add patch to Mesa in 2025a and OpenGL in 2025b to fix build for glibc v2.43 ([PR #25505](https://github.com/easybuilders/easybuild-easyconfigs/pull/25505))
+    - use -fno-tree-ter compiler option when building libaom and SVT-AV1 on Arm with GCC 14.2.0, to work around bug causing segmentation fault ([PR #25466](https://github.com/easybuilders/easybuild-easyconfigs/pull/25466))
+    - make libdisplay-info proper dependency for Xfce 4.20, add Wayland build dependency to VTE 0.82.2 ([PR #25365](https://github.com/easybuilders/easybuild-easyconfigs/pull/25365))
+    - add back patch to fix hardcoded paths in setup.py for libxml2-python 2.12.10 + 2.14.3 ([PR #25465](https://github.com/easybuilders/easybuild-easyconfigs/pull/25465))
+    - make Python, Meson, Ninja, and CMake build dependencies in easyconfigs for btllib 1.7.0 + 1.7.5 ([PR #25456](https://github.com/easybuilders/easybuild-easyconfigs/pull/25456))
+    - fix mpirun patch for CRYSTAL 23.1.0.1 ([PR #25023](https://github.com/easybuilders/easybuild-easyconfigs/pull/25023))
+    - Wrong source URL for python-parasail ([PR #25403](https://github.com/easybuilders/easybuild-easyconfigs/pull/25403))
   * *enhancements*
     - ...
   * *(noteworthy) new software*
     * ...
   * *noteworthy software updates*
-    * PyTorch v2.3.0 w/ `foss/2023b` + CUDA 12.4.0 ([PR #23553](https://github.com/easybuilders/easybuild-easyconfigs/pull/23553))
-    * LLVM 21.1.8 w/ `GCCcore/15.2.0` ([PR #25009](https://github.com/easybuilders/easybuild-easyconfigs/pull/25009))
-        * will be the base `lfoss/2026.1`, waiting for LLVM 22.x would not be wise
-        * should allow us to enable plugin for QE that had to be disabled, may also be relevant for CP2K
+    * ...
   * *cleanup*
     - ...
   * *changes*
-    - ...
+    - DMTCP: Patch for RHEL-8 syscalls added ([PR #25530](https://github.com/easybuilders/easybuild-easyconfigs/pull/25530))
 
 ---
 
