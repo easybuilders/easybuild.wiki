@@ -137,18 +137,17 @@ List of attendees (20):
   * *bugs*
     - Always reset environment after build in `build_and_install_software` ([PR #5120](https://github.com/easybuilders/easybuild-framework/pull/5120))
         - intrusive change, may need to wait until EasyBuild 6.0?
+    - Sort values for cuda_compute_capabilities templates ([PR #5144](https://github.com/easybuilders/easybuild-framework/pull/5144))
+    - Ensure transitive dependencies for headers and libraries are always available ([PR #5143](https://github.com/easybuilders/easybuild-framework/pull/5143))
+    - fix handling of NVHPC toolchain with HMNS ([PR #5141](https://github.com/easybuilders/easybuild-framework/pull/5141))
+    - LLVM: Switch native flag from -march=native to -mcpu=native for aarch64 ([PR #5139](https://github.com/easybuilders/easybuild-framework/pull/5139))
   * *enhancements*
-    - Proposed changes to make EasyBuild plugin-able through entrypoints ([PR #4918](https://github.com/easybuilders/easybuild-framework/pull/4918))
-        - better alternative to hooks for customizing EasyBuild
+    - Honor sanity_check_commands & sanity_check_paths from extensions ([PR #5012](https://github.com/easybuilders/easybuild-framework/pull/5012))
+    - add support for multiple modulenames in extensions ([PR #4716](https://github.com/easybuilders/easybuild-framework/pull/4716))
+    - Add ROCm toolchain based on LLVM toolchain efforts ([PR #5099](https://github.com/easybuilders/easybuild-framework/pull/5099))
     - New experimental eb2 CLI using `click` ([PR #4961](https://github.com/easybuilders/easybuild-framework/pull/4961))
-    - Added command line parameter `--fetch-all` ([PR #5014](https://github.com/easybuilders/easybuild-framework/pull/5014))
-    - load list of modules in one go as opposed to running separate module load commands for each of them ([draft PR #5114](https://github.com/easybuilders/easybuild-framework/pull/5114))
-        - very simply PR, but unclear if it actually is a significant (performance) improvement
-        - more extensive work is required to counter the slowdown observed for EasyBuild 5.x vs 4.x (due to resetting of environment before installation of each extension) ([issue #5052](https://github.com/easybuilders/easybuild-framework/issues/5052))
-    - Make `test_cases_step` command executable ([PR #5118](https://github.com/easybuilders/easybuild-framework/pull/5118))
     - allow the use of extension specific github_account ([PR #5121](https://github.com/easybuilders/easybuild-framework/pull/5121))
     - add rich colors to `print_msg` ([draft PR #5125](https://github.com/easybuilders/easybuild-framework/pull/5125))
-    - Only make use of graphviz to generate dependency graphs instead of pygraph ([PR #5128](https://github.com/easybuilders/easybuild-framework/pull/5128))
     - add support for installing with `bwrap` ([PR #5130](https://github.com/easybuilders/easybuild-framework/pull/5130))
         - what if `bwrap` doesnt' work?
         - how does this work with `--job`?
@@ -157,15 +156,14 @@ List of attendees (20):
         - metadata file alongside bwrapped installations
             - keep track of what was the installation target
             - maybe to also sign installations
+        - Bart: working on support for bwrap --overlay, new feature of bwrap 0.11.0 that allows to easily run with read-only real installation directory
     - Add support for non-path variables in `module_load_environment` ([PR #5138](https://github.com/easybuilders/easybuild-framework/pull/5138))
   * *code cleanup*
     - Replace assertTrue/False with assertRegex in easyblock test ([PR #5137](https://github.com/easybuilders/easybuild-framework/pull/5137))
   * *changes*
     - use isolated contextes for environment variables ([draft PR #5136](https://github.com/easybuilders/easybuild-framework/pull/5136))
   * *CI/test suite*
-    - also test with Python 3.15 ([draft PR #5113](https://github.com/easybuilders/easybuild-framework/pull/5113))
-        - Python 3.15 is not released yet, but it seems like no changes will be required to EasyBuild framework to be compatible with Python 3.15 \o/
-        - interesting because of support fo lazy imports
+    - ...
 
 * **easyblocks** *(open PRs + issues)*
 
