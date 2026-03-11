@@ -82,40 +82,22 @@ List of attendees (20):
 
 * **framework** *(merged PRs)*
   * *bug fixes*
-    - `(*)` Use initially stored environment to determine GPU info for test reports ([PR #5088](https://github.com/easybuilders/easybuild-framework/pull/5088))
-    - Fix setting `$OMPI_MCA_rmaps_base_oversubscribe` in sanity check ([PR #5123](https://github.com/easybuilders/easybuild-framework/pull/5123))
-  * *enhancements*
-    - `(*)` add support for injecting checksums for Rust crates with `--inject-checksums` ([PR #4661](https://github.com/easybuilders/easybuild-framework/pull/4661))
-    - hide output of module commands in log file by default + add `--debug-module-cmds` option to opt-in to keeping them ([PR #5045](https://github.com/easybuilders/easybuild-framework/pull/5045))
-    - add script to gather git submodules ([PR #5060](https://github.com/easybuilders/easybuild-framework/pull/5060))
-  * *changes*
-    - `(*)` Deprecate `print_error` function and replace it with new `print_error_and_exit` function ([PR #5092](https://github.com/easybuilders/easybuild-framework/pull/5092))
-  * *code cleanup*
-    - ...
-  * *CI/test suite*
-    - import specific submodule `pygraph.classes.digraph` in `test_dep_graph*` so we can skip the test if import fails with setuptools >= 82.0.0 ([PR #5116](https://github.com/easybuilders/easybuild-framework/pull/5116))
-        - `pkg_resources` was removed from setuptools
-  * *other*
-    - ...
+    - filter out NVHPC toolchains that share name from the toolchain hirearchy ([PR #5140](https://github.com/easybuilders/easybuild-framework/pull/5140))
+    - Be a bit more forgiving with copy_file ([PR #5142](https://github.com/easybuilders/easybuild-framework/pull/5142))
 
 * **easyblocks** *(merged PRs)*
   * *bug fixes*
-    - `(*)` Fix setting Python variables in TensorRT easyblock ([PR #4046](https://github.com/easybuilders/easybuild-easyblocks/pull/4046))
-    - `(*)` fix WIEN2k easyblock for newer toolchains ([PR #4048](https://github.com/easybuilders/easybuild-easyblocks/pull/4048))
-    - `(*)` fix error reporting for number of checksums vs number of sources + patches in custom easyblock for Python ([PR #4055](https://github.com/easybuilders/easybuild-easyblocks/pull/4055))
-    - `(*)` fix call to parent for static method `src_parameter_names` in Cargo easyblock ([PR #4062](https://github.com/easybuilders/easybuild-easyblocks/pull/4062))
-    - `(*)` Fix limiting of threads for OpenBLAS tests ([PR #4067](https://github.com/easybuilders/easybuild-easyblocks/pull/4067))
+    - Make sure that netcdf easyblock picks up the EB-provided libxml2 and bzip2 ([PR #4086](https://github.com/easybuilders/easybuild-easyblocks/pull/4086))
+    - Also handle references to git tags in Cargo crates and download git repos recursively ([PR #4081](https://github.com/easybuilders/easybuild-easyblocks/pull/4081))
+    - take into account that no Python dependency may be provided when setting $Python3_ROOT_DIR in configure step of PythonPackage easyblock ([PR #4079](https://github.com/easybuilders/easybuild-easyblocks/pull/4079))
   * *enhancements*
-    - `(*)` Add option to allow missing or additional detected PyTorch test suites ([PR #4052](https://github.com/easybuilders/easybuild-easyblocks/pull/4052))
-    - `(*)` enhance `PythonPackage` and `PythonBundle` to support updating module footers for click autocompletion for specified binaries ([PR #4056](https://github.com/easybuilders/easybuild-easyblocks/pull/4056))
-  * *updates*
-    - `(*)` update custom easyblock for FDTD-Solutions so it can be used to install Lumerical-FDTD ([PR #3362](https://github.com/easybuilders/easybuild-easyblocks/pull/3362))
+    - add search paths to CUPTI in installations of nvidia-compilers with CUDA ([PR #4085](https://github.com/easybuilders/easybuild-easyblocks/pull/4085))
   * *changes*
     - ...
   * *new*
     - ...
   * *code cleanup*
-    - `(*)` Enable flake8-comprehension code style check and fix issues ([PR #3989](https://github.com/easybuilders/easybuild-easyblocks/pull/3989))
+    - ...
   * *CI*
     - ...
 
