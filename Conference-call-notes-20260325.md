@@ -64,7 +64,7 @@ List of attendees (21):
 
 - last merge sprint (Mon 16 Feb 2026)
 - future easyconfigs merge sprints planned:
-    - Mon 13 Apr 2026
+    - ~~Mon 13 Apr 2026~~ rescheduled to *Wed 8 Apr 2026**
     - Mon 15 Jun 2026
     - Mon 17 Aug 2026
     - aiming for semi-fixed schedule every other month: 3rd Monday in even months
