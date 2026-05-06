@@ -266,7 +266,7 @@ List of attendees (14):
         - needed to fix use of `-march=native` on Arm with LLVM, using `-mcpu=native` instead
 - For newer toolchains: GCC 16.1 has been released, GCC 15.3 planned for June 12th
 - probably worth waiting for CUDA 13.3
-    - to avoid regression with C++20 in older CUDA 13.x. But we are not sure which regressions, maybe Jan Reuter knows?
+    - to avoid regression with C++20 in older CUDA 13.x. But we are not sure which regressions, maybe Jan Reuter knows? Edit: see [here](https://godbolt.org/z/qTT69rxn9), via this [issue](https://github.com/alpaka-group/alpaka3/pull/393#issuecomment-3670751687).
 
 ---
 
