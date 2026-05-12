@@ -80,7 +80,7 @@ List of attendees (14):
   * *changes*
     - ...
   * *code cleanup*
-    - 
+    - ...
   * *CI/test suite*
     - add test to check how many EasyConfig instances are created when parsing a bunch of easyconfigs ([PR #5168](https://github.com/easybuilders/easybuild-framework/pull/5168))
   * *other*
