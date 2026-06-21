@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 17 June 2026 (08:00 UTC, 10:00 CEST) - hosted by [@boegel](https://github.com/boegel)
+* * Wed 1 July 2026 (15:00 UTC, 17:00 CEST)
 * topics:
   * overview of recent developments
   * update on common toolchains
@@ -31,9 +31,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 #### Future EasyBuild conference calls
 
 **(note: subject to change)**
-
-* Wed 1 July 2026 (15:00 UTC, 17:00 CEST)
-* Wed 15 July 2026 (08:00 UTC, 10:00 CEST)
+* Wed 15 July 2026 (08:00 UTC, 10:00 CEST) - hosted by ???
 * Wed 29 July 2026 (15:00 UTC, 17:00 CEST)
 * Wed 12 Aug 2026 (08:00 UTC, 10:00 CEST)
 * Wed 26 Aug 2026 (15:00 UTC, 17:00 CEST)
@@ -43,6 +41,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20260617]]
  * [[Conference call notes 20260603]]
  * [[Conference call notes 20260520]]
  * [[Conference call notes 20260506]]
