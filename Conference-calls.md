@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 23 Sept 2026 (15:00 UTC, 17:00 CEST) - hosted by ???
+* Wed 23 Sept 2026 (15:00 UTC, 17:00 CEST) - hosted by Bart
 * topics:
   * overview of recent developments
   * Q&A
