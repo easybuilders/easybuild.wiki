@@ -9,17 +9,17 @@ List of attendees (14):
 * ALex Domingo (Vrije Universiteit Brussel, Belgium)
 * Åke Sandgren (Umeå University, Sweden)
 * Mikael Öhman (Chalmers University of Technology, Sweden)
-* Kurt Lust (UA & LUST)
+* Kurt Lust (UAntwerpen & LUST)
 * Cintia Willemyns (Vrije Universiteit Brussel, Belgium)
 * Georgios Kafanas (University of Luxembourg)
 * Jarne Renders (Vrije Universiteit Brussel, Belgium))
 * Davide Grassano (CECAM)
 * Jörg Saßmannshausen (Imperial College London, UK)
 * Jorge Delgado Guerrero (University of Luxembourg)
-* Jasper Grimm 
-* Alain van Hoof (TU/e SCC)
-* Alexander Grund
-* Bob Dröge
+* Jasper Grimm (University of York, UK)
+* Alain van Hoof (TU Eindhoven, Netherlands)
+* Alexander Grund (ZIH, Dresden, Germany)
+* Bob Dröge (Univ. of Groningen, The Netherlands)
 
 #### Agenda
 
