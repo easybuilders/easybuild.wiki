@@ -22,7 +22,7 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 #### Next EasyBuild conference call
 
-* Wed 18 Nov 2026 (16:00 UTC, 17:00 CET) - hosted by Bart
+* Wed 2 Dec 2026 (09:00 UTC, 10:00 CET) - hosted by Kenneth
 * topics:
   * overview of recent developments
   * Q&A
@@ -31,16 +31,17 @@ EasyBuild conference calls are planned **every other Wednesday**.
 
 **(note: subject to change)**
 
-* Wed 2 Dec 2026 (09:00 UTC, 10:00 CET) - hosted by Kenneth
 * Wed 16 Dec 2026 (16:00 UTC, 17:00 CET) - hosted by Kenneth
 * *no conf call on Wed 30 Dec 2026, holiday season*
 * Wed 13 Jan 2027 (16:00 UTC, 17:00 CET) - hosted by Bart? (to be confirmed)
 * Wed 27 Jan 2027 (09:00 UTC, 10:00 CET) - hosted by Kenneth
+* Wed 10 Feb 2027 (16:00 UTC, 17:00 CET) - hosted by Kenneth
 
 ### Notes
 
 Notes on previous conference calls are available here:
 
+ * [[Conference call notes 20261118]]
  * [[Conference call notes 20261104]]
  * [[Conference call notes 20261021]]
  * [[Conference call notes 20261007]]
