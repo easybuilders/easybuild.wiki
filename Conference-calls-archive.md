@@ -6,6 +6,19 @@ Notes on previous conference calls are available here:
 
 ## 2025
 
+ * [[Conference call notes 20251217]]
+ * [[Conference call notes 20251203]]
+ * [[Conference call notes 20251119]]
+ * [[Conference call notes 20251105]]
+ * [[Conference call notes 20251022]]
+ * [[Conference call notes 20251008]]
+ * [[Conference call notes 20250924]]
+ * [[Conference call notes 20250910]]
+ * [[Conference call notes 20250827]]
+ * [[Conference call notes 20250813]]
+ * [[Conference call notes 20250730]]
+ * [[Conference call notes 20250716]]
+ * [[Conference call notes 20250702]]
  * [[Conference call notes 20250618]]
  * [[Conference call notes 20250604]]
  * [[Conference call notes 20250521]]
