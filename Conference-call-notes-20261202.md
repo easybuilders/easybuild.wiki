@@ -11,7 +11,7 @@ List of attendees (11):
 * Alexander Grund (ZIH, Dresden, Germany)
 * Leonardo Honfi (Wageningen University, The Netherlands)
 * Kenneth Hoste (HPC-UGent, Belgium)
-* Kurt Lust (UAntwerpen & LUST)
+* Kurt Lust (LUMI User Support Team + UAntwerpen, Belgium)
 * Sam Moors (Vrije Universiteit Brussel, Belgium)
 * Jarne Renders (Vrije Universiteit Brussel, Belgium)
 * Åke Sandgren (Umeå University, Sweden)
